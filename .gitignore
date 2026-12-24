@@ -1,0 +1,9 @@
+screenshots/
+.DS_Store
+__pycache__/
+*.pyc
+*.log
+.env
+.env.*
+*.zip
+*.tar.gz

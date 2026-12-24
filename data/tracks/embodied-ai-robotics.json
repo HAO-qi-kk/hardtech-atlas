@@ -1,0 +1,939 @@
+{
+  "id": "embodied-ai-robotics",
+  "code": "T03",
+  "name": "具身智能 / 人形机器人",
+  "shortName": "具身智能机器人",
+  "accent": "#7C3AED",
+  "overview": "大模型赋予机器人语义理解与泛化操作能力，推动行业从「预设轨迹工业机械臂」迈向「通用具身智能」。硬件端正经历从高价定制向车规级降本的剧烈演进，上游通用核心零部件成为确定性最高的「卖水人」。",
+  "valueChainInsight": "整机本体融资向头部收敛、短期面临场景 ROI 考题；跨机器人形态通用、技术壁垒高且具备国产替代空间的「行星滚柱丝杠、六维力传感、灵巧手与精密减速器」最具早期 VC 赔率。",
+  "layers": [
+    {
+      "id": "upstream",
+      "name": "上游 · 精密传动、执行电机与感知器件",
+      "shortName": "上游"
+    },
+    {
+      "id": "midstream",
+      "name": "中游 · 一体化关节、灵巧手与大小脑系统",
+      "shortName": "中游"
+    },
+    {
+      "id": "downstream",
+      "name": "下游 · 人形/具身整机本体与场景落地",
+      "shortName": "下游"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "emb-reducer",
+      "name": "精密减速器（谐波 / RV / 行星）",
+      "enName": "Precision Reducers (Harmonic / RV / Planetary)",
+      "layer": "upstream",
+      "oneLiner": "旋转关节放大扭矩、降低转速的核心传动部件，决定机器人运动精度、背隙寿命与动态响应。",
+      "subSegments": [
+        "谐波减速器（上肢/轻载旋转关节）",
+        "精密行星减速器（腿部准直驱关节）",
+        "RV 减速器（重载工业臂/腰胯）",
+        "摆线针轮新型减速器"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "高",
+      "vcOpportunity": "结构性机会",
+      "upstreamIds": [],
+      "downstreamIds": [
+        "emb-actuator",
+        "emb-humanoid"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "谐波减速器的核心壁垒在于柔轮特种合金钢材的疲劳寿命与齿形正向设计——薄壁柔轮在高频交变应力下极易疲劳开裂，且热处理变形控制与微米级精密滚齿加工直接决定精度保持性（数千小时后背隙是否劣化）。",
+      "techRoutes": [
+        {
+          "name": "谐波减速器",
+          "principle": "依靠波发生器使薄壁柔轮产生可控弹性变形，与刚轮错齿啮合实现大减速比",
+          "advantage": "体积小、重量轻、单级减速比大、近零背隙",
+          "bottleneck": "抗冲击载荷能力较弱，柔轮易疲劳，高速高载场景受限",
+          "maturity": "成熟量产"
+        },
+        {
+          "name": "精密行星减速器（配准直驱 QDD）",
+          "principle": "太阳轮、行星轮与内齿圈多齿同时啮合分担载荷",
+          "advantage": "传动效率高、抗冲击强、反向可驱动（力控透明性好）、成本低",
+          "bottleneck": "减速比相对较小，背隙精度不如谐波，需搭配大扭矩电机",
+          "maturity": "成熟放量"
+        },
+        {
+          "name": "微型摆线 / 新型复合减速器",
+          "principle": "采用摆线齿廓多齿接触传力，兼顾紧凑体积与高抗冲击性",
+          "advantage": "相比谐波抗过载冲击能力更强，适配人形下肢高动态落地冲击",
+          "bottleneck": "偏心轴与针齿精密磨削工艺复杂，规模降本仍在推进",
+          "maturity": "早期导入"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "哈默纳科（Harmonic Drive）",
+          "纳博特斯克（Nabtesco）",
+          "新宝（Nidec-Shimpo）"
+        ],
+        "domesticListed": [
+          "绿的谐波",
+          "双环传动",
+          "中大力德",
+          "丰立智能",
+          "国茂股份"
+        ],
+        "domesticPrivate": [
+          "来福谐波",
+          "同川科技",
+          "大族谐波",
+          "智同科技",
+          "环动科技"
+        ]
+      },
+      "localizationDetail": "国内谐波与精密行星减速器在协作机器人与人形机器人赛道已实现大规模国产替代，份额持续逼近海外龙头；但在超长寿命高精度一致性及高端特种轴承/柔轮材料上仍有追赶空间。",
+      "vcThesis": {
+        "keyMetrics": [
+          "满载交变寿命测试（6000–10000 小时后背隙变化曲线）",
+          "单台良率与规模化降本路径（能否打入千元级以下）",
+          "头部人形与协作机器人客户批量复购订单"
+        ],
+        "redFlags": [
+          "单纯仿制常规工业谐波型号、陷入价格战泥潭",
+          "缺乏齿形正向设计与热处理自控能力"
+        ],
+        "focusAngle": "传统工业谐波格局已明朗，早期 VC 关注「耐冲击新型摆线/微型减速器（面向灵巧手与下肢动态关节）」以及「核心精密磨齿机/交叉滚子轴承」。"
+      },
+      "recentSignals": [
+        {
+          "id": "sig-20261223-emb-reducer-28",
+          "date": "2026-12-23",
+          "type": "代表公司动态",
+          "title": "从拆掉减速器到争夺大模型供应链，本末科技在押注什么？",
+          "summary": "“本末科技未来的客户可能不止是人，也会包含一个一个跑在各家平台上的Agent。” 12月17日，本末科技创始人兼CEO张笛提出了一个颇为大胆的设想。 一家研发机器人核心零部件的企业，为什么开始考虑如何向智能体销售产品？ 在张笛看来，随着通用大模型能力不断增强，一个新的产业变化正在酝酿：机器人产业原有的分工体系可能被打破，通用大模型厂商与核心部件厂商之间的距离正在缩短。 过去几年，资本与市场的目光更多聚焦于机器人的“大脑”。",
+          "sourceName": "雷峰网",
+          "sourceUrl": "https://leiphone.com/category/weiwu/xNSAblDJf0Jcle1g.html",
+          "impact": "自动关联至「精密减速器（谐波 / RV / 行星）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        }
+      ],
+      "lastUpdated": "2026-12-24"
+    },
+    {
+      "id": "emb-screw",
+      "name": "行星滚柱丝杠与精密线性传动",
+      "enName": "Planetary Roller Screws & Linear Actuators",
+      "layer": "upstream",
+      "oneLiner": "人形机器人线性关节将电机旋转转化为大推力直线运动的关键件，也是当前单机价值量最高、国产化率最低的硬件瓶颈之一。",
+      "subSegments": [
+        "反向式行星滚柱丝杠（主流人形方案）",
+        "标准式行星滚柱丝杠",
+        "微型丝杠（灵巧手用）",
+        "高精度内螺纹磨床与旋风铣设备"
+      ],
+      "domesticStatus": "深度卡脖子",
+      "techBarrier": "极高",
+      "vcOpportunity": "黄金切入",
+      "upstreamIds": [],
+      "downstreamIds": [
+        "emb-actuator",
+        "emb-dexterous-hand"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "行星滚柱丝杠通过多根带螺纹的滚柱围绕螺杆公转自转实现线接触传力，承载力远超滚珠丝杠。其制造壁垒在于极小内径深孔的微米级内螺纹磨削（反向式螺母内螺纹极难加工），同时面临超精密螺纹磨床受海外限制与单件加工节拍慢的量产降本矛盾。",
+      "techRoutes": [
+        {
+          "name": "精密螺纹磨削（传统高精度路线）",
+          "principle": "热处理后使用高精度内外螺纹磨床逐件精磨至 C3/C5 级导程精度",
+          "advantage": "精度与表面粗糙度最高，寿命与噪音表现最优",
+          "bottleneck": "高端磨床单台昂贵、加工节拍慢，难以满足百万台级低成本需求",
+          "maturity": "小批量产"
+        },
+        {
+          "name": "以车代磨 / 旋风铣 + 冷轧/滚压复合工艺",
+          "principle": "通过硬态旋风铣或精密冷轧成型大幅减少精磨余量甚至替代部分磨削",
+          "advantage": "加工效率提升数倍，是丝杠走向千元级量产的核心降本路径",
+          "bottleneck": "滚压应力变形控制与多头螺纹一致性难度极大",
+          "maturity": "工艺攻坚"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "Rollvis",
+          "GSA",
+          "Ewellix（舍弗勒旗下）",
+          "Rexroth（博世力士乐）",
+          "THK"
+        ],
+        "domesticListed": [
+          "恒立液压",
+          "贝斯特",
+          "五洲新春",
+          "北特科技",
+          "秦川机床",
+          "日发精机（磨床）"
+        ],
+        "domesticPrivate": [
+          "南京工艺",
+          "博特精工",
+          "优仕特",
+          "专注反向式/微型滚柱丝杠与国产内螺纹磨床的新锐企业"
+        ]
+      },
+      "localizationDetail": "全球高精度行星滚柱丝杠长期由欧洲少数老牌厂商主导，主要用于航空航天与高端机床；受人形机器人需求拉动，国内汽车精密件与液压龙头及一批创业公司正加速送样与产线爬坡，但批量良率与寿命验证仍处早期。",
+      "vcThesis": {
+        "keyMetrics": [
+          "反向式螺母内螺纹加工良率与单件节拍（分钟级）",
+          "额定动载荷下的寿命循环次数与温升/噪音实测",
+          "核心磨床/旋风铣工艺装备的自研或可控程度"
+        ],
+        "redFlags": [
+          "拿普通滚珠丝杠或梯形丝杠混淆行星滚柱丝杠",
+          "仅靠高价进口磨床做手工样品、毫无规模降本工艺路径"
+        ],
+        "focusAngle": "线性关节是人形机器人最确定的高壁垒「卖水人」环节，重点看「工艺创新实现高效降本的丝杠团队」以及「灵巧手用微型丝杠」与「高精度内螺纹磨床」。"
+      },
+      "recentSignals": [
+        {
+          "id": "sig-20261112-emb-screw-orders",
+          "date": "2026-11-12",
+          "type": "量产进展",
+          "title": "行星滚柱丝杠与灵巧手核心零部件迈向产能爬坡与订单兑现分化期",
+          "summary": "产业链深度梳理显示，具备内螺纹高效磨削/旋风铣工艺储备的精密制造企业正从送样转向小批量产线搭建，丝杠加工节拍与寿命一致性成为淘汰赛分水岭。",
+          "sourceName": "新浪新闻 / 机器人产业链梳理",
+          "sourceUrl": "https://k.sina.cn/article_5953466437_162dab0450670bisph.html",
+          "impact": "纯粹概念炒作标的分流，真正掌握自研磨床/旋风铣降本工艺与头部客户复购的零部件厂商胜出。",
+          "contributor": "通事情报源 × 副官核验"
+        }
+      ],
+      "lastUpdated": "2026-11-12"
+    },
+    {
+      "id": "emb-motor",
+      "name": "无框力矩电机与空心杯电机",
+      "enName": "Frameless Torque Motors & Coreless Motors",
+      "layer": "upstream",
+      "oneLiner": "分别承担人形机器人大关节高密度扭矩输出与灵巧手微空间毫秒级响应的核心动力源。",
+      "subSegments": [
+        "高扭矩密度无框力矩电机",
+        "微型空心杯电机（直径 6–12mm）",
+        "磁编码器与驱动控制板",
+        "高性能钕铁硼永磁与绕线装备"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "高",
+      "vcOpportunity": "结构性机会",
+      "upstreamIds": [],
+      "downstreamIds": [
+        "emb-actuator",
+        "emb-dexterous-hand"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "无框力矩电机要在极窄径向空间内压榨出最大转矩密度并控制发热退磁，核心在于高槽满率绕组、电磁热耦合设计与极低齿槽转矩；空心杯电机则去除了铁芯，壁垒全在「极细漆包线（头发丝级别）无铁芯斜绕/马鞍形全自动绕线设备」与动平衡控制。",
+      "techRoutes": [
+        {
+          "name": "无框力矩电机（大关节主力）",
+          "principle": "仅保留定子与转子直接嵌入机器人关节外壳，省去机壳与轴承空间",
+          "advantage": "体积紧凑、转矩密度高、便于与减速器/丝杠组成一体化执行器",
+          "bottleneck": "大扭矩持续输出时的定子散热与低速平稳性优化",
+          "maturity": "成熟放量"
+        },
+        {
+          "name": "无刷空心杯电机（灵巧手主力）",
+          "principle": "采用无铁芯杯状自支撑线圈转子，彻底消除涡流损耗与齿槽效应",
+          "advantage": "转动惯量极小、毫秒级启停响应、高效率、极轻量化",
+          "bottleneck": "全自动绕线设备高度依赖海外少数厂商，微米级动平衡良率难控",
+          "maturity": "加速替代"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "科尔摩根（Kollmorgen）",
+          "Maxon",
+          "Faulhaber（冯哈伯）",
+          "Portescap"
+        ],
+        "domesticListed": [
+          "鸣志电器",
+          "步科股份",
+          "伟创电气",
+          "昊志机电",
+          "兆威机电",
+          "鼎智科技"
+        ],
+        "domesticPrivate": [
+          "拓邦/微型空心杯新锐团队",
+          "高功率密度轴向磁通关节电机创业公司"
+        ]
+      },
+      "localizationDetail": "无框力矩电机国产厂商已具备很强性价比并在国内人形本体厂大比例标配；空心杯电机在高端医疗与精密灵巧手领域仍由瑞士/德国龙头领跑，国内龙头正加速突破全自动绕线装备与微型化一致性。",
+      "vcThesis": {
+        "keyMetrics": [
+          "单位重量/体积连续转矩密度与满载温升",
+          "空心杯全自动绕线设备自研率及 8mm 以下微径良率",
+          "与减速器/编码器集成后的闭环控制延迟"
+        ],
+        "redFlags": [
+          "靠人工绕线做空心杯样品、无自动化量产装备能力",
+          "只做常规工业伺服电机简单减重改造"
+        ],
+        "focusAngle": "常规无框电机已进入性价比竞争，早期 VC 可重点关注「自研微径空心杯绕线工艺、轴向磁通新型高密关节电机及高性能磁/光编码器芯片」。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-24"
+    },
+    {
+      "id": "emb-force-sensor",
+      "name": "六维力传感器与力控感知",
+      "enName": "6-Axis Force/Torque Sensors",
+      "layer": "upstream",
+      "oneLiner": "同时测量空间三个方向的力（Fx/Fy/Fz）与力矩（Mx/My/Mz），是机器人实现柔顺装配、防摔平衡与精密操作的「触觉神经」。",
+      "subSegments": [
+        "金属应变片式六维力传感器",
+        "硅应变片（MEMS）六维力传感器",
+        "光学/电容式新型力传感器",
+        "腕部/踝部与指尖微型多维力传感"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "高",
+      "vcOpportunity": "黄金切入",
+      "upstreamIds": [],
+      "downstreamIds": [
+        "emb-dexterous-hand",
+        "emb-humanoid"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "核心物理难点在于「高灵敏度与高抗过载刚度」的天然矛盾，以及六维分量之间的维间耦合串扰（施加 Z 向力时不能误报 X 向力矩）。此外，传统金属应变片高度依赖熟练技师手工贴片，六维联合标定耗时极长，严重制约产能与降本。",
+      "techRoutes": [
+        {
+          "name": "金属箔式应变片路线",
+          "principle": "在精密弹性体表面粘贴金属应变片，通过惠斯通电桥检测微形变",
+          "advantage": "技术最成熟、温漂控制好、精度与长期稳定性经过工业验证",
+          "bottleneck": "手工贴片与逐个六维标定导致人工依赖重、难以快速降到千元以下",
+          "maturity": "主流规模量产"
+        },
+        {
+          "name": "MEMS 硅应变片 / 玻璃微熔路线",
+          "principle": "利用半导体压阻效应（灵敏度远高于金属）或微熔烧结替代胶水贴片",
+          "advantage": "灵敏度高、易实现小型化与自动化批量制造，降本潜力大",
+          "bottleneck": "温度漂移补偿算法复杂、芯片与弹性体热匹配及抗冲击封装难度大",
+          "maturity": "快速导入"
+        },
+        {
+          "name": "光学 / 磁电式六维力传感",
+          "principle": "通过检测弹性体微形变引起的光斑位移或磁场变化解算六维力",
+          "advantage": "无需贴片、抗电磁干扰（光学），结构简单易于低成本量产",
+          "bottleneck": "零点漂移、环境光/温湿度稳定性与工业级长期精度尚待大规模验证",
+          "maturity": "前沿探索"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "ATI Industrial Automation",
+          "Bota Systems",
+          "OnRobot",
+          "Kistler",
+          "Robotiq"
+        ],
+        "domesticListed": [
+          "柯力传感",
+          "东华测试",
+          "汉威科技",
+          "敏芯股份",
+          "安培龙"
+        ],
+        "domesticPrivate": [
+          "坤维科技",
+          "宇立仪器（SRI）",
+          "鑫精诚",
+          "蓝点触控",
+          "海伯森",
+          "瑞尔特"
+        ]
+      },
+      "localizationDetail": "得益于国内协作机器人与人形机器人爆发，国产头部厂商（如坤维、宇立等）在国内协作与人形市场已占据领先份额，正加速通过自动化标定产线与 MEMS/硅应变技术向千元级车规量产突破。",
+      "vcThesis": {
+        "keyMetrics": [
+          "满量程准度与维间串扰误差（优质工业级要求 <1%–2% FS）",
+          "自动化六维联合标定设备自研能力与单台标定耗时",
+          "抗过载倍数（防机器人跌倒损坏）与温漂指标"
+        ],
+        "redFlags": [
+          "仅能做一维称重传感器却宣称六维力突破、串扰指标不达标",
+          "缺乏自动标定台架、产能锁死在几千台/年"
+        ],
+        "focusAngle": "六维力传感跨工业臂、协作臂、人形与医疗机器人通用，早期 VC 重点关注「具备 MEMS/非胶贴片工艺降本潜力」以及「指尖微型多维力+触觉融合」团队。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-24"
+    },
+    {
+      "id": "emb-tactile-skin",
+      "name": "视触觉传感器与柔性电子皮肤",
+      "enName": "Visuotactile Sensors & Flexible Electronic Skin",
+      "layer": "upstream",
+      "oneLiner": "赋予灵巧手指尖感知物体纹理、滑移、软硬与三维接触力分布的「神经末梢」，是精细操作走向泛化的关键感知补丁。",
+      "subSegments": [
+        "视触觉传感器（GelSight 路线）",
+        "压阻/电容柔性阵列电子皮肤",
+        "磁电/霍尔三维触觉传感芯片",
+        "多模态触觉与 VLA 模型融合算法"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "高",
+      "vcOpportunity": "黄金切入",
+      "upstreamIds": [],
+      "downstreamIds": [
+        "emb-dexterous-hand",
+        "emb-brain-vla"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "视触觉通过微型摄像头拍摄弹性凝胶层受压形变获取超高分辨率三维力分布，但弹性凝胶在反复摩擦抓握中极易磨损撕裂且难以做进纤细指尖；柔性电子皮肤虽薄且贴合曲面，但存在迟滞漂移、长期弯折断线以及阵列布线走线复杂等工程瓶颈。",
+      "techRoutes": [
+        {
+          "name": "视触觉（光学弹性体 + 微型相机）",
+          "principle": "利用 LED 照明与微型 CMOS 捕捉硅胶表层微形变，反演三维接触力与纹理",
+          "advantage": "空间分辨率极高，能直接输出类图像特征供 VLA 多模态大模型学习",
+          "bottleneck": "弹性胶层耐磨寿命有限、镜头焦距限制导致指尖体积偏厚",
+          "maturity": "快速导入"
+        },
+        {
+          "name": "压阻 / 电容 / 霍尔柔性阵列电子皮肤",
+          "principle": "在柔性薄膜基底上印刷或封装微米级力敏阵列，实时读出多点法向/切向力",
+          "advantage": "超薄可贴合任意曲面指腹与手掌、功耗低、响应快、易量产降本",
+          "bottleneck": "温漂与迟滞补偿难、切向摩擦力解耦精度不如视触觉",
+          "maturity": "小批商用"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "GelSight",
+          "Syntouch",
+          "Contactile",
+          "XELA Robotics",
+          "Tekscan"
+        ],
+        "domesticListed": [
+          "汉威科技（能斯达）",
+          "柯力传感（生态布局）",
+          "福莱新材（柔性传感）"
+        ],
+        "domesticPrivate": [
+          "帕西尼感知科技",
+          "墨现科技",
+          "千觉机器人",
+          "他山科技",
+          "戴盟机器人（视触觉）",
+          "纬钛机器人"
+        ]
+      },
+      "localizationDetail": "视触觉与柔性电子皮肤处于全球同一起跑线的早期爆发期，中国创业团队在工程小型化、耐磨涂层改进以及与本土灵巧手厂的快速联合迭代上非常活跃。",
+      "vcThesis": {
+        "keyMetrics": [
+          "连续摩擦抓握耐磨寿命（万次级循环后信号漂移率）",
+          "能否同时精准解耦法向力与切向滑移力",
+          "单指尖模组量产 BOM 成本与在头部灵巧手/本体厂的实测装机量"
+        ],
+        "redFlags": [
+          "只测静态按压灵敏度、拿不出切向力解耦与动态耐磨测试数据",
+          "脱离控制算法孤立做传感器、无法输出低延迟标准接口供 VLA 调用"
+        ],
+        "focusAngle": "单只灵巧手需 5–15 个触觉单元，是极具想象力的高增速早期赛道，重点看「耐磨耗材化/长寿命视触觉」与「高一致性霍尔/电容柔性阵列」。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-24"
+    },
+    {
+      "id": "emb-lightweight-materials",
+      "name": "具身轻量化特种材料（PEEK / 碳纤 / 镁合金）",
+      "enName": "Lightweight Robotics Materials (PEEK / CFRP / Mg)",
+      "layer": "upstream",
+      "oneLiner": "人形机器人每减重 1 公斤即可显著降低关节扭矩需求并延长续航，推动特种工程塑料与轻质合金加速「以塑代钢、以镁代铝」。",
+      "subSegments": [
+        "PEEK 及碳纤维增强 CF/PEEK 结构件与齿轮",
+        "连续碳纤维热塑性复合材料肢体骨架",
+        "半固态压铸镁合金壳体与躯干框架",
+        "超高分子量聚乙烯（UHMWPE）灵巧手腱绳"
+      ],
+      "domesticStatus": "基本自主",
+      "techBarrier": "高",
+      "vcOpportunity": "结构性机会",
+      "upstreamIds": [],
+      "downstreamIds": [
+        "emb-actuator",
+        "emb-humanoid"
+      ],
+      "crossLinks": [
+        {
+          "trackId": "solid-state-materials",
+          "nodeId": "ssm-special-polymer",
+          "reason": "特种工程塑料 PEEK 与高性能复合材料同属高端高分子新材料上游"
+        }
+      ],
+      "physicsBottleneck": "机器人轻量化不能牺牲结构刚度与耐磨性——过柔会导致末端定位抖动失准。CF/PEEK 熔点高达 343℃，注塑与模压成型极易出现纤维取向不均和内应力翘曲；半固态镁合金大型一体化压铸则需精准控温防氧化燃烧与气孔缺陷。",
+      "techRoutes": [
+        {
+          "name": "PEEK / CF-PEEK 以塑代钢方案",
+          "principle": "以碳纤增强 PEEK 替代关节齿轮、轴承保持架与轻载连杆金属件",
+          "advantage": "大幅减重、自润滑降噪、耐疲劳与耐高温性能卓越",
+          "bottleneck": "纯树脂单价高昂，高温精密注塑与尺寸公差控制壁垒高",
+          "maturity": "快速导入"
+        },
+        {
+          "name": "半固态压铸镁合金框架",
+          "principle": "采用触变成型工艺压铸密度仅铝合金三分之二的镁合金外壳与骨架",
+          "advantage": "比刚度高、减震吸能与电磁屏蔽极佳、适合大批量低成本降本",
+          "bottleneck": "镁合金耐腐蚀表面处理与大型复杂薄壁件良率控制",
+          "maturity": "规模放量"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "威格斯（Victrex）",
+          "索尔维（Syensqo）",
+          "赢创（Evonik）",
+          "东丽（Toray）"
+        ],
+        "domesticListed": [
+          "中研股份（PEEK）",
+          "沃特股份",
+          "金发科技",
+          "宝武镁业",
+          "星源卓镁",
+          "同益中（UHMWPE 腱绳）"
+        ],
+        "domesticPrivate": [
+          "专注连续碳纤热塑性复材自动化成型与机器人特种高分子改性件的新锐企业"
+        ]
+      },
+      "localizationDetail": "中国在 PEEK 树脂合成、镁合金压铸与 UHMWPE 高强纤维领域已具备完整的国产供应链，当前竞争焦点在于面向机器人高频冲击工况的改性配方与精密成型工艺。",
+      "vcThesis": {
+        "keyMetrics": [
+          "改性复合件的抗冲击韧性、耐磨疲劳寿命与精密尺寸公差",
+          "能否从材料卖粉升级为高附加值精密结构件/特种齿轮交付",
+          "在汽车/机器人/低空 eVTOL 跨行业的通用放量能力"
+        ],
+        "redFlags": [
+          "单纯贸易倒卖通用 PEEK 粒料蹭人形机器人热点",
+          "忽视高昂单价导致的本体厂 BOM 接受度"
+        ],
+        "focusAngle": "跨「人形机器人 + 低空 eVTOL + 汽车电驱」三大轻量化赛道的通用材料工艺平台更具投资价值。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-24"
+    },
+    {
+      "id": "emb-actuator",
+      "name": "一体化关节执行器（旋转 / 线性模组）",
+      "enName": "Integrated Rotary & Linear Actuators",
+      "layer": "midstream",
+      "oneLiner": "将电机、减速器/丝杠、编码器、驱动器与力传感高度集成为标准关节总成，占人形机器人硬件 BOM 成本一半以上。",
+      "subSegments": [
+        "谐波/行星旋转一体化关节",
+        "行星滚柱丝杠线性推杆模组",
+        "紧凑型双编码器与高密驱动器",
+        "关节热管理与轻量化结构件"
+      ],
+      "domesticStatus": "基本自主",
+      "techBarrier": "高",
+      "vcOpportunity": "结构性机会",
+      "upstreamIds": [
+        "emb-reducer",
+        "emb-screw",
+        "emb-motor",
+        "emb-lightweight-materials"
+      ],
+      "downstreamIds": [
+        "emb-humanoid"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "一体化关节的核心难题不是简单把零件拧在一起，而是在极致紧凑的体积与重量限制下，完成机电热磁一体化仿真、解决大电流驱动板紧贴发热电机带来的温升失效、以及实现数十万次动态冲击后的密封防漏油与一致性品控。",
+      "techRoutes": [
+        {
+          "name": "全旋转关节方案（QDD 行星 / 谐波）",
+          "principle": "全身关节均采用电机+减速器直接驱动旋转",
+          "advantage": "结构紧凑、运动范围大、控制建模相对简单",
+          "bottleneck": "下肢承重关节需极高瞬态扭矩，对电机与减速器抗冲击要求苛刻",
+          "maturity": "规模量产"
+        },
+        {
+          "name": "旋转 + 线性混合方案（仿生肌腱推杆）",
+          "principle": "上肢与髋部旋转用谐波，膝/踝等大推力关节采用行星滚柱丝杠线性推杆",
+          "advantage": "模拟人体肌肉直线发力，断电自锁与大推力承重效率更优",
+          "bottleneck": "丝杠成本高、连杆机构空间布局与动力学解算更复杂",
+          "maturity": "快速导入"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "Tesla（自研执行器）",
+          "Maxon",
+          "TQ-RoboDrive"
+        ],
+        "domesticListed": [
+          "拓普集团",
+          "三花智控",
+          "绿的谐波",
+          "步科股份",
+          "鸣志电器",
+          "雷赛智能"
+        ],
+        "domesticPrivate": [
+          "钛虎机器人",
+          "因时机器人（微缸）",
+          "高擎机电",
+          "灵足时代",
+          "本末科技（直驱）"
+        ]
+      },
+      "localizationDetail": "中国凭借庞大的新能源汽车电驱与精密制造供应链，在一体化关节执行器的快速打样、机电集成与降本能力上已处于全球领先位置，汽车 Tier1 巨头正加速大举切入。",
+      "vcThesis": {
+        "keyMetrics": [
+          "核心零部件（电机/减速器/驱动算法）自研比例与毛利率",
+          "连续动态冲击与高低温老化测试通过率",
+          "能否实现标准化模块化平台出货（而非纯跟着本体厂做非标定制）"
+        ],
+        "redFlags": [
+          "上游电机减速器全外购组装、毛利被汽车 Tier1 巨头碾压",
+          "单一本体客户绑定且无核心控制/传感壁垒"
+        ],
+        "focusAngle": "大关节总成正在快速成为汽车 Tier1 巨头（三花/拓普等）的规模战场，早期 VC 应避开纯总成组装，聚焦上游核心零部件或「微型特种执行器」。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-24"
+    },
+    {
+      "id": "emb-dexterous-hand",
+      "name": "仿人灵巧手（Dexterous Hand）",
+      "enName": "Anthropomorphic Dexterous Hands",
+      "layer": "midstream",
+      "oneLiner": "具身智能完成「最后一厘米」精细操作的核心末端执行器，正从 6 自由度向 16–22 自由度全驱/欠驱高灵巧演进。",
+      "subSegments": [
+        "连杆驱动灵巧手",
+        "腱绳（肌腱）驱动高自由度灵巧手",
+        "直驱微型伺服电缸灵巧手",
+        "指尖视触觉/阵列触觉集成"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "极高",
+      "vcOpportunity": "黄金切入",
+      "upstreamIds": [
+        "emb-motor",
+        "emb-screw",
+        "emb-force-sensor",
+        "emb-tactile-skin"
+      ],
+      "downstreamIds": [
+        "emb-humanoid"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "人手在极小掌骨空间内集成了 20+ 自由度与数万个触觉感受器。工程上同时追求「高自由度、足够抓握力（单指 10N+）、高响应速度、手掌级轻量尺寸、数百万次折弯不断裂的耐久度、以及万元级以下成本」，构成极难解的多目标物理约束。",
+      "techRoutes": [
+        {
+          "name": "微型伺服电缸 + 连杆驱动",
+          "principle": "在手掌内集成微型空心杯电机+丝杠电缸，通过刚性连杆驱动手指屈伸",
+          "advantage": "抓握力大、定位精准、结构紧凑可靠，最早实现规模出货",
+          "bottleneck": "受手掌空间限制，主动自由度通常在 6–12 个，侧摆与精细灵巧度受限",
+          "maturity": "规模量产"
+        },
+        {
+          "name": "腱绳（肌腱）驱动方案",
+          "principle": "将执行电机外置至前臂，通过高强特种纤维/钢丝腱绳牵引手指多关节",
+          "advantage": "手部极轻、容易做出 16–22 个类人高自由度与柔顺包络抓取",
+          "bottleneck": "腱绳长期受力蠕变松弛、摩擦非线性建模难、装配维护复杂",
+          "maturity": "快速迭代"
+        },
+        {
+          "name": "微型直驱 / 齿轮箱内置方案",
+          "principle": "将超微型电机与行星/谐波齿轮箱直接嵌入指节内部",
+          "advantage": "控制直接、无腱绳蠕变问题，可实现高自由度全驱",
+          "bottleneck": "超微型齿轮箱与散热工艺极难，单只成本高昂",
+          "maturity": "前沿导入"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "Shadow Robot",
+          "Tesla（22-DoF 灵巧手）",
+          "Schunk（雄克）",
+          "Clone Robotics"
+        ],
+        "domesticListed": [
+          "兆威机电",
+          "鸣志电器（核心件）",
+          "雷赛智能"
+        ],
+        "domesticPrivate": [
+          "因时机器人",
+          "灵心巧手",
+          "傲意科技",
+          "帕西尼感知",
+          "强脑科技",
+          "灵巧智能"
+        ]
+      },
+      "localizationDetail": "中国企业在灵巧手商业化出货量与性价比迭代速度上已走在全球最前列（如因时等已实现万台级交付），当前竞争焦点正快速转向「高自由度耐用性 + 触觉闭环抓取」。",
+      "vcThesis": {
+        "keyMetrics": [
+          "满载抓握疲劳寿命（能否稳定过百万次循环不松弛/不断裂）",
+          "手掌级重量、最大指尖力与 BOM 降本曲线",
+          "真实付费客户复购与跨本体（机械臂/人形）通用适配能力"
+        ],
+        "redFlags": [
+          "演示视频靠遥操作摆拍、连续抓握几百次即出现腱绳松弛或过热",
+          "缺乏上游微电缸/触觉传感自研能力"
+        ],
+        "focusAngle": "灵巧手是独立于人形本体形态的通用增量市场（既可配人形也可配传统工业/协作臂），重点投「耐用度过关 + 触觉力控闭环 + 成本可控」的头部新锐。"
+      },
+      "recentSignals": [
+        {
+          "id": "sig-20261219-emb-hand",
+          "date": "2026-12-19",
+          "type": "技术突破",
+          "title": "人形机器人转向真实场景验证，高自由度灵巧手与力觉感知成核心焦点",
+          "summary": "2026 年底行业跟踪显示，具身智能竞争已从舞台运动演示全面转向工厂与商业场景实操，具备百万次耐用度与指尖触觉/力控闭环的灵巧手成为量产卡点。",
+          "sourceName": "行业研究 / ITBear",
+          "sourceUrl": "https://m.itbear.com.cn/html/2026-12/1638558.html",
+          "impact": "倒逼上游微型丝杠、空心杯电机、六维力传感器及视触觉电子皮肤加速工程降本与耐久验证。",
+          "contributor": "通事情报源 × 副官核验"
+        }
+      ],
+      "lastUpdated": "2026-12-19"
+    },
+    {
+      "id": "emb-brain-vla",
+      "name": "具身大小脑算力与运控模型（RL / VLA）",
+      "enName": "Embodied AI Models (VLA / RL) & Compute",
+      "layer": "midstream",
+      "oneLiner": "决定机器人能否「看懂世界、听懂指令并泛化干活」的智能中枢，正从分立模块向端到端视觉-语言-动作（VLA）模型演进。",
+      "subSegments": [
+        "VLA（视觉-语言-动作）端到端大模型",
+        "强化学习（RL）全身运动控制",
+        "Sim2Real 物理仿真与合成数据引擎",
+        "车载/端侧高算力控制器（SoC）"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "极高",
+      "vcOpportunity": "黄金切入",
+      "upstreamIds": [
+        "emb-tactile-skin"
+      ],
+      "downstreamIds": [
+        "emb-humanoid"
+      ],
+      "crossLinks": [
+        {
+          "trackId": "ai-server-packaging",
+          "nodeId": "ai-gpu-asic",
+          "reason": "具身大模型云端训练与端侧实时推理高度依赖 AI 算力芯片"
+        }
+      ],
+      "physicsBottleneck": "与纯文本大模型不同，具身智能面临「真实物理交互数据极度稀缺」的根本瓶颈——互联网上不存在海量的「力觉+关节角度+动作序列」数据；同时端侧推理必须在几十毫秒内输出高频平滑控制指令，且 Sim2Real 物理仿真与真实摩擦/柔性物体形变之间仍存在显著鸿沟。",
+      "techRoutes": [
+        {
+          "name": "分层大小脑架构（VLM 规划 + RL 小脑控制）",
+          "principle": "高层视觉语言模型做任务拆解，底层强化学习/MPC 控制器负责高频全身平衡与操作",
+          "advantage": "工程可控性强、安全性高，是目前工业与商业落地的主力架构",
+          "bottleneck": "大小脑接口信息损失，难以处理极精细的端到端接触力泛化",
+          "maturity": "商业化落地"
+        },
+        {
+          "name": "端到端 VLA（视觉-语言-动作）大模型",
+          "principle": "单一神经网络直接将多视角图像与文本指令映射为底层连续动作 Token",
+          "advantage": "具备跨任务、跨物体的强泛化潜力，契合 Scaling Law 演进方向",
+          "bottleneck": "数据采集成本极高、长程任务成功率与实时推理帧率仍待突破",
+          "maturity": "前沿攻坚"
+        },
+        {
+          "name": "世界模型（World Model）+ 合成数据闭环",
+          "principle": "在物理仿真器或视频生成世界模型中大规模生成带物理反馈的合成训练数据",
+          "advantage": "有望打破真机遥操作采数的人力瓶颈，大幅降低数据边际成本",
+          "bottleneck": "生成物理规律幻觉（如穿模、力反馈失真）仍影响真机迁移成功率",
+          "maturity": "早期探索"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "Physical Intelligence (π)",
+          "NVIDIA（Isaac / GR00T / Jetson）",
+          "Skild AI",
+          "Google DeepMind",
+          "Covariant"
+        ],
+        "domesticListed": [
+          "地平线（端侧算力）",
+          "黑芝麻智能"
+        ],
+        "domesticPrivate": [
+          "银河通用",
+          "星海图",
+          "自变量机器人",
+          "它石智航",
+          "千寻智能",
+          "穹彻智能"
+        ]
+      },
+      "localizationDetail": "中美在具身大模型与强化学习算法层面处于并跑态势，中国在真机数据采集成本与场景迭代速度上具备优势；但底层端侧高算力芯片（Jetson Thor 等）与物理仿真引擎生态仍由海外巨头主导。",
+      "vcThesis": {
+        "keyMetrics": [
+          "非结构化环境下未见物体的零样本/少样本泛化成功率（真实连续千次测试，非剪辑 Demo）",
+          "数据飞轮效率（合成数据占比与单技能采集成本）",
+          "能否在单一垂直高价值场景跑通 18 个月内回本的真实 ROI"
+        ],
+        "redFlags": [
+          "演示全靠隐蔽遥操作或固定点位写死轨迹、经不起现场换物体测试",
+          "纯学术发论文团队、缺乏真实产线/商业落地工程能力"
+        ],
+        "focusAngle": "重点关注具备「合成数据+真机数据飞轮」且已经锚定清晰付费场景（如工业分拣、无人零售/药房、柔性线束装配）的具身模型团队。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-24"
+    },
+    {
+      "id": "emb-humanoid",
+      "name": "人形 / 通用具身机器人整机与场景落地",
+      "enName": "Humanoid & General-Purpose Robots",
+      "layer": "downstream",
+      "oneLiner": "面向工业制造、仓储物流、商业服务与未来家庭场景的通用物理智能载体，正处于从「进厂实训」向「规模付费交付」过渡的关键期。",
+      "subSegments": [
+        "全尺寸双足人形机器人",
+        "轮式双臂具身机器人（工业/商业主力）",
+        "四足机器狗（巡检/特种先发落地）",
+        "工业产线与商业零售场景集成"
+      ],
+      "domesticStatus": "基本自主",
+      "techBarrier": "高",
+      "vcOpportunity": "巨头红海",
+      "upstreamIds": [
+        "emb-actuator",
+        "emb-dexterous-hand",
+        "emb-brain-vla",
+        "emb-force-sensor",
+        "emb-reducer",
+        "emb-lightweight-materials"
+      ],
+      "downstreamIds": [],
+      "crossLinks": [],
+      "physicsBottleneck": "整机落地的终极考验不是「能不能走路跳舞」，而是「连续 8 小时作业的续航、无故障稳定性（MTBF）、作业节拍（UPH）以及全生命周期成本能否打平人工」——当前多数全尺寸双足机器人在效率与可靠性上仍落后于人类熟练工或专用自动化设备。",
+      "techRoutes": [
+        {
+          "name": "轮式双臂 + 升降底盘（实用主义先行）",
+          "principle": "放弃复杂双足步行，用成熟轮式底盘承载高灵巧双臂与具身大脑",
+          "advantage": "续航长、承重高、稳定性强、成本低，率先在工厂/药房/物流跑通商业闭环",
+          "bottleneck": "无法跨越台阶与复杂非平整地形",
+          "maturity": "率先商用"
+        },
+        {
+          "name": "全尺寸双足人形机器人",
+          "principle": "完全复用为人类设计的工厂、楼梯与工具环境",
+          "advantage": "长期通用性天花板最高，资本与生态关注度最强",
+          "bottleneck": "能耗高、跌倒安全风险大、硬件成本与维护复杂度高",
+          "maturity": "小批进厂实训"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "Tesla（Optimus）",
+          "Figure AI",
+          "Boston Dynamics",
+          "Agility Robotics",
+          "1X Technologies"
+        ],
+        "domesticListed": [
+          "宇树科技",
+          "优必选",
+          "越疆科技"
+        ],
+        "domesticPrivate": [
+          "智元机器人",
+          "银河通用",
+          "星动纪元",
+          "傅利叶智能",
+          "众擎机器人",
+          "乐聚机器人"
+        ]
+      },
+      "localizationDetail": "中国凭借完整的电机、减速器、电池与精密结构件供应链，在人形与四足机器人硬件量产交付与成本控制上已处于全球绝对领先地位。",
+      "vcThesis": {
+        "keyMetrics": [
+          "剔除科研高校/展厅采购后的「真实工业或商业复购台数」",
+          "单台设备在客户现场的连续无人工干预作业时长与作业节拍",
+          "整机毛利率与 BOM 成本下降曲线"
+        ],
+        "redFlags": [
+          "估值已极高却只能靠展厅导览、文娱跳舞和高校科研卖货",
+          "为了人形而人形，在明显适合轮式或专机的场景强推双足"
+        ],
+        "focusAngle": "通用本体已进入百亿估值巨头淘汰赛，早期 VC 切忌高价追投二三线本体，应坚定布局「上游跨形态通用核心件」与「细分特种/工业垂直干活场景」。"
+      },
+      "recentSignals": [
+        {
+          "id": "sig-20261224-emb-humanoid-22",
+          "date": "2026-12-24",
+          "type": "代表公司动态",
+          "title": "追觅考虑变卖旗下人形机器人公司？魔法原子：正在核查事实",
+          "summary": "近日，有消息称，追觅考虑将旗下孵化的人形机器人公司魔法原子（MagicLab）进行变卖，其中包括但不限于打包出售、降低估值进行融资。魔法原子核心二号人物、CTO陈春玉近期离职。对此，魔法原子方面回复称，目前正在核查事实。陈春玉卸任CTO，目前还在担任技术顾问。（第一财经）",
+          "sourceName": "36氪",
+          "sourceUrl": "https://36kr.com/newsflashes/4125742228640513",
+          "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        },
+        {
+          "id": "sig-20261224-emb-humanoid-21",
+          "date": "2026-12-24",
+          "type": "代表公司动态",
+          "title": "鸿海、川崎重工合资设立 AI 机器人企业，初期聚焦标准半人形机器人",
+          "summary": "IT之家 12 月 24 日消息，鸿海科技集团本月 22 日宣布与日本工业机器人巨头川崎重工展开合作，双方将共同出资设立 AI 机器人公司。这一合资企业将以“重塑 AI 机器人，赋能真实世界”为核心愿景， 加速推动 AI 机器人的实际商业化应用 。 IT之家了解到，鸿海集团创投基金与鸿海旗下广宇科技将对合资企业共同持股 51%，川崎重工则持股 49%。",
+          "sourceName": "IT之家",
+          "sourceUrl": "https://ithome.com/1/046/803.htm",
+          "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        },
+        {
+          "id": "sig-20261224-emb-humanoid-17",
+          "date": "2026-12-24",
+          "type": "代表公司动态",
+          "title": "400 台机器人 24 小时练洗碗，每 5 分钟集体升级！Figure AI 死磕真机强化学习",
+          "summary": "400 台机器人 24 小时练洗碗，每 5 分钟集体升级！Figure AI 死磕真机强化学习",
+          "sourceName": "InfoQ 中文",
+          "sourceUrl": "https://infoq.cn/article/ZMC9DQwdQB1DzvHre7oL",
+          "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        },
+        {
+          "id": "sig-20261224-emb-humanoid-15",
+          "date": "2026-12-24",
+          "type": "代表公司动态",
+          "title": "可供 400 台机器人一起学做家务！Figure AI 公布“同类规模最大”研究中心",
+          "summary": "IT之家 12 月 24 日消息，当地时间 22 日，机器人制造商 Figure AI 公布了一座专门供人形机器人练习做家务的研究中心，让机器人通过持续劳动提高学习和适应能力。 这座研究中心名为 The Loop，号称是 同类研究中心中的最大规模 。研究人员希望探索如何让机器人从实际操作中学习，彼此分享经验，共同进步，摆脱逐台训练的局限。",
+          "sourceName": "IT之家",
+          "sourceUrl": "https://ithome.com/1/046/735.htm",
+          "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        },
+        {
+          "id": "sig-20261224-emb-humanoid-14",
+          "date": "2026-12-24",
+          "type": "代表公司动态",
+          "title": "Unitree Deploys G1-D Dual-Arm Humanoid on Auto Parts Line for Loading and Unloading",
+          "summary": "Unitree says its G1-D dual-arm humanoid has been deployed at an auto parts factory for multi-part loading and unloading, using a Code Agent with its embodied model.",
+          "sourceName": "Pandaily",
+          "sourceUrl": "https://pandaily.com/unitree-g1-d-dual-arm-humanoid-auto-parts-production-line-loading-unloading",
+          "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        },
+        {
+          "id": "sig-20261223-emb-humanoid-26",
+          "date": "2026-12-23",
+          "type": "代表公司动态",
+          "title": "Booster Robotics Opens Presale for BOOSTER 1 Home Companion Humanoid Robot",
+          "summary": "Booster Robotics opened presales for BOOSTER 1, a 95 cm, 15 kg home companion humanoid with 23 degrees of freedom. A RMB 99 deposit counts as RMB 4,099, and pricing is not yet announced.",
+          "sourceName": "Pandaily",
+          "sourceUrl": "https://pandaily.com/booster-robotics-booster-1-home-companion-humanoid-robot-presale",
+          "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        }
+      ],
+      "lastUpdated": "2026-12-24"
+    }
+  ]
+}

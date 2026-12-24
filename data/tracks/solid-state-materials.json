@@ -1,0 +1,892 @@
+{
+  "id": "solid-state-materials",
+  "code": "T04",
+  "name": "固态电池与关键新材料",
+  "shortName": "固态电池与新材料",
+  "accent": "#059669",
+  "overview": "新能源车、低空 eVTOL 与人形机器人对高能量密度（400–500Wh/kg）与本征安全性的极致渴求，驱动锂电从液态向半固态、全固态演进；与此同时，电子级特种高分子与先进封装新材料构成半导体与硬科技自主可控的底层基石。",
+  "valueChainInsight": "新材料赛道的最大特征是「用量小、认证长、一旦切入毛利极高且极难替换」；固态电池当前最确定的增量在「固态电解质、硅碳负极、特种粘结剂与前道干法/等静压新装备」。",
+  "layers": [
+    {
+      "id": "upstream",
+      "name": "上游 · 核心化学原料与关键活性材料",
+      "shortName": "上游"
+    },
+    {
+      "id": "midstream",
+      "name": "中游 · 固态电解质、功能辅材与工艺装备",
+      "shortName": "中游"
+    },
+    {
+      "id": "downstream",
+      "name": "下游 · 半固态/全固态电芯与车规/低空装车",
+      "shortName": "下游"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "ssm-electrolyte",
+      "name": "固态电解质（硫化物 / 氧化物 / 聚合物）",
+      "enName": "Solid-State Electrolytes (Sulfide / Oxide / Polymer)",
+      "layer": "midstream",
+      "oneLiner": "替代易燃有机液态电解液与传统隔膜的核心离子导体，直接决定全固态电池的倍率性能、循环寿命与量产成本。",
+      "subSegments": [
+        "硫化物电解质（Li6PS5Cl 等）",
+        "氧化物电解质（LLZO / LATP）",
+        "聚合物与卤化物复合电解质",
+        "关键上游原料硫化锂（Li2S）"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "极高",
+      "vcOpportunity": "黄金切入",
+      "upstreamIds": [],
+      "downstreamIds": [
+        "ssm-cell"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "硫化物室温离子电导率可媲美甚至超越液态电解液，但遇空气中微量水分即剧烈水解产生剧毒 H2S 气体，要求露点 -50℃ 以下极严苛产线环境，且上游核心原料高纯硫化锂成本极高；氧化物虽空气稳定但质脆硬，固-固界面接触阻抗大，极难做成超薄大面积柔性膜。",
+      "techRoutes": [
+        {
+          "name": "硫化物全固态路线（主流车企与日韩押注）",
+          "principle": "基于锂磷硫氯（硫银锗矿型）等软质晶体实现超高室温离子电导率",
+          "advantage": "离子电导率最高（可达 10⁻² S/cm 量级）、延展性好易于冷压致密化",
+          "bottleneck": "空气敏感、防 H2S 产线改造贵、高纯硫化锂降本是量产命门",
+          "maturity": "中试攻坚"
+        },
+        {
+          "name": "氧化物 + 凝胶/聚合物复合路线（半固态先发）",
+          "principle": "以 LLZO/LATP 氧化物陶瓷粉体涂覆隔膜或与聚合物复合，辅以少量原位固化液态电解液",
+          "advantage": "化学稳定性极佳、兼容现有大部分液态锂电产线，已率先装车量产",
+          "bottleneck": "纯氧化物全固态界面阻抗极高、难以支持高倍率快充",
+          "maturity": "半固态量产"
+        },
+        {
+          "name": "卤化物电解质（正极侧复合新星）",
+          "principle": "含氯/溴锂金属卤化物，具备高电压抗氧化稳定性",
+          "advantage": "与高镍高压正极直接接触无需复杂包覆，室温电导率高",
+          "bottleneck": "对负极锂金属还原不稳定，通常需与硫化物组成双层复合结构",
+          "maturity": "前沿研发"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "出光兴产（Idemitsu）",
+          "三井金属",
+          "丰田（专利主导）",
+          "Solid Power",
+          "QuantumScape"
+        ],
+        "domesticListed": [
+          "上海洗霸",
+          "当升科技",
+          "厦钨新能",
+          "容百科技",
+          "三祥新材（锆系）",
+          "天赐材料"
+        ],
+        "domesticPrivate": [
+          "清陶能源",
+          "蓝固新能源",
+          "中科固能",
+          "恩力动力",
+          "高纯硫化锂合成工艺新锐团队"
+        ]
+      },
+      "localizationDetail": "氧化物与半固态复合电解质中国已走在全球量产前列；全固态硫化物电解质方面，日系巨头在早期基础专利布局深厚，国内产学研与头部材料厂正围绕「低成本液相法高纯硫化锂」和「空气稳定性掺杂改性」加速突围。",
+      "vcThesis": {
+        "keyMetrics": [
+          "室温离子电导率与空气暴露稳定性实测数据",
+          "吨级中试批次一致性与核心原料（如 Li2S）降本路径（能否压向百万元/吨以下）",
+          "头部电芯厂与车企全固态中试线送样反馈"
+        ],
+        "redFlags": [
+          "仅在手套箱做出克级扣电样品却宣称百吨量产",
+          "忽略硫化锂成本与湿度敏感性只谈实验室电导率"
+        ],
+        "focusAngle": "全固态电池真正能跑出高弹性早期标的的，是「低成本连续法高纯硫化锂合成」以及「能解决固-固界面接触与空气稳定性的复合电解质方案」。"
+      },
+      "recentSignals": [
+        {
+          "id": "sig-20261221-ssm-catl",
+          "date": "2026-12-21",
+          "type": "量产进展",
+          "title": "头部电池厂全固态中试线获批推进，2027 年瞄准小批量示范",
+          "summary": "行业公开报道显示，宁德时代 20Ah 级硫化物全固态电芯已进入试产与中试线推进阶段，目标 2027 年实现小批量示范量产，持续拉动高纯硫化锂与干法电极设备验证。",
+          "sourceName": "新浪财经",
+          "sourceUrl": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkewqsy1247451.shtml",
+          "impact": "明确全固态硫化物主线时间表，上游硫化锂降本与干法成膜/等静压装备迎来 2026–2027 密集验证窗口。",
+          "contributor": "通事情报源 × 副官核验"
+        }
+      ],
+      "lastUpdated": "2026-12-21"
+    },
+    {
+      "id": "ssm-anode",
+      "name": "硅碳负极与锂金属负极",
+      "enName": "Silicon-Carbon & Lithium Metal Anodes",
+      "layer": "upstream",
+      "oneLiner": "突破传统石墨 372mAh/g 理论容量天花板的关键负极体系，是实现 400Wh/kg+ 高能电池的必由之路。",
+      "subSegments": [
+        "CVD 气相沉积纳米硅碳负极",
+        "氧化亚硅（SiOx）负极",
+        "多孔碳骨架材料（树脂基/生物质）",
+        "超薄复合锂金属负极与无负极架构"
+      ],
+      "domesticStatus": "基本自主",
+      "techBarrier": "高",
+      "vcOpportunity": "黄金切入",
+      "upstreamIds": [],
+      "downstreamIds": [
+        "ssm-cell"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "硅在嵌锂过程中体积膨胀高达 300%，极易导致颗粒粉化、SEI 膜反复破裂消耗活性锂并引发电芯鼓胀跳水；CVD 硅碳路线核心壁垒在于「多孔碳微孔孔径精准调控（纳米级限域空间）」与「流化床 CVD 连续气相沉积的均匀性与单吨能耗成本」；锂金属负极则面临锂枝晶刺穿隔膜与循环库伦效率难题。",
+      "techRoutes": [
+        {
+          "name": "CVD 气相沉积多孔碳硅碳负极（新一代主流）",
+          "principle": "以高比表面积多孔碳为骨架，通入硅烷气体在纳米微孔内均匀沉积无定形纳米硅",
+          "advantage": "首次库伦效率高（>90%）、膨胀率显著低于传统硅氧、循环寿命大幅改善",
+          "bottleneck": "特种多孔碳供给紧缺、电子级硅烷气体成本及流化床设备放大良率控制难",
+          "maturity": "快速放量"
+        },
+        {
+          "name": "氧化亚硅（SiOx）预锂化路线",
+          "principle": "通过硅氧化亚硅缓冲体积膨胀，配合预锂化弥补首效损失",
+          "advantage": "工艺最成熟，已在大圆柱与高端消费电池成熟应用",
+          "bottleneck": "克容量与首次效率上限低于 CVD 硅碳，预锂化增加成本与安全管控",
+          "maturity": "成熟量产"
+        },
+        {
+          "name": "超薄锂金属负极（全固态终极方向）",
+          "principle": "直接采用理论比容量高达 3860mAh/g 的金属锂箔或无负极原位沉积",
+          "advantage": "能量密度天花板最高（支撑 500Wh/kg+）",
+          "bottleneck": "极薄锂带轧制/蒸镀成本高、大电流下锂枝晶与界面空洞问题严峻",
+          "maturity": "中试验证"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "Group14 Technologies",
+          "Sila Nanotechnologies",
+          "信越化学（Shin-Etsu）",
+          "大洲电子（Daejoo）"
+        ],
+        "domesticListed": [
+          "贝特瑞",
+          "杉杉股份",
+          "璞泰来",
+          "翔丰华",
+          "道氏技术",
+          "硅宝科技"
+        ],
+        "domesticPrivate": [
+          "天目先导",
+          "兰溪致德",
+          "碳一新能源",
+          "元力/圣泉（多孔碳配套）",
+          "锂金属蒸镀复合负极初创公司"
+        ]
+      },
+      "localizationDetail": "中国拥有全球最完整的锂电负极产业生态，在 CVD 硅碳负极与特种多孔碳骨架的产业化推进速度上已与海外独角兽（Group14/Sila）全面并跑甚至在工程降本上具备领先优势。",
+      "vcThesis": {
+        "keyMetrics": [
+          "全电池体系下满充膨胀率与 500–1000 周容量保持率",
+          "多孔碳自研/供应链锁定能力与流化床单炉产能/能耗",
+          "在高端消费电子（手机高硅电池）或动力/半固态电芯厂的批量出货验证"
+        ],
+        "redFlags": [
+          "只给半电池（扣电）克容量数据、回避全电池膨胀与循环数据",
+          "外购多孔碳做简单气相沉积、缺乏核心微孔结构设计能力"
+        ],
+        "focusAngle": "消费电子高硅电池已经率先放量买单，重点关注「上游高性能低成本多孔碳骨架」与「下一代全固态复合锂金属负极/集流体」。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-24"
+    },
+    {
+      "id": "ssm-cathode",
+      "name": "高镍三元与富锂锰基正极材料",
+      "enName": "High-Nickel & Lithium-Rich Manganese Cathodes",
+      "layer": "upstream",
+      "oneLiner": "决定电池电压平台与能量密度上限的正极活性载体，面向固态电池需解决高压界面副反应与单晶化抗开裂问题。",
+      "subSegments": [
+        "超高镍（Ni≥90%）单晶三元正极",
+        "高电压中镍三元",
+        "富锂锰基（LRM）高容量正极",
+        "固态电解质原位包覆改性正极"
+      ],
+      "domesticStatus": "基本自主",
+      "techBarrier": "高",
+      "vcOpportunity": "结构性机会",
+      "upstreamIds": [],
+      "downstreamIds": [
+        "ssm-cell"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "高镍与富锂锰基正极在 4.3V–4.6V 高压脱锂状态下晶格易产氧坍塌，与硫化物固态电解质接触会产生严重的界面空间电荷层与氧化分解；必须通过原子层沉积（ALD）或湿法纳米包覆构筑「离子导通、电子绝缘」的缓冲保护层。",
+      "techRoutes": [
+        {
+          "name": "超高镍单晶 + 固态界面包覆（半/全固态主力）",
+          "principle": "以无晶界单晶颗粒抑制循环微裂纹，表面包覆铌酸锂（LiNbO3）等缓冲层",
+          "advantage": "产业链成熟、能量密度高、与硫化物/氧化物兼容性经充分验证",
+          "bottleneck": "高温热稳定性相对敏感、单晶高镍烧结与包覆一致性控制难",
+          "maturity": "规模放量"
+        },
+        {
+          "name": "富锂锰基正极（LRM）",
+          "principle": "引入阴离子氧氧化还原反应，将克容量提升至 250–300mAh/g",
+          "advantage": "不含或极少含昂贵钴/镍，兼具超高容量与理论低成本",
+          "bottleneck": "首次库伦效率偏低、循环过程电压持续衰减与产气问题尚未彻底根除",
+          "maturity": "中试导入"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "优美科（Umicore）",
+          "住友金属矿山",
+          "EcoPro BM",
+          "L&F"
+        ],
+        "domesticListed": [
+          "容百科技",
+          "当升科技",
+          "厦钨新能",
+          "振华新材",
+          "长远锂科"
+        ],
+        "domesticPrivate": [
+          "专注富锂锰基与正极原子级界面包覆改性的材料新锐公司"
+        ]
+      },
+      "localizationDetail": "中国正极材料产能与出货量稳居全球第一，国内头部正极厂均已推出适配半固态与全固态的超高镍与富锂锰基定型产品并向下游批量供货。",
+      "vcThesis": {
+        "keyMetrics": [
+          "高压循环下的产气量与界面阻抗增长率",
+          "富锂锰基的电压衰减控制与首次效率实测",
+          "是否绑定头部电芯厂全固态联合开发项目"
+        ],
+        "redFlags": [
+          "重资产新建常规三元/磷酸铁锂产线（产能严重过剩）",
+          "缺乏表面包覆改性核心专利"
+        ],
+        "focusAngle": "常规正极已成大宗周期品，早期 VC 仅关注「高壁垒界面包覆工艺（如流化床 ALD 包覆）或真正解决电压衰减的富锂锰基技术」。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-24"
+    },
+    {
+      "id": "ssm-binder-additive",
+      "name": "特种粘结剂与单壁碳管导电剂",
+      "enName": "Specialty Binders (PAA/PTFE) & SWCNT Additives",
+      "layer": "midstream",
+      "oneLiner": "占电芯成本不足 3% 却决定硅碳负极不粉化、干法电极能成膜以及全固态电池循环寿命的「四两拨千斤」关键辅材。",
+      "subSegments": [
+        "抗硅膨胀特种水性粘结剂（PAA/改性聚丙烯酸）",
+        "干法电极专用易纤维化 PTFE 粘结剂",
+        "单壁碳纳米管（SWCNT）导电浆料",
+        "全固态耐硫化物非极性体系粘结剂"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "高",
+      "vcOpportunity": "黄金切入",
+      "upstreamIds": [],
+      "downstreamIds": [
+        "ssm-cell"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "硅碳负极膨胀 300%，传统丁苯橡胶（SBR）一拉即断，需要具备强氢键自修复与高弹性模量的特种高分子粘结剂；干法电极则要求 PTFE 树脂具备极特定的分子量分布与结晶度，才能在无溶剂剪切下均匀拉出纳米纤维网；单壁碳管（SWCNT）则卡在催化裂解反应器的高纯度连续合成与极难分散的浆料工艺。",
+      "techRoutes": [
+        {
+          "name": "高性能改性 PAA / 复合水性粘结剂",
+          "principle": "通过分子链交联与极性官能团设计，在硅颗粒表面形成强粘附弹性网络",
+          "advantage": "显著抑制硅碳极片反弹与掉粉，直接拉升循环寿命",
+          "bottleneck": "需针对不同电芯厂配方深度定制，验证周期长（1–2 年）",
+          "maturity": "快速放量"
+        },
+        {
+          "name": "干法纤维化 PTFE 与耐硫化物特种粘结剂",
+          "principle": "无溶剂剪切纤维化包覆活性颗粒，或在非极性溶剂中不与硫化物反应",
+          "advantage": "是干法电极工艺与全固态极片成型的必备核心辅材",
+          "bottleneck": "高端纤维化 PTFE 长期由日美化工巨头垄断，国产批次稳定性仍在追赶",
+          "maturity": "加速导入"
+        },
+        {
+          "name": "单壁碳纳米管（SWCNT）导电剂",
+          "principle": "以极高长径比构建超低添加量（0.05%–0.1%）的三维长程导电网络",
+          "advantage": "在硅碳与固态电池中大幅降低内阻并兜住膨胀裂纹",
+          "bottleneck": "此前全球几乎由海外单一巨头垄断，国产流化床放大纯度与分散是难点",
+          "maturity": "国产突破期"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "OCSiAl（单壁碳管巨头）",
+          "大金（Daikin，PTFE）",
+          "杜邦 / 科慕",
+          "日本瑞翁（Zeon）",
+          "吴羽（Kureha）"
+        ],
+        "domesticListed": [
+          "天奈科技",
+          "茵地乐（关联/龙头）",
+          "晶瑞电材",
+          "回天新材",
+          "东岳集团"
+        ],
+        "domesticPrivate": [
+          "德比电材",
+          "研一新材料",
+          "天奈/单壁碳管新锐挑战者",
+          "蓝海黑石"
+        ]
+      },
+      "localizationDetail": "传统多壁碳管与常规 PVDF/SBR 粘结剂国产已高度自主；但硅碳专用高端粘结剂、干法电极纤维化 PTFE 以及单壁碳纳米管（SWCNT）仍是高毛利国产替代黄金区。",
+      "vcThesis": {
+        "keyMetrics": [
+          "同等添加量下的极片剥离强度、反弹率与全电池循环对比数据",
+          "单壁碳管的纯度（金属杂质含量）、分散稳定性与单吨成本",
+          "是否已进入宁德/比亚迪/头部消费电池厂的量产导入清单"
+        ],
+        "redFlags": [
+          "拿常规乳液复配贴牌，无自主高分子聚合或催化剂合成能力",
+          "单客户小试通过就盲目乐观，忽视 1.5 年以上车规认证现金流压力"
+        ],
+        "focusAngle": "「小辅材、大壁垒、高毛利、轻资产」是早期硬科技 VC 最爱的新材料范式，重点挖硅碳特种粘结剂、单壁碳管与干法专用纤维化粘结剂。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-24"
+    },
+    {
+      "id": "ssm-dry-electrode-wip",
+      "name": "干法电极与等静压关键装备",
+      "enName": "Dry Electrode & Isostatic Pressing Equipment",
+      "layer": "midstream",
+      "oneLiner": "全固态电池量产必经的「前中道装备重构」，用无溶剂干法成膜与超高压等静压彻底取代传统湿法涂布烘干并消除固-固孔隙。",
+      "subSegments": [
+        "干法混料纤维化设备（高速剪切/气流磨）",
+        "超宽幅高精度多辊干法热压成膜机",
+        "温等静压（WIP）/ 冷等静压（CIP）致密化装备",
+        "全固态叠片与防 H2S 密闭手套箱产线"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "极高",
+      "vcOpportunity": "黄金切入",
+      "upstreamIds": [
+        "ssm-binder-additive"
+      ],
+      "downstreamIds": [
+        "ssm-cell"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "传统湿法涂布使用极性溶剂（NMP）会瞬间破坏硫化物固态电解质结构，必须改用无溶剂干法电极；其核心难点在于多辊热压机在百吨级线压力下的微米级辊缝补偿（防止极片两边厚中间薄或断带）。而全固态电芯成型后必须用 300–600MPa 超高压温等静压（WIP）压实界面，目前最大瓶颈是如何从实验室单缸间歇式压制改造为满足 GWh 产线节拍的连续自动化高压装备。",
+      "techRoutes": [
+        {
+          "name": "干法纤维化 + 多辊压延成膜",
+          "principle": "活性材料、导电剂与 PTFE 经干法剪切拉丝成网，再经多级加热精密压辊直接压成自支撑极片膜",
+          "advantage": "省去庞大高能耗涂布烘箱与 NMP 回收系统，极片压实密度更高，天然适配硫化物全固态",
+          "bottleneck": "宽幅极片厚度均一性、高速连续生产不断带与微米级防掉粉控制",
+          "maturity": "中试放量"
+        },
+        {
+          "name": "超高压温等静压（WIP）致密化",
+          "principle": "将封装好的全固态软包电芯置于高压流体介质腔体中均匀施加数百 MPa 各向同性压力",
+          "advantage": "全方位消除正负极与固态电解质层间微孔洞，大幅降低界面阻抗",
+          "bottleneck": "超高压容器安全认证、单缸装载节拍慢与大电芯防边缘短路",
+          "maturity": "工程导入"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "Quintus Technologies（等静压全球龙头）",
+          "神户制钢（Kobe Steel）",
+          "Maxwell / Tesla（干法先驱）",
+          "平野（Hirano）"
+        ],
+        "domesticListed": [
+          "先导智能",
+          "赢合科技",
+          "纳科诺尔（干法辊压领军）",
+          "利元亨",
+          "曼恩斯特",
+          "先惠技术"
+        ],
+        "domesticPrivate": [
+          "清研纳科",
+          "四川力能/国产等静压高压装备新锐",
+          "干法纤维化混料专机创业公司"
+        ]
+      },
+      "localizationDetail": "中国拥有全球最强的锂电设备工程化集群，在干法辊压与纤维化设备上已率先推出多代量产样机并交付头部电芯厂中试线；但在 500MPa+ 连续自动化温等静压高压腔体制造与密封寿命上仍需追赶瑞典 Quintus 等海外龙头。",
+      "vcThesis": {
+        "keyMetrics": [
+          "干法成膜有效幅宽、连续运行车速（m/min）与面密度精度（±1% 以内）",
+          "等静压设备单次升压/泄压节拍时间与高压密封件疲劳寿命",
+          "是否拿到宁德/比亚迪/头部固态电池企业中试线真实付费验收订单"
+        ],
+        "redFlags": [
+          "拿普通冷压辊压机简单加个加热棒就宣称干法成膜机",
+          "等静压仅做实验室桌面小缸、毫无工业级连续自动化上下料方案"
+        ],
+        "focusAngle": "「卖水给全固态淘金者」的最佳抓手——不论最终哪家固态电芯胜出，前道干法成膜与中道等静压致密化都是绕不开的增量装备。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-24"
+    },
+    {
+      "id": "ssm-sic-gan",
+      "name": "第三代半导体衬底与外延（SiC / GaN）",
+      "enName": "Wide-Bandgap Substrates & Epi (SiC / GaN)",
+      "layer": "upstream",
+      "oneLiner": "支撑 800V 新能源车电驱、AI 服务器高压电源与特高压电网的宽禁带功率半导体材料底座，正全面向 8 英寸升级。",
+      "subSegments": [
+        "8 英寸导电型碳化硅（SiC）衬底",
+        "半绝缘型 SiC 衬底（射频/AR 光学新应用）",
+        "SiC 高压外延片与硅基氮化镓（GaN-on-Si）外延",
+        "液相法长晶与激光剥离切片新工艺"
+      ],
+      "domesticStatus": "基本自主",
+      "techBarrier": "高",
+      "vcOpportunity": "结构性机会",
+      "upstreamIds": [],
+      "downstreamIds": [
+        "ssm-cell"
+      ],
+      "crossLinks": [
+        {
+          "trackId": "ai-server-packaging",
+          "nodeId": "ai-power-vrm",
+          "reason": "AI 服务器 5.5kW+ 钛金级高密电源广泛采用 GaN 与 SiC 功率器件"
+        },
+        {
+          "trackId": "semi-equipment-parts",
+          "nodeId": "semi-cmp-clean",
+          "reason": "SiC 硬度仅次于金刚石，对高效减薄与特种 CMP 抛光耗材提出极高要求"
+        }
+      ],
+      "physicsBottleneck": "SiC 长晶炉在 2300℃ 以上黑箱高温下缓慢升华生长，微管与基平面位错（BPD）控制极难，且晶体硬度极高导致传统金刚线切割损耗大、加工耗时极长；行业在 6 英寸陷入剧烈价格战后，胜负手已全面转向「8 英寸低缺陷良率」与「激光剥离（Laser Slicing）替代线切」的降本革命。",
+      "techRoutes": [
+        {
+          "name": "PVT 物理气相传输法（8 英寸升级）",
+          "principle": "高温石墨坩埚内 SiC 粉料升华并在籽晶上重结晶生长",
+          "advantage": "产业链最成熟，全球 6 寸/8 寸导电型衬底绝对主力",
+          "bottleneck": "生长速度慢、8 英寸热场均匀性与边缘开裂控制难度倍增",
+          "maturity": "8 英寸放量"
+        },
+        {
+          "name": "液相法（LPE）长晶 + 激光剥离切片",
+          "principle": "在高温助熔剂溶液中近热力学平衡生长晶体，配合超快激光隐形切割剥离晶圆",
+          "advantage": "理论晶体位错密度极低（适合高压厚晶），激光剥离可将单晶锭出片率提升 30%–50%",
+          "bottleneck": "液相法溶剂夹杂与碳化硅纯度控制、激光剥离后表面损伤层高效抛光",
+          "maturity": "前沿导入"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "Wolfspeed",
+          "Coherent",
+          "罗姆（ROHM）",
+          "英飞凌（Infineon / Siltectra）",
+          "昭和电工（Resonac）"
+        ],
+        "domesticListed": [
+          "天岳先进",
+          "天科合达（领先衬底）",
+          "晶盛机电",
+          "三安光电",
+          "英诺赛科（GaN 港股）",
+          "露笑科技"
+        ],
+        "domesticPrivate": [
+          "烁科晶体",
+          "同光股份",
+          "瀚天天成（外延）",
+          "专注 SiC 激光剥离设备与液相法长晶的新锐企业"
+        ]
+      },
+      "localizationDetail": "中国已成为全球碳化硅衬底产能与出货量核心力量，6 英寸已充分国产化并主导全球降本，头部厂商 8 英寸衬底正加速放量并切入海外车规大厂供应链。",
+      "vcThesis": {
+        "keyMetrics": [
+          "8 英寸衬底真实良率（车规级微管/BPD 密度）与出货占比",
+          "激光剥离单晶锭出片数提升幅度与单位成本下降测算",
+          "在 AI 电源 GaN/SiC 或 AR 光波导半绝缘 SiC 等高毛利新场景的切入进展"
+        ],
+        "redFlags": [
+          "重资产新投 6 英寸普通 PVT 长晶产能（已深陷价格战红海）"
+        ],
+        "focusAngle": "常规 6 英寸衬底已过 VC 投资窗口，重点关注「SiC 激光剥离/快速减薄抛光工艺设备」以及「面向 AI 服务器电源的大功率 GaN/氧化镓（Ga2O3）下一代材料」。"
+      },
+      "recentSignals": [
+        {
+          "id": "sig-20261223-ssm-sic-gan-27",
+          "date": "2026-12-23",
+          "type": "代表公司动态",
+          "title": "Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure",
+          "summary": "Explore how Wolfspeed’s silicon carbide innovations aim to boost AI data centers and grid infrastructure efficiency—watch the discussion.",
+          "sourceName": "EE Times",
+          "sourceUrl": "https://eetimes.com/wolfspeed-at-electronica-2026-powering-the-future-of-ai-data-centers-and-grid-infrastructure",
+          "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        }
+      ],
+      "lastUpdated": "2026-12-24"
+    },
+    {
+      "id": "ssm-special-polymer",
+      "name": "电子级特种高分子与封装材料（PI / PEEK / 陶瓷管壳）",
+      "enName": "Electronic PI Films, PEEK & Ceramic Packages",
+      "layer": "midstream",
+      "oneLiner": "支撑半导体先进封装、柔性显示、高频通信与机器人轻量化的金字塔尖高分子与无机非金属材料。",
+      "subSegments": [
+        "高性能聚酰亚胺（PI）薄膜与光敏 PSPI",
+        "特种工程塑料 PEEK（聚醚醚酮）",
+        "功率半导体/光通信精密陶瓷管壳与基板（AlN/Si3N4）",
+        "半导体级高纯合成石英与电子特气"
+      ],
+      "domesticStatus": "深度卡脖子",
+      "techBarrier": "极高",
+      "vcOpportunity": "黄金切入",
+      "upstreamIds": [],
+      "downstreamIds": [
+        "ssm-cell"
+      ],
+      "crossLinks": [
+        {
+          "trackId": "ai-server-packaging",
+          "nodeId": "ai-cowos",
+          "reason": "光敏聚酰亚胺（PSPI）是 2.5D/3D 先进封装 RDL 重布线层关键介电材料"
+        },
+        {
+          "trackId": "embodied-ai-robotics",
+          "nodeId": "emb-reducer",
+          "reason": "PEEK 及其碳纤维复合材料正加速切入人形机器人轻量化结构件与齿轮"
+        }
+      ],
+      "physicsBottleneck": "这类材料卡脖子的本质是「超高纯度单体合成 + 严苛分子量分布控制 + 精密成型装备」的三重叠加：例如电子级 PI 薄膜需在超宽幅双向拉伸线上控制亚微米厚度均一性与极低热膨胀系数；PEEK 合成涉及高温强腐蚀介质下的聚合与金属离子 ppb 级脱除；光敏 PSPI 则要求在光刻分辨率、低温固化与低介电损耗间达成极难平衡。",
+      "techRoutes": [
+        {
+          "name": "高性能 PI 薄膜 & 光敏聚酰亚胺（PSPI）",
+          "principle": "二酐与二胺缩聚形成耐 400℃+ 高温刚性芳香杂环骨架，引入光敏基团实现光刻图形化",
+          "advantage": "耐高温、绝缘与机械强度综合表现无出其右，是芯片封装与柔性基板刚需",
+          "bottleneck": "高端电子级/CPI 透明膜及半导体封装用 PSPI 仍高度依赖日美巨头",
+          "maturity": "高端替代攻坚"
+        },
+        {
+          "name": "特种工程塑料 PEEK 及其连续碳纤复合材料",
+          "principle": "通过亲核取代高温缩聚合成半结晶耐高温热塑性树脂",
+          "advantage": "比强度极高、耐磨自润滑、耐辐射与化学腐蚀，是金属「以塑代钢」顶级材料",
+          "bottleneck": "上游核心单体氟酮纯度、医疗/半导体级超高纯度控制及下游精密注塑工艺",
+          "maturity": "国产快速起量"
+        },
+        {
+          "name": "氮化铝（AlN）/ 氮化硅（Si3N4）精密陶瓷基板与管壳",
+          "principle": "通过流延成型、高温共烧（HTCC/LTCC）与金属化钎焊制成高导热绝缘封装体",
+          "advantage": "高导热、低膨胀匹配芯片、气密性极佳，适配功率模块与高速光模块",
+          "bottleneck": "高纯纳米粉体配方、大面积共烧翘曲与微米级金属化结合力控制",
+          "maturity": "细分国产突破"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "杜邦（DuPont）",
+          "钟渊化学（Kaneka）",
+          "宇部兴产（UBE）",
+          "威格斯（Victrex，PEEK）",
+          "京瓷（Kyocera）",
+          "东丽（Toray）"
+        ],
+        "domesticListed": [
+          "瑞华泰（PI）",
+          "中研股份（PEEK）",
+          "鼎龙股份（PSPI/CMP）",
+          "赛英电子（陶瓷管壳）",
+          "中瓷电子",
+          "时代新材"
+        ],
+        "domesticPrivate": [
+          "波米科技（PSPI）",
+          "艾森/电子封装材料新锐",
+          "高纯氮化硅/氮化铝陶瓷基板初创企业"
+        ]
+      },
+      "localizationDetail": "中低端电工级 PI 与工业级 PEEK 国内已实现充分自主并具备全球成本优势；但半导体先进封装用 PSPI、OLED 用透明 CPI 薄膜、半导体级超高纯 PEEK 以及部分高端射频/光通信陶瓷管壳仍由日美主导，国产处于从 0 到 10% 的关键爬坡期。",
+      "vcThesis": {
+        "keyMetrics": [
+          "关键金属杂质（ppb 级）、介电常数/热膨胀系数与海外标杆牌号（如杜邦/威格斯/东丽具体牌号）实测对标",
+          "从公斤级小试放大至吨级中试的连续 3–5 批次良率稳定性",
+          "现金流能否覆盖 18–36 个月下游大厂认证周期"
+        ],
+        "redFlags": [
+          "只有高校实验室论文性能、从未跑过连续中试产线",
+          "低端工业级牌号冒充半导体/医疗级估值"
+        ],
+        "focusAngle": "紧盯「对标海外单一垄断牌号、单价极高、已有头部封装厂/晶圆厂送样反馈」的电子级 PSPI、高端陶瓷粉体/基板与高频特种树脂。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-24"
+    },
+    {
+      "id": "ssm-cell",
+      "name": "半固态 / 全固态电芯与车规/低空装车",
+      "enName": "Semi-Solid & All-Solid-State Battery Cells",
+      "layer": "downstream",
+      "oneLiner": "从「固液混合半固态率先装车」向「全固态 2027–2030 年小批量示范与量产」阶梯演进的下一代动力能源载体。",
+      "subSegments": [
+        "半固态（固液混合）高能电芯（350–400Wh/kg）",
+        "硫化物全固态电芯（400–500Wh/kg）",
+        "eVTOL 低空飞行器高倍率固态电池",
+        "人形机器人高安全紧凑型固态电池包"
+      ],
+      "domesticStatus": "基本自主",
+      "techBarrier": "极高",
+      "vcOpportunity": "巨头红海",
+      "upstreamIds": [
+        "ssm-electrolyte",
+        "ssm-anode",
+        "ssm-cathode",
+        "ssm-binder-additive",
+        "ssm-special-polymer",
+        "ssm-dry-electrode-wip"
+      ],
+      "downstreamIds": [],
+      "crossLinks": [
+        {
+          "trackId": "embodied-ai-robotics",
+          "nodeId": "emb-humanoid",
+          "reason": "高能量密度与本征安全的固态电池是突破人形机器人续航瓶颈的关键"
+        }
+      ],
+      "physicsBottleneck": "全固态电芯在工程化落地前面临「高堆叠压力悖论」：为了维持固-固界面接触，实验室全固态电芯往往需要施加数十兆帕（MPa）的极高外部夹紧力，但真实车载电池包无法承受如此沉重的夹具结构；必须将工作压力降至 1MPa 以下同时保证 1000 次以上循环与快充能力。",
+      "techRoutes": [
+        {
+          "name": "半固态（原位固化 / 固液混合）",
+          "principle": "保留 5%–10% 液态电解液润湿界面，配合氧化物电解质涂层与硅碳负极",
+          "advantage": "可复用现有大部分锂电产线，率先实现高端电动车、无人机与机器人装车",
+          "bottleneck": "仍含微量液态成分，安全与能量密度提升幅度相对全固态有限",
+          "maturity": "已装车量产"
+        },
+        {
+          "name": "全固态电池（无液态电解液）",
+          "principle": "完全采用硫化物/卤化物固态电解质膜配合干法极片、等静压致密化与硅碳/锂金属负极",
+          "advantage": "彻底消除电解液燃烧隐患，能量密度迈向 400–500Wh/kg 平台",
+          "bottleneck": "极片制造装备重构、界面低压力循环寿命与 GWh 级良率成本均待跨越",
+          "maturity": "中试示范线"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "丰田（Toyota）",
+          "三星 SDI",
+          "LG 新能源",
+          "QuantumScape",
+          "Solid Power",
+          "Factorial Energy"
+        ],
+        "domesticListed": [
+          "宁德时代",
+          "比亚迪",
+          "国轩高科",
+          "亿纬锂能",
+          "孚能科技",
+          "欣旺达"
+        ],
+        "domesticPrivate": [
+          "卫蓝新能源",
+          "清陶能源",
+          "太蓝新能源",
+          "辉能科技",
+          "恩力动力"
+        ]
+      },
+      "localizationDetail": "中国在半固态电池商业化装车进度上全球领先，全固态电池研发亦已进入头部电芯厂与车企百兆瓦级中试线密集验证阶段。",
+      "vcThesis": {
+        "keyMetrics": [
+          "低外部堆叠压力（<1–2MPa）下的真实大电芯（Ah 级，非扣电）循环寿命与倍率",
+          "针刺/热箱国标及车规安全实测",
+          "单 Wh 成本测算与差异化先发付费场景（如 eVTOL/特种/机器人）"
+        ],
+        "redFlags": [
+          "用实验室几毫安时扣式电池数据外推成车载大电芯性能",
+          "重资产自建 GWh 电芯厂与宁德/比亚迪正面硬刚"
+        ],
+        "focusAngle": "电芯制造是百亿资本游戏，早期 VC 除非遇到极其稀缺的颠覆性技术且定位细分高溢价场景（如航空/特种），否则应坚定投资上游「固态电解质、硫化锂、硅碳/粘结剂与干法/等静压新装备」。"
+      },
+      "recentSignals": [
+        {
+          "id": "sig-20261223-ssm-standard",
+          "date": "2026-12-23",
+          "type": "量产进展",
+          "title": "固态电池安全国标启动，行业进入工程验证与分层落地期",
+          "summary": "券商研报跟踪显示，固态电池安全国家标准制定正式启动，产业推进从纯材料概念全面转向半固态装车与全固态中试工程验证的分层落地阶段。",
+          "sourceName": "新浪财经 / 中信建投研报",
+          "sourceUrl": "https://finance.sina.com.cn/stock/hyyj/2026-12-23/doc-inkfamze1572340.shtml",
+          "impact": "利好已跑通低堆叠压力大电芯安全测试的电芯厂及干法/等静压中试装备供应商。",
+          "contributor": "通事情报源 × 副官核验"
+        }
+      ],
+      "lastUpdated": "2026-12-23"
+    },
+    {
+      "id": "ssm-separator-foil",
+      "name": "功能隔膜涂覆与复合集流体",
+      "enName": "Functional Separators & Composite Current Collectors",
+      "layer": "upstream",
+      "oneLiner": "提升电池抗热失控安全与减重降本的基础功能膜材，在半固态阶段承担固态电解质骨架支撑作用。",
+      "subSegments": [
+        "氧化物固态电解质涂覆隔膜",
+        "芳纶/PI 耐高温涂覆隔膜",
+        "复合铜箔（PET/PP 镀铜）与复合铝箔",
+        "全固态耐硫化物特种不锈钢/镍箔集流体"
+      ],
+      "domesticStatus": "基本自主",
+      "techBarrier": "中",
+      "vcOpportunity": "结构性机会",
+      "upstreamIds": [],
+      "downstreamIds": [
+        "ssm-cell"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "半固态隔膜需在超薄多孔基膜上实现微米级无针孔陶瓷/电解质均匀涂覆；全固态硫化物体系下，传统铜箔会与硫化物发生剧烈腐蚀副反应，迫使产业链转向耐腐蚀镀镍铜箔或超薄特种不锈钢箔。",
+      "techRoutes": [
+        {
+          "name": "固态电解质涂覆/多孔骨架膜",
+          "principle": "在耐高温基膜上涂覆 LATP/LLZO 浆料或构筑超薄无纺布支撑固态电解质膜",
+          "advantage": "兼顾机械抗穿刺强度与离子导通，是半固态及早期全固态薄膜化的务实路径",
+          "bottleneck": "涂覆厚度与孔隙率平衡直接影响电芯内阻与能量密度",
+          "maturity": "规模量产"
+        },
+        {
+          "name": "复合集流体（一步法/两步法磁控溅射+水电镀）",
+          "principle": "以高分子薄膜为夹层双面镀金属，遇针刺时熔断形成「保险丝效应」防热失控",
+          "advantage": "减重、省铜并显著提升针刺安全性",
+          "bottleneck": "超声波滚焊极耳工艺适配与长期高温电解液浸泡脱层风险",
+          "maturity": "小批量导入"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "旭化成（Asahi Kasei）",
+          "东丽（Toray）",
+          "SK ie technology"
+        ],
+        "domesticListed": [
+          "恩捷股份",
+          "星源材质",
+          "中材科技",
+          "宝明科技",
+          "双星新材",
+          "东威科技（镀膜设备）"
+        ],
+        "domesticPrivate": [
+          "金美新材料",
+          "耐硫化物特种超薄金属箔材与固态支撑膜初创企业"
+        ]
+      },
+      "localizationDetail": "中国掌控全球绝大部分锂电隔膜产能，国内隔膜与涂覆材料厂正快速向半固态涂覆膜与耐硫化物新型集流体延伸。",
+      "vcThesis": {
+        "keyMetrics": [
+          "全固态超薄电解质支撑膜厚度（<20–30 微米）与抗拉强度",
+          "耐硫化物腐蚀特种箔材的长期界面稳定性与单平米成本",
+          "核心镀膜/涂布工艺的良率与车速"
+        ],
+        "redFlags": [
+          "常规湿法隔膜扩产（已严重内卷）",
+          "复合铜箔无下游电芯厂极耳焊接工艺闭环验证"
+        ],
+        "focusAngle": "避开常规隔膜，聚焦「全固态超薄电解质支撑骨架膜」与「防硫化腐蚀新型负极集流体」。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-24"
+    },
+    {
+      "id": "ssm-thermal-interface",
+      "name": "高导热界面材料与先进散热新材料（TIM / 金刚石）",
+      "enName": "High-Thermal-Conductivity TIM & Diamond Materials",
+      "layer": "midstream",
+      "oneLiner": "打通高功耗芯片/电芯到散热器之间「最后几十微米」热阻瓶颈的关键材料，决定系统真实散热上限。",
+      "subSegments": [
+        "高性能硅脂/凝胶与相变导热垫片",
+        "液态金属（镓基合金）导热界面材料",
+        "高导热球形氧化铝/氮化铝填料",
+        "CVD 金刚石热沉基板（前沿芯片级散热）"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "高",
+      "vcOpportunity": "黄金切入",
+      "upstreamIds": [],
+      "downstreamIds": [
+        "ssm-cell"
+      ],
+      "crossLinks": [
+        {
+          "trackId": "liquid-cooling-optics",
+          "nodeId": "lco-coldplate",
+          "reason": "芯片与冷板之间导热界面材料（TIM）的热阻往往占整条散热链路 30%–50%"
+        },
+        {
+          "trackId": "ai-server-packaging",
+          "nodeId": "ai-cowos",
+          "reason": "千瓦级 AI 芯片封装内部 TIM1/TIM2 面临严重泵出失效与热阻瓶颈"
+        }
+      ],
+      "physicsBottleneck": "千瓦级 AI 芯片在频繁冷热循环下，传统有机导热硅脂极易发生「泵出效应（Pump-out）」与干裂导致热阻飙升；高端铟片与液态金属则面临金属间化合物腐蚀与防泄漏封装难题；CVD 金刚石虽拥有高达 2000W/m·K 的极致导热率，但大尺寸晶圆级低应力生长、抛光与芯片键合工艺仍处攻关期。",
+      "techRoutes": [
+        {
+          "name": "相变材料（PCM）+ 高填充球形填料导热凝胶",
+          "principle": "以超高填充率球形氮化铝/氧化铝粉体配合相变树脂实现极薄界面厚度（BLT）",
+          "advantage": "防泵出性能好、绝缘安全、适配大规模自动化点胶工艺",
+          "bottleneck": "极限导热系数受限于有机基体（通常 <10–15 W/m·K）",
+          "maturity": "成熟放量"
+        },
+        {
+          "name": "铟金属片 / 液态金属 / 垂直取向碳纳米管 TIM",
+          "principle": "采用金属或碳基超高导热介质替代有机硅脂",
+          "advantage": "热导率跃升至 50–100+ W/m·K，直击千瓦级 AI 芯片 TIM1 痛点",
+          "bottleneck": "需解决导电短路风险、金属界面扩散腐蚀与严苛回流焊工艺",
+          "maturity": "高端导入"
+        },
+        {
+          "name": "CVD 金刚石热沉片与金刚石铜复合材料",
+          "principle": "通过 MPCVD 微波等离子体沉积多晶/单晶金刚石作为芯片级热扩散底座",
+          "advantage": "自然界最高热导率，匹配下一代 AI 芯片与第三代半导体极端热流",
+          "bottleneck": "MPCVD 沉积速率慢、激光切割与超精密抛光成本极高",
+          "maturity": "前沿验证"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "霍尼韦尔（Honeywell，PTM 相变）",
+          "信越化学（Shin-Etsu）",
+          "道康宁（Dow）",
+          "Element Six（金刚石）",
+          "Indium Corp"
+        ],
+        "domesticListed": [
+          "中石科技",
+          "飞荣达",
+          "联瑞新材（球形填料）",
+          "力量钻石 / 沃尔德（培育/功能金刚石）",
+          "博迁新材"
+        ],
+        "domesticPrivate": [
+          "化合积电（金刚石散热）",
+          "专注 AI 芯片级 TIM1 金属/碳基导热界面材料的新锐公司"
+        ]
+      },
+      "localizationDetail": "中低端消费与车规导热垫片国内已高度自主；但顶级 AI 服务器 GPU 芯片级 TIM1 相变片/铟片仍由霍尼韦尔、信越等海外巨头主导，国产在球形高端填料与 CVD 功能金刚石热沉领域正快速切入。",
+      "vcThesis": {
+        "keyMetrics": [
+          "同等压力下的实测界面热阻（℃·cm²/W）与 1000 次冷热冲击后热阻衰减率",
+          "在头部 GPU/光模块/封装厂的可靠性验证进度",
+          "MPCVD 金刚石大尺寸良率与单位面积降本曲线"
+        ],
+        "redFlags": [
+          "只报材料本体导热系数、回避真实装机后的界面接触热阻与老化数据",
+          "拿珠宝级培育钻石设备直接宣称半导体级金刚石热沉"
+        ],
+        "focusAngle": "AI 算力单卡功耗翻倍让 TIM 成为极佳的「高毛利小耗材」赛道，重点看防泵出 TIM1 金属/碳基界面材料与半导体级金刚石热沉。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-24"
+    }
+  ]
+}

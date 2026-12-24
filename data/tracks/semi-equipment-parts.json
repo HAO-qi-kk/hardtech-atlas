@@ -1,0 +1,932 @@
+{
+  "id": "semi-equipment-parts",
+  "code": "T05",
+  "name": "半导体关键设备与核心零部件",
+  "shortName": "半导体设备与部件",
+  "accent": "#D97706",
+  "overview": "晶圆厂资本开支（CapEx）中约 75%–80% 投向半导体制造设备，而设备整机成本中核心子系统与精密零部件占比超过一半。在先进制程出口管制持续收紧背景下，设备与上游「卡脖子零部件」是硬科技国产替代最深、周期最长的战略高地。",
+  "valueChainInsight": "前道整机（刻蚀/薄膜/清洗）已跑出千亿市值平台型龙头，早期 VC 最具性价比的战场在于「尚未完成国产替代的前道量检测细分子类」以及「光刻/刻蚀/薄膜设备上游高壁垒精密零部件（射频电源、ESC 静电吸盘、真空泵、MFC、精密光学件）」。",
+  "layers": [
+    {
+      "id": "upstream",
+      "name": "上游 · 核心子系统与高精密零部件",
+      "shortName": "上游"
+    },
+    {
+      "id": "midstream",
+      "name": "中游 · 前道核心工艺整机设备",
+      "shortName": "中游"
+    },
+    {
+      "id": "downstream",
+      "name": "下游 · 晶圆制造与先进封测产线导入",
+      "shortName": "下游"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "semi-efem-robot",
+      "name": "晶圆传输系统（EFEM / Sorter / 洁净机械手）",
+      "enName": "Wafer Handling (EFEM / VTM / Cleanroom Robots)",
+      "layer": "upstream",
+      "oneLiner": "所有前道与封测工艺机台的「标配门户与搬运手臂」，在大气与超高真空环境下以亚毫米精度零颗粒搬运晶圆。",
+      "subSegments": [
+        "大气端前端模块（EFEM）与 Load Port",
+        "晶圆分选机（Wafer Sorter）",
+        "大气机械手与真空传输平台（VTM / 真空机械手）",
+        "磁流体密封与精密导轨传动"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "高",
+      "vcOpportunity": "黄金切入",
+      "upstreamIds": [],
+      "downstreamIds": [
+        "semi-etch",
+        "semi-deposition",
+        "semi-metrology",
+        "semi-cmp-clean"
+      ],
+      "crossLinks": [
+        {
+          "trackId": "embodied-ai-robotics",
+          "nodeId": "emb-reducer",
+          "reason": "半导体真空/大气洁净机械手同样依赖高精度零背隙传动与运动控制"
+        }
+      ],
+      "physicsBottleneck": "一片 12 寸先进制程晶圆价值数万美元，机械手在高频高速加减速搬运中必须做到「零微米级颗粒脱落（满足 Class 1 超洁净标准）、极低微振动、高真空防放气漏率以及百万次循环不停机（极高 MTBF）」，尤其是真空腔体内的真空机械手对磁流体密封与高温烘烤稳定性要求极为苛刻。",
+      "techRoutes": [
+        {
+          "name": "大气端 EFEM 与 Load Port 模块",
+          "principle": "在层流微环境中完成 FOUP 晶圆盒对接、晶圆映射扫描与对准传输",
+          "advantage": "通用性强，几乎每台前道与后道工艺机台均需标配，国产替代最快",
+          "bottleneck": "需通过头部晶圆厂与整机厂漫长的颗粒度与可靠性验证",
+          "maturity": "国产规模放量"
+        },
+        {
+          "name": "真空传输模块（VTM）与真空机械手",
+          "principle": "在 10⁻⁷ Torr 超高真空中央腔室中多臂协同搬运晶圆至刻蚀/PVD/ALD 工艺腔",
+          "advantage": "技术壁垒与单套价值量远高于大气端，毛利率高",
+          "bottleneck": "超高真空动态密封、无润滑耐磨材料与多腔室高精度调度软件壁垒极高",
+          "maturity": "加速替代攻坚"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "Brooks Automation（布鲁克斯）",
+          "RORZE（乐孜）",
+          "平田机工（Hirata）",
+          "大福（Daifuku）",
+          "安川（Yaskawa）"
+        ],
+        "domesticListed": [
+          "新松机器人",
+          "北方华创（自研配套）",
+          "京仪装备"
+        ],
+        "domesticPrivate": [
+          "泓浒半导体",
+          "果纳半导体",
+          "大族富创得",
+          "微崇/半导体传输新锐",
+          "嘉芯/真空机械手创业公司"
+        ]
+      },
+      "localizationDetail": "大气端 EFEM 与 Sorter 国内头部厂商已大比例切入国内主流设备整机厂与晶圆厂；但面向先进制程集群机台（Cluster Tool）的高可靠真空机械手与 VTM 平台仍由美日巨头占主导，国产正加速放量替代。",
+      "vcThesis": {
+        "keyMetrics": [
+          "实测颗粒度增加值（Particle Adder）与平均无故障搬运次数（MCBF）",
+          "是否打入国内前三大前道设备整机厂主供应链并实现多机台复购",
+          "真空机械手等高毛利品类的营收占比"
+        ],
+        "redFlags": [
+          "拿普通工业 SCARA 机械臂换个外壳宣称半导体洁净机械手",
+          "高度依赖单一整机客户定制、标准化率低"
+        ],
+        "focusAngle": "跨刻蚀/薄膜/量测全机台通用的「平台型卖水人」，重点关注「真空机械手/VTM、高精度 Load Port 以及面向 2.5D/3D 先进封装翘曲晶圆的专用传输分选设备」。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-24"
+    },
+    {
+      "id": "semi-vacuum-pump",
+      "name": "半导体干式真空泵与尾气处理（Scrubber）",
+      "enName": "Semiconductor Dry Vacuum Pumps & Abatement",
+      "layer": "upstream",
+      "oneLiner": "在刻蚀、薄膜沉积与离子注入腔体中维持稳定真空环境并抽除剧毒腐蚀性工艺气体的「肺脏」，兼具高复购维保属性。",
+      "subSegments": [
+        "多级罗茨/爪式/螺杆干式真空泵",
+        "磁悬浮分子泵（超高真空）",
+        "真空阀门与真空计（薄膜规）",
+        "工艺尾气处理设备（Local Scrubber）"
+      ],
+      "domesticStatus": "深度卡脖子",
+      "techBarrier": "极高",
+      "vcOpportunity": "黄金切入",
+      "upstreamIds": [],
+      "downstreamIds": [
+        "semi-etch",
+        "semi-deposition"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "半导体工艺（如氮化硅 CVD、金属刻蚀）会产生大量易凝华粉尘（氯化铵等）与强腐蚀性氟氯气体。干式真空泵必须在无油润滑状态下以数千转高速运转，同时控制转子微米级间隙（热膨胀不能卡死、间隙过大则真空度不够），并内置精准温控与氮气吹扫防结晶卡泵。",
+      "techRoutes": [
+        {
+          "name": "多级罗茨 / 爪式 / 螺杆干式粗抽泵",
+          "principle": "无油多级转子啮合抽气，负责工艺腔体主抽气与严苛副产物耐受",
+          "advantage": "单座 12 寸晶圆厂需求量达数千台，且每 1–2 年需定期大修维保，复购极强",
+          "bottleneck": "精密型线加工、耐腐蚀特种涂层与严苛工艺（如 ALD/刻蚀）长周期不断泵",
+          "maturity": "严苛工艺攻坚"
+        },
+        {
+          "name": "磁悬浮涡轮分子泵（TMP）",
+          "principle": "利用五轴主动磁悬浮轴承支撑叶片以数万转/分钟超高速旋转，抽至超高真空",
+          "advantage": "无接触磨损、零油污染，是刻蚀与 PVD/离子注入必备",
+          "bottleneck": "五轴磁悬浮高速控制算法、高强铝合金整体五轴铣削叶片与极端断电保护",
+          "maturity": "深度卡脖子"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "Edwards（阿特拉斯·科普柯旗下）",
+          "Ebara（荏原）",
+          "Kashiyama（樫山）",
+          "Pfeiffer（普发）",
+          "Shimadzu（岛津）"
+        ],
+        "domesticListed": [
+          "汉钟精机",
+          "中科仪（新三板/北交所动向，分子泵领军）",
+          "京仪装备（温控/尾气）"
+        ],
+        "domesticPrivate": [
+          "通嘉宏瑞",
+          "飞旋科技（磁悬浮）",
+          "半导体级耐腐蚀干泵与磁悬浮分子泵新锐团队"
+        ]
+      },
+      "localizationDetail": "全球半导体干泵与分子泵长期由英日德巨头（Edwards/Ebara/Pfeiffer）绝对垄断；国内企业在光伏、LED 与半导体相对温和工艺（Load Lock/轻负载）已站稳脚跟，正全力向刻蚀、LPCVD/ALD 等严苛前道工艺和磁悬浮分子泵发起国产替代攻坚。",
+      "vcThesis": {
+        "keyMetrics": [
+          "在刻蚀/薄膜等严苛含尘腐蚀工艺上的实际连续无故障运行月数（而非温和的 Load Lock 环节）",
+          "耐腐蚀涂层与转子型线自研加工能力",
+          "维保翻新服务网络布局与复购毛利率"
+        ],
+        "redFlags": [
+          "拿光伏级干泵包装成半导体前道严苛工艺干泵",
+          "缺乏五轴磁悬浮电控算法或高端高速动平衡能力"
+        ],
+        "focusAngle": "「设备卖一次、维保赚十年」的绝佳商业模式，重点投能过前道严苛工艺验证的干泵与磁悬浮分子泵团队。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-24"
+    },
+    {
+      "id": "semi-rf-power",
+      "name": "射频电源与自动匹配器（RF Generator / Matcher）",
+      "enName": "RF Power Generators & Impedance Matchers",
+      "layer": "upstream",
+      "oneLiner": "刻蚀与 PECVD/PVD 腔体激发并精准控制等离子体能量的「心脏」，单台先进刻蚀机需配多台高功率脉冲射频电源。",
+      "subSegments": [
+        "13.56MHz / 2MHz / 40MHz / 60MHz 射频发生器",
+        "高速多级脉冲射频电源（先进刻蚀刚需）",
+        "毫秒级自动阻抗匹配器（RF Matcher）",
+        "射频传感器与固态功率放大模块"
+      ],
+      "domesticStatus": "深度卡脖子",
+      "techBarrier": "极高",
+      "vcOpportunity": "黄金切入",
+      "upstreamIds": [],
+      "downstreamIds": [
+        "semi-etch",
+        "semi-deposition"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "等离子体负载阻抗在微秒级刻蚀脉冲切换中剧烈跳变，射频电源必须在千瓦至数万瓦高功率下实现毫秒甚至微秒级自动频率调谐（AFT）与阻抗匹配、瞬间抑制腔室电弧（Arcing）而不损伤昂贵晶圆，且长期输出功率稳定度需达到千分之几量级。",
+      "techRoutes": [
+        {
+          "name": "固态 LDMOS 射频发生器 + 机械真空电容匹配器",
+          "principle": "采用高耐压固态射频功率管合成高频能量，通过步进电机驱动真空可变电容匹配阻抗",
+          "advantage": "成熟可靠，覆盖绝大多数主流成熟与先进制程刻蚀/薄膜机台",
+          "bottleneck": "机械电容响应速度受限于毫秒级，应对超快脉冲刻蚀存在极限",
+          "maturity": "主流紧缺"
+        },
+        {
+          "name": "全固态电子匹配 + 多级超快脉冲射频电源",
+          "principle": "引入电子开关电容阵列与敏捷变频（AFT）算法实现微秒级无机械磨损阻抗匹配",
+          "advantage": "精准调控高深宽比（HARC）刻蚀离子能量分布，大幅减少微槽扭曲与充电损伤",
+          "bottleneck": "核心高频大功率射频管、实时阻抗采样与复杂控制算法壁垒极高",
+          "maturity": "先进节点攻坚"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "MKS Instruments（ENI）",
+          "Advanced Energy（AE）",
+          "Comet",
+          "DAIHEN（大阪变压器）"
+        ],
+        "domesticListed": [
+          "英杰电气（布局射频）",
+          "北方华创（自研）"
+        ],
+        "domesticPrivate": [
+          "恒运昌",
+          "傲图/北广科技（射频）",
+          "川仪/半导体级射频电源与匹配器新锐团队"
+        ]
+      },
+      "localizationDetail": "半导体级射频电源长期由美国 MKS 与 AE 双巨头垄断全球七成以上市场，是刻蚀与薄膜设备最敏感的卡脖子子系统之一；近年来国内头部创业企业已率先在主流国产刻蚀/PECVD 机台上实现批量验证出货，正迈向多频脉冲高端型号替代。",
+      "vcThesis": {
+        "keyMetrics": [
+          "多级脉冲响应速度、电弧抑制反应时间（微秒级）与满载功率稳定性",
+          "与国内头部前道刻蚀/薄膜整机厂的机台联合验证及正片量产装机台数",
+          "核心功率器件与高压真空电容等二级零部件的自主可控度"
+        ],
+        "redFlags": [
+          "拿光伏/工业感应加热电源冒充半导体前道高频脉冲射频电源",
+          "缺少等离子体负载实测台架验证、只能接纯阻性假负载测试"
+        ],
+        "focusAngle": "单机价值量高、海外绝对垄断、整机厂替代意愿极强——是半导体上游零部件中确定性最高的早期 VC 黄金赛道之一。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-24"
+    },
+    {
+      "id": "semi-esc-mfc",
+      "name": "静电吸盘（ESC）与超高纯质量流量计（MFC）",
+      "enName": "Electrostatic Chucks (ESC) & Ultra-High Purity MFC",
+      "layer": "upstream",
+      "oneLiner": "ESC 负责在真空腔内以静电力牢牢吸附晶圆并精准控温，MFC 负责以毫克级精度配比剧毒工艺气体，二者均具高壁垒与强耗材复购属性。",
+      "subSegments": [
+        "库伦型 / 约翰逊-拉别克（J-R）型陶瓷静电吸盘",
+        "多区独立控温与低温（-60℃）ESC",
+        "金属密封超高纯质量流量控制器（MFC）",
+        "高频耐高温 ALD 脉冲气动阀门与接头"
+      ],
+      "domesticStatus": "深度卡脖子",
+      "techBarrier": "极高",
+      "vcOpportunity": "黄金切入",
+      "upstreamIds": [],
+      "downstreamIds": [
+        "semi-etch",
+        "semi-deposition"
+      ],
+      "crossLinks": [
+        {
+          "trackId": "solid-state-materials",
+          "nodeId": "ssm-special-polymer",
+          "reason": "陶瓷静电吸盘核心依托高纯氮化铝（AlN）/氧化铝精密陶瓷共烧与金属化技术"
+        }
+      ],
+      "physicsBottleneck": "陶瓷 ESC 必须在强氟等离子体轰击下既保持精准体积电阻率（太低会击穿晶圆、太高则断电后残余电荷吸死晶圆导致碎片），又要在内部埋设复杂多区加热电极与氦气背冷微流道实现全场 ±0.5℃ 温控；MFC 则卡在超高洁净 316L VIM+VAR 特种不锈钢内壁镜面电解抛光（零析出）与微秒级响应压电陶瓷/热式质量流量传感芯体。",
+      "techRoutes": [
+        {
+          "name": "氮化铝（AlN）/ 氧化铝高温共烧陶瓷 ESC",
+          "principle": "多层陶瓷流延印制内埋电极后高温共烧，再经精密研磨与特种耐腐蚀涂层加工",
+          "advantage": "耐高温、高导热、寿命长，是先进刻蚀与薄膜沉积腔体标配耗材（1–2 年需翻新/更换）",
+          "bottleneck": "AlN 纳米粉体掺杂调控电阻率、多层共烧零翘曲与金属底座弹性键合胶工艺极难",
+          "maturity": "深度卡脖子"
+        },
+        {
+          "name": "超高纯压电/热式 MFC 与高频 ALD 阀门",
+          "principle": "基于热式质量流量传感器或压差原理配合高速压电执行器闭环控制气体微流量",
+          "advantage": "单台薄膜/刻蚀设备需配备 10–30 只 MFC，属于典型「量大面广」高毛利精密件",
+          "bottleneck": "耐强腐蚀特种气体的零泄漏金属密封、超低颗粒脱落与标定数据库积累",
+          "maturity": "加速替代"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "SHINKO（新光电气，ESC）",
+          "TOTO（东陶，ESC）",
+          "京瓷（Kyocera）",
+          "堀场（HORIBA，MFC 霸主）",
+          "富士金（Fujikin）",
+          "世伟洛克（Swagelok）"
+        ],
+        "domesticListed": [
+          "中瓷电子（精密陶瓷）",
+          "富创精密（精密结构件）",
+          "新莱应材（超高纯管阀）",
+          "北方华创（自研 MFC）"
+        ],
+        "domesticPrivate": [
+          "海德半导体 / 华卓 / 精瓷（ESC 新锐）",
+          "七星流量计（北方华创体系）",
+          "微源/国产半导体级 MFC 与高频 ALD 阀初创公司"
+        ]
+      },
+      "localizationDetail": "先进制程陶瓷 ESC 几乎由日美巨头垄断，国产正处于从老旧机台翻新维修向新机台原厂标配（OEM）跨越的关键拐点；超高纯 MFC 与管阀方面，国产厂商在成熟制程与国内设备整机厂的导入比例正稳步提升。",
+      "vcThesis": {
+        "keyMetrics": [
+          "ESC 残余吸附力退夹时间、全场温控均一性及等离子体耐受小时数",
+          "MFC 零点漂移、响应时间（<500ms）及对强腐蚀性气体（Cl2/HBr/WF6）的长期耐受实测",
+          "同时具备「晶圆厂耗材翻新复购现金流 + 整机厂 OEM 认证」双轮驱动能力"
+        ],
+        "redFlags": [
+          "仅做普通工业电磁阀/流量计、无半导体 Class 1 洁净组装与镜面抛光产线",
+          "ESC 陶瓷基体完全依赖外购日系毛坯、缺乏底层粉体配方与共烧能力"
+        ],
+        "focusAngle": "ESC 和 MFC/ALD 阀兼具「极高技术壁垒 + 晶圆厂耗材复购」双重优质属性，是早期硬科技 VC 布局半导体设备上游最耐打的细分金矿。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-24"
+    },
+    {
+      "id": "semi-lithography",
+      "name": "光刻机与核心光学/光源子系统",
+      "enName": "Lithography Systems & Optical/Light Subsystems",
+      "layer": "midstream",
+      "oneLiner": "半导体制造皇冠上的明珠，通过极精密光学投影将掩膜版纳米级电路图形转移至晶圆光刻胶上。",
+      "subSegments": [
+        "EUV 极紫外与 ArFi 浸没式 DUV 光刻机",
+        "ArF 干式 / KrF / i-line 成熟制程光刻机",
+        "先进封装光刻机（大视场/高景深）",
+        "双工件台、准分子激光光源与精密物镜"
+      ],
+      "domesticStatus": "深度卡脖子",
+      "techBarrier": "极高",
+      "vcOpportunity": "结构性机会",
+      "upstreamIds": [
+        "semi-efem-robot"
+      ],
+      "downstreamIds": [
+        "semi-fab-line"
+      ],
+      "crossLinks": [
+        {
+          "trackId": "ai-server-packaging",
+          "nodeId": "ai-gpu-asic",
+          "reason": "先进算力芯片制程演进直接受制于高端光刻产能"
+        }
+      ],
+      "physicsBottleneck": "光刻机是人类工业精密制造的极限：双工件台需在超高加速度下实现亚纳米级同步运动定位（套刻精度 <2nm）；投影物镜由数十片超大口径非球面透镜/反射镜组成，面型精度要求原子级；光源则需极窄线宽、超高脉冲稳定度的准分子激光或极紫外等离子体光源。",
+      "techRoutes": [
+        {
+          "name": "DUV（KrF / ArF / 浸没式 ArFi）光刻",
+          "principle": "采用 248nm/193nm 准分子激光配合水浸没提升数值孔径（NA），结合多重曝光",
+          "advantage": "覆盖 28nm 以上全部成熟制程及通过多重曝光支撑部分先进逻辑/存储",
+          "bottleneck": "多重曝光显著推高成本与良率控制难度",
+          "maturity": "全球主流/国产攻坚"
+        },
+        {
+          "name": "EUV（极紫外 13.5nm）光刻",
+          "principle": "激光轰击锡液滴产生 13.5nm 极紫外光，在全真空下经多层膜反射镜曝光",
+          "advantage": "单次曝光即可实现 7nm 以下先进制程图形化，大幅简化工艺步数",
+          "bottleneck": "全系统由 ASML 全球独家垄断，涉及十万级顶级精密部件协同",
+          "maturity": "海外垄断"
+        },
+        {
+          "name": "先进封装光刻机 & 激光直写（无掩膜）",
+          "principle": "针对 2.5D/3D 封装微米级 RDL 重布线与翘曲晶圆的大景深光刻或无掩膜直写",
+          "advantage": "技术门槛相对前道 EUV 友好，且受益于 Chiplet 与先进封装爆发",
+          "bottleneck": "高吞吐量（WPH）与大尺寸面板/晶圆翘曲自适应对准",
+          "maturity": "国产快速放量"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "ASML",
+          "尼康（Nikon）",
+          "佳能（Canon）",
+          "蔡司（Zeiss，物镜）",
+          "Cymer（光源）"
+        ],
+        "domesticListed": [
+          "芯碁微装（直写光刻）",
+          "茂莱光学（精密光学）",
+          "福晶科技",
+          "奥普光电",
+          "苏大维格",
+          "张江高科（参股微电子装备）"
+        ],
+        "domesticPrivate": [
+          "上海微电子（SMEE）",
+          "科益虹源（准分子光源）",
+          "国望光学",
+          "华卓精科（双工件台）"
+        ]
+      },
+      "localizationDetail": "前道高端 DUV/EUV 光刻机整机是国产半导体最深度的战略卡脖子环节，由国家级体系化力量协同攻关；在后道先进封装光刻、激光直写及上游精密光学元件、运动台与检测子系统方面，国产市场化企业正快速成长。",
+      "vcThesis": {
+        "keyMetrics": [
+          "光学元件面型精度（RMS 纳米/亚纳米级）与激光损伤阈值",
+          "先进封装光刻机的分辨率（1–2 微米 RDL）、大翘曲适应性与每小时产出（WPH）",
+          "是否切入国家级核心装备配套体系或头部封测厂量产线"
+        ],
+        "redFlags": [
+          "早期小团队空谈自研前道高端光刻机整机（完全违背工程规律与资本规律）",
+          "仅做常规消费级光学镜头冒充半导体精密光学"
+        ],
+        "focusAngle": "前道整机非市场化 VC 标的，早期 VC 应精准布局「先进封装光刻/直写设备、涂胶显影（Track）核心模块，以及精密光学透镜/激光器/超精密气浮运动台」。"
+      },
+      "recentSignals": [
+        {
+          "id": "sig-20261224-semi-lithography-20",
+          "date": "2026-12-24",
+          "type": "代表公司动态",
+          "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+          "summary": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
+          "sourceName": "CNBC Top News",
+          "sourceUrl": "https://cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+          "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        },
+        {
+          "id": "sig-20261019-semi-overview",
+          "date": "2026-10-19",
+          "type": "国产替代",
+          "title": "2026 湾芯展透视国产半导体设备梯队：刻蚀/薄膜/清洗迈向同台竞争，光刻与高端量测补课加速",
+          "summary": "深圳湾芯展公开产业一线反馈显示，国内前道刻蚀、薄膜沉积与清洗已进入与海外龙头同台竞争阶段，光刻、高端量检测及关键精密零部件成为下一阶段资本攻坚重点。",
+          "sourceName": "科技棱镜 / 今日头条",
+          "sourceUrl": "https://www.toutiao.com/article/7698217537045430818/",
+          "impact": "加速推动射频电源、ESC 静电吸盘、磁悬浮分子泵与精密光学子系统的一级市场国产替代投融资。",
+          "contributor": "通事情报源 × 副官核验"
+        }
+      ],
+      "lastUpdated": "2026-12-24"
+    },
+    {
+      "id": "semi-etch",
+      "name": "刻蚀设备（CCP 介质 / ICP 硅与金属刻蚀）",
+      "enName": "Etch Equipment (CCP / ICP / ALE)",
+      "layer": "midstream",
+      "oneLiner": "利用等离子体在晶圆表面按光刻图形雕琢出纳米级三维微结构，是前道晶圆厂价值量占比最高的核心工艺设备之一。",
+      "subSegments": [
+        "电容耦合等离子体（CCP，介质/高深宽比刻蚀）",
+        "电感耦合等离子体（ICP，硅/金属/多晶硅刻蚀）",
+        "原子层刻蚀（ALE）",
+        "TSV 硅通孔深硅刻蚀（先进封装）"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "极高",
+      "vcOpportunity": "结构性机会",
+      "upstreamIds": [
+        "semi-efem-robot",
+        "semi-vacuum-pump",
+        "semi-rf-power",
+        "semi-esc-mfc"
+      ],
+      "downstreamIds": [
+        "semi-fab-line"
+      ],
+      "crossLinks": [
+        {
+          "trackId": "ai-server-packaging",
+          "nodeId": "ai-hbm",
+          "reason": "HBM 的 TSV 硅通孔与 3D NAND 超高层堆叠极度依赖高深宽比刻蚀机"
+        }
+      ],
+      "physicsBottleneck": "3D NAND 堆叠迈向 300 层以上、逻辑制程迈向 GAA 环绕栅极，要求刻蚀出深宽比超过 60:1 甚至 100:1 的极深微孔且孔壁垂直不弯曲、底部不偏移；这依赖超高功率双频/多频脉冲射频电源控制离子能量、极低温（-60℃ 以下）静电吸盘控温，以及全腔室零颗粒耐氟等离子体腐蚀材料。",
+      "techRoutes": [
+        {
+          "name": "CCP 介质刻蚀（极高深宽比 HARC）",
+          "principle": "上下电极形成高能离子轰击，专攻氧化硅/氮化硅等硬质介质层深孔刻蚀",
+          "advantage": "各向异性极强，是 3D NAND 通道孔与 DRAM 电容孔核心装备",
+          "bottleneck": "极高射频功率下的腔体电弧抑制与边缘晶圆良率均一性",
+          "maturity": "国产强势追赶"
+        },
+        {
+          "name": "ICP 硅/金属刻蚀与原子层刻蚀（ALE）",
+          "principle": "顶部线圈感应产生高密度低能等离子体，ALE 则通过自限制化学反应实现单原子层去除",
+          "advantage": "对衬底损伤极小、选择比极高，适配先进逻辑 GAA 与精密栅极刻蚀",
+          "bottleneck": "多气体快速脉冲切换控制与极高吞吐量平衡",
+          "maturity": "加速替代"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "泛林半导体（Lam Research）",
+          "东京电子（TEL）",
+          "应用材料（AMAT）"
+        ],
+        "domesticListed": [
+          "中微公司",
+          "北方华创",
+          "屹唐股份（干法去胶/刻蚀）"
+        ],
+        "domesticPrivate": [
+          "聚焦先进封装深硅刻蚀（TSV）、原子层刻蚀（ALE）及腔室核心耗材（硅电极/碳化硅环）的企业"
+        ]
+      },
+      "localizationDetail": "刻蚀设备是国产前道半导体设备中突破最显著、竞争力最强的品类之一，国内双雄（中微、北方华创）已全面覆盖从成熟制程到先进制程的绝大多数 CCP/ICP 工艺，但在极高深宽比低温刻蚀等尖端环节仍在持续爬坡。",
+      "vcThesis": {
+        "keyMetrics": [
+          "关键工艺（如 60:1+ 深宽比或 GAA 选择比）的晶圆厂重复订单（Repeat Order）",
+          "上游刻蚀腔室耗材（高纯单晶硅环、CVD 碳化硅聚焦环、耐腐蚀涂层）的产线寿命验证"
+        ],
+        "redFlags": [
+          "早期创业公司再从零做常规 CCP/ICP 整机与千亿龙头硬拼",
+          "仅做低端 LED/光伏刻蚀冒充先进集成电路刻蚀"
+        ],
+        "focusAngle": "整机格局已由双雄锁定，早期 VC 的黄金机会全在「刻蚀机上游耗材与关键部件」：高功率脉冲射频电源、低温 ESC 静电吸盘、CVD 碳化硅环及耐等离子体喷涂（Y2O3 等）。"
+      },
+      "recentSignals": [
+        {
+          "id": "sig-20261214-semi-tsv",
+          "date": "2026-12-14",
+          "type": "国产替代",
+          "title": "先进封装 TSV 刻蚀与混合键合设备面临新管制预期，国产设备加速获重复订单",
+          "summary": "产业报道指出，围绕 HBM 与 3D 封装的 TSV 深孔刻蚀、混合键合及热压键合设备国产化进程提速，国内龙头高深宽比刻蚀机与 CMP 设备在头部存储产线持续斩获复购。",
+          "sourceName": "电子创新网",
+          "sourceUrl": "https://www.eetrend.com/content/2026-12/1c60fa28-dc14-4761-b289-bacf2132f4a2-100606619.html",
+          "impact": "强化国产刻蚀、薄膜混合键合及上游射频电源/ESC/干泵的本土晶圆厂刚性替代逻辑。",
+          "contributor": "通事情报源 × 副官核验"
+        }
+      ],
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "id": "semi-deposition",
+      "name": "薄膜沉积设备（PECVD / ALD / PVD / 键合）",
+      "enName": "Thin Film Deposition (PECVD / ALD / PVD / Bonding)",
+      "layer": "midstream",
+      "oneLiner": "在晶圆表面生长纳米级导电金属层与绝缘介质薄膜，是构建芯片多层立体电路与 3D 混合键合的基础装备。",
+      "subSegments": [
+        "等离子体增强化学气相沉积（PECVD）",
+        "原子层沉积（ALD，极佳台阶覆盖率）",
+        "物理气相沉积（PVD 磁控溅射）",
+        "外延（EPI / MOCVD）与晶圆混合键合机"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "极高",
+      "vcOpportunity": "结构性机会",
+      "upstreamIds": [
+        "semi-efem-robot",
+        "semi-vacuum-pump",
+        "semi-rf-power",
+        "semi-esc-mfc"
+      ],
+      "downstreamIds": [
+        "semi-fab-line"
+      ],
+      "crossLinks": [
+        {
+          "trackId": "ai-server-packaging",
+          "nodeId": "ai-cowos",
+          "reason": "3D 先进封装与 HBM 直接催生晶圆级混合键合机与特种 PECVD 增量需求"
+        },
+        {
+          "trackId": "liquid-cooling-optics",
+          "nodeId": "lco-optical-chip",
+          "reason": "化合物高速光芯片依赖高精度 MOCVD 与磁控溅射镀膜设备"
+        }
+      ],
+      "physicsBottleneck": "先进制程沟槽越来越深窄，传统 PVD/CVD 容易在孔口堆积封口形成空洞，必须依靠 ALD 通过两种前驱体气体交替自限制反应实现原子级保形生长；同时对加热盘（Heater）全场亚摄氏度温控均一性、微秒级高频脉冲阀门（ALD 阀）寿命及真空腔室零颗粒控制要求极高。",
+      "techRoutes": [
+        {
+          "name": "PECVD / SACVD（化学气相沉积主力）",
+          "principle": "借助等离子体活化反应气体，在较低温度下高速沉积介质薄膜",
+          "advantage": "沉积速率快、产能高、覆盖晶圆厂最大比例介质膜工艺",
+          "bottleneck": "极高深宽比沟槽填充易产生缝隙，薄膜应力与颗粒控制难",
+          "maturity": "国产快速放量"
+        },
+        {
+          "name": "ALD（热法 / 等离子体增强 PE-ALD）",
+          "principle": "前驱体气体脉冲式交替通入，每次循环精确生长单原子层",
+          "advantage": "近 100% 三维台阶覆盖率与埃米级厚度精度，先进逻辑与存储刚需",
+          "bottleneck": "沉积效率慢、对高速耐高温 ALD 脉冲阀与前驱体源瓶控制要求苛刻",
+          "maturity": "高速成长期"
+        },
+        {
+          "name": "特种真空溅射（PVD）与混合键合设备",
+          "principle": "高真空等离子体轰击靶材成膜；或实现晶圆级无凸块 Cu-Cu 直接键合",
+          "advantage": "切入化合物半导体（光芯片/功率/滤波器）镀膜与 3D 封装蓝海",
+          "bottleneck": "极高真空度（10⁻⁸ Torr）、超大尺寸晶圆亚微米键合对准",
+          "maturity": "高壁垒突破"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "应用材料（AMAT）",
+          "泛林（Lam）",
+          "ASM International（ALD 龙头）",
+          "东京电子（TEL）",
+          "EVG（混合键合）"
+        ],
+        "domesticListed": [
+          "北方华创",
+          "拓荆科技",
+          "微导纳米",
+          "中微公司（MOCVD/LPCVD）",
+          "盛美上海"
+        ],
+        "domesticPrivate": [
+          "佑伦真空（特种高真空镀膜）",
+          "青禾晶元（键合）",
+          "百傲/先进封装键合与细分 ALD 装备新锐"
+        ]
+      },
+      "localizationDetail": "国内在 PECVD、PVD、炉管与部分 ALD 设备上已形成强势国产梯队并率先打开 3D 混合键合机商业化；但在先进制程高 K 金属栅极 ALD、部分高端外延（EPI）及化合物专用高真空镀膜领域仍有可观替代空间。",
+      "vcThesis": {
+        "keyMetrics": [
+          "薄膜厚度片内/片间均一性（NU% <1%）与颗粒度控制",
+          "在头部晶圆厂、存储厂或特色工艺线（光芯片/SiC/滤波器）的量产复购订单",
+          "前驱体输送系统、陶瓷加热盘与高速 ALD 阀门的国产配套度"
+        ],
+        "redFlags": [
+          "拿光伏 ALD 设备直接宣称无缝切入 12 寸先进集成电路产线（洁净度与颗粒标准差两个数量级）"
+        ],
+        "focusAngle": "通用 PECVD 整机已有上市龙头，早期 VC 重点挖掘「3D 混合键合/临时键合设备、面向光芯片/第三代半导体的特种高真空镀膜专机，以及核心陶瓷加热盘（Ceramic Heater）与高频 ALD 阀」。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-24"
+    },
+    {
+      "id": "semi-metrology",
+      "name": "前道量检测设备（明暗场光学 / 电子束 / 套刻）",
+      "enName": "Semiconductor Metrology & Inspection",
+      "layer": "midstream",
+      "oneLiner": "晶圆厂良率爬坡的「CT 机与显微镜」，贯穿光刻、刻蚀、薄膜每道工序后第一时间揪出纳米级缺陷与套刻偏差。",
+      "subSegments": [
+        "无图形/有图形明场与暗场光学缺陷检测",
+        "光学关键尺寸（OCD）与膜厚量测",
+        "套刻精度量测（Overlay）",
+        "电子束（E-Beam）高分辨复检与量测"
+      ],
+      "domesticStatus": "深度卡脖子",
+      "techBarrier": "极高",
+      "vcOpportunity": "黄金切入",
+      "upstreamIds": [
+        "semi-efem-robot"
+      ],
+      "downstreamIds": [
+        "semi-fab-line"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "量检测设备被称为「小光刻机」：明场缺陷检测需使用极高亮度宽光谱等离子体光源（LDLS）或深紫外激光，在每小时检测数十片晶圆的高速扫描中，从海量背景图形噪声里识别出仅十几纳米的微小缺陷——这要求「顶级深紫外光学系统 + 超精密纳米级运动台 + 高速高信噪比 TDI 图像传感器 + 实时光学仿真与 AI 缺陷分类算法」四重硬壁垒。",
+      "techRoutes": [
+        {
+          "name": "宽光谱明场 / 激光暗场光学缺陷检测",
+          "principle": "利用深紫外光反射/散射干涉图像与相邻 Die 比对，高速筛查晶圆表面微小缺陷",
+          "advantage": "检测速度极快（高吞吐量），覆盖晶圆厂 70% 以上在线监控点",
+          "bottleneck": "受衍射极限限制，28nm 及以下节点对深紫外光源、物镜与算法要求极苛刻",
+          "maturity": "深度卡脖子"
+        },
+        {
+          "name": "电子束（E-Beam / CD-SEM）检测与复检",
+          "principle": "利用极短波长电子束扫描晶圆，实现亚纳米级分辨率缺陷复检与关键尺寸测量",
+          "advantage": "分辨率远超光学，可检出隐藏电学缺陷（Voltage Contrast）",
+          "bottleneck": "扫描吞吐量慢，多束电子束（Multi-Beam）与稳定高亮度电子枪壁垒极高",
+          "maturity": "加速替代"
+        },
+        {
+          "name": "X 射线 / 声学与 3D 先进封装量测",
+          "principle": "针对 HBM/CoWoS 的 TSV 深孔空洞、微凸块共面性与混合键合内部空隙无损检测",
+          "advantage": "随 2.5D/3D 封装爆发成为高增速新蓝海，海外先发垄断度相对前道较低",
+          "bottleneck": "高分辨微焦点 X 射线源与高速三维重建算法",
+          "maturity": "快速放量"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "科磊（KLA，全球绝对霸主）",
+          "应用材料（AMAT，电子束）",
+          "日立高新（Hitachi High-Tech，CD-SEM）",
+          "Onto Innovation",
+          "Camtek"
+        ],
+        "domesticListed": [
+          "中科飞测",
+          "精测电子（上海精测）",
+          "赛腾股份（后道/量测）",
+          "天准科技（参股/布局）"
+        ],
+        "domesticPrivate": [
+          "睿励科学仪器",
+          "东方晶源（电子束）",
+          "御微半导体",
+          "昂坤视觉",
+          "微崇半导体",
+          "长光集智"
+        ]
+      },
+      "localizationDetail": "前道量检测是仅次于光刻机的核心卡脖子设备环节，海外巨头 KLA 一家独大占据全球过半份额；国产设备在无图形检测、膜厚量测、部分套刻与先进封装量测上已实现批量出货，但 28nm 及以下有图形明场光学检测与高速电子束仍处于重点攻关期。",
+      "vcThesis": {
+        "keyMetrics": [
+          "在 12 寸主流晶圆厂产线的实测检出率（Capture Rate）、误报率（Nuisance Rate）与吞吐量（WPH）",
+          "核心光学镜头/光源/电子枪等底层子系统的自主可控度",
+          "拿到晶圆厂正片验证（Golden Tool 对标）后的复购订单数"
+        ],
+        "redFlags": [
+          "用普通工业机器视觉相机拼凑却宣称前道纳米级晶圆检测",
+          "实验室静态单点测得准但产线吞吐量慢十倍、无法上线"
+        ],
+        "focusAngle": "前道量检测品类多达二十余种、长尾细分机会丰富，早期 VC 重点布局「明暗场核心子系统、先进封装（HBM/CoWoS）专用 3D/X-Ray 量测、以及掩膜版（Reticle）检测设备」。"
+      },
+      "recentSignals": [
+        {
+          "id": "sig-20261130-semi-metrology",
+          "date": "2026-11-30",
+          "type": "国产替代",
+          "title": "国产半导体量检测迈入深水区：膜厚与无图形先行突破，明暗场图形检测仍处低位攻坚",
+          "summary": "行业分层盘点显示，国产膜厚量测与无图形检测已率先跨越规模替代门槛，但有图形明暗场光学缺陷检测与电子束 CD-SEM 国产化率仍处个位数深水区。",
+          "sourceName": "半导体产业观察 / 今日头条",
+          "sourceUrl": "https://www.toutiao.com/article/7713904314313458217/",
+          "impact": "指明早期 VC 在半导体设备整机领域的最高赔率方向：高端明暗场光学/电子束及先进封装 3D 量测。",
+          "contributor": "通事情报源 × 副官核验"
+        }
+      ],
+      "lastUpdated": "2026-11-30"
+    },
+    {
+      "id": "semi-cmp-clean",
+      "name": "CMP 化学机械抛光与清洗设备",
+      "enName": "CMP & Wafer Cleaning Equipment",
+      "layer": "midstream",
+      "oneLiner": "CMP 实现晶圆多层布线后的全局原子级平坦化，清洗设备则占晶圆厂工序步数约三分之一、保障零纳米颗粒污染。",
+      "subSegments": [
+        "12 寸铜/钨/介质/硅 CMP 抛光机",
+        "单片旋转喷淋清洗机与兆声波清洗",
+        "超临界 CO2 干燥清洗设备（防倒塌）",
+        "CMP 抛光垫与特种研磨液（Slurry）耗材"
+      ],
+      "domesticStatus": "基本自主",
+      "techBarrier": "高",
+      "vcOpportunity": "结构性机会",
+      "upstreamIds": [
+        "semi-efem-robot"
+      ],
+      "downstreamIds": [
+        "semi-fab-line"
+      ],
+      "crossLinks": [
+        {
+          "trackId": "ai-server-packaging",
+          "nodeId": "ai-cowos",
+          "reason": "3D 混合键合要求晶圆表面亚纳米级超平坦度，直接拉动高端 CMP 设备与抛光耗材需求"
+        }
+      ],
+      "physicsBottleneck": "CMP 是化学腐蚀与机械研磨的精妙平衡，核心难点在于多区气压抛光头（Polishing Head）的毫秒级闭环压力控制与在线终点检测（EPD），确保整片 300mm 晶圆从中心到边缘厚度偏差在纳米级；先进制程高深宽比微结构清洗则面临液体表面张力拉断硅柱（Pattern Collapse）的物理极限，必须采用超临界 CO2 流体干燥。",
+      "techRoutes": [
+        {
+          "name": "多区闭环 CMP 抛光设备 + 配套耗材",
+          "principle": "通过精密抛光头施压配合聚氨酯抛光垫与纳米研磨液实现全局平坦化",
+          "advantage": "整机与抛光垫/抛光液国产化进展迅速，已深度进入主流晶圆厂",
+          "bottleneck": "先进节点阻挡层/铜互连与 3D 混合键合超平坦工艺对耗材配方与终点检测精度要求更高",
+          "maturity": "国产成熟放量"
+        },
+        {
+          "name": "单片兆声波清洗 & 超临界 CO2 干燥",
+          "principle": "利用兆声波空化温和剥离纳米颗粒，用零表面张力的超临界 CO2 替换异丙醇干燥",
+          "advantage": "有效防止高深宽比 DRAM/3D NAND 微结构在干燥过程中粘连倒塌",
+          "bottleneck": "高压超临界腔体密封安全与极低颗粒控制",
+          "maturity": "前沿导入"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "应用材料（AMAT，CMP）",
+          "荏原（Ebara，CMP）",
+          "迪恩士（SCREEN，清洗龙头）",
+          "东京电子（TEL）",
+          "杜邦（抛光垫）"
+        ],
+        "domesticListed": [
+          "华海清科（CMP）",
+          "盛美上海（清洗）",
+          "北方华创",
+          "至纯科技",
+          "鼎龙股份（抛光垫）",
+          "安集科技（抛光液）"
+        ],
+        "domesticPrivate": [
+          "专注超临界 CO2 干燥清洗设备、金刚石修整盘（Conditioner）与特种硅/SiC 抛光液的新锐公司"
+        ]
+      },
+      "localizationDetail": "CMP 整机、单片清洗设备以及抛光垫/抛光液已成为国产替代程度最高、商业化闭环最完善的前道赛道之一；当前高壁垒空白点主要集中在超临界干燥清洗、第三代半导体（SiC）高效 CMP 及高端金刚石修整盘。",
+      "vcThesis": {
+        "keyMetrics": [
+          "抛光后片内非均匀性（WIWNU）与缺陷划伤数",
+          "耗材（研磨液/修整盘）在先进制程或 SiC 衬底上的去除率与良率提升",
+          "是否具备跨多家主流晶圆厂的量产复购记录"
+        ],
+        "redFlags": [
+          "在已有强势上市龙头的常规清洗/CMP 整机赛道做同质化跟随"
+        ],
+        "focusAngle": "整机格局已稳，早期 VC 应切入「超临界 CO2 清洗等前沿工艺专机」以及「金刚石修整盘、过滤滤芯、面向混合键合与 SiC 的特种抛光耗材」。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-24"
+    },
+    {
+      "id": "semi-fab-line",
+      "name": "晶圆制造与先进封测产线验证导入",
+      "enName": "Wafer Fab & Advanced Packaging Line Integration",
+      "layer": "downstream",
+      "oneLiner": "所有半导体设备与零部件的终极考场——从单机 Demo、中试验证（Beta）到量产正片认证与重复订单（Repeat Order）。",
+      "subSegments": [
+        "12 寸先进/特色工艺逻辑晶圆厂",
+        "3D NAND / DRAM 存储晶圆厂",
+        "SiC / GaN 化合物功率与光芯片产线",
+        "2.5D/3D 先进封装 OSAT 产线"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "极高",
+      "vcOpportunity": "巨头红海",
+      "upstreamIds": [
+        "semi-lithography",
+        "semi-etch",
+        "semi-deposition",
+        "semi-metrology",
+        "semi-cmp-clean"
+      ],
+      "downstreamIds": [],
+      "crossLinks": [
+        {
+          "trackId": "ai-server-packaging",
+          "nodeId": "ai-cowos",
+          "reason": "先进封测产线扩容正成为国产设备与零部件切入最快的高增长入口"
+        }
+      ],
+      "physicsBottleneck": "晶圆厂产线停机一小时损失动辄数十万美元，因此对新设备/零部件天然极度保守——「哪怕便宜 50%，只要有 1% 的良率波动风险也绝不轻易替换」。新供应商必须熬过长达 1.5–3 年的离线测试、控片验证、小批正片试产到正式进入采购清单的死亡谷。",
+      "techRoutes": [
+        {
+          "name": "特色工艺 / 先进封测切入路径（早期企业首选）",
+          "principle": "先从验证周期相对较短（6–12 个月）的先进封测、SiC/功率、光芯片产线切入拿现金流",
+          "advantage": "回款与放量节奏更快，可快速积累量产可靠性数据",
+          "bottleneck": "单厂采购规模小于大型 12 寸存储/逻辑 Fab",
+          "maturity": "务实优选"
+        },
+        {
+          "name": "12 寸大型存储/逻辑主产线直接认证",
+          "principle": "直接对接头部 12 寸晶圆厂攻坚卡脖子机台或核心零部件替代",
+          "advantage": "一旦通过验证并拿到 Repeat Order，单客户订单体量极大且护城河极深",
+          "bottleneck": "认证周期长达 2–3 年，对创业公司账面现金流与耐心考验极大",
+          "maturity": "高门槛高回报"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "台积电（TSMC）",
+          "三星电子",
+          "英特尔（Intel）",
+          "GlobalFoundries",
+          "UMC"
+        ],
+        "domesticListed": [
+          "中芯国际",
+          "华虹半导体",
+          "晶合集成",
+          "士兰微",
+          "长电科技",
+          "通富微电"
+        ],
+        "domesticPrivate": [
+          "国内头部存储晶圆厂（长江存储/长鑫存储）",
+          "盛合晶微",
+          "各大区域特色工艺 Fab"
+        ]
+      },
+      "localizationDetail": "中国大陆是全球新建 12 寸成熟/特色工艺晶圆厂与先进封测产线资本开支最活跃的区域，为国产设备与核心零部件提供了全球独一无二的本土试错与验证土壤。",
+      "vcThesis": {
+        "keyMetrics": [
+          "设备/部件在晶圆厂所处的真实阶段（区分 Demo 送样、控片验证、正片小批、正式 Repeat Order）",
+          "合同负债/验收周期与应收账款账龄结构",
+          "核心团队是否具备头部晶圆厂或国际设备大厂的产线工程与客户导入背景"
+        ],
+        "redFlags": [
+          "把免费借给晶圆厂试用的 Demo 机台包装成「已签大额量产订单」",
+          "验收周期超过 18 个月却没有足够现金储备支撑"
+        ],
+        "focusAngle": "VC 投半导体设备/部件时，必须用「产线阶段漏斗」穿透尽调：拿到 1 台 Demo 只是起点，跨过正片验收并拿到第二、第三批 Repeat Order 才是真正的商业化拐点。"
+      },
+      "recentSignals": [
+        {
+          "id": "sig-20261224-semi-fab-line-16",
+          "date": "2026-12-24",
+          "type": "代表公司动态",
+          "title": "中国市场，可能成为英特尔重返AI牌桌的机会",
+          "summary": "本文来自微信公众号： 反熵 ，作者：一笑 AI成了芯片产业最热门的生意，可当人们谈起AI芯片时，曾经把Intel Inside带进千家万户的Intel，倒是快被忘记了。 现在，NVIDIA（英伟达）在中国遇到的麻烦，意外给英特尔带来了机会。 12月22日，路透社报道称，字节跳动、阿里巴巴、腾讯等中国科技企业对英特尔新一代AI芯片Crescent Island的采购意向已超过200万颗。",
+          "sourceName": "虎嗅",
+          "sourceUrl": "https://huxiu.com/article/4916522.html",
+          "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        },
+        {
+          "id": "sig-20261223-semi-fab-line-29",
+          "date": "2026-12-23",
+          "type": "代表公司动态",
+          "title": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027",
+          "summary": "Semiconductor analyst firm TrendForce says that the U.S. Bureau of Industry and Security's crackdown on Chinese AI labs remotely accessing American accelerators will lead to lower server demand, potentially reducing DRAM…",
+          "sourceName": "Tom's Hardware",
+          "sourceUrl": "https://tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
+          "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        },
+        {
+          "id": "sig-20261210-semi-fab-line-37",
+          "date": "2026-12-10",
+          "type": "代表公司动态",
+          "title": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More",
+          "summary": "VLSI 2026 Roundup",
+          "sourceName": "SemiAnalysis",
+          "sourceUrl": "https://newsletter.semianalysis.com/p/vlsi2026",
+          "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        }
+      ],
+      "lastUpdated": "2026-12-24"
+    }
+  ]
+}

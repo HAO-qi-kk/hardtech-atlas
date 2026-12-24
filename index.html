@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Astor" />
+  <meta name="description" content="HardTech Atlas — 面向早期硬科技研究与投资的产业链交互图谱（支持数据驱动扩展与自动化情报生长）" />
+  <title>HardTech Atlas · 硬科技产业链交互图谱</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Top Sticky Header -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand" id="brandHome" title="HardTech Atlas">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <rect x="2.5" y="2.5" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2"/>
+            <rect x="14.5" y="2.5" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2"/>
+            <rect x="8.5" y="14.5" width="7" height="7" rx="1.5" fill="currentColor"/>
+            <path d="M9.5 6H14.5M6 9.5V12.5C6 13.6 6.9 14.5 8 14.5H8.5M18 9.5V12.5C18 13.6 17.1 14.5 16 14.5H15.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">HardTech Atlas</span>
+          <span class="brand-sub">硬科技产业链交互图谱</span>
+        </div>
+      </div>
+
+      <!-- Global Search -->
+      <div class="search-wrap" id="searchWrap">
+        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="7.5"/>
+          <path d="M20 20L16.5 16.5" stroke-linecap="round"/>
+        </svg>
+        <input
+          type="text"
+          id="globalSearch"
+          class="search-input"
+          placeholder="全局搜索 5 大赛道：节点、工艺、公司、卡脖子（如 PEEK / CPO / 灵巧手 / 刻蚀）..."
+          autocomplete="off"
+          aria-label="全局搜索"
+        />
+        <kbd class="search-kbd">/</kbd>
+        <button class="search-clear" id="searchClear" aria-label="清空搜索" hidden>&times;</button>
+        <div class="search-dropdown" id="searchDropdown" hidden></div>
+      </div>
+
+      <!-- Right Controls -->
+      <div class="topbar-actions">
+        <button class="btn btn-signal" id="openUpdatesBtn" title="查看产业链情报生长动态">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>生长动态</span>
+          <span class="pill-count" id="updatesCountBadge">0</span>
+        </button>
+
+        <div class="segmented" role="tablist" aria-label="视图切换">
+          <button class="seg-btn active" id="viewTopologyBtn" data-view="topology" role="tab" aria-selected="true">拓扑图谱</button>
+          <button class="seg-btn" id="viewMatrixBtn" data-view="matrix" role="tab" aria-selected="false">矩阵对比</button>
+        </div>
+
+        <div class="export-menu-wrap" id="exportMenuWrap">
+          <button class="btn btn-outline" id="exportToggleBtn" aria-haspopup="true" aria-expanded="false">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>导出</span>
+          </button>
+          <div class="export-dropdown" id="exportDropdown" hidden>
+            <button class="export-item" id="exportMdBtn">导出当前筛选为 Markdown (.md)</button>
+            <button class="export-item" id="exportJsonBtn">导出当前筛选为 JSON (.json)</button>
+          </div>
+        </div>
+
+        <button class="btn btn-icon" id="themeToggleBtn" title="切换浅色/深色主题" aria-label="切换主题">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41" stroke-linecap="round"/>
+          </svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Track Navigation Tabs -->
+  <nav class="track-nav" aria-label="硬科技赛道切换">
+    <div class="track-nav-inner" id="trackTabs"></div>
+  </nav>
+
+  <!-- Main Workspace -->
+  <main class="workspace">
+    <!-- Track Header & Summary Banner -->
+    <section class="track-banner" id="trackBanner">
+      <div class="track-banner-left">
+        <div class="track-meta-row">
+          <span class="track-code-badge" id="trackCode">T01</span>
+          <h1 class="track-title" id="trackTitle">加载中...</h1>
+          <span class="last-updated-tag" id="lastUpdatedTag">最近更新：--</span>
+        </div>
+        <p class="track-overview" id="trackOverview"></p>
+      </div>
+      <div class="track-insight-box">
+        <div class="insight-label">早期硬科技 VC 价值链洞察</div>
+        <p class="insight-text" id="trackInsight"></p>
+      </div>
+    </section>
+
+    <!-- Multi-dimensional Filter & Highlight Bar -->
+    <section class="filter-bar" aria-label="多维筛选与热区高亮">
+      <div class="filter-groups">
+        <div class="filter-group">
+          <span class="filter-label">国产替代</span>
+          <div class="chip-row" data-filter="domesticStatus">
+            <button class="chip active" data-value="ALL">全部</button>
+            <button class="chip chip-danger" data-value="深度卡脖子">深度卡脖子</button>
+            <button class="chip chip-warn" data-value="加速替代中">加速替代中</button>
+            <button class="chip chip-ok" data-value="基本自主">基本自主</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">技术壁垒</span>
+          <div class="chip-row" data-filter="techBarrier">
+            <button class="chip active" data-value="ALL">全部</button>
+            <button class="chip" data-value="极高">极高</button>
+            <button class="chip" data-value="高">高</button>
+            <button class="chip" data-value="中">中</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">早期 VC 机会</span>
+          <div class="chip-row" data-filter="vcOpportunity">
+            <button class="chip active" data-value="ALL">全部</button>
+            <button class="chip chip-vc-gold" data-value="黄金切入">黄金切入</button>
+            <button class="chip chip-vc-struct" data-value="结构性机会">结构性机会</button>
+            <button class="chip chip-vc-red" data-value="巨头红海">巨头红海</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="filter-controls">
+        <div class="mode-switch" title="选择筛选展示方式">
+          <button class="mode-btn active" id="modeHighlightBtn" data-mode="highlight">高亮热区</button>
+          <button class="mode-btn" id="modeFilterBtn" data-mode="only">仅显示匹配</button>
+        </div>
+        <button class="btn btn-ghost" id="toggleExpandAllBtn">展开全部细分</button>
+        <button class="btn btn-ghost" id="resetFiltersBtn" hidden>重置筛选</button>
+        <span class="match-counter" id="matchCounter">匹配 10 / 10</span>
+      </div>
+    </section>
+
+    <!-- View 1: Interactive 3-Layer Topology Graph -->
+    <section class="topology-section" id="topologyView">
+      <div class="topology-canvas" id="topologyCanvas">
+        <svg class="topology-svg" id="topologySvg" aria-hidden="true"></svg>
+        <div class="layers-grid" id="layersGrid"></div>
+      </div>
+      <div class="topology-hint">
+        <span>提示：悬停任意节点可高亮完整上下游依赖链路；点击节点展开 6 维深度剖析抽屉；支持键盘 <kbd>↑</kbd><kbd>↓</kbd> 切换与 <kbd>Esc</kbd> 关闭。</span>
+      </div>
+    </section>
+
+    <!-- View 2: Full Matrix Comparison Table -->
+    <section class="matrix-section" id="matrixView" hidden>
+      <div class="matrix-toolbar">
+        <div class="matrix-scope">
+          <button class="seg-btn active" id="matrixScopeTrack" data-scope="track">当前赛道</button>
+          <button class="seg-btn" id="matrixScopeAll" data-scope="all">全库 5 大赛道</button>
+        </div>
+        <span class="matrix-tip">点击表头排序，点击任意行直接打开深度剖析面板</span>
+      </div>
+      <div class="matrix-table-wrap">
+        <table class="matrix-table">
+          <thead>
+            <tr>
+              <th data-sort="trackName">赛道</th>
+              <th data-sort="name">产业链环节</th>
+              <th data-sort="layer">层级</th>
+              <th data-sort="domesticStatus">国产替代</th>
+              <th data-sort="techBarrier">技术壁垒</th>
+              <th data-sort="vcOpportunity">早期 VC 机会</th>
+              <th>核心代表公司（摘选）</th>
+              <th data-sort="lastUpdated">最近更新</th>
+            </tr>
+          </thead>
+          <tbody id="matrixBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>HardTech Atlas v3.0 · Author: Astor · 全部数据基于公开可核验行业与技术资料，严禁替代投资建议</span>
+      <span id="footerStats">5 大赛道 · 50 个核心节点 · 支持纯静态离线与自动化情报生长</span>
+    </div>
+  </footer>
+
+  <!-- Backdrop -->
+  <div class="backdrop" id="backdrop" hidden></div>
+
+  <!-- Deep-Dive Node Drawer -->
+  <aside class="drawer" id="nodeDrawer" aria-hidden="true" role="dialog" aria-label="节点深度剖析">
+    <div class="drawer-header">
+      <div class="drawer-header-top">
+        <div class="drawer-badges" id="drawerMetaBadges"></div>
+        <div class="drawer-header-actions">
+          <button class="btn btn-outline btn-sm" id="copyNodeMdBtn" title="复制该节点 Markdown 简报">复制简报</button>
+          <button class="btn btn-icon btn-sm" id="prevNodeBtn" title="上一个节点 (↑)" aria-label="上一个节点">↑</button>
+          <button class="btn btn-icon btn-sm" id="nextNodeBtn" title="下一个节点 (↓)" aria-label="下一个节点">↓</button>
+          <button class="btn btn-icon btn-sm" id="closeDrawerBtn" title="关闭 (Esc)" aria-label="关闭">&times;</button>
+        </div>
+      </div>
+      <h2 class="drawer-title" id="drawerTitle"></h2>
+      <div class="drawer-subtitle" id="drawerEnTitle"></div>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+  </aside>
+
+  <!-- Intelligence Growth Feed Drawer -->
+  <aside class="drawer drawer-feed" id="updatesDrawer" aria-hidden="true" role="dialog" aria-label="情报生长动态">
+    <div class="drawer-header">
+      <div class="drawer-header-top">
+        <div class="feed-title-wrap">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <h2 class="drawer-title" style="margin:0;font-size:1.15rem;">情报生长动态流</h2>
+        </div>
+        <button class="btn btn-icon btn-sm" id="closeUpdatesBtn" title="关闭 (Esc)" aria-label="关闭">&times;</button>
+      </div>
+      <p class="feed-desc">支持纯 Python 情报源向 <code>inbox/</code> 投递结构化增量包，经校验去重后自动同步至图谱节点。</p>
+      <div class="feed-filters" id="feedFilters">
+        <select id="feedTrackFilter" class="feed-select" aria-label="按赛道筛选动态">
+          <option value="ALL">全部赛道</option>
+        </select>
+        <select id="feedTypeFilter" class="feed-select" aria-label="按类型筛选动态">
+          <option value="ALL">全部动态类型</option>
+          <option value="技术突破">技术突破</option>
+          <option value="量产进展">量产进展</option>
+          <option value="国产替代">国产替代</option>
+          <option value="代表公司动态">代表公司动态</option>
+          <option value="新赛道扩展">新赛道扩展</option>
+        </select>
+      </div>
+    </div>
+    <div class="drawer-body" id="updatesBody"></div>
+  </aside>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Zero-CORS Offline Bundle Fallback (auto-synced from data/tracks/*.json & data/updates.json) -->
+  <script src="data/bundle.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

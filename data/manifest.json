@@ -1,0 +1,54 @@
+{
+  "appName": "HardTech Atlas",
+  "appSubtitle": "硬科技产业链交互图谱",
+  "version": "3.0.0",
+  "author": "Astor",
+  "updatedAt": "2026-12-24",
+  "tracks": [
+    {
+      "id": "ai-server-packaging",
+      "file": "data/tracks/ai-server-packaging.json",
+      "name": "AI 算力服务器与先进封装",
+      "shortName": "AI 算力与封装",
+      "code": "T01",
+      "accent": "#2563EB",
+      "summary": "覆盖 GPU/ASIC 算力芯片、HBM、2.5D/3D 先进封装、ABF 载板、高频高速 PCB/CCL、服务器电源与高速铜缆互联。"
+    },
+    {
+      "id": "liquid-cooling-optics",
+      "file": "data/tracks/liquid-cooling-optics.json",
+      "name": "数据中心液冷与高速光互联",
+      "shortName": "液冷与光互联",
+      "code": "T02",
+      "accent": "#0891B2",
+      "summary": "覆盖冷板/浸没式液冷、CDU 与 UQD 快接头、氟化液、高速光芯片、800G/1.6T 光模块、硅光集成与 CPO 光电共封装。"
+    },
+    {
+      "id": "embodied-ai-robotics",
+      "file": "data/tracks/embodied-ai-robotics.json",
+      "name": "具身智能 / 人形机器人",
+      "shortName": "具身智能机器人",
+      "code": "T03",
+      "accent": "#7C3AED",
+      "summary": "覆盖减速器、行星滚柱丝杠、空心杯/无框力矩电机、灵巧手、六维力与触觉传感、轻量化材料、VLA 运控模型与整机本体。"
+    },
+    {
+      "id": "solid-state-materials",
+      "file": "data/tracks/solid-state-materials.json",
+      "name": "固态电池与关键新材料",
+      "shortName": "固态电池与新材料",
+      "code": "T04",
+      "accent": "#059669",
+      "summary": "覆盖硫化物/氧化物电解质、硅碳/锂金属负极、高镍正极、特种粘结剂、干法电极与等静压设备、PI/PEEK 与电芯装车。"
+    },
+    {
+      "id": "semi-equipment-parts",
+      "file": "data/tracks/semi-equipment-parts.json",
+      "name": "半导体关键设备与核心零部件",
+      "shortName": "半导体设备与部件",
+      "code": "T05",
+      "accent": "#D97706",
+      "summary": "覆盖光刻、刻蚀、薄膜沉积、量检测、CMP/清洗整机设备，以及 EFEM/机械手、真空泵、射频电源、ESC 静电吸盘与 MFC 阀门。"
+    }
+  ]
+}
