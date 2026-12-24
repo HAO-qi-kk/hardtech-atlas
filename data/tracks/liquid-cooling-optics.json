@@ -344,6 +344,17 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261224-lco-optical-chip-50",
+          "date": "2026-12-24",
+          "type": "代表公司动态",
+          "title": "Sivers Semiconductors Announces $5.8M Initial InP Laser Purchase Order from WT Microelectronics",
+          "summary": "Sivers' 100 mW lasers are available in both bare die and chip-on-submount (CoS) formats, providing flexibility to support different customer integration requirements.",
+          "sourceName": "Semiconductor Digest",
+          "sourceUrl": "https://semiconductor-digest.com/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics",
+          "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        },
+        {
           "id": "sig-20261220-lco-16t",
           "date": "2026-12-20",
           "type": "技术突破",
@@ -355,7 +366,7 @@
           "contributor": "通事情报源 × 副官核验"
         }
       ],
-      "lastUpdated": "2026-12-20"
+      "lastUpdated": "2026-12-24"
     },
     {
       "id": "lco-coldplate",
@@ -436,7 +447,19 @@
         ],
         "focusAngle": "传统单相冷板已趋于制造竞争，早期 VC 应瞄准下一代「两相冷板、芯片封装集成微流道（Microfluidics）以及高导热界面材料（液态金属/碳纳米管 TIM）」。"
       },
-      "recentSignals": [],
+      "recentSignals": [
+        {
+          "id": "sig-20261223-lco-coldplate-40",
+          "date": "2026-12-23",
+          "type": "代表公司动态",
+          "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
+          "summary": "This article is brought to you by The Lee Company.",
+          "sourceName": "IEEE Spectrum",
+          "sourceUrl": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
+          "impact": "自动关联至「冷板式液冷模组（Cold Plate）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        }
+      ],
       "lastUpdated": "2026-12-24"
     },
     {
@@ -686,7 +709,19 @@
         ],
         "focusAngle": "光模块整机已是上市巨头天下；早期 VC 应坚决避开常规模块组装，转向「硅光/CPO 光学引擎、薄膜铌酸锂芯片、高速自动化耦合设备及 OCS 全光交换机」。"
       },
-      "recentSignals": [],
+      "recentSignals": [
+        {
+          "id": "sig-20261214-lco-optical-module-48",
+          "date": "2026-12-14",
+          "type": "代表公司动态",
+          "title": "Maximising GPU use requires a scalable, reliable and power efficient optical backbone",
+          "summary": "Maximising GPU use requires a scalable, reliable and power efficient optical backbone Keely Portway Dec 14th 2026 14:41.",
+          "sourceName": "Fibre Systems (Optical Networking)",
+          "sourceUrl": "https://fibre-systems.com/article/maximising-gpu-use-requires-scalable-reliable-power-efficient-optical-backbone",
+          "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        }
+      ],
       "lastUpdated": "2026-12-24"
     },
     {

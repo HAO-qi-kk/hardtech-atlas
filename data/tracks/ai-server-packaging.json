@@ -264,7 +264,30 @@
         ],
         "focusAngle": "重点关注大电流多相电源管理芯片、芯片级金属软磁粉芯/耦合电感，以及适配 HVDC/巴拿马电源的新型机柜配电方案。"
       },
-      "recentSignals": [],
+      "recentSignals": [
+        {
+          "id": "sig-20261222-ai-power-vrm-44",
+          "date": "2026-12-22",
+          "type": "代表公司动态",
+          "title": "STMicroelectronics on GaN and SiC Selection for 800-V AI Data Centers",
+          "summary": "Increasing GPU power consumption is making traditional 48-V power distribution difficult to sustain in high-density AI data centers.",
+          "sourceName": "Power Electronics News (SiC/GaN)",
+          "sourceUrl": "https://powerelectronicsnews.com/stmicroelectronics-on-gan-and-sic-selection-for-800-v-ai-data-centers",
+          "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        },
+        {
+          "id": "sig-20261219-ai-power-vrm-56",
+          "date": "2026-12-19",
+          "type": "代表公司动态",
+          "title": "PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN…",
+          "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers.",
+          "sourceName": "Power Electronics News (SiC/GaN)",
+          "sourceUrl": "https://powerelectronicsnews.com/pcim-india-2026-high-voltage-modules-for-indian-railways-energy-storage-for-ai-data-centers-enphases-iq-sst-and-gan-supercluster-demos-power-electronics-week-insights",
+          "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        }
+      ],
       "lastUpdated": "2026-12-24"
     },
     {
@@ -441,6 +464,17 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261224-ai-hbm-49",
+          "date": "2026-12-24",
+          "type": "代表公司动态",
+          "title": "Micron: Priced For A Memory Cycle Peak While Earnings Remain Locked In",
+          "summary": "Micron: Priced For A Memory Cycle Peak While Earnings Remain Locked In.",
+          "sourceName": "Seeking Alpha",
+          "sourceUrl": "https://seekingalpha.com/article/4980101-micron-priced-for-a-memory-cycle-peak-while-earnings-remain-locked-in",
+          "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        },
+        {
           "id": "sig-20261224-ai-hbm-18",
           "date": "2026-12-24",
           "type": "代表公司动态",
@@ -474,6 +508,17 @@
           "contributor": "通事情报源（零消耗自动映射）"
         },
         {
+          "id": "sig-20261222-ai-hbm-53",
+          "date": "2026-12-22",
+          "type": "代表公司动态",
+          "title": "As Goes The HBM Market, So Goes The AI Market",
+          "summary": "As Goes The HBM Market, So Goes The AI Market.",
+          "sourceName": "The Next Platform",
+          "sourceUrl": "https://nextplatform.com/store/2026/12/21/as-goes-the-hbm-market-so-goes-the-ai-market/5317998",
+          "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        },
+        {
           "id": "sig-20261221-ai-hbm-31",
           "date": "2026-12-21",
           "type": "代表公司动态",
@@ -481,6 +526,17 @@
           "summary": "HBM is 12 memory chips stacked on top of each other. Getting them there is the hard part. \"Each HBM4 stack talks over 2,048 data wires. So the stacks sit beside the GPU, on a slab of silicon full of wiring.",
           "sourceName": "SemiAnalysis",
           "sourceUrl": "https://www.youtube.com/watch?v=vHFFtRy5NPg",
+          "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        },
+        {
+          "id": "sig-20261218-ai-hbm-46",
+          "date": "2026-12-18",
+          "type": "代表公司动态",
+          "title": "Micron Announces $25 Billion Advanced HBM Packaging Facility in New York",
+          "summary": "Micron Technology, Inc. (Nasdaq: MU) today announced plans to invest $25 billion in Marcy, New York, to build its first U.S. advanced packaging site for future high-bandwidth memory (HBM) products.",
+          "sourceName": "Semiconductor Digest",
+          "sourceUrl": "https://semiconductor-digest.com/micron-announces-25-billion-advanced-hbm-packaging-facility-in-new-york",
           "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）"
         },
@@ -600,13 +656,13 @@
       },
       "recentSignals": [
         {
-          "id": "sig-20261223-ai-cowos-43",
+          "id": "sig-20261223-ai-cowos-52",
           "date": "2026-12-23",
           "type": "代表公司动态",
-          "title": "TSMC（TSM）向 SEC 提交外国发行人临时报告 6-K",
-          "summary": "TSMC 于 2026-12-23 向美国 SEC 提交 6-K 文件，报告期/事件日 2026-11-30。",
-          "sourceName": "SEC EDGAR",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm",
+          "title": "Amkor Opens Advanced Semiconductor Test Facility in South Korea",
+          "summary": "Amkor Technology celebrated the grand opening of its new advanced semiconductor test facility at its K5 campus in Songdo, Incheon, South Korea, on December 18, 2026.",
+          "sourceName": "Semiconductor Digest",
+          "sourceUrl": "https://semiconductor-digest.com/amkor-opens-advanced-semiconductor-test-facility-in-south-korea",
           "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）"
         },
@@ -614,8 +670,8 @@
           "id": "sig-20261217-ai-cowos-33",
           "date": "2026-12-17",
           "type": "代表公司动态",
-          "title": "TSMC（TSM）向 SEC 提交外国发行人临时报告 6-K",
-          "summary": "TSMC 于 2026-12-17 向美国 SEC 提交 6-K 文件。",
+          "title": "TSMC 宣布在得克萨斯州新建并运营先进晶圆厂（预计资本开支约 22.6 亿美元）",
+          "summary": "TSMC 于 2026-12-17 向美国 SEC 提交 6-K 文件，原文标题：TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas。",
           "sourceName": "SEC EDGAR",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm",
           "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以原文为准。",
@@ -636,21 +692,10 @@
           "id": "sig-20261210-ai-cowos-41",
           "date": "2026-12-10",
           "type": "代表公司动态",
-          "title": "TSMC（TSM）向 SEC 提交外国发行人临时报告 6-K",
+          "title": "TSMC 2026 年 11 月营收公告：合并营收约 5619.1 亿新台币（环比降 4.3%，同比增 63.5%）",
           "summary": "TSMC 于 2026-12-10 向美国 SEC 提交 6-K 文件，报告期/事件日 2026-11-30。",
           "sourceName": "SEC EDGAR",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm",
-          "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以原文为准。",
-          "contributor": "通事情报源（零消耗自动映射）"
-        },
-        {
-          "id": "sig-20261125-ai-cowos-42",
-          "date": "2026-11-25",
-          "type": "代表公司动态",
-          "title": "TSMC（TSM）向 SEC 提交外国发行人临时报告 6-K",
-          "summary": "TSMC 于 2026-11-25 向美国 SEC 提交 6-K 文件，报告期/事件日 2026-10-31。",
-          "sourceName": "SEC EDGAR",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000805/tsm-monthend6kx20261125.htm",
           "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）"
         }
@@ -766,13 +811,13 @@
           "contributor": "通事情报源（零消耗自动映射）"
         },
         {
-          "id": "sig-20261224-ai-gpu-asic-19",
-          "date": "2026-12-24",
+          "id": "sig-20261223-ai-gpu-asic-51",
+          "date": "2026-12-23",
           "type": "代表公司动态",
-          "title": "Is this the end for Nvidia in China?",
-          "summary": "New US export controls on AI chips make the outlook for Jensen Huang’s company even dimmer",
-          "sourceName": "Financial Times · World",
-          "sourceUrl": "https://ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
+          "title": "Nvidia mulls development of data center in Albania, country’s prime minister says",
+          "summary": "Comments follow a visit by an Nvidia-led delegation earlier this month to the cities of Elbasan and Durrës.",
+          "sourceName": "Data Center Dynamics",
+          "sourceUrl": "https://datacenterdynamics.com/en/news/nvidia-mulls-development-of-data-center-in-albania-countrys-prime-minister-says",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）"
         },
@@ -824,7 +869,7 @@
           "id": "sig-20261209-ai-gpu-asic-38",
           "date": "2026-12-09",
           "type": "代表公司动态",
-          "title": "NVIDIA（NVDA）向 SEC 提交季度报告 10-Q",
+          "title": "NVIDIA 季度财报 10-Q（截至 2026-10-25）",
           "summary": "NVIDIA 于 2026-12-09 向美国 SEC 提交 10-Q 文件，报告期/事件日 2026-10-25。",
           "sourceName": "SEC EDGAR",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
@@ -916,7 +961,7 @@
           "id": "sig-20261216-ai-switch-chip-34",
           "date": "2026-12-16",
           "type": "代表公司动态",
-          "title": "Broadcom（AVGO）向 SEC 提交年度报告 10-K",
+          "title": "Broadcom 年度财报 10-K（截至 2026-11-01）",
           "summary": "Broadcom 于 2026-12-16 向美国 SEC 提交 10-K 文件，报告期/事件日 2026-11-01。",
           "sourceName": "SEC EDGAR",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
@@ -927,8 +972,8 @@
           "id": "sig-20261209-ai-switch-chip-39",
           "date": "2026-12-09",
           "type": "代表公司动态",
-          "title": "Broadcom（AVGO）向 SEC 提交重大事项临时报告 8-K",
-          "summary": "Broadcom 于 2026-12-09 向美国 SEC 提交 8-K 文件，涉及事项：2.02 经营业绩与财务状况、8.01 其他重大事项、9.01 财务报表与附件。",
+          "title": "Broadcom 2026 年第四季度及全年业绩快报（营收 354 亿美元，同比增 97%）",
+          "summary": "Broadcom 于 2026-12-09 向美国 SEC 提交 8-K 文件，原文标题：Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend（营收 354 亿美元，同比增 97%）。",
           "sourceName": "SEC EDGAR",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
           "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
@@ -1088,7 +1133,19 @@
         ],
         "focusAngle": "内存接口大格局已集中，早期 VC 可重点发掘下一代「PCIe 6.0/7.0 互连、CXL 内存池化交换芯片及光互连电芯片（DSP/TIA/Driver）」。"
       },
-      "recentSignals": [],
+      "recentSignals": [
+        {
+          "id": "sig-20261218-ai-memory-interface-47",
+          "date": "2026-12-18",
+          "type": "代表公司动态",
+          "title": "Renesas to Convert Sharp LCD Plant into Power Semiconductor Facility",
+          "summary": "Renesas will convert Sharp’s Kameyama facility into a 300 mm semiconductor manufacturing site targeting power and analog chips.",
+          "sourceName": "Power Electronics News (SiC/GaN)",
+          "sourceUrl": "https://powerelectronicsnews.com/renesas-to-convert-sharp-lcd-plant-into-power-semiconductor-facility",
+          "impact": "自动关联至「内存接口芯片与高速互连芯片（RCD / CXL）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        }
+      ],
       "lastUpdated": "2026-12-24"
     }
   ]

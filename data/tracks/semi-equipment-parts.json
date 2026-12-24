@@ -915,6 +915,39 @@
           "contributor": "通事情报源（零消耗自动映射）"
         },
         {
+          "id": "sig-20261219-semi-fab-line-57",
+          "date": "2026-12-19",
+          "type": "代表公司动态",
+          "title": "CEA-Leti Demonstrates Hybrid Bonding of GaN RF Transistors on 300mm Wafers",
+          "summary": "CEA-Leti has demonstrated the first known CMOS-compatible hybrid bonding of active gallium-nitride (GaN) radio-frequency (RF) transistors onto a 300mm silicon wafer.",
+          "sourceName": "Semiconductor Digest",
+          "sourceUrl": "https://semiconductor-digest.com/cea-leti-demonstrates-hybrid-bonding-of-gan-rf-transistors-on-300-mm-wafers",
+          "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        },
+        {
+          "id": "sig-20261219-semi-fab-line-55",
+          "date": "2026-12-19",
+          "type": "代表公司动态",
+          "title": "Imec Demonstrates High-Voltage FinFET Technology for 3D NAND Flash",
+          "summary": "World-first demonstration of FinFET devices achieving >30V off-state breakdown voltage; backend compatible, vertically stacked IGZO devices emerge as a promising future alternative.",
+          "sourceName": "Semiconductor Digest",
+          "sourceUrl": "https://semiconductor-digest.com/imec-demonstrates-high-voltage-finfet-technology-for-3d-nand-flash",
+          "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        },
+        {
+          "id": "sig-20261219-semi-fab-line-45",
+          "date": "2026-12-19",
+          "type": "量产进展",
+          "title": "Siemens and GlobalFoundries Advance Production-Ready eMRAM Testing",
+          "summary": "Siemens today announced its collaboration with GlobalFoundries (GF) to advance production-ready test and repair for GF’s embedded magneto resistive random-access memory (eMRAM) in volume production today.",
+          "sourceName": "Semiconductor Digest",
+          "sourceUrl": "https://semiconductor-digest.com/siemens-and-globalfoundries-advance-production-ready-emram-testing",
+          "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        },
+        {
           "id": "sig-20261210-semi-fab-line-37",
           "date": "2026-12-10",
           "type": "代表公司动态",

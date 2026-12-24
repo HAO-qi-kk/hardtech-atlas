@@ -53,7 +53,7 @@ WEAK_TERMS = {
     "dow", "canon", "nikon", "quantum", "spectrum", "planetary", "harmonic", "info", "soc",
     "mems", "tim", "pcm", "cpc", "3m", "agc", "thk", "gsa", "pti", "lpe", "lrm", "paa",
     "dac", "ccl", "tgv", "mla", "esc", "pti", "gr00t", "jetson", "isaac", "siltectra",
-    "cowos-s", "cowos-l", "cowos-r", "world model", "hbm3", "hbm3e",
+    "cowos-s", "cowos-l", "cowos-r", "world model", "hbm3", "hbm3e", "clos",
     # 中文：含义过宽或常见于非硬科技语境
     "架构", "介质", "耗材", "配套耗材", "旋转", "行星", "谐波", "光学", "电容", "压阻", "磁电",
     "单相", "两相", "聚合物", "氧化物", "硫化物", "外延", "衬底", "键合", "射频", "工业", "车载",
@@ -95,7 +95,38 @@ ALIAS_GROUPS = [
     ["光刻机", "lithography machine", "lithography system", "lithography systems"],
     ["减速器", "reducer", "reducers"],
     ["灵巧手", "dexterous hand", "dexterous hands"],
+    # 液冷 / 光互联 / 固态电池与新材料：英文垂直源常用说法（锚点为节点索引中的中文关键词片段）
+    ["液冷", "liquid cooling", "liquid-cooled", "liquid cooled", "direct-to-chip cooling", "direct liquid cooling",
+     "coolant distribution unit", "cold plate", "cold plates", "immersion cooling"],
+    ["光模块", "optical transceiver", "optical transceivers", "optical module", "optical modules", "optical interconnect",
+     "optical interconnects", "optical backbone", "optical networking"],
+    ["硅光", "silicon photonics", "co-packaged optics", "co-packaged optical", "CPO"],
+    ["固态电池", "solid-state battery", "solid-state batteries", "solid state battery", "solid state batteries",
+     "all-solid-state"],
+    ["电解质", "solid electrolyte", "solid electrolytes", "sulfide electrolyte"],
+    ["正极", "cathode material", "cathode materials"],
+    ["负极", "anode material", "anode materials", "silicon anode", "lithium metal anode"],
+    ["激光器", "InP laser", "InP lasers", "indium phosphide laser", "DFB laser", "EML laser"],
+    ["散热", "data center cooling", "data centre cooling", "datacenter cooling", "microfluidic cooling",
+     "microfluidics cooling", "chip cooling"],
+    ["电芯", "sodium-ion cell", "sodium-ion cells", "sodium ion cells", "sodium-ion batter", "sodium-ion batteries",
+     "battery cell", "battery cells"],
 ]
+
+# 锚点优先落位的赛道（同名片段也出现在其他赛道节点时使用）
+# 锚点桥接时节点自身须含的限定片段（如「光模块」只挂到名称/关键词含「光」的节点，排除仅提到光模块的液冷节点）
+SUBSTRING_ALIAS_REQUIRE = {"光模块": "光模块"}
+
+
+def index_blob(n: dict) -> str:
+    return " ".join([str(n.get("name") or "")] + [str(x) for x in (n.get("keywords") or [])])
+
+
+SUBSTRING_ALIAS_TRACK = {"散热": "liquid-cooling-optics", "激光器": "liquid-cooling-optics"}
+
+# 子串锚点桥接：锚点中文词不是独立关键词、但出现在若干节点关键词中时（如「液冷」⊂「冷板式液冷模组」），
+# 把同组别名挂到这些节点；若跨赛道，只保留命中节点最多的赛道，避免误挂到其他赛道。
+SUBSTRING_ALIAS_ANCHORS = {"液冷", "光模块", "固态电池", "电解质", "正极", "负极", "激光器", "散热", "电芯"}
 
 SOFT_CATEGORIES = {"geopolitics"}
 SOFT_VIDEO_TRACKS = {"culture", "geopolitics"}
@@ -464,6 +495,30 @@ class NodeIndex:
                     before = set(self.terms.get((name.lower(), hit_kind)).nodes) if (name.lower(), hit_kind) in self.terms else set()
                     for nid in hit_nodes - before:
                         self._add(name, hit_kind, nid)
+        for group in ALIAS_GROUPS:
+            anchor = group[0]
+            if anchor not in SUBSTRING_ALIAS_ANCHORS:
+                continue
+            if any((anchor.lower(), kind) in self.terms for kind in ("company", "keyword")):
+                continue
+            hit: set[str] = set()
+            for n in kw_data.get("nodes", []):
+                blob = " ".join([str(n.get("name") or "")] + [str(x) for x in (n.get("keywords") or [])])
+                if anchor in blob:
+                    hit.add(n["nodeId"])
+            if anchor in SUBSTRING_ALIAS_REQUIRE:
+                need = SUBSTRING_ALIAS_REQUIRE[anchor]
+                hit = {nid for nid in hit if need in str(self.nodes[nid].get("name") or "")}
+            if not hit:
+                continue
+            by_track: dict[str, set[str]] = {}
+            for nid in hit:
+                by_track.setdefault(self.nodes[nid].get("trackId", ""), set()).add(nid)
+            pref = SUBSTRING_ALIAS_TRACK.get(anchor)
+            best_track = pref if pref in by_track else max(by_track, key=lambda k: (len(by_track[k]), k))
+            for name in group[1:]:
+                for nid in sorted(by_track[best_track]):
+                    self._add(name, "keyword", nid)
 
     def _add(self, text: str, kind: str, nid: str) -> None:
         text = text.strip()
@@ -503,6 +558,42 @@ def item_date_shanghai(it: dict) -> str:
         return d.astimezone(SHANGHAI).strftime("%Y-%m-%d")
     except Exception:
         return shanghai_now().strftime("%Y-%m-%d")
+
+
+def readable_sec_filings(feeds: dict) -> list | None:
+    mc = feeds.get("macro_calendar") if isinstance(feeds, dict) else None
+    if isinstance(mc, dict) and isinstance(mc.get("sec_filings"), list):
+        return mc["sec_filings"]
+    return None
+
+
+# 对产业链没有信息量的例行财务动作：债券/票据发行、诉讼相关股利暂停等
+SEC_READABLE_NOISE_TYPES = {"债券融资"}
+SEC_READABLE_NOISE_RE = re.compile(r"票据发行|债券发行|notes offering|senior notes|股东诉讼|股利", re.I)
+SEC_MONTHEND_6K_RE = re.compile(r"monthend6k", re.I)
+
+
+def sec_readable_is_noise(fl: dict) -> bool:
+    if SEC_MONTHEND_6K_RE.search(fl.get("url", "")):
+        return True
+    if (fl.get("event_type") or "") in SEC_READABLE_NOISE_TYPES:
+        return True
+    title = fl.get("title") or ""
+    if SEC_READABLE_NOISE_RE.search(title):
+        return True
+    if "外国发行人临时报告" in title or re.search(r"Items?:\s*\d", title):
+        return True
+    return False
+
+
+def sec_readable_title(fl: dict) -> str:
+    title = clean_text(fl.get("title") or fl.get("description") or "")
+    if " · " in title:
+        left = title.split(" · ", 1)[0].strip()
+        if re.search(r"[\u4e00-\u9fff]", left):
+            tail = re.search(r"(（[^（）]*[\u4e00-\u9fff][^（）]*）)\s*$", title)
+            title = left + (tail.group(1) if tail and tail.group(1) not in left else "")
+    return title
 
 
 def collect_candidates(feeds: dict, sec: dict | None, sec_days: int, max_age_days: int) -> list[dict]:
@@ -550,7 +641,41 @@ def collect_candidates(feeds: dict, sec: dict | None, sec_days: int, max_age_day
     for it in papers.get("items", []) or []:
         add(it, "paper")
 
-    if sec:
+    readable = readable_sec_filings(feeds)
+    if readable is not None:
+        # 新版通事 feeds.json：macro_calendar.sec_filings 已带真实事由中文标题，并已剔除例行琐事公告
+        for fl in readable:
+            if not isinstance(fl, dict):
+                continue
+            form = (fl.get("form") or "").upper()
+            if form not in SEC_ALLOWED_FORMS:
+                continue
+            url = (fl.get("url") or "").strip()
+            fdate = fl.get("filing_date") or ""
+            if not url or not re.match(r"^\d{4}-\d{2}-\d{2}$", fdate):
+                continue
+            if sec_days > 0 and (today - dt.date.fromisoformat(fdate)).days > sec_days:
+                continue
+            if sec_readable_is_noise(fl):
+                continue
+            key = normalize_url(url)
+            if key in seen:
+                continue
+            seen.add(key)
+            cands.append({
+                "kind": "sec",
+                "title": "",
+                "summary": "",
+                "url": url,
+                "source_name": "SEC EDGAR",
+                "category": "sec",
+                "track": "",
+                "topics": [],
+                "date": fdate,
+                "filing": fl,
+                "readable_sec": True,
+            })
+    elif sec:
         for _cik, comp in sec.items():
             if not isinstance(comp, dict):
                 continue
@@ -581,6 +706,36 @@ def collect_candidates(feeds: dict, sec: dict | None, sec_days: int, max_age_day
                     "filing": fl,
                 })
     return cands
+
+
+# 弱信号：未证实传闻、纯消费级/家用陪伴产品、观点评论式标题（无产业/供应链事实）
+WEAK_RUMOR_RE = re.compile(
+    r"考虑变卖|传闻|据传|有消息称|消息称|网传|\brumou?rs?\b|\brumou?red\b|reportedly (?:considering|mulling|weighing|planning to sell)",
+    re.I,
+)
+WEAK_CONSUMER_RE = re.compile(
+    r"家用陪伴|陪伴型|companion robot|home companion|consumer robot|玩具机器人|robot toy",
+    re.I,
+)
+WEAK_COMMENTARY_RE = re.compile(
+    r"^\s*is this the end\b|\bthe end for\b.*\?|出口管制评论|意味着什么[？?]$|会怎样[？?]$|何去何从[？?]?$",
+    re.I,
+)
+INDUSTRIAL_CONTEXT_RE = re.compile(
+    r"factory|production line|industrial|supply chain|mass production|order|量产|产线|工厂|订单|供应链|工业",
+    re.I,
+)
+
+
+def is_weak_signal(title: str, summary: str = "") -> bool:
+    title = title or ""
+    if WEAK_RUMOR_RE.search(title):
+        return True
+    if WEAK_COMMENTARY_RE.search(title):
+        return True
+    if WEAK_CONSUMER_RE.search(title) and not INDUSTRIAL_CONTEXT_RE.search(f"{title} {summary}"):
+        return True
+    return False
 
 
 # ---------------------------------------------------------------------------
@@ -761,6 +916,14 @@ def score_candidate(cand: dict, index: NodeIndex) -> dict | None:
         r["comp_rank"],             # 公司在该节点代表公司列表中越靠前，越是该节点的核心公司
         -r["score"], r["nodeId"]))
     best = dict(results[0])
+    # 若首选节点只靠 GPU 等通用词命中，而液冷/光互联或固态材料赛道节点有更具体的技术关键词命中，则改落后者
+    if best["trackId"] not in ("liquid-cooling-optics", "solid-state-materials") and \
+            all(l.replace("(摘要)", "").upper() in {"GPU", "GPUS", "AI"} for l in best["strong_labels"]):
+        alt = [r for r in results if r["trackId"] in ("liquid-cooling-optics", "solid-state-materials")
+               and r["kw_strong_title"] >= 1]
+        if alt:
+            alt.sort(key=lambda r: (-r["kw_strong_title"], -r["score"], r["nodeId"]))
+            best = dict(alt[0])
     best["offtopic"] = bool(OFFTOPIC_CONTEXT.search(title)) and best["kw_strong"] == 0
     # 多义词缩写：只有在对应语境下才算强证据
     strong_labels = [l.replace("(摘要)", "") for l in best["strong_labels"]]
@@ -906,8 +1069,24 @@ def map_sec(cand: dict, index: NodeIndex, include_low_signal: bool) -> dict | No
     node_ids.sort(key=rank)
     nid = node_ids[0]
     form = (fl.get("form") or "").upper()
+    if cand.get("readable_sec"):
+        title = sec_readable_title(fl)
+        raw = clean_text(fl.get("title") or fl.get("description") or "")
+        headline = raw.split(" · ", 1)[1].strip() if " · " in raw else ""
+        parts = [f"{company} 于 {fl.get('filing_date')} 向美国 SEC 提交 {form} 文件"]
+        if fl.get("report_date") and fl.get("report_date") != fl.get("filing_date"):
+            parts.append(f"报告期/事件日 {fl.get('report_date')}")
+        if headline:
+            parts.append(f"原文标题：{headline}")
+        return {
+            "nodeId": nid,
+            "title": title,
+            "summary": "，".join(parts) + "。",
+            "type": "代表公司动态",
+            "score": 9.0,
+            "labels": [ticker],
+        }
     items = parse_sec_items(fl.get("description", ""))
-    item_txt = "、".join(f"{i} {SEC_ITEM_ZH[i]}" for i in items if i in SEC_ITEM_ZH)
     form_zh = SEC_FORM_ZH.get(form, form)
     title = f"{company}（{ticker}）向 SEC 提交{form_zh}"
     parts = [f"{company} 于 {fl.get('filing_date')} 向美国 SEC 提交 {form} 文件"]
@@ -1066,6 +1245,9 @@ def select_matches(cands: list[dict], index: NodeIndex, min_score: float, max_it
     existing = existing_atlas_records(atlas_dir, feed_summaries)
     picked = []
     for cand in cands:
+        if cand["kind"] != "sec" and is_weak_signal(cand.get("title", ""), cand.get("summary", "")):
+            stats["weak_skipped"] = stats.get("weak_skipped", 0) + 1
+            continue
         if cand["kind"] == "sec":
             m = map_sec(cand, index, include_low_signal_sec)
             if not m:
@@ -1165,6 +1347,8 @@ def build_parser() -> argparse.ArgumentParser:
     ap.add_argument("--feed-url", default=DEFAULT_FEED_URL, help="通事 feeds.json 地址")
     ap.add_argument("--feed-file", default=None, help="改用本地 feeds.json（调试用）")
     ap.add_argument("--sec-url", default=DEFAULT_SEC_URL, help="通事 sec_cache.json 地址（可选）")
+    ap.add_argument("--sec-file", default=None,
+                    help="旧版回退：本地 sec_cache.json（仅当 feeds.json 不含 macro_calendar.sec_filings 时使用）")
     ap.add_argument("--no-sec", action="store_true", help="不处理 SEC 公告")
     ap.add_argument("--max-items", type=int, default=10, help="每轮最多入库条数")
     ap.add_argument("--max-per-node", type=int, default=3, help="每轮每个节点最多入库条数")
@@ -1214,9 +1398,15 @@ def main(argv=None) -> int:
         index = NodeIndex(load_json_file(kw_path))
         feeds = load_json_file(Path(args.feed_file)) if args.feed_file else fetch_json(args.feed_url)
         sec = None
-        if not args.no_sec:
+        if not args.no_sec and readable_sec_filings(feeds) is None:
             try:
-                sec = fetch_json(args.sec_url, retries=2)
+                if args.sec_file:
+                    sec = load_json_file(Path(args.sec_file))
+                elif args.feed_file:
+                    local_sec = Path(args.feed_file).resolve().parent / "sec_cache.json"
+                    sec = load_json_file(local_sec) if local_sec.exists() else fetch_json(args.sec_url, retries=2)
+                else:
+                    sec = fetch_json(args.sec_url, retries=2)
             except Exception as exc:  # noqa: BLE001
                 say(f"WARN: SEC cache unavailable, skipping SEC ({type(exc).__name__})")
     except Exception as exc:  # noqa: BLE001
@@ -1232,7 +1422,7 @@ def main(argv=None) -> int:
                                      False, atlas, sensitive, count_existing_per_node=False)
     tag = "[DRY-RUN] " if args.dry_run else ""
     say(f"{tag}feed updated {feeds.get('updated_at_shanghai', '?')} (UTC+8) · scanned {stats['scanned']} · "
-        f"matched {stats['matched']} · already in atlas {stats['already_in_atlas']} · "
+        f"matched {stats['matched']} · already in atlas {stats['already_in_atlas']} · weak skipped {stats.get('weak_skipped', 0)} · "
         f"sensitive skipped {stats['sensitive_skipped']} · selected {stats['selected']}")
     for p in selected:
         op = p["op"]

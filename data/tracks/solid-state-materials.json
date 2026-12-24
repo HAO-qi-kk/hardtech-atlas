@@ -526,6 +526,28 @@
           "sourceUrl": "https://eetimes.com/wolfspeed-at-electronica-2026-powering-the-future-of-ai-data-centers-and-grid-infrastructure",
           "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）"
+        },
+        {
+          "id": "sig-20261222-ssm-sic-gan-42",
+          "date": "2026-12-22",
+          "type": "代表公司动态",
+          "title": "Infineon and Resonac Expand Partnership for 200mm SiC Manufacturing",
+          "summary": "Infineon Technologies AG and Resonac Corporation have signed a new multi-year supply agreement for 200-millimeter silicon carbide (SiC) epitaxial materials, further strengthening the companies’ long-term partnership.",
+          "sourceName": "Semiconductor Digest",
+          "sourceUrl": "https://semiconductor-digest.com/infineon-and-resonac-expand-partnership-for-200mm-sic-manufacturing",
+          "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        },
+        {
+          "id": "sig-20261221-ssm-sic-gan-54",
+          "date": "2026-12-21",
+          "type": "代表公司动态",
+          "title": "High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency",
+          "summary": "Trench sidewall and channeling Al implants enable semi-superjunction SiC MOSFETs that lower 3.3-kV on-resistance in simulations.",
+          "sourceName": "Power Electronics News (SiC/GaN)",
+          "sourceUrl": "https://powerelectronicsnews.com/high-voltage-semi-superjunction-sic-devices-provide-a-path-to-higher-efficiency",
+          "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
         }
       ],
       "lastUpdated": "2026-12-24"
@@ -712,6 +734,28 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261223-ssm-cell-41",
+          "date": "2026-12-23",
+          "type": "代表公司动态",
+          "title": "Chalmers researchers develop three-minute capacity test for used battery cells",
+          "summary": "Researchers at Chalmers University of Technology in Sweden have developed a test that takes about three minutes to estimate how much capacity a used battery cell has lost.",
+          "sourceName": "Charged EVs (Battery Tech)",
+          "sourceUrl": "https://chargedevs.com/newswire/chalmers-researchers-develop-three-minute-capacity-test-for-used-battery-cells",
+          "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        },
+        {
+          "id": "sig-20261223-ssm-cell-39",
+          "date": "2026-12-23",
+          "type": "代表公司动态",
+          "title": "SPC Energy to produce sodium-ion cells at Porsche’s Cellforce battery plant in Germany",
+          "summary": "SPC Energy is taking over the Cellforce Group battery plant in Kirchentellinsfurt, Germany, from Porsche, and plans to invest approximately €130 million to produce cylindrical sodium-ion cells at the site.",
+          "sourceName": "Charged EVs (Battery Tech)",
+          "sourceUrl": "https://chargedevs.com/newswire/spc-energy-to-produce-sodium-ion-cells-at-porsches-cellforce-battery-plant-in-germany",
+          "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        },
+        {
           "id": "sig-20261223-ssm-standard",
           "date": "2026-12-23",
           "type": "量产进展",
@@ -721,6 +765,17 @@
           "sourceUrl": "https://finance.sina.com.cn/stock/hyyj/2026-12-23/doc-inkfamze1572340.shtml",
           "impact": "利好已跑通低堆叠压力大电芯安全测试的电芯厂及干法/等静压中试装备供应商。",
           "contributor": "通事情报源 × 副官核验"
+        },
+        {
+          "id": "sig-20261222-ssm-cell-43",
+          "date": "2026-12-22",
+          "type": "代表公司动态",
+          "title": "Follow the Money: BEO Raises $47.1M for Industrial Batteries, Jihou Lands $44.7M for Sodium-Ion Cells, LionVolt Closes $…",
+          "summary": "BATTERY POWER ONLINE | Yin Gong Technology raises nearly RMB 200M for anode-free sodium-ion production; Edgecom Energy funds a battery-storage offering for commercial sites.",
+          "sourceName": "Battery Power Online",
+          "sourceUrl": "https://batterypoweronline.com/news/follow-the-money-beo-raises-47-1m-for-industrial-batteries-jihou-lands-44-7m-for-sodium-ion-cells-lionvolt-closes-33-7m-series-a",
+          "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
         }
       ],
       "lastUpdated": "2026-12-23"

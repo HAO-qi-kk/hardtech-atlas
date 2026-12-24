@@ -327,7 +327,30 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
             ],
             "focusAngle": "重点关注大电流多相电源管理芯片、芯片级金属软磁粉芯/耦合电感，以及适配 HVDC/巴拿马电源的新型机柜配电方案。"
           },
-          "recentSignals": [],
+          "recentSignals": [
+            {
+              "id": "sig-20261222-ai-power-vrm-44",
+              "date": "2026-12-22",
+              "type": "代表公司动态",
+              "title": "STMicroelectronics on GaN and SiC Selection for 800-V AI Data Centers",
+              "summary": "Increasing GPU power consumption is making traditional 48-V power distribution difficult to sustain in high-density AI data centers.",
+              "sourceName": "Power Electronics News (SiC/GaN)",
+              "sourceUrl": "https://powerelectronicsnews.com/stmicroelectronics-on-gan-and-sic-selection-for-800-v-ai-data-centers",
+              "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+              "contributor": "通事情报源（零消耗自动映射）"
+            },
+            {
+              "id": "sig-20261219-ai-power-vrm-56",
+              "date": "2026-12-19",
+              "type": "代表公司动态",
+              "title": "PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN…",
+              "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers.",
+              "sourceName": "Power Electronics News (SiC/GaN)",
+              "sourceUrl": "https://powerelectronicsnews.com/pcim-india-2026-high-voltage-modules-for-indian-railways-energy-storage-for-ai-data-centers-enphases-iq-sst-and-gan-supercluster-demos-power-electronics-week-insights",
+              "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+              "contributor": "通事情报源（零消耗自动映射）"
+            }
+          ],
           "lastUpdated": "2026-12-24"
         },
         {
@@ -504,6 +527,17 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
           },
           "recentSignals": [
             {
+              "id": "sig-20261224-ai-hbm-49",
+              "date": "2026-12-24",
+              "type": "代表公司动态",
+              "title": "Micron: Priced For A Memory Cycle Peak While Earnings Remain Locked In",
+              "summary": "Micron: Priced For A Memory Cycle Peak While Earnings Remain Locked In.",
+              "sourceName": "Seeking Alpha",
+              "sourceUrl": "https://seekingalpha.com/article/4980101-micron-priced-for-a-memory-cycle-peak-while-earnings-remain-locked-in",
+              "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+              "contributor": "通事情报源（零消耗自动映射）"
+            },
+            {
               "id": "sig-20261224-ai-hbm-18",
               "date": "2026-12-24",
               "type": "代表公司动态",
@@ -537,6 +571,17 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
               "contributor": "通事情报源（零消耗自动映射）"
             },
             {
+              "id": "sig-20261222-ai-hbm-53",
+              "date": "2026-12-22",
+              "type": "代表公司动态",
+              "title": "As Goes The HBM Market, So Goes The AI Market",
+              "summary": "As Goes The HBM Market, So Goes The AI Market.",
+              "sourceName": "The Next Platform",
+              "sourceUrl": "https://nextplatform.com/store/2026/12/21/as-goes-the-hbm-market-so-goes-the-ai-market/5317998",
+              "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+              "contributor": "通事情报源（零消耗自动映射）"
+            },
+            {
               "id": "sig-20261221-ai-hbm-31",
               "date": "2026-12-21",
               "type": "代表公司动态",
@@ -544,6 +589,17 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
               "summary": "HBM is 12 memory chips stacked on top of each other. Getting them there is the hard part. \"Each HBM4 stack talks over 2,048 data wires. So the stacks sit beside the GPU, on a slab of silicon full of wiring.",
               "sourceName": "SemiAnalysis",
               "sourceUrl": "https://www.youtube.com/watch?v=vHFFtRy5NPg",
+              "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+              "contributor": "通事情报源（零消耗自动映射）"
+            },
+            {
+              "id": "sig-20261218-ai-hbm-46",
+              "date": "2026-12-18",
+              "type": "代表公司动态",
+              "title": "Micron Announces $25 Billion Advanced HBM Packaging Facility in New York",
+              "summary": "Micron Technology, Inc. (Nasdaq: MU) today announced plans to invest $25 billion in Marcy, New York, to build its first U.S. advanced packaging site for future high-bandwidth memory (HBM) products.",
+              "sourceName": "Semiconductor Digest",
+              "sourceUrl": "https://semiconductor-digest.com/micron-announces-25-billion-advanced-hbm-packaging-facility-in-new-york",
               "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
               "contributor": "通事情报源（零消耗自动映射）"
             },
@@ -663,13 +719,13 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
           },
           "recentSignals": [
             {
-              "id": "sig-20261223-ai-cowos-43",
+              "id": "sig-20261223-ai-cowos-52",
               "date": "2026-12-23",
               "type": "代表公司动态",
-              "title": "TSMC（TSM）向 SEC 提交外国发行人临时报告 6-K",
-              "summary": "TSMC 于 2026-12-23 向美国 SEC 提交 6-K 文件，报告期/事件日 2026-11-30。",
-              "sourceName": "SEC EDGAR",
-              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm",
+              "title": "Amkor Opens Advanced Semiconductor Test Facility in South Korea",
+              "summary": "Amkor Technology celebrated the grand opening of its new advanced semiconductor test facility at its K5 campus in Songdo, Incheon, South Korea, on December 18, 2026.",
+              "sourceName": "Semiconductor Digest",
+              "sourceUrl": "https://semiconductor-digest.com/amkor-opens-advanced-semiconductor-test-facility-in-south-korea",
               "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以原文为准。",
               "contributor": "通事情报源（零消耗自动映射）"
             },
@@ -677,8 +733,8 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
               "id": "sig-20261217-ai-cowos-33",
               "date": "2026-12-17",
               "type": "代表公司动态",
-              "title": "TSMC（TSM）向 SEC 提交外国发行人临时报告 6-K",
-              "summary": "TSMC 于 2026-12-17 向美国 SEC 提交 6-K 文件。",
+              "title": "TSMC 宣布在得克萨斯州新建并运营先进晶圆厂（预计资本开支约 22.6 亿美元）",
+              "summary": "TSMC 于 2026-12-17 向美国 SEC 提交 6-K 文件，原文标题：TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas。",
               "sourceName": "SEC EDGAR",
               "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm",
               "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以原文为准。",
@@ -699,21 +755,10 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
               "id": "sig-20261210-ai-cowos-41",
               "date": "2026-12-10",
               "type": "代表公司动态",
-              "title": "TSMC（TSM）向 SEC 提交外国发行人临时报告 6-K",
+              "title": "TSMC 2026 年 11 月营收公告：合并营收约 5619.1 亿新台币（环比降 4.3%，同比增 63.5%）",
               "summary": "TSMC 于 2026-12-10 向美国 SEC 提交 6-K 文件，报告期/事件日 2026-11-30。",
               "sourceName": "SEC EDGAR",
               "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm",
-              "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以原文为准。",
-              "contributor": "通事情报源（零消耗自动映射）"
-            },
-            {
-              "id": "sig-20261125-ai-cowos-42",
-              "date": "2026-11-25",
-              "type": "代表公司动态",
-              "title": "TSMC（TSM）向 SEC 提交外国发行人临时报告 6-K",
-              "summary": "TSMC 于 2026-11-25 向美国 SEC 提交 6-K 文件，报告期/事件日 2026-10-31。",
-              "sourceName": "SEC EDGAR",
-              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000805/tsm-monthend6kx20261125.htm",
               "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以原文为准。",
               "contributor": "通事情报源（零消耗自动映射）"
             }
@@ -829,13 +874,13 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
               "contributor": "通事情报源（零消耗自动映射）"
             },
             {
-              "id": "sig-20261224-ai-gpu-asic-19",
-              "date": "2026-12-24",
+              "id": "sig-20261223-ai-gpu-asic-51",
+              "date": "2026-12-23",
               "type": "代表公司动态",
-              "title": "Is this the end for Nvidia in China?",
-              "summary": "New US export controls on AI chips make the outlook for Jensen Huang’s company even dimmer",
-              "sourceName": "Financial Times · World",
-              "sourceUrl": "https://ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
+              "title": "Nvidia mulls development of data center in Albania, country’s prime minister says",
+              "summary": "Comments follow a visit by an Nvidia-led delegation earlier this month to the cities of Elbasan and Durrës.",
+              "sourceName": "Data Center Dynamics",
+              "sourceUrl": "https://datacenterdynamics.com/en/news/nvidia-mulls-development-of-data-center-in-albania-countrys-prime-minister-says",
               "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
               "contributor": "通事情报源（零消耗自动映射）"
             },
@@ -887,7 +932,7 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
               "id": "sig-20261209-ai-gpu-asic-38",
               "date": "2026-12-09",
               "type": "代表公司动态",
-              "title": "NVIDIA（NVDA）向 SEC 提交季度报告 10-Q",
+              "title": "NVIDIA 季度财报 10-Q（截至 2026-10-25）",
               "summary": "NVIDIA 于 2026-12-09 向美国 SEC 提交 10-Q 文件，报告期/事件日 2026-10-25。",
               "sourceName": "SEC EDGAR",
               "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
@@ -979,7 +1024,7 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
               "id": "sig-20261216-ai-switch-chip-34",
               "date": "2026-12-16",
               "type": "代表公司动态",
-              "title": "Broadcom（AVGO）向 SEC 提交年度报告 10-K",
+              "title": "Broadcom 年度财报 10-K（截至 2026-11-01）",
               "summary": "Broadcom 于 2026-12-16 向美国 SEC 提交 10-K 文件，报告期/事件日 2026-11-01。",
               "sourceName": "SEC EDGAR",
               "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
@@ -990,8 +1035,8 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
               "id": "sig-20261209-ai-switch-chip-39",
               "date": "2026-12-09",
               "type": "代表公司动态",
-              "title": "Broadcom（AVGO）向 SEC 提交重大事项临时报告 8-K",
-              "summary": "Broadcom 于 2026-12-09 向美国 SEC 提交 8-K 文件，涉及事项：2.02 经营业绩与财务状况、8.01 其他重大事项、9.01 财务报表与附件。",
+              "title": "Broadcom 2026 年第四季度及全年业绩快报（营收 354 亿美元，同比增 97%）",
+              "summary": "Broadcom 于 2026-12-09 向美国 SEC 提交 8-K 文件，原文标题：Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend（营收 354 亿美元，同比增 97%）。",
               "sourceName": "SEC EDGAR",
               "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
               "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
@@ -1151,7 +1196,19 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
             ],
             "focusAngle": "内存接口大格局已集中，早期 VC 可重点发掘下一代「PCIe 6.0/7.0 互连、CXL 内存池化交换芯片及光互连电芯片（DSP/TIA/Driver）」。"
           },
-          "recentSignals": [],
+          "recentSignals": [
+            {
+              "id": "sig-20261218-ai-memory-interface-47",
+              "date": "2026-12-18",
+              "type": "代表公司动态",
+              "title": "Renesas to Convert Sharp LCD Plant into Power Semiconductor Facility",
+              "summary": "Renesas will convert Sharp’s Kameyama facility into a 300 mm semiconductor manufacturing site targeting power and analog chips.",
+              "sourceName": "Power Electronics News (SiC/GaN)",
+              "sourceUrl": "https://powerelectronicsnews.com/renesas-to-convert-sharp-lcd-plant-into-power-semiconductor-facility",
+              "impact": "自动关联至「内存接口芯片与高速互连芯片（RCD / CXL）」节点，供产业链跟踪参考；事实以原文为准。",
+              "contributor": "通事情报源（零消耗自动映射）"
+            }
+          ],
           "lastUpdated": "2026-12-24"
         }
       ]
@@ -1502,6 +1559,17 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
           },
           "recentSignals": [
             {
+              "id": "sig-20261224-lco-optical-chip-50",
+              "date": "2026-12-24",
+              "type": "代表公司动态",
+              "title": "Sivers Semiconductors Announces $5.8M Initial InP Laser Purchase Order from WT Microelectronics",
+              "summary": "Sivers' 100 mW lasers are available in both bare die and chip-on-submount (CoS) formats, providing flexibility to support different customer integration requirements.",
+              "sourceName": "Semiconductor Digest",
+              "sourceUrl": "https://semiconductor-digest.com/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics",
+              "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+              "contributor": "通事情报源（零消耗自动映射）"
+            },
+            {
               "id": "sig-20261220-lco-16t",
               "date": "2026-12-20",
               "type": "技术突破",
@@ -1513,7 +1581,7 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
               "contributor": "通事情报源 × 副官核验"
             }
           ],
-          "lastUpdated": "2026-12-20"
+          "lastUpdated": "2026-12-24"
         },
         {
           "id": "lco-coldplate",
@@ -1594,7 +1662,19 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
             ],
             "focusAngle": "传统单相冷板已趋于制造竞争，早期 VC 应瞄准下一代「两相冷板、芯片封装集成微流道（Microfluidics）以及高导热界面材料（液态金属/碳纳米管 TIM）」。"
           },
-          "recentSignals": [],
+          "recentSignals": [
+            {
+              "id": "sig-20261223-lco-coldplate-40",
+              "date": "2026-12-23",
+              "type": "代表公司动态",
+              "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
+              "summary": "This article is brought to you by The Lee Company.",
+              "sourceName": "IEEE Spectrum",
+              "sourceUrl": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
+              "impact": "自动关联至「冷板式液冷模组（Cold Plate）」节点，供产业链跟踪参考；事实以原文为准。",
+              "contributor": "通事情报源（零消耗自动映射）"
+            }
+          ],
           "lastUpdated": "2026-12-24"
         },
         {
@@ -1844,7 +1924,19 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
             ],
             "focusAngle": "光模块整机已是上市巨头天下；早期 VC 应坚决避开常规模块组装，转向「硅光/CPO 光学引擎、薄膜铌酸锂芯片、高速自动化耦合设备及 OCS 全光交换机」。"
           },
-          "recentSignals": [],
+          "recentSignals": [
+            {
+              "id": "sig-20261214-lco-optical-module-48",
+              "date": "2026-12-14",
+              "type": "代表公司动态",
+              "title": "Maximising GPU use requires a scalable, reliable and power efficient optical backbone",
+              "summary": "Maximising GPU use requires a scalable, reliable and power efficient optical backbone Keely Portway Dec 14th 2026 14:41.",
+              "sourceName": "Fibre Systems (Optical Networking)",
+              "sourceUrl": "https://fibre-systems.com/article/maximising-gpu-use-requires-scalable-reliable-power-efficient-optical-backbone",
+              "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以原文为准。",
+              "contributor": "通事情报源（零消耗自动映射）"
+            }
+          ],
           "lastUpdated": "2026-12-24"
         },
         {
@@ -2893,17 +2985,6 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
           },
           "recentSignals": [
             {
-              "id": "sig-20261224-emb-humanoid-22",
-              "date": "2026-12-24",
-              "type": "代表公司动态",
-              "title": "追觅考虑变卖旗下人形机器人公司？魔法原子：正在核查事实",
-              "summary": "近日，有消息称，追觅考虑将旗下孵化的人形机器人公司魔法原子（MagicLab）进行变卖，其中包括但不限于打包出售、降低估值进行融资。魔法原子核心二号人物、CTO陈春玉近期离职。对此，魔法原子方面回复称，目前正在核查事实。陈春玉卸任CTO，目前还在担任技术顾问。（第一财经）",
-              "sourceName": "36氪",
-              "sourceUrl": "https://36kr.com/newsflashes/4125742228640513",
-              "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
-              "contributor": "通事情报源（零消耗自动映射）"
-            },
-            {
               "id": "sig-20261224-emb-humanoid-21",
               "date": "2026-12-24",
               "type": "代表公司动态",
@@ -2944,17 +3025,6 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
               "summary": "Unitree says its G1-D dual-arm humanoid has been deployed at an auto parts factory for multi-part loading and unloading, using a Code Agent with its embodied model.",
               "sourceName": "Pandaily",
               "sourceUrl": "https://pandaily.com/unitree-g1-d-dual-arm-humanoid-auto-parts-production-line-loading-unloading",
-              "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
-              "contributor": "通事情报源（零消耗自动映射）"
-            },
-            {
-              "id": "sig-20261223-emb-humanoid-26",
-              "date": "2026-12-23",
-              "type": "代表公司动态",
-              "title": "Booster Robotics Opens Presale for BOOSTER 1 Home Companion Humanoid Robot",
-              "summary": "Booster Robotics opened presales for BOOSTER 1, a 95 cm, 15 kg home companion humanoid with 23 degrees of freedom. A RMB 99 deposit counts as RMB 4,099, and pricing is not yet announced.",
-              "sourceName": "Pandaily",
-              "sourceUrl": "https://pandaily.com/booster-robotics-booster-1-home-companion-humanoid-robot-presale",
               "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
               "contributor": "通事情报源（零消耗自动映射）"
             }
@@ -3491,6 +3561,28 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
               "sourceUrl": "https://eetimes.com/wolfspeed-at-electronica-2026-powering-the-future-of-ai-data-centers-and-grid-infrastructure",
               "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
               "contributor": "通事情报源（零消耗自动映射）"
+            },
+            {
+              "id": "sig-20261222-ssm-sic-gan-42",
+              "date": "2026-12-22",
+              "type": "代表公司动态",
+              "title": "Infineon and Resonac Expand Partnership for 200mm SiC Manufacturing",
+              "summary": "Infineon Technologies AG and Resonac Corporation have signed a new multi-year supply agreement for 200-millimeter silicon carbide (SiC) epitaxial materials, further strengthening the companies’ long-term partnership.",
+              "sourceName": "Semiconductor Digest",
+              "sourceUrl": "https://semiconductor-digest.com/infineon-and-resonac-expand-partnership-for-200mm-sic-manufacturing",
+              "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+              "contributor": "通事情报源（零消耗自动映射）"
+            },
+            {
+              "id": "sig-20261221-ssm-sic-gan-54",
+              "date": "2026-12-21",
+              "type": "代表公司动态",
+              "title": "High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency",
+              "summary": "Trench sidewall and channeling Al implants enable semi-superjunction SiC MOSFETs that lower 3.3-kV on-resistance in simulations.",
+              "sourceName": "Power Electronics News (SiC/GaN)",
+              "sourceUrl": "https://powerelectronicsnews.com/high-voltage-semi-superjunction-sic-devices-provide-a-path-to-higher-efficiency",
+              "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+              "contributor": "通事情报源（零消耗自动映射）"
             }
           ],
           "lastUpdated": "2026-12-24"
@@ -3677,6 +3769,28 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
           },
           "recentSignals": [
             {
+              "id": "sig-20261223-ssm-cell-41",
+              "date": "2026-12-23",
+              "type": "代表公司动态",
+              "title": "Chalmers researchers develop three-minute capacity test for used battery cells",
+              "summary": "Researchers at Chalmers University of Technology in Sweden have developed a test that takes about three minutes to estimate how much capacity a used battery cell has lost.",
+              "sourceName": "Charged EVs (Battery Tech)",
+              "sourceUrl": "https://chargedevs.com/newswire/chalmers-researchers-develop-three-minute-capacity-test-for-used-battery-cells",
+              "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以原文为准。",
+              "contributor": "通事情报源（零消耗自动映射）"
+            },
+            {
+              "id": "sig-20261223-ssm-cell-39",
+              "date": "2026-12-23",
+              "type": "代表公司动态",
+              "title": "SPC Energy to produce sodium-ion cells at Porsche’s Cellforce battery plant in Germany",
+              "summary": "SPC Energy is taking over the Cellforce Group battery plant in Kirchentellinsfurt, Germany, from Porsche, and plans to invest approximately €130 million to produce cylindrical sodium-ion cells at the site.",
+              "sourceName": "Charged EVs (Battery Tech)",
+              "sourceUrl": "https://chargedevs.com/newswire/spc-energy-to-produce-sodium-ion-cells-at-porsches-cellforce-battery-plant-in-germany",
+              "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以原文为准。",
+              "contributor": "通事情报源（零消耗自动映射）"
+            },
+            {
               "id": "sig-20261223-ssm-standard",
               "date": "2026-12-23",
               "type": "量产进展",
@@ -3686,6 +3800,17 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
               "sourceUrl": "https://finance.sina.com.cn/stock/hyyj/2026-12-23/doc-inkfamze1572340.shtml",
               "impact": "利好已跑通低堆叠压力大电芯安全测试的电芯厂及干法/等静压中试装备供应商。",
               "contributor": "通事情报源 × 副官核验"
+            },
+            {
+              "id": "sig-20261222-ssm-cell-43",
+              "date": "2026-12-22",
+              "type": "代表公司动态",
+              "title": "Follow the Money: BEO Raises $47.1M for Industrial Batteries, Jihou Lands $44.7M for Sodium-Ion Cells, LionVolt Closes $…",
+              "summary": "BATTERY POWER ONLINE | Yin Gong Technology raises nearly RMB 200M for anode-free sodium-ion production; Edgecom Energy funds a battery-storage offering for commercial sites.",
+              "sourceName": "Battery Power Online",
+              "sourceUrl": "https://batterypoweronline.com/news/follow-the-money-beo-raises-47-1m-for-industrial-batteries-jihou-lands-44-7m-for-sodium-ion-cells-lionvolt-closes-33-7m-series-a",
+              "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以原文为准。",
+              "contributor": "通事情报源（零消耗自动映射）"
             }
           ],
           "lastUpdated": "2026-12-23"
@@ -4772,6 +4897,39 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
               "contributor": "通事情报源（零消耗自动映射）"
             },
             {
+              "id": "sig-20261219-semi-fab-line-57",
+              "date": "2026-12-19",
+              "type": "代表公司动态",
+              "title": "CEA-Leti Demonstrates Hybrid Bonding of GaN RF Transistors on 300mm Wafers",
+              "summary": "CEA-Leti has demonstrated the first known CMOS-compatible hybrid bonding of active gallium-nitride (GaN) radio-frequency (RF) transistors onto a 300mm silicon wafer.",
+              "sourceName": "Semiconductor Digest",
+              "sourceUrl": "https://semiconductor-digest.com/cea-leti-demonstrates-hybrid-bonding-of-gan-rf-transistors-on-300-mm-wafers",
+              "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+              "contributor": "通事情报源（零消耗自动映射）"
+            },
+            {
+              "id": "sig-20261219-semi-fab-line-55",
+              "date": "2026-12-19",
+              "type": "代表公司动态",
+              "title": "Imec Demonstrates High-Voltage FinFET Technology for 3D NAND Flash",
+              "summary": "World-first demonstration of FinFET devices achieving >30V off-state breakdown voltage; backend compatible, vertically stacked IGZO devices emerge as a promising future alternative.",
+              "sourceName": "Semiconductor Digest",
+              "sourceUrl": "https://semiconductor-digest.com/imec-demonstrates-high-voltage-finfet-technology-for-3d-nand-flash",
+              "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+              "contributor": "通事情报源（零消耗自动映射）"
+            },
+            {
+              "id": "sig-20261219-semi-fab-line-45",
+              "date": "2026-12-19",
+              "type": "量产进展",
+              "title": "Siemens and GlobalFoundries Advance Production-Ready eMRAM Testing",
+              "summary": "Siemens today announced its collaboration with GlobalFoundries (GF) to advance production-ready test and repair for GF’s embedded magneto resistive random-access memory (eMRAM) in volume production today.",
+              "sourceName": "Semiconductor Digest",
+              "sourceUrl": "https://semiconductor-digest.com/siemens-and-globalfoundries-advance-production-ready-emram-testing",
+              "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+              "contributor": "通事情报源（零消耗自动映射）"
+            },
+            {
               "id": "sig-20261210-semi-fab-line-37",
               "date": "2026-12-10",
               "type": "代表公司动态",
@@ -4793,6 +4951,32 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
     "lastUpdated": "2026-12-24",
     "signals": [
       {
+        "id": "sig-20261224-lco-optical-chip-50",
+        "date": "2026-12-24",
+        "trackId": "liquid-cooling-optics",
+        "nodeId": "lco-optical-chip",
+        "type": "代表公司动态",
+        "title": "Sivers Semiconductors Announces $5.8M Initial InP Laser Purchase Order from WT Microelectronics",
+        "summary": "Sivers' 100 mW lasers are available in both bare die and chip-on-submount (CoS) formats, providing flexibility to support different customer integration requirements.",
+        "sourceName": "Semiconductor Digest",
+        "sourceUrl": "https://semiconductor-digest.com/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics",
+        "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+        "contributor": "通事情报源（零消耗自动映射）"
+      },
+      {
+        "id": "sig-20261224-ai-hbm-49",
+        "date": "2026-12-24",
+        "trackId": "ai-server-packaging",
+        "nodeId": "ai-hbm",
+        "type": "代表公司动态",
+        "title": "Micron: Priced For A Memory Cycle Peak While Earnings Remain Locked In",
+        "summary": "Micron: Priced For A Memory Cycle Peak While Earnings Remain Locked In.",
+        "sourceName": "Seeking Alpha",
+        "sourceUrl": "https://seekingalpha.com/article/4980101-micron-priced-for-a-memory-cycle-peak-while-earnings-remain-locked-in",
+        "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+        "contributor": "通事情报源（零消耗自动映射）"
+      },
+      {
         "id": "sig-20261224-ai-gpu-asic-40",
         "date": "2026-12-24",
         "trackId": "ai-server-packaging",
@@ -4803,19 +4987,6 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
         "sourceName": "arXiv cs.AR",
         "sourceUrl": "https://arxiv.org/abs/2612.38030",
         "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
-        "contributor": "通事情报源（零消耗自动映射）"
-      },
-      {
-        "id": "sig-20261224-emb-humanoid-22",
-        "date": "2026-12-24",
-        "trackId": "embodied-ai-robotics",
-        "nodeId": "emb-humanoid",
-        "type": "代表公司动态",
-        "title": "追觅考虑变卖旗下人形机器人公司？魔法原子：正在核查事实",
-        "summary": "近日，有消息称，追觅考虑将旗下孵化的人形机器人公司魔法原子（MagicLab）进行变卖，其中包括但不限于打包出售、降低估值进行融资。魔法原子核心二号人物、CTO陈春玉近期离职。对此，魔法原子方面回复称，目前正在核查事实。陈春玉卸任CTO，目前还在担任技术顾问。（第一财经）",
-        "sourceName": "36氪",
-        "sourceUrl": "https://36kr.com/newsflashes/4125742228640513",
-        "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
         "contributor": "通事情报源（零消耗自动映射）"
       },
       {
@@ -4842,19 +5013,6 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
         "sourceName": "CNBC Top News",
         "sourceUrl": "https://cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
         "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
-        "contributor": "通事情报源（零消耗自动映射）"
-      },
-      {
-        "id": "sig-20261224-ai-gpu-asic-19",
-        "date": "2026-12-24",
-        "trackId": "ai-server-packaging",
-        "nodeId": "ai-gpu-asic",
-        "type": "代表公司动态",
-        "title": "Is this the end for Nvidia in China?",
-        "summary": "New US export controls on AI chips make the outlook for Jensen Huang’s company even dimmer",
-        "sourceName": "Financial Times · World",
-        "sourceUrl": "https://ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
-        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
         "contributor": "通事情报源（零消耗自动映射）"
       },
       {
@@ -4936,16 +5094,68 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
         "contributor": "通事情报源（零消耗自动映射）"
       },
       {
-        "id": "sig-20261223-ai-cowos-43",
+        "id": "sig-20261223-ai-cowos-52",
         "date": "2026-12-23",
         "trackId": "ai-server-packaging",
         "nodeId": "ai-cowos",
         "type": "代表公司动态",
-        "title": "TSMC（TSM）向 SEC 提交外国发行人临时报告 6-K",
-        "summary": "TSMC 于 2026-12-23 向美国 SEC 提交 6-K 文件，报告期/事件日 2026-11-30。",
-        "sourceName": "SEC EDGAR",
-        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm",
+        "title": "Amkor Opens Advanced Semiconductor Test Facility in South Korea",
+        "summary": "Amkor Technology celebrated the grand opening of its new advanced semiconductor test facility at its K5 campus in Songdo, Incheon, South Korea, on December 18, 2026.",
+        "sourceName": "Semiconductor Digest",
+        "sourceUrl": "https://semiconductor-digest.com/amkor-opens-advanced-semiconductor-test-facility-in-south-korea",
         "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以原文为准。",
+        "contributor": "通事情报源（零消耗自动映射）"
+      },
+      {
+        "id": "sig-20261223-ai-gpu-asic-51",
+        "date": "2026-12-23",
+        "trackId": "ai-server-packaging",
+        "nodeId": "ai-gpu-asic",
+        "type": "代表公司动态",
+        "title": "Nvidia mulls development of data center in Albania, country’s prime minister says",
+        "summary": "Comments follow a visit by an Nvidia-led delegation earlier this month to the cities of Elbasan and Durrës.",
+        "sourceName": "Data Center Dynamics",
+        "sourceUrl": "https://datacenterdynamics.com/en/news/nvidia-mulls-development-of-data-center-in-albania-countrys-prime-minister-says",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "contributor": "通事情报源（零消耗自动映射）"
+      },
+      {
+        "id": "sig-20261223-ssm-cell-41",
+        "date": "2026-12-23",
+        "trackId": "solid-state-materials",
+        "nodeId": "ssm-cell",
+        "type": "代表公司动态",
+        "title": "Chalmers researchers develop three-minute capacity test for used battery cells",
+        "summary": "Researchers at Chalmers University of Technology in Sweden have developed a test that takes about three minutes to estimate how much capacity a used battery cell has lost.",
+        "sourceName": "Charged EVs (Battery Tech)",
+        "sourceUrl": "https://chargedevs.com/newswire/chalmers-researchers-develop-three-minute-capacity-test-for-used-battery-cells",
+        "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以原文为准。",
+        "contributor": "通事情报源（零消耗自动映射）"
+      },
+      {
+        "id": "sig-20261223-lco-coldplate-40",
+        "date": "2026-12-23",
+        "trackId": "liquid-cooling-optics",
+        "nodeId": "lco-coldplate",
+        "type": "代表公司动态",
+        "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
+        "summary": "This article is brought to you by The Lee Company.",
+        "sourceName": "IEEE Spectrum",
+        "sourceUrl": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
+        "impact": "自动关联至「冷板式液冷模组（Cold Plate）」节点，供产业链跟踪参考；事实以原文为准。",
+        "contributor": "通事情报源（零消耗自动映射）"
+      },
+      {
+        "id": "sig-20261223-ssm-cell-39",
+        "date": "2026-12-23",
+        "trackId": "solid-state-materials",
+        "nodeId": "ssm-cell",
+        "type": "代表公司动态",
+        "title": "SPC Energy to produce sodium-ion cells at Porsche’s Cellforce battery plant in Germany",
+        "summary": "SPC Energy is taking over the Cellforce Group battery plant in Kirchentellinsfurt, Germany, from Porsche, and plans to invest approximately €130 million to produce cylindrical sodium-ion cells at the site.",
+        "sourceName": "Charged EVs (Battery Tech)",
+        "sourceUrl": "https://chargedevs.com/newswire/spc-energy-to-produce-sodium-ion-cells-at-porsches-cellforce-battery-plant-in-germany",
+        "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以原文为准。",
         "contributor": "通事情报源（零消耗自动映射）"
       },
       {
@@ -4985,19 +5195,6 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
         "sourceName": "EE Times",
         "sourceUrl": "https://eetimes.com/wolfspeed-at-electronica-2026-powering-the-future-of-ai-data-centers-and-grid-infrastructure",
         "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
-        "contributor": "通事情报源（零消耗自动映射）"
-      },
-      {
-        "id": "sig-20261223-emb-humanoid-26",
-        "date": "2026-12-23",
-        "trackId": "embodied-ai-robotics",
-        "nodeId": "emb-humanoid",
-        "type": "代表公司动态",
-        "title": "Booster Robotics Opens Presale for BOOSTER 1 Home Companion Humanoid Robot",
-        "summary": "Booster Robotics opened presales for BOOSTER 1, a 95 cm, 15 kg home companion humanoid with 23 degrees of freedom. A RMB 99 deposit counts as RMB 4,099, and pricing is not yet announced.",
-        "sourceName": "Pandaily",
-        "sourceUrl": "https://pandaily.com/booster-robotics-booster-1-home-companion-humanoid-robot-presale",
-        "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
         "contributor": "通事情报源（零消耗自动映射）"
       },
       {
@@ -5053,6 +5250,58 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
         "contributor": "通事情报源 × 副官核验"
       },
       {
+        "id": "sig-20261222-ai-hbm-53",
+        "date": "2026-12-22",
+        "trackId": "ai-server-packaging",
+        "nodeId": "ai-hbm",
+        "type": "代表公司动态",
+        "title": "As Goes The HBM Market, So Goes The AI Market",
+        "summary": "As Goes The HBM Market, So Goes The AI Market.",
+        "sourceName": "The Next Platform",
+        "sourceUrl": "https://nextplatform.com/store/2026/12/21/as-goes-the-hbm-market-so-goes-the-ai-market/5317998",
+        "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+        "contributor": "通事情报源（零消耗自动映射）"
+      },
+      {
+        "id": "sig-20261222-ai-power-vrm-44",
+        "date": "2026-12-22",
+        "trackId": "ai-server-packaging",
+        "nodeId": "ai-power-vrm",
+        "type": "代表公司动态",
+        "title": "STMicroelectronics on GaN and SiC Selection for 800-V AI Data Centers",
+        "summary": "Increasing GPU power consumption is making traditional 48-V power distribution difficult to sustain in high-density AI data centers.",
+        "sourceName": "Power Electronics News (SiC/GaN)",
+        "sourceUrl": "https://powerelectronicsnews.com/stmicroelectronics-on-gan-and-sic-selection-for-800-v-ai-data-centers",
+        "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+        "contributor": "通事情报源（零消耗自动映射）"
+      },
+      {
+        "id": "sig-20261222-ssm-cell-43",
+        "date": "2026-12-22",
+        "trackId": "solid-state-materials",
+        "nodeId": "ssm-cell",
+        "type": "代表公司动态",
+        "title": "Follow the Money: BEO Raises $47.1M for Industrial Batteries, Jihou Lands $44.7M for Sodium-Ion Cells, LionVolt Closes $…",
+        "summary": "BATTERY POWER ONLINE | Yin Gong Technology raises nearly RMB 200M for anode-free sodium-ion production; Edgecom Energy funds a battery-storage offering for commercial sites.",
+        "sourceName": "Battery Power Online",
+        "sourceUrl": "https://batterypoweronline.com/news/follow-the-money-beo-raises-47-1m-for-industrial-batteries-jihou-lands-44-7m-for-sodium-ion-cells-lionvolt-closes-33-7m-series-a",
+        "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以原文为准。",
+        "contributor": "通事情报源（零消耗自动映射）"
+      },
+      {
+        "id": "sig-20261222-ssm-sic-gan-42",
+        "date": "2026-12-22",
+        "trackId": "solid-state-materials",
+        "nodeId": "ssm-sic-gan",
+        "type": "代表公司动态",
+        "title": "Infineon and Resonac Expand Partnership for 200mm SiC Manufacturing",
+        "summary": "Infineon Technologies AG and Resonac Corporation have signed a new multi-year supply agreement for 200-millimeter silicon carbide (SiC) epitaxial materials, further strengthening the companies’ long-term partnership.",
+        "sourceName": "Semiconductor Digest",
+        "sourceUrl": "https://semiconductor-digest.com/infineon-and-resonac-expand-partnership-for-200mm-sic-manufacturing",
+        "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+        "contributor": "通事情报源（零消耗自动映射）"
+      },
+      {
         "id": "sig-20261222-ai-gpu-asic-30",
         "date": "2026-12-22",
         "trackId": "ai-server-packaging",
@@ -5063,6 +5312,19 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
         "sourceName": "EE Times",
         "sourceUrl": "https://eetimes.com/pcim-asia-new-delhi-ai-data-centers-spur-changes-in-rack-level-and-gpu-power-delivery",
         "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "contributor": "通事情报源（零消耗自动映射）"
+      },
+      {
+        "id": "sig-20261221-ssm-sic-gan-54",
+        "date": "2026-12-21",
+        "trackId": "solid-state-materials",
+        "nodeId": "ssm-sic-gan",
+        "type": "代表公司动态",
+        "title": "High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency",
+        "summary": "Trench sidewall and channeling Al implants enable semi-superjunction SiC MOSFETs that lower 3.3-kV on-resistance in simulations.",
+        "sourceName": "Power Electronics News (SiC/GaN)",
+        "sourceUrl": "https://powerelectronicsnews.com/high-voltage-semi-superjunction-sic-devices-provide-a-path-to-higher-efficiency",
+        "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
         "contributor": "通事情报源（零消耗自动映射）"
       },
       {
@@ -5105,6 +5367,58 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
         "contributor": "通事情报源 × 副官核验"
       },
       {
+        "id": "sig-20261219-semi-fab-line-57",
+        "date": "2026-12-19",
+        "trackId": "semi-equipment-parts",
+        "nodeId": "semi-fab-line",
+        "type": "代表公司动态",
+        "title": "CEA-Leti Demonstrates Hybrid Bonding of GaN RF Transistors on 300mm Wafers",
+        "summary": "CEA-Leti has demonstrated the first known CMOS-compatible hybrid bonding of active gallium-nitride (GaN) radio-frequency (RF) transistors onto a 300mm silicon wafer.",
+        "sourceName": "Semiconductor Digest",
+        "sourceUrl": "https://semiconductor-digest.com/cea-leti-demonstrates-hybrid-bonding-of-gan-rf-transistors-on-300-mm-wafers",
+        "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+        "contributor": "通事情报源（零消耗自动映射）"
+      },
+      {
+        "id": "sig-20261219-ai-power-vrm-56",
+        "date": "2026-12-19",
+        "trackId": "ai-server-packaging",
+        "nodeId": "ai-power-vrm",
+        "type": "代表公司动态",
+        "title": "PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN…",
+        "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers.",
+        "sourceName": "Power Electronics News (SiC/GaN)",
+        "sourceUrl": "https://powerelectronicsnews.com/pcim-india-2026-high-voltage-modules-for-indian-railways-energy-storage-for-ai-data-centers-enphases-iq-sst-and-gan-supercluster-demos-power-electronics-week-insights",
+        "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+        "contributor": "通事情报源（零消耗自动映射）"
+      },
+      {
+        "id": "sig-20261219-semi-fab-line-55",
+        "date": "2026-12-19",
+        "trackId": "semi-equipment-parts",
+        "nodeId": "semi-fab-line",
+        "type": "代表公司动态",
+        "title": "Imec Demonstrates High-Voltage FinFET Technology for 3D NAND Flash",
+        "summary": "World-first demonstration of FinFET devices achieving >30V off-state breakdown voltage; backend compatible, vertically stacked IGZO devices emerge as a promising future alternative.",
+        "sourceName": "Semiconductor Digest",
+        "sourceUrl": "https://semiconductor-digest.com/imec-demonstrates-high-voltage-finfet-technology-for-3d-nand-flash",
+        "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+        "contributor": "通事情报源（零消耗自动映射）"
+      },
+      {
+        "id": "sig-20261219-semi-fab-line-45",
+        "date": "2026-12-19",
+        "trackId": "semi-equipment-parts",
+        "nodeId": "semi-fab-line",
+        "type": "量产进展",
+        "title": "Siemens and GlobalFoundries Advance Production-Ready eMRAM Testing",
+        "summary": "Siemens today announced its collaboration with GlobalFoundries (GF) to advance production-ready test and repair for GF’s embedded magneto resistive random-access memory (eMRAM) in volume production today.",
+        "sourceName": "Semiconductor Digest",
+        "sourceUrl": "https://semiconductor-digest.com/siemens-and-globalfoundries-advance-production-ready-emram-testing",
+        "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+        "contributor": "通事情报源（零消耗自动映射）"
+      },
+      {
         "id": "sig-20261219-emb-hand",
         "date": "2026-12-19",
         "trackId": "embodied-ai-robotics",
@@ -5116,6 +5430,32 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
         "sourceUrl": "https://m.itbear.com.cn/html/2026-12/1638558.html",
         "impact": "倒逼上游微型丝杠、空心杯电机、六维力传感器及视触觉电子皮肤加速工程降本与耐久验证。",
         "contributor": "通事情报源 × 副官核验"
+      },
+      {
+        "id": "sig-20261218-ai-memory-interface-47",
+        "date": "2026-12-18",
+        "trackId": "ai-server-packaging",
+        "nodeId": "ai-memory-interface",
+        "type": "代表公司动态",
+        "title": "Renesas to Convert Sharp LCD Plant into Power Semiconductor Facility",
+        "summary": "Renesas will convert Sharp’s Kameyama facility into a 300 mm semiconductor manufacturing site targeting power and analog chips.",
+        "sourceName": "Power Electronics News (SiC/GaN)",
+        "sourceUrl": "https://powerelectronicsnews.com/renesas-to-convert-sharp-lcd-plant-into-power-semiconductor-facility",
+        "impact": "自动关联至「内存接口芯片与高速互连芯片（RCD / CXL）」节点，供产业链跟踪参考；事实以原文为准。",
+        "contributor": "通事情报源（零消耗自动映射）"
+      },
+      {
+        "id": "sig-20261218-ai-hbm-46",
+        "date": "2026-12-18",
+        "trackId": "ai-server-packaging",
+        "nodeId": "ai-hbm",
+        "type": "代表公司动态",
+        "title": "Micron Announces $25 Billion Advanced HBM Packaging Facility in New York",
+        "summary": "Micron Technology, Inc. (Nasdaq: MU) today announced plans to invest $25 billion in Marcy, New York, to build its first U.S. advanced packaging site for future high-bandwidth memory (HBM) products.",
+        "sourceName": "Semiconductor Digest",
+        "sourceUrl": "https://semiconductor-digest.com/micron-announces-25-billion-advanced-hbm-packaging-facility-in-new-york",
+        "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+        "contributor": "通事情报源（零消耗自动映射）"
       },
       {
         "id": "sig-20261218-ai-hbm-32",
@@ -5136,8 +5476,8 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
         "trackId": "ai-server-packaging",
         "nodeId": "ai-cowos",
         "type": "代表公司动态",
-        "title": "TSMC（TSM）向 SEC 提交外国发行人临时报告 6-K",
-        "summary": "TSMC 于 2026-12-17 向美国 SEC 提交 6-K 文件。",
+        "title": "TSMC 宣布在得克萨斯州新建并运营先进晶圆厂（预计资本开支约 22.6 亿美元）",
+        "summary": "TSMC 于 2026-12-17 向美国 SEC 提交 6-K 文件，原文标题：TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas。",
         "sourceName": "SEC EDGAR",
         "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm",
         "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以原文为准。",
@@ -5149,7 +5489,7 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
         "trackId": "ai-server-packaging",
         "nodeId": "ai-switch-chip",
         "type": "代表公司动态",
-        "title": "Broadcom（AVGO）向 SEC 提交年度报告 10-K",
+        "title": "Broadcom 年度财报 10-K（截至 2026-11-01）",
         "summary": "Broadcom 于 2026-12-16 向美国 SEC 提交 10-K 文件，报告期/事件日 2026-11-01。",
         "sourceName": "SEC EDGAR",
         "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
@@ -5168,6 +5508,19 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
         "sourceUrl": "https://thebenchmarque.com/articles/2026-12-10-nvidia-blackwell-to-rubin-gross-margin-sovereign-ai-audit",
         "impact": "带动先进封装用 PSPI 光刻胶、临时键合胶、混合键合设备及 TGV 玻璃通孔专机需求升温。",
         "contributor": "通事情报源 × 副官核验"
+      },
+      {
+        "id": "sig-20261214-lco-optical-module-48",
+        "date": "2026-12-14",
+        "trackId": "liquid-cooling-optics",
+        "nodeId": "lco-optical-module",
+        "type": "代表公司动态",
+        "title": "Maximising GPU use requires a scalable, reliable and power efficient optical backbone",
+        "summary": "Maximising GPU use requires a scalable, reliable and power efficient optical backbone Keely Portway Dec 14th 2026 14:41.",
+        "sourceName": "Fibre Systems (Optical Networking)",
+        "sourceUrl": "https://fibre-systems.com/article/maximising-gpu-use-requires-scalable-reliable-power-efficient-optical-backbone",
+        "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以原文为准。",
+        "contributor": "通事情报源（零消耗自动映射）"
       },
       {
         "id": "sig-20261214-semi-tsv",
@@ -5214,7 +5567,7 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
         "trackId": "ai-server-packaging",
         "nodeId": "ai-cowos",
         "type": "代表公司动态",
-        "title": "TSMC（TSM）向 SEC 提交外国发行人临时报告 6-K",
+        "title": "TSMC 2026 年 11 月营收公告：合并营收约 5619.1 亿新台币（环比降 4.3%，同比增 63.5%）",
         "summary": "TSMC 于 2026-12-10 向美国 SEC 提交 6-K 文件，报告期/事件日 2026-11-30。",
         "sourceName": "SEC EDGAR",
         "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm",
@@ -5253,8 +5606,8 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
         "trackId": "ai-server-packaging",
         "nodeId": "ai-switch-chip",
         "type": "代表公司动态",
-        "title": "Broadcom（AVGO）向 SEC 提交重大事项临时报告 8-K",
-        "summary": "Broadcom 于 2026-12-09 向美国 SEC 提交 8-K 文件，涉及事项：2.02 经营业绩与财务状况、8.01 其他重大事项、9.01 财务报表与附件。",
+        "title": "Broadcom 2026 年第四季度及全年业绩快报（营收 354 亿美元，同比增 97%）",
+        "summary": "Broadcom 于 2026-12-09 向美国 SEC 提交 8-K 文件，原文标题：Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend（营收 354 亿美元，同比增 97%）。",
         "sourceName": "SEC EDGAR",
         "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
         "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
@@ -5266,7 +5619,7 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
         "trackId": "ai-server-packaging",
         "nodeId": "ai-gpu-asic",
         "type": "代表公司动态",
-        "title": "NVIDIA（NVDA）向 SEC 提交季度报告 10-Q",
+        "title": "NVIDIA 季度财报 10-Q（截至 2026-10-25）",
         "summary": "NVIDIA 于 2026-12-09 向美国 SEC 提交 10-Q 文件，报告期/事件日 2026-10-25。",
         "sourceName": "SEC EDGAR",
         "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
@@ -5298,19 +5651,6 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
         "sourceUrl": "https://www.toutiao.com/article/7713904314313458217/",
         "impact": "指明早期 VC 在半导体设备整机领域的最高赔率方向：高端明暗场光学/电子束及先进封装 3D 量测。",
         "contributor": "通事情报源 × 副官核验"
-      },
-      {
-        "id": "sig-20261125-ai-cowos-42",
-        "date": "2026-11-25",
-        "trackId": "ai-server-packaging",
-        "nodeId": "ai-cowos",
-        "type": "代表公司动态",
-        "title": "TSMC（TSM）向 SEC 提交外国发行人临时报告 6-K",
-        "summary": "TSMC 于 2026-11-25 向美国 SEC 提交 6-K 文件，报告期/事件日 2026-10-31。",
-        "sourceName": "SEC EDGAR",
-        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000805/tsm-monthend6kx20261125.htm",
-        "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以原文为准。",
-        "contributor": "通事情报源（零消耗自动映射）"
       },
       {
         "id": "sig-20261120-lco-cdu-4mw",

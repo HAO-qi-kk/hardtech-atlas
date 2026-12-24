@@ -867,17 +867,6 @@
       },
       "recentSignals": [
         {
-          "id": "sig-20261224-emb-humanoid-22",
-          "date": "2026-12-24",
-          "type": "代表公司动态",
-          "title": "追觅考虑变卖旗下人形机器人公司？魔法原子：正在核查事实",
-          "summary": "近日，有消息称，追觅考虑将旗下孵化的人形机器人公司魔法原子（MagicLab）进行变卖，其中包括但不限于打包出售、降低估值进行融资。魔法原子核心二号人物、CTO陈春玉近期离职。对此，魔法原子方面回复称，目前正在核查事实。陈春玉卸任CTO，目前还在担任技术顾问。（第一财经）",
-          "sourceName": "36氪",
-          "sourceUrl": "https://36kr.com/newsflashes/4125742228640513",
-          "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
-          "contributor": "通事情报源（零消耗自动映射）"
-        },
-        {
           "id": "sig-20261224-emb-humanoid-21",
           "date": "2026-12-24",
           "type": "代表公司动态",
@@ -918,17 +907,6 @@
           "summary": "Unitree says its G1-D dual-arm humanoid has been deployed at an auto parts factory for multi-part loading and unloading, using a Code Agent with its embodied model.",
           "sourceName": "Pandaily",
           "sourceUrl": "https://pandaily.com/unitree-g1-d-dual-arm-humanoid-auto-parts-production-line-loading-unloading",
-          "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
-          "contributor": "通事情报源（零消耗自动映射）"
-        },
-        {
-          "id": "sig-20261223-emb-humanoid-26",
-          "date": "2026-12-23",
-          "type": "代表公司动态",
-          "title": "Booster Robotics Opens Presale for BOOSTER 1 Home Companion Humanoid Robot",
-          "summary": "Booster Robotics opened presales for BOOSTER 1, a 95 cm, 15 kg home companion humanoid with 23 degrees of freedom. A RMB 99 deposit counts as RMB 4,099, and pricing is not yet announced.",
-          "sourceName": "Pandaily",
-          "sourceUrl": "https://pandaily.com/booster-robotics-booster-1-home-companion-humanoid-robot-presale",
           "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）"
         }
