@@ -893,6 +893,17 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261224-semi-fab-line-58",
+          "date": "2026-12-24",
+          "type": "代表公司动态",
+          "title": "SEMI backs Samsung and TSMC’s $119 billion US chip expansion",
+          "summary": "Samsung and TSMC have announced nearly $119 billion in combined new investments to expand advanced semiconductor manufacturing in the US.",
+          "sourceName": "EE News Europe",
+          "sourceUrl": "https://eenewseurope.com/en/semi-backs-samsung-and-tsmcs-119-billion-us-chip-expansion",
+          "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        },
+        {
           "id": "sig-20261224-semi-fab-line-16",
           "date": "2026-12-24",
           "type": "代表公司动态",

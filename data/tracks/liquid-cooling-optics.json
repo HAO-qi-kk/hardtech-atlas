@@ -711,6 +711,17 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261224-lco-optical-module-60",
+          "date": "2026-12-24",
+          "type": "代表公司动态",
+          "title": "北交所最贵新股来了，中际旭创供应商IPO，业绩狂飙现金流却承压",
+          "summary": "两大光模块巨头参与战配。",
+          "sourceName": "钛媒体",
+          "sourceUrl": "https://tmtpost.com/8251652.html",
+          "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        },
+        {
           "id": "sig-20261214-lco-optical-module-48",
           "date": "2026-12-14",
           "type": "代表公司动态",

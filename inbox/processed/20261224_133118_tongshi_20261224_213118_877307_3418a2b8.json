@@ -1,0 +1,59 @@
+{
+  "generatedBy": "hardtech-atlas/scripts/sync_from_tongshi.py",
+  "generatedAt": "2026-12-24 21:31 (Asia/Shanghai)",
+  "mode": "github-actions",
+  "operations": [
+    {
+      "op": "append_signal",
+      "date": "2026-12-24",
+      "trackId": "semi-equipment-parts",
+      "nodeId": "semi-fab-line",
+      "type": "代表公司动态",
+      "title": "SEMI backs Samsung and TSMC’s $119 billion US chip expansion",
+      "summary": "Samsung and TSMC have announced nearly $119 billion in combined new investments to expand advanced semiconductor manufacturing in the US.",
+      "sourceName": "EE News Europe",
+      "sourceUrl": "https://eenewseurope.com/en/semi-backs-samsung-and-tsmcs-119-billion-us-chip-expansion",
+      "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+      "contributor": "通事情报源（零消耗自动映射）"
+    },
+    {
+      "op": "append_signal",
+      "date": "2026-12-24",
+      "trackId": "ai-server-packaging",
+      "nodeId": "ai-gpu-asic",
+      "type": "代表公司动态",
+      "title": "Working Nvidia AI servers declared 'destroyed in a fire' smuggled to China as scrap — smugglers reportedly certify strip…",
+      "summary": "A new smuggling method has emerged, with Nvidia servers making their way to China.",
+      "sourceName": "Tom's Hardware",
+      "sourceUrl": "https://tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "contributor": "通事情报源（零消耗自动映射）"
+    },
+    {
+      "op": "append_signal",
+      "date": "2026-12-24",
+      "trackId": "liquid-cooling-optics",
+      "nodeId": "lco-optical-module",
+      "type": "代表公司动态",
+      "title": "北交所最贵新股来了，中际旭创供应商IPO，业绩狂飙现金流却承压",
+      "summary": "两大光模块巨头参与战配。",
+      "sourceName": "钛媒体",
+      "sourceUrl": "https://tmtpost.com/8251652.html",
+      "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以原文为准。",
+      "contributor": "通事情报源（零消耗自动映射）"
+    },
+    {
+      "op": "append_signal",
+      "date": "2026-12-17",
+      "trackId": "ai-server-packaging",
+      "nodeId": "ai-hbm",
+      "type": "代表公司动态",
+      "title": "Micron 2027 年第一季度业绩快报",
+      "summary": "Micron 于 2026-12-17 向美国 SEC 提交 8-K 文件。",
+      "sourceName": "SEC EDGAR",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm",
+      "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+      "contributor": "通事情报源（零消耗自动映射）"
+    }
+  ]
+}
