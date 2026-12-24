@@ -1,0 +1,67 @@
+name: Auto-update from Tongshi Tube
+
+on:
+  schedule:
+    # 00:30 UTC = 08:30 Asia/Shanghai，紧接通事资讯站每日 07:45 (UTC+8) 的更新
+    - cron: '30 0 * * *'
+    # 12:30 UTC = 20:30 Asia/Shanghai，晚间补一次
+    - cron: '30 12 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: '只预览匹配结果，不提交'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hardtech-auto-update
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Sync hard-tech updates from Tongshi Tube
+        run: |
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            python3 scripts/sync_from_tongshi.py --dry-run --show-matched
+          else
+            python3 scripts/sync_from_tongshi.py
+          fi
+
+      - name: Validate data files
+        run: |
+          python3 - <<'PY'
+          import json, pathlib
+          for p in ["data/updates.json", "data/manifest.json", "data/node_keywords.json", *map(str, pathlib.Path("data/tracks").glob("*.json"))]:
+              json.loads(pathlib.Path(p).read_text(encoding="utf-8"))
+          txt = pathlib.Path("data/bundle.js").read_text(encoding="utf-8")
+          json.loads(txt.split("=", 1)[1].strip().rstrip(";").strip())
+          print("data files valid")
+          PY
+
+      - name: Commit and push if changed
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        run: |
+          if [ -z "$(git status --porcelain data/ inbox/)" ]; then
+            echo "No data changes; nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ inbox/
+          git commit -m "chore(data): auto-sync hard-tech updates from tongshi-tube"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
