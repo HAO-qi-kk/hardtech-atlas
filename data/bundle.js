@@ -6,7 +6,7 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
     "appSubtitle": "硬科技产业链交互图谱",
     "version": "3.0.0",
     "author": "Astor",
-    "updatedAt": "2026-12-24",
+    "updatedAt": "2026-12-25",
     "tracks": [
       {
         "id": "ai-server-packaging",
@@ -527,6 +527,17 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
           },
           "recentSignals": [
             {
+              "id": "sig-20261225-ai-hbm-63",
+              "date": "2026-12-25",
+              "type": "代表公司动态",
+              "title": "Brand-new Android handhelds ship with up to 60% storage wear, pointing to reused flash in new devices — FlashScope flags…",
+              "summary": "It's not completely clear that this is a problem, so far, but it's also not certain that it isn't.",
+              "sourceName": "Tom's Hardware",
+              "sourceUrl": "https://tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices",
+              "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+              "contributor": "通事情报源（零消耗自动映射）"
+            },
+            {
               "id": "sig-20261224-ai-hbm-49",
               "date": "2026-12-24",
               "type": "代表公司动态",
@@ -637,7 +648,7 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
               "contributor": "通事情报源 × 副官核验"
             }
           ],
-          "lastUpdated": "2026-12-24"
+          "lastUpdated": "2026-12-25"
         },
         {
           "id": "ai-cowos",
@@ -874,6 +885,17 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
           },
           "recentSignals": [
             {
+              "id": "sig-20261225-ai-gpu-asic-62",
+              "date": "2026-12-25",
+              "type": "代表公司动态",
+              "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to b…",
+              "summary": "New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia chips, disrupting operations for resellers and brokers who'd export chips to Chinese companies.",
+              "sourceName": "Tom's Hardware",
+              "sourceUrl": "https://tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
+              "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+              "contributor": "通事情报源（零消耗自动映射）"
+            },
+            {
               "id": "sig-20261224-ai-gpu-asic-59",
               "date": "2026-12-24",
               "type": "代表公司动态",
@@ -962,7 +984,7 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
               "contributor": "通事情报源（零消耗自动映射）"
             }
           ],
-          "lastUpdated": "2026-12-24"
+          "lastUpdated": "2026-12-25"
         },
         {
           "id": "ai-switch-chip",
@@ -3018,6 +3040,28 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
           },
           "recentSignals": [
             {
+              "id": "sig-20261224-emb-humanoid-66",
+              "date": "2026-12-24",
+              "type": "代表公司动态",
+              "title": "人形机器人进厂，自动化设备榜前十有五家工控企业",
+              "summary": "79家公司的ESG-V综合评级为AA级3家、A级11家、BBB级18家、BB级16家、B级22家、CCC级7家、CC级1家。",
+              "sourceName": "钛媒体",
+              "sourceUrl": "https://tmtpost.com/8252522.html",
+              "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+              "contributor": "通事情报源（零消耗自动映射）"
+            },
+            {
+              "id": "sig-20261224-emb-humanoid-65",
+              "date": "2026-12-24",
+              "type": "代表公司动态",
+              "title": "Humanoid Robots Take a Step Back From Legs",
+              "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now.",
+              "sourceName": "IEEE Spectrum",
+              "sourceUrl": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+              "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+              "contributor": "通事情报源（零消耗自动映射）"
+            },
+            {
               "id": "sig-20261224-emb-humanoid-21",
               "date": "2026-12-24",
               "type": "代表公司动态",
@@ -3497,7 +3541,19 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
             ],
             "focusAngle": "「卖水给全固态淘金者」的最佳抓手——不论最终哪家固态电芯胜出，前道干法成膜与中道等静压致密化都是绕不开的增量装备。"
           },
-          "recentSignals": [],
+          "recentSignals": [
+            {
+              "id": "sig-20261224-ssm-dry-electrode-wip-67",
+              "date": "2026-12-24",
+              "type": "代表公司动态",
+              "title": "食品厂 CIP 清洗流量计：卫生型电磁、圆齿轮、科氏怎么选",
+              "summary": "食品厂 CIP 清洗，要控制清洗液浓度、温度、流量和时间。",
+              "sourceName": "开源中国 OSChina",
+              "sourceUrl": "https://oschina.net/news/504536",
+              "impact": "自动关联至「干法电极与等静压关键装备」节点，供产业链跟踪参考；事实以原文为准。",
+              "contributor": "通事情报源（零消耗自动映射）"
+            }
+          ],
           "lastUpdated": "2026-12-24"
         },
         {
@@ -4908,6 +4964,17 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
           },
           "recentSignals": [
             {
+              "id": "sig-20261224-semi-fab-line-64",
+              "date": "2026-12-24",
+              "type": "代表公司动态",
+              "title": "Samsung and SK hynix show two routes beyond today’s DRAM limitations",
+              "summary": "Samsung stacks DRAM cells 16 tiers high and SK hynix drops the capacitor in two approaches to what comes after today’s memory.",
+              "sourceName": "Tom's Hardware",
+              "sourceUrl": "https://tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other",
+              "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+              "contributor": "通事情报源（零消耗自动映射）"
+            },
+            {
               "id": "sig-20261224-semi-fab-line-58",
               "date": "2026-12-24",
               "type": "代表公司动态",
@@ -4992,8 +5059,86 @@ window.__HARDTECH_ATLAS_BUNDLE__ = {
   },
   "updates": {
     "version": "2.0.0",
-    "lastUpdated": "2026-12-24",
+    "lastUpdated": "2026-12-25",
     "signals": [
+      {
+        "id": "sig-20261225-ai-hbm-63",
+        "date": "2026-12-25",
+        "trackId": "ai-server-packaging",
+        "nodeId": "ai-hbm",
+        "type": "代表公司动态",
+        "title": "Brand-new Android handhelds ship with up to 60% storage wear, pointing to reused flash in new devices — FlashScope flags…",
+        "summary": "It's not completely clear that this is a problem, so far, but it's also not certain that it isn't.",
+        "sourceName": "Tom's Hardware",
+        "sourceUrl": "https://tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices",
+        "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+        "contributor": "通事情报源（零消耗自动映射）"
+      },
+      {
+        "id": "sig-20261225-ai-gpu-asic-62",
+        "date": "2026-12-25",
+        "trackId": "ai-server-packaging",
+        "nodeId": "ai-gpu-asic",
+        "type": "代表公司动态",
+        "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to b…",
+        "summary": "New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia chips, disrupting operations for resellers and brokers who'd export chips to Chinese companies.",
+        "sourceName": "Tom's Hardware",
+        "sourceUrl": "https://tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "contributor": "通事情报源（零消耗自动映射）"
+      },
+      {
+        "id": "sig-20261224-ssm-dry-electrode-wip-67",
+        "date": "2026-12-24",
+        "trackId": "solid-state-materials",
+        "nodeId": "ssm-dry-electrode-wip",
+        "type": "代表公司动态",
+        "title": "食品厂 CIP 清洗流量计：卫生型电磁、圆齿轮、科氏怎么选",
+        "summary": "食品厂 CIP 清洗，要控制清洗液浓度、温度、流量和时间。",
+        "sourceName": "开源中国 OSChina",
+        "sourceUrl": "https://oschina.net/news/504536",
+        "impact": "自动关联至「干法电极与等静压关键装备」节点，供产业链跟踪参考；事实以原文为准。",
+        "contributor": "通事情报源（零消耗自动映射）"
+      },
+      {
+        "id": "sig-20261224-emb-humanoid-66",
+        "date": "2026-12-24",
+        "trackId": "embodied-ai-robotics",
+        "nodeId": "emb-humanoid",
+        "type": "代表公司动态",
+        "title": "人形机器人进厂，自动化设备榜前十有五家工控企业",
+        "summary": "79家公司的ESG-V综合评级为AA级3家、A级11家、BBB级18家、BB级16家、B级22家、CCC级7家、CC级1家。",
+        "sourceName": "钛媒体",
+        "sourceUrl": "https://tmtpost.com/8252522.html",
+        "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+        "contributor": "通事情报源（零消耗自动映射）"
+      },
+      {
+        "id": "sig-20261224-emb-humanoid-65",
+        "date": "2026-12-24",
+        "trackId": "embodied-ai-robotics",
+        "nodeId": "emb-humanoid",
+        "type": "代表公司动态",
+        "title": "Humanoid Robots Take a Step Back From Legs",
+        "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now.",
+        "sourceName": "IEEE Spectrum",
+        "sourceUrl": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+        "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+        "contributor": "通事情报源（零消耗自动映射）"
+      },
+      {
+        "id": "sig-20261224-semi-fab-line-64",
+        "date": "2026-12-24",
+        "trackId": "semi-equipment-parts",
+        "nodeId": "semi-fab-line",
+        "type": "代表公司动态",
+        "title": "Samsung and SK hynix show two routes beyond today’s DRAM limitations",
+        "summary": "Samsung stacks DRAM cells 16 tiers high and SK hynix drops the capacitor in two approaches to what comes after today’s memory.",
+        "sourceName": "Tom's Hardware",
+        "sourceUrl": "https://tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other",
+        "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+        "contributor": "通事情报源（零消耗自动映射）"
+      },
       {
         "id": "sig-20261224-lco-optical-module-60",
         "date": "2026-12-24",

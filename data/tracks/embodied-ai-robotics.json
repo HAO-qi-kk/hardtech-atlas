@@ -867,6 +867,28 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261224-emb-humanoid-66",
+          "date": "2026-12-24",
+          "type": "代表公司动态",
+          "title": "人形机器人进厂，自动化设备榜前十有五家工控企业",
+          "summary": "79家公司的ESG-V综合评级为AA级3家、A级11家、BBB级18家、BB级16家、B级22家、CCC级7家、CC级1家。",
+          "sourceName": "钛媒体",
+          "sourceUrl": "https://tmtpost.com/8252522.html",
+          "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        },
+        {
+          "id": "sig-20261224-emb-humanoid-65",
+          "date": "2026-12-24",
+          "type": "代表公司动态",
+          "title": "Humanoid Robots Take a Step Back From Legs",
+          "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now.",
+          "sourceName": "IEEE Spectrum",
+          "sourceUrl": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+          "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        },
+        {
           "id": "sig-20261224-emb-humanoid-21",
           "date": "2026-12-24",
           "type": "代表公司动态",

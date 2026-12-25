@@ -893,6 +893,17 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261224-semi-fab-line-64",
+          "date": "2026-12-24",
+          "type": "代表公司动态",
+          "title": "Samsung and SK hynix show two routes beyond today’s DRAM limitations",
+          "summary": "Samsung stacks DRAM cells 16 tiers high and SK hynix drops the capacitor in two approaches to what comes after today’s memory.",
+          "sourceName": "Tom's Hardware",
+          "sourceUrl": "https://tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other",
+          "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        },
+        {
           "id": "sig-20261224-semi-fab-line-58",
           "date": "2026-12-24",
           "type": "代表公司动态",

@@ -429,7 +429,19 @@
         ],
         "focusAngle": "「卖水给全固态淘金者」的最佳抓手——不论最终哪家固态电芯胜出，前道干法成膜与中道等静压致密化都是绕不开的增量装备。"
       },
-      "recentSignals": [],
+      "recentSignals": [
+        {
+          "id": "sig-20261224-ssm-dry-electrode-wip-67",
+          "date": "2026-12-24",
+          "type": "代表公司动态",
+          "title": "食品厂 CIP 清洗流量计：卫生型电磁、圆齿轮、科氏怎么选",
+          "summary": "食品厂 CIP 清洗，要控制清洗液浓度、温度、流量和时间。",
+          "sourceName": "开源中国 OSChina",
+          "sourceUrl": "https://oschina.net/news/504536",
+          "impact": "自动关联至「干法电极与等静压关键装备」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        }
+      ],
       "lastUpdated": "2026-12-24"
     },
     {

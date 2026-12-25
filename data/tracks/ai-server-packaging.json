@@ -464,6 +464,17 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261225-ai-hbm-63",
+          "date": "2026-12-25",
+          "type": "代表公司动态",
+          "title": "Brand-new Android handhelds ship with up to 60% storage wear, pointing to reused flash in new devices — FlashScope flags…",
+          "summary": "It's not completely clear that this is a problem, so far, but it's also not certain that it isn't.",
+          "sourceName": "Tom's Hardware",
+          "sourceUrl": "https://tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices",
+          "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        },
+        {
           "id": "sig-20261224-ai-hbm-49",
           "date": "2026-12-24",
           "type": "代表公司动态",
@@ -574,7 +585,7 @@
           "contributor": "通事情报源 × 副官核验"
         }
       ],
-      "lastUpdated": "2026-12-24"
+      "lastUpdated": "2026-12-25"
     },
     {
       "id": "ai-cowos",
@@ -811,6 +822,17 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261225-ai-gpu-asic-62",
+          "date": "2026-12-25",
+          "type": "代表公司动态",
+          "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to b…",
+          "summary": "New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia chips, disrupting operations for resellers and brokers who'd export chips to Chinese companies.",
+          "sourceName": "Tom's Hardware",
+          "sourceUrl": "https://tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）"
+        },
+        {
           "id": "sig-20261224-ai-gpu-asic-59",
           "date": "2026-12-24",
           "type": "代表公司动态",
@@ -899,7 +921,7 @@
           "contributor": "通事情报源（零消耗自动映射）"
         }
       ],
-      "lastUpdated": "2026-12-24"
+      "lastUpdated": "2026-12-25"
     },
     {
       "id": "ai-switch-chip",
