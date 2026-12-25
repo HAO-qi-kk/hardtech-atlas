@@ -761,6 +761,18 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261224-emb-dexterous-hand-322",
+          "date": "2026-12-24",
+          "type": "代表公司动态",
+          "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+          "summary": "论文摘要：We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands.",
+          "sourceName": "Hugging Face Daily Papers",
+          "sourceUrl": "https://huggingface.co/papers/2612.40532",
+          "impact": "自动关联至「仿人灵巧手（Dexterous Hand）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261219-emb-hand",
           "date": "2026-12-19",
           "type": "技术突破",
@@ -773,7 +785,7 @@
           "sourceType": "RSS"
         }
       ],
-      "lastUpdated": "2026-12-19"
+      "lastUpdated": "2026-12-24"
     },
     {
       "id": "emb-brain-vla",

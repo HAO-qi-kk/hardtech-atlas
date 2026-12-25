@@ -106,6 +106,30 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261225-sw-eda-ip-321",
+          "date": "2026-12-25",
+          "type": "代表公司动态",
+          "title": "开源 Python 库 Badgers 用因果图模拟数据质量问题",
+          "summary": "温度传感器突然报出高值，可能是设备真的升温了，也可能是传感器读数偏高。",
+          "sourceName": "开源中国 OSChina",
+          "sourceUrl": "https://oschina.net/doc/866",
+          "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "id": "sig-20261225-sw-eda-ip-319",
+          "date": "2026-12-25",
+          "type": "代表公司动态",
+          "title": "京仪装备：拟投资约11.55亿元建设高端半导体设备产业化项目",
+          "summary": "京仪装备公告，公司拟在北京经济技术开发区投资建设高端半导体设备产业化项目，项目总投资约11.55亿元(含土地出让金)，预计整体建设周期为4年，主要围绕高端半导体专用温控设备及半导体专用真空泵等产品进行产线布局。",
+          "sourceName": "36氪",
+          "sourceUrl": "https://36kr.com/newsflashes/4127564267444995",
+          "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261224-sw-eda-ip-320",
           "date": "2026-12-24",
           "type": "代表公司动态",
@@ -1161,6 +1185,18 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261225-sw-cybersecurity-315",
+          "date": "2026-12-25",
+          "type": "代表公司动态",
+          "title": "Zerotier Data Security Incident",
+          "summary": "HN 热榜第 11 位 · 134 分 · 55 条讨论。",
+          "sourceName": "Hacker News 热榜",
+          "sourceUrl": "https://status.zerotier.com/posts/details/PEAUZTB",
+          "impact": "自动关联至「网络安全与数据安全」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261225-sw-cybersecurity-307",
           "date": "2026-12-25",
           "type": "代表公司动态",
@@ -1276,6 +1312,18 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261226-sw-enterprise-apps-313",
+          "date": "2026-12-26",
+          "type": "代表公司动态",
+          "title": "效率为什么没变成利润：一家美业SaaS从60分到95分的AI原生实践",
+          "summary": "效率为什么没变成利润：一家美业SaaS从60分到95分的AI原生实践。",
+          "sourceName": "InfoQ 中文",
+          "sourceUrl": "https://infoq.cn/article/uErhTgt26mbueQtsplB9",
+          "impact": "自动关联至「企业级应用与办公软件」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "date": "2026-10-28",
           "type": "代表公司动态",
           "title": "金山办公：金山办公2026年第三季度报告",
@@ -1312,7 +1360,7 @@
           "id": "sig-20260729-sw-enterprise-apps-cninfo"
         }
       ],
-      "lastUpdated": "2026-12-25"
+      "lastUpdated": "2026-12-26"
     }
   ]
 }

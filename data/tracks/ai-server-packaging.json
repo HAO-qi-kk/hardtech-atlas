@@ -1142,6 +1142,30 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261225-ai-gpu-asic-317",
+          "date": "2026-12-25",
+          "type": "代表公司动态",
+          "title": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted — certain memory operations up to…",
+          "summary": "Linux 7.5 is set to benefit from a patch that makes certain memory management operations up to 8% faster on AMD Zen CPUs.",
+          "sourceName": "Tom's Hardware",
+          "sourceUrl": "https://tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "id": "sig-20261225-ai-gpu-asic-316",
+          "date": "2026-12-25",
+          "type": "代表公司动态",
+          "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+          "summary": "Nvidia chips have found their way into Iran despite a US ban on semiconductor sales to Tehran, the NY Times reports.",
+          "sourceName": "Al Jazeera",
+          "sourceUrl": "https://aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261225-ai-gpu-asic-62",
           "date": "2026-12-25",
           "type": "代表公司动态",

@@ -182,6 +182,18 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261225-lco-uqd-manifold-318",
+          "date": "2026-12-25",
+          "type": "代表公司动态",
+          "title": "OOCO: Objective-Oriented Content Optimization on Discrete Symbolic Manifolds",
+          "summary": "论文摘要：We reframe controllable text revision as Objective-Oriented Content Optimization, a constrained stochastic optimization problem over a discrete sequence space.",
+          "sourceName": "arXiv cs.AI",
+          "sourceUrl": "https://arxiv.org/abs/2612.39938",
+          "impact": "自动关联至「UQD 液冷快接头与机柜分液歧管（Manifold）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "date": "2026-10-27",
           "type": "代表公司动态",
           "title": "英维克：2026年三季度报告",
@@ -218,7 +230,7 @@
           "id": "sig-20260421-lco-uqd-manifold-cninfo"
         }
       ],
-      "lastUpdated": "2026-12-24"
+      "lastUpdated": "2026-12-25"
     },
     {
       "id": "lco-passive-optics",

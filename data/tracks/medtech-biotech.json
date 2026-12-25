@@ -339,7 +339,20 @@
         ],
         "focusAngle": "关注具备自动化实验平台与对外授权能力的 AI 药物研发公司。"
       },
-      "recentSignals": [],
+      "recentSignals": [
+        {
+          "id": "sig-20261225-med-ai-pharma-314",
+          "date": "2026-12-25",
+          "type": "代表公司动态",
+          "title": "英矽智能停用头部大模型背后，AI制药到了真实临界点",
+          "summary": "英矽智能停用头部大模型背后，AI制药到了真实临界点。",
+          "sourceName": "钛媒体",
+          "sourceUrl": "https://tmtpost.com/8252739.html",
+          "impact": "自动关联至「AI 制药与计算驱动药物研发」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        }
+      ],
       "lastUpdated": "2026-12-25"
     },
     {
@@ -796,7 +809,20 @@
         ],
         "focusAngle": "关注具备全球权益与差异化机制的创新药平台。"
       },
-      "recentSignals": [],
+      "recentSignals": [
+        {
+          "id": "sig-20261225-med-biopharma-320",
+          "date": "2026-12-25",
+          "type": "代表公司动态",
+          "title": "以妆养药，一家另类创新药企的生存实录",
+          "summary": "巅峰与坠落，开拓药业的残酷叙事。",
+          "sourceName": "钛媒体",
+          "sourceUrl": "https://tmtpost.com/8252931.html",
+          "impact": "自动关联至「创新药与生物制品」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        }
+      ],
       "lastUpdated": "2026-12-25"
     },
     {
