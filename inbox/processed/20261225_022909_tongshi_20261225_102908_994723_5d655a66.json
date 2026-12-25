@@ -1,0 +1,20 @@
+{
+  "generatedBy": "hardtech-atlas/scripts/sync_from_tongshi.py",
+  "generatedAt": "2026-12-25 10:29 (Asia/Shanghai)",
+  "mode": "github-actions",
+  "operations": [
+    {
+      "op": "append_signal",
+      "date": "2026-12-23",
+      "trackId": "aerospace-commercial",
+      "nodeId": "aero-rocket",
+      "type": "代表公司动态",
+      "title": "SpaceX recovered Starship and its booster together for the first time",
+      "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time",
+      "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+      "contributor": "通事情报源（零消耗自动映射）"
+    }
+  ]
+}

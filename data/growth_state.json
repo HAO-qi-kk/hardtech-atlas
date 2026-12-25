@@ -1,6 +1,6 @@
 {
   "generatedBy": "scripts/growth_engine.py",
-  "lastSyncAt": "2026-12-25 10:27",
+  "lastSyncAt": "2026-12-25 10:29",
   "timezone": "Asia/Shanghai (UTC+8)",
   "baselineDate": "2026-12-25",
   "firstSeen": {
@@ -877,6 +877,18 @@
   },
   "growth_log": [
     {
+      "at": "2026-12-25 10:29",
+      "tz": "UTC+8",
+      "baseline": false,
+      "newCompanies": 0,
+      "newCninfo": 0,
+      "newSec": 0,
+      "ecosystemTotal": 514,
+      "signalsTotal": 312,
+      "chinaSourceUpdated": "2026-12-25 08:30",
+      "feedSourceUpdated": "2026-12-25 08:29"
+    },
+    {
       "at": "2026-12-25 10:27",
       "tz": "UTC+8",
       "baseline": false,
@@ -924,9 +936,9 @@
     "signals": {
       "巨潮PDF": 114,
       "SEC": 121,
-      "RSS": 87
+      "RSS": 77
     },
-    "signalsTotal": 322
+    "signalsTotal": 312
   },
   "trackStats": {
     "ai-server-packaging": {
@@ -955,7 +967,7 @@
       "nodes": 10,
       "curated": 138,
       "ecosystem": 9,
-      "signals": 32
+      "signals": 31
     },
     "semi-equipment-parts": {
       "name": "半导体关键设备与核心零部件",
@@ -969,7 +981,7 @@
       "nodes": 11,
       "curated": 107,
       "ecosystem": 13,
-      "signals": 12
+      "signals": 10
     },
     "medtech-biotech": {
       "name": "高端医疗器械与生物制造",
@@ -983,7 +995,7 @@
       "nodes": 9,
       "curated": 91,
       "ecosystem": 225,
-      "signals": 53
+      "signals": 46
     }
   },
   "nodeStats": {
@@ -1265,7 +1277,7 @@
       "curated": 13,
       "ecosystem": 0,
       "newEcosystem": 0,
-      "signals": 1
+      "signals": 0
     },
     "ssm-sic-gan": {
       "trackId": "solid-state-materials",
@@ -1441,7 +1453,7 @@
       "curated": 8,
       "ecosystem": 0,
       "newEcosystem": 0,
-      "signals": 3
+      "signals": 1
     },
     "aero-airframe": {
       "trackId": "aerospace-commercial",
@@ -1569,7 +1581,7 @@
       "curated": 9,
       "ecosystem": 0,
       "newEcosystem": 0,
-      "signals": 18
+      "signals": 17
     },
     "sw-os": {
       "trackId": "industrial-software-eda",
@@ -1585,7 +1597,7 @@
       "curated": 10,
       "ecosystem": 0,
       "newEcosystem": 0,
-      "signals": 5
+      "signals": 3
     },
     "sw-cad-cae": {
       "trackId": "industrial-software-eda",
@@ -1593,7 +1605,7 @@
       "curated": 9,
       "ecosystem": 0,
       "newEcosystem": 0,
-      "signals": 6
+      "signals": 3
     },
     "sw-industrial-control": {
       "trackId": "industrial-software-eda",
@@ -1609,7 +1621,7 @@
       "curated": 11,
       "ecosystem": 5,
       "newEcosystem": 0,
-      "signals": 15
+      "signals": 14
     },
     "sw-smart-factory": {
       "trackId": "industrial-software-eda",
