@@ -15,6 +15,9 @@
     allExpanded: false,
     activeNode: null,
     updatesOpen: false,
+    growthOpen: false,
+    ecosystem: null,
+    growth: null,
     theme: "light",
   };
 
@@ -62,6 +65,12 @@
         state.manifest = manifest;
         state.tracks = tracks;
         state.updates = updatesRes || { lastUpdated: manifest.updatedAt || "", signals: [] };
+        const [eco, growth] = await Promise.all([
+          fetch("data/ecosystem_companies.json", { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null),
+          fetch("data/growth_state.json", { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null),
+        ]);
+        state.ecosystem = eco || (window.__HARDTECH_ATLAS_BUNDLE__ && window.__HARDTECH_ATLAS_BUNDLE__.ecosystem) || null;
+        state.growth = growth || (window.__HARDTECH_ATLAS_BUNDLE__ && window.__HARDTECH_ATLAS_BUNDLE__.growth) || null;
         return;
       } catch (err) {}
     }
@@ -70,9 +79,134 @@
       state.manifest = b.manifest;
       state.tracks = b.tracks;
       state.updates = b.updates || { lastUpdated: b.manifest.updatedAt || "", signals: [] };
+      state.ecosystem = b.ecosystem || null;
+      state.growth = b.growth || null;
       return;
     }
     throw new Error("无法加载产业链数据，请确认 data/bundle.js 或 data/manifest.json 存在。");
+  }
+
+
+  // ---------- 自主生长：生态扩展上市标的 & 生长状态 ----------
+  function decodeEcosystemNode(nodeId) {
+    const eco = state.ecosystem;
+    if (!eco || !eco.nodes || !eco.nodes[nodeId]) return [];
+    const lk = eco.lookups || {};
+    const boards = lk.boards || [];
+    const labels = lk.boardLabels || {};
+    const subsegs = lk.subsegs || [];
+    const industries = lk.industries || [];
+    const reasons = lk.mapReasons || [];
+    return eco.nodes[nodeId].map((row) => ({
+      code: row[0], name: row[1], board: boards[row[2]] || "", boardLabel: labels[boards[row[2]]] || boards[row[2]] || "",
+      subseg: subsegs[row[3]] || "", industry: industries[row[4]] || "", firstSeen: row[5] || "",
+      isNew: !!row[6], mapReason: reasons[row[7]] || "", url: row[8] || "",
+    }));
+  }
+
+  function curatedLinkFor(nodeId, label) {
+    const eco = state.ecosystem;
+    if (!eco || !eco.curatedLinks) return null;
+    return eco.curatedLinks.find((l) => l.nodeId === nodeId && l.label === label) || null;
+  }
+
+  function sourceTypeBadge(s) {
+    let st = s.sourceType;
+    if (!st) {
+      const u = (s.sourceUrl || "").toLowerCase();
+      st = u.includes("cninfo.com.cn") ? "巨潮PDF" : (u.includes("sec.gov") || /SEC/.test(s.sourceName || "") ? "SEC" : "RSS");
+    }
+    const cls = st === "巨潮PDF" ? "src-cninfo" : (st === "SEC" ? "src-sec" : "src-rss");
+    return '<span class="src-badge ' + cls + '">' + escapeHtml(st) + '</span>';
+  }
+
+  function renderEcosystemSection(node) {
+    const list = decodeEcosystemNode(node.id);
+    const newCount = list.filter((c) => c.isNew).length;
+    const rows = list.map((c) =>
+      '<a class="eco-row" href="' + escapeHtml(c.url || "#") + '" target="_blank" rel="noopener noreferrer" data-eco-text="' + escapeHtml((c.name + " " + c.code + " " + c.subseg + " " + c.industry).toLowerCase()) + '">' +
+        '<span class="eco-name">' + escapeHtml(c.name) + '</span>' +
+        '<span class="eco-code">' + escapeHtml(c.code) + '</span>' +
+        '<span class="board-badge">' + escapeHtml(c.boardLabel) + '</span>' +
+        '<span class="eco-subseg" title="' + escapeHtml(c.industry) + '">' + escapeHtml(c.subseg) + '</span>' +
+        (c.isNew ? '<span class="new-badge">新收录</span>' : '') +
+        '<span class="eco-link">巨潮 ↗</span></a>'
+    ).join("");
+    return '<details class="eco-details" id="ecoDetails"' + (list.length && list.length <= 12 ? " open" : "") + '>' +
+      '<summary class="eco-summary"><span>生态扩展上市标的 (' + list.length + ')</span>' +
+      (newCount ? '<span class="new-badge">新收录 ' + newCount + '</span>' : '') +
+      '<span class="eco-hint">来自通事中国硬科技公司库 · 自动映射</span></summary>' +
+      (list.length
+        ? '<input type="search" class="eco-search" id="ecoSearch" placeholder="在本节点扩展标的中搜索名称 / 代码 / 细分" aria-label="搜索生态扩展上市标的" />' +
+          '<div class="eco-list" id="ecoList">' + rows + '</div><div class="eco-empty" id="ecoEmpty" hidden>没有匹配的扩展标的</div>'
+        : '<div class="eco-empty">该节点暂无自动映射的扩展上市标的</div>') +
+      '</details>';
+  }
+
+  function bindEcosystemSearch() {
+    const input = $("ecoSearch");
+    if (!input) return;
+    input.addEventListener("input", () => {
+      const q = input.value.trim().toLowerCase();
+      let shown = 0;
+      $("ecoList").querySelectorAll(".eco-row").forEach((row) => {
+        const ok = !q || row.dataset.ecoText.includes(q);
+        row.hidden = !ok;
+        if (ok) shown++;
+      });
+      $("ecoEmpty").hidden = shown !== 0;
+    });
+    input.addEventListener("click", (e) => e.stopPropagation());
+  }
+
+  function renderGrowthModal() {
+    const g = state.growth;
+    const body = $("growthBody");
+    if (!g) {
+      body.innerHTML = '<div class="callout-box">暂无自主生长状态数据，等待下一次自动同步生成。</div>';
+      return;
+    }
+    const t = g.totals || {};
+    const sig = t.signals || {};
+    const cards = [
+      ["赛道", t.tracks], ["核心节点", t.nodes], ["精选代表公司", t.curatedCompanies],
+      ["生态扩展上市标的", t.ecosystemCompanies], ["巨潮PDF 公告", sig["巨潮PDF"] || 0],
+      ["SEC 公告", sig.SEC || 0], ["RSS 动态", sig.RSS || 0], ["未映射观察池", t.unmapped],
+    ].map((c) => '<div class="growth-stat"><div class="growth-stat-num">' + escapeHtml(c[1] ?? "-") + '</div><div class="growth-stat-label">' + escapeHtml(c[0]) + '</div></div>').join("");
+    const trackRows = Object.keys(g.trackStats || {}).map((tid) => {
+      const ts = g.trackStats[tid];
+      const tr = state.tracks[tid];
+      return '<tr><td>' + escapeHtml((tr ? tr.code + " " : "") + ts.name) + '</td><td>' + ts.nodes + '</td><td>' + ts.curated + '</td><td>' + ts.ecosystem + '</td><td>' + ts.signals + '</td></tr>';
+    }).join("");
+    const logRows = (g.growth_log || []).map((l) =>
+      '<tr><td>' + escapeHtml(l.at) + '</td><td>' + (l.baseline ? "基线建立" : "增量同步") + '</td><td>+' + (l.newCompanies || 0) + '</td><td>+' + (l.newCninfo || 0) + '</td><td>+' + (l.newSec || 0) + '</td><td>' + (l.ecosystemTotal ?? "") + '</td><td>' + (l.signalsTotal ?? "") + '</td></tr>'
+    ).join("");
+    const pool = (g.unmapped_pool && g.unmapped_pool.groups) || [];
+    const poolRows = pool.slice(0, 14).map((p) =>
+      '<tr><td>' + escapeHtml(p.subseg || "-") + '</td><td>' + p.count + '</td><td class="pool-samples">' + escapeHtml((p.samples || []).join("、")) + '</td></tr>'
+    ).join("");
+    body.innerHTML =
+      '<p class="growth-meta">最近自动同步：<strong>' + escapeHtml(g.lastSyncAt || "-") + '</strong>（上海时间 UTC+8） · 基线日期 ' + escapeHtml(g.baselineDate || "-") + ' · 中国硬科技公司库 ' + escapeHtml(t.chinaHardtechTotal ?? "-") + ' 家 · 纯 Python 标准库，零模型、零企查查费用</p>' +
+      '<div class="growth-stats">' + cards + '</div>' +
+      '<h3 class="growth-sec-title">分赛道统计</h3><div class="growth-table-wrap"><table class="growth-table"><thead><tr><th>赛道</th><th>节点</th><th>精选公司</th><th>扩展标的</th><th>动态</th></tr></thead><tbody>' + trackRows + '</tbody></table></div>' +
+      '<h3 class="growth-sec-title">自主生长日志（最近 ' + (g.growth_log || []).length + ' 次）</h3><div class="growth-table-wrap"><table class="growth-table" id="growthLogTable"><thead><tr><th>时间 (UTC+8)</th><th>类型</th><th>新收录公司</th><th>新巨潮</th><th>新 SEC</th><th>扩展标的总数</th><th>动态总数</th></tr></thead><tbody>' + logRows + '</tbody></table></div>' +
+      '<h3 class="growth-sec-title">未映射观察池（按细分归拢，共 ' + escapeHtml((g.unmapped_pool && g.unmapped_pool.total) || 0) + ' 家）</h3><div class="growth-table-wrap"><table class="growth-table"><thead><tr><th>细分</th><th>数量</th><th>代表公司</th></tr></thead><tbody>' + poolRows + '</tbody></table></div>';
+  }
+
+  function openGrowthModal() {
+    closeNodeDrawer(false);
+    closeUpdatesDrawer(false);
+    renderGrowthModal();
+    state.growthOpen = true;
+    $("growthModal").hidden = false;
+    $("backdrop").hidden = false;
+  }
+
+  function closeGrowthModal(hideBackdrop = true) {
+    state.growthOpen = false;
+    const m = $("growthModal");
+    if (m) m.hidden = true;
+    if (hideBackdrop && !state.updatesOpen && !state.activeNode) $("backdrop").hidden = true;
   }
 
   function getCurrentTrack() { return state.tracks[state.currentTrackId]; }
@@ -415,6 +549,15 @@
     const renderCompTags = (arr) => (arr || []).length
       ? arr.map((x) => '<span class="company-tag">' + escapeHtml(x) + '</span>').join("")
       : '<span style="font-size:12px;color:var(--text-muted)">暂无公开代表</span>';
+    const renderListedTags = (arr) => (arr || []).length
+      ? arr.map((x) => {
+          const link = curatedLinkFor(node.id, x);
+          if (!link) return '<span class="company-tag">' + escapeHtml(x) + '</span>';
+          const bl = ((state.ecosystem && state.ecosystem.lookups && state.ecosystem.lookups.boardLabels) || {})[link.board] || "";
+          return '<a class="company-tag company-tag-linked" href="' + escapeHtml(link.url) + '" target="_blank" rel="noopener noreferrer" title="巨潮资讯披露页">' +
+            escapeHtml(x) + '<span class="company-code">' + escapeHtml(link.code) + (bl ? " · " + escapeHtml(bl) : "") + '</span></a>';
+        }).join("")
+      : '<span style="font-size:12px;color:var(--text-muted)">暂无公开代表</span>';
 
     const vc = node.vcThesis || { keyMetrics: [], redFlags: [], focusAngle: "" };
     const crossLinksHtml = (node.crossLinks || []).length
@@ -431,7 +574,7 @@
     const signalsHtml = node.recentSignals && node.recentSignals.length > 0
       ? node.recentSignals.map((s) =>
           '<div class="signal-card">' +
-            '<div class="signal-meta"><span class="signal-date">' + escapeHtml(s.date) + '</span><span class="badge badge-ok">' + escapeHtml(s.type) + '</span><span>' + escapeHtml(s.contributor || "通事情报源") + '</span></div>' +
+            '<div class="signal-meta"><span class="signal-date">' + escapeHtml(s.date) + '</span>' + sourceTypeBadge(s) + '<span class="badge badge-ok">' + escapeHtml(s.type) + '</span><span>' + escapeHtml(s.contributor || "通事情报源") + '</span></div>' +
             '<div class="signal-title">' + escapeHtml(s.title) + '</div>' +
             '<p class="signal-summary">' + escapeHtml(s.summary) + '</p>' +
             (s.impact ? '<div class="signal-impact"><strong>产业链影响：</strong>' + escapeHtml(s.impact) + '</div>' : "") +
@@ -452,9 +595,9 @@
       '<section class="detail-section"><h3 class="detail-sec-title"><span class="sec-num">04</span> 国内外代表公司格局（公开信息）</h3>' +
         '<div class="companies-grid">' +
           '<div class="company-col"><div class="company-col-title">海外龙头</div><div class="company-tags">' + renderCompTags(c.overseas) + '</div></div>' +
-          '<div class="company-col"><div class="company-col-title">国内上市 / 成熟龙头</div><div class="company-tags">' + renderCompTags(c.domesticListed) + '</div></div>' +
+          '<div class="company-col"><div class="company-col-title">国内上市 / 成熟龙头</div><div class="company-tags">' + renderListedTags(c.domesticListed) + '</div></div>' +
           '<div class="company-col"><div class="company-col-title">国内一级市场 / 新锐</div><div class="company-tags">' + renderCompTags(c.domesticPrivate) + '</div></div>' +
-        '</div></section>' +
+        '</div>' + renderEcosystemSection(node) + '</section>' +
       '<section class="detail-section"><h3 class="detail-sec-title"><span class="sec-num">05</span> 国产替代现状与卡脖子点</h3>' +
         '<div class="callout-box">' + escapeHtml(node.localizationDetail) + '</div></section>' +
       '<section class="detail-section"><h3 class="detail-sec-title"><span class="sec-num">06</span> 早期硬科技 VC 投资判断要点</h3>' +
@@ -467,6 +610,7 @@
       '<section class="detail-section"><h3 class="detail-sec-title"><span class="sec-num">07</span> 近期动态与来源追踪</h3>' + signalsHtml + '</section>';
 
     $("drawerBody").scrollTop = 0;
+    bindEcosystemSearch();
     $("drawerBody").querySelectorAll(".cross-link-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         selectTrack(btn.dataset.jumpTrack);
@@ -482,6 +626,7 @@
   }
 
   function closeNodeDrawer(hideBackdrop = true) {
+    if (state.growthOpen) { state.growthOpen = false; const gm = $("growthModal"); if (gm) gm.hidden = true; }
     state.activeNode = null;
     $("nodeDrawer").classList.remove("open");
     $("nodeDrawer").setAttribute("aria-hidden", "true");
@@ -526,7 +671,7 @@
       const tr = state.tracks[s.trackId];
       const nd = tr && tr.nodes.find((n) => n.id === s.nodeId);
       return '<article class="signal-card clickable" data-jump-track="' + escapeHtml(s.trackId) + '" data-jump-node="' + escapeHtml(s.nodeId) + '">' +
-        '<div class="signal-meta"><span class="signal-date">' + escapeHtml(s.date) + '</span><span class="badge badge-ok">' + escapeHtml(s.type) + '</span>' +
+        '<div class="signal-meta"><span class="signal-date">' + escapeHtml(s.date) + '</span>' + sourceTypeBadge(s) + '<span class="badge badge-ok">' + escapeHtml(s.type) + '</span>' +
         (tr ? '<span class="search-track-pill" style="border-left:3px solid ' + escapeHtml(tr.accent) + '">' + escapeHtml(tr.code) + " " + escapeHtml(tr.shortName) + '</span>' : "") + '</div>' +
         '<div class="signal-title">' + escapeHtml(s.title) + '</div>' +
         '<p class="signal-summary">' + escapeHtml(s.summary) + '</p>' +
@@ -765,19 +910,26 @@
     $("closeUpdatesBtn").addEventListener("click", () => closeUpdatesDrawer());
     $("feedTrackFilter").addEventListener("change", renderUpdatesFeed);
     $("feedTypeFilter").addEventListener("change", renderUpdatesFeed);
-    $("backdrop").addEventListener("click", () => { closeNodeDrawer(false); closeUpdatesDrawer(false); $("backdrop").hidden = true; });
+    $("backdrop").addEventListener("click", () => { closeNodeDrawer(false); closeUpdatesDrawer(false); closeGrowthModal(false); $("backdrop").hidden = true; });
     $("themeToggleBtn").addEventListener("click", () => applyTheme(state.theme === "light" ? "dark" : "light"));
     document.addEventListener("keydown", (e) => {
       const tag = document.activeElement && document.activeElement.tagName;
       const typing = tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT";
       if (e.key === "/" && !typing) { e.preventDefault(); $("globalSearch").focus(); }
-      else if (e.key === "Escape") { $("searchDropdown").hidden = true; $("exportDropdown").hidden = true; closeNodeDrawer(false); closeUpdatesDrawer(false); $("backdrop").hidden = true; }
+      else if (e.key === "Escape") { $("searchDropdown").hidden = true; $("exportDropdown").hidden = true; closeNodeDrawer(false); closeUpdatesDrawer(false); closeGrowthModal(false); $("backdrop").hidden = true; }
       else if (state.activeNode && !typing) {
         if (e.key === "ArrowUp") { e.preventDefault(); stepNode(-1); }
         else if (e.key === "ArrowDown") { e.preventDefault(); stepNode(1); }
       }
     });
     window.addEventListener("resize", () => { if (state.view === "topology") requestAnimationFrame(drawDependencyLines); });
+  }
+
+  function bindGrowthControls() {
+    const btn = $("openGrowthBtn");
+    if (btn) btn.addEventListener("click", openGrowthModal);
+    const close = $("closeGrowthBtn");
+    if (close) close.addEventListener("click", () => closeGrowthModal(true));
   }
 
   async function init() {
@@ -793,6 +945,7 @@
     $("footerStats").textContent = state.manifest.tracks.length + " 大赛道 · " + totalNodes + " 个核心节点 · " + sigCount + " 条公开核验动态 · 支持离线与自动生长";
     populateFeedTrackFilter();
     bindEvents();
+    bindGrowthControls();
     selectTrack(state.manifest.tracks[0].id);
   }
 

@@ -24,6 +24,7 @@ import difflib
 import hashlib
 import html
 import json
+import os
 import re
 import subprocess
 import sys
@@ -768,6 +769,9 @@ TRACK_CONTEXT = {
     "embodied-ai-robotics": r"robot|humanoid|actuator|embodied|dexterous|机器人|人形|具身|灵巧手|关节|减速器|伺服|机器狗",
     "solid-state-materials": r"batter|solid[- ]state|electrolyte|anode|cathode|\bSiC\b|\bGaN\b|silicon carbide|电池|固态|电解质|负极|正极|碳化硅|氮化镓|材料",
     "semi-equipment-parts": r"semiconductor|\bchips?\b|\bfabs?\b|foundr|wafer|lithograph|etch|equipment|chipmak|半导体|芯片|晶圆|光刻|刻蚀|设备|晶圆厂|代工",
+    "aerospace-commercial": r"aerospace|aviation|aircraft|satellite|rocket|launch|orbit|drone|eVTOL|low[- ]altitude|航天|航空|卫星|火箭|无人机|低空|发动机|commercial space",
+    "medtech-biotech": r"medic|health|clinical|pharma|biotech|drug|hospital|surg|diagnos|FDA|NMPA|医疗|医药|医学|药|临床|医院|手术|诊断|器械|生物",
+    "industrial-software-eda": r"software|\bEDA\b|chip design|operating system|database|CAD|CAE|industrial|cyber|security|AI model|\bLLM|软件|操作系统|数据库|工业|网络安全|大模型|信创",
 }
 TRACK_CONTEXT_RE = {k: re.compile(v, re.I) for k, v in TRACK_CONTEXT.items()}
 THEME_RE = {
@@ -776,6 +780,9 @@ THEME_RE = {
     "embodied-ai-robotics": re.compile(r"robot|humanoid|actuator|embodied|dexterous|机器人|人形|具身|灵巧手|减速器", re.I),
     "solid-state-materials": re.compile(r"batter|solid[- ]state|electrolyte|\bSiC\b|\bGaN\b|电池|固态|电解质|碳化硅", re.I),
     "semi-equipment-parts": re.compile(r"lithograph|\bfabs?\b|foundr|wafer|etch|equipment|chipmak|光刻|刻蚀|晶圆|半导体设备", re.I),
+    "aerospace-commercial": re.compile(r"aerospace|aviation|aircraft|satellite|rocket|launch|drone|eVTOL|航天|航空|卫星|火箭|无人机|低空", re.I),
+    "medtech-biotech": re.compile(r"medic|clinical|pharma|biotech|drug|hospital|surg|diagnos|医疗|医药|医学|临床|医院|手术|诊断|器械", re.I),
+    "industrial-software-eda": re.compile(r"software|\bEDA\b|operating system|database|\bCAD\b|\bCAE\b|cybersecurity|软件|操作系统|数据库|网络安全|大模型", re.I),
 }
 # 散热主题与「高导热界面材料」节点兼容（该节点在固态材料赛道下）
 THEME_COMPATIBLE_NODES = {"liquid-cooling-optics": {"ssm-thermal-interface"}}
@@ -1358,6 +1365,8 @@ def build_parser() -> argparse.ArgumentParser:
     ap.add_argument("--dry-run", action="store_true", help="只打印匹配结果，不写 inbox、不入库")
     ap.add_argument("--show-matched", action="store_true", help="dry-run 时列出全部命中（含已入库）")
     ap.add_argument("--quiet", action="store_true", help="静默模式")
+    ap.add_argument("--china-file", default=None, help="本地 china_hardtech.json（默认优先本地通事目录，否则从云端拉取）")
+    ap.add_argument("--no-growth", action="store_true", help="跳过自主生长引擎（生态标的映射与巨潮/SEC 公告入库）")
     return ap
 
 
@@ -1386,6 +1395,34 @@ def verify_outputs(atlas: Path) -> list[str]:
     return errs
 
 
+LOCAL_TONGSHI_DATA = Path("/workspace/projects/tongshi-tube/data")
+RAW_TONGSHI = "https://raw.githubusercontent.com/HAO-qi-kk/tongshi-tube/main/data/"
+
+
+def load_china_hardtech(args):
+    """本地调试优先读本地通事目录；云端（GITHUB_ACTIONS）从 raw.githubusercontent 拉取，失败回退 Pages 与本地。"""
+    if args.china_file:
+        return load_json_file(Path(args.china_file))
+    if args.feed_file:
+        sibling = Path(args.feed_file).resolve().parent / "china_hardtech.json"
+        if sibling.exists():
+            return load_json_file(sibling)
+    local = LOCAL_TONGSHI_DATA / "china_hardtech.json"
+    if local.exists() and not os.environ.get("GITHUB_ACTIONS"):
+        try:
+            return load_json_file(local)
+        except Exception:  # noqa: BLE001
+            pass
+    for u in (RAW_TONGSHI + "china_hardtech.json", "https://hao-qi-kk.github.io/tongshi-tube/data/china_hardtech.json"):
+        try:
+            return fetch_json(u, retries=2)
+        except Exception:  # noqa: BLE001
+            continue
+    if local.exists():
+        return load_json_file(local)
+    return None
+
+
 def main(argv=None) -> int:
     args = build_parser().parse_args(argv)
     atlas = DEFAULT_ATLAS
@@ -1396,7 +1433,13 @@ def main(argv=None) -> int:
     say = (lambda *a: None) if args.quiet else print
     try:
         index = NodeIndex(load_json_file(kw_path))
-        feeds = load_json_file(Path(args.feed_file)) if args.feed_file else fetch_json(args.feed_url)
+        if args.feed_file:
+            feeds = load_json_file(Path(args.feed_file))
+        else:
+            try:
+                feeds = fetch_json(RAW_TONGSHI + "feeds.json") if args.feed_url == DEFAULT_FEED_URL else fetch_json(args.feed_url)
+            except Exception:  # noqa: BLE001
+                feeds = fetch_json(args.feed_url)
         sec = None
         if not args.no_sec and readable_sec_filings(feeds) is None:
             try:
@@ -1452,6 +1495,24 @@ def main(argv=None) -> int:
         rc = run_ingest(atlas, pkg, args.quiet)
         if rc != 0:
             return 1
+
+    if not args.no_growth:
+        try:
+            sys.path.insert(0, str(Path(__file__).resolve().parent))
+            import growth_engine
+            china = load_china_hardtech(args)
+            if china is None:
+                say("WARN: china_hardtech.json unavailable; growth engine skipped.")
+            else:
+                growth_engine.run_growth(atlas, china, feeds, dry_run=False, quiet=args.quiet)
+        except Exception as exc:  # noqa: BLE001
+            print(f"ERROR: growth engine failed: {type(exc).__name__}: {exc}", file=sys.stderr)
+            return 1
+        res = subprocess.run([sys.executable, str(atlas / "scripts" / "sync_bundle.py")], capture_output=True, text=True)
+        if res.returncode != 0:
+            print(f"ERROR: sync_bundle.py failed: {res.stderr}", file=sys.stderr)
+            return 1
+        say(res.stdout.strip())
 
     errs = verify_outputs(atlas)
     if errs:

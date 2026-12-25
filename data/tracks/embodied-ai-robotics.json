@@ -113,7 +113,44 @@
           "sourceName": "雷峰网",
           "sourceUrl": "https://leiphone.com/category/weiwu/xNSAblDJf0Jcle1g.html",
           "impact": "自动关联至「精密减速器（谐波 / RV / 行星）」节点，供产业链跟踪参考；事实以原文为准。",
-          "contributor": "通事情报源（零消耗自动映射）"
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "date": "2026-11-03",
+          "type": "代表公司动态",
+          "title": "绿的谐波：2026年第三季度报告（更正后）",
+          "summary": "绿的谐波（688017）于 2026-11-03 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-11-03/1225653402.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「精密减速器（谐波 / RV / 行星）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261103-emb-reducer-cninfo"
+        },
+        {
+          "date": "2026-08-27",
+          "type": "代表公司动态",
+          "title": "绿的谐波：2026年半年度报告",
+          "summary": "绿的谐波（688017）于 2026-08-27 在巨潮资讯披露公告，类型：半年报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225513912.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「精密减速器（谐波 / RV / 行星）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260827-emb-reducer-cninfo"
+        },
+        {
+          "date": "2026-07-10",
+          "type": "代表公司动态",
+          "title": "绿的谐波：2025年年度报告(更正后)",
+          "summary": "绿的谐波（688017）于 2026-07-10 在巨潮资讯披露公告，类型：年报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-07-10/1225418036.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「精密减速器（谐波 / RV / 行星）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260710-emb-reducer-cninfo"
         }
       ],
       "lastUpdated": "2026-12-24"
@@ -202,7 +239,8 @@
           "sourceName": "新浪新闻 / 机器人产业链梳理",
           "sourceUrl": "https://k.sina.cn/article_5953466437_162dab0450670bisph.html",
           "impact": "纯粹概念炒作标的分流，真正掌握自研磨床/旋风铣降本工艺与头部客户复购的零部件厂商胜出。",
-          "contributor": "通事情报源 × 副官核验"
+          "contributor": "通事情报源 × 副官核验",
+          "sourceType": "RSS"
         }
       ],
       "lastUpdated": "2026-11-12"
@@ -278,7 +316,44 @@
         ],
         "focusAngle": "常规无框电机已进入性价比竞争，早期 VC 可重点关注「自研微径空心杯绕线工艺、轴向磁通新型高密关节电机及高性能磁/光编码器芯片」。"
       },
-      "recentSignals": [],
+      "recentSignals": [
+        {
+          "date": "2026-11-07",
+          "type": "代表公司动态",
+          "title": "鸣志电器：鸣志电器2026年第三季度报告（更正后）",
+          "summary": "鸣志电器（603728）于 2026-11-07 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-11-07/1225661427.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「无框力矩电机与空心杯电机」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261107-emb-motor-cninfo"
+        },
+        {
+          "date": "2026-08-26",
+          "type": "代表公司动态",
+          "title": "鸣志电器：鸣志电器2026年半年度报告全文",
+          "summary": "鸣志电器（603728）于 2026-08-26 在巨潮资讯披露公告，类型：半年报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225505920.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「无框力矩电机与空心杯电机」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260826-emb-motor-cninfo"
+        },
+        {
+          "date": "2026-04-28",
+          "type": "代表公司动态",
+          "title": "鸣志电器：鸣志电器2026年第一季度报告",
+          "summary": "鸣志电器（603728）于 2026-04-28 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225218460.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「无框力矩电机与空心杯电机」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260428-emb-motor-cninfo"
+        }
+      ],
       "lastUpdated": "2026-12-24"
     },
     {
@@ -694,7 +769,8 @@
           "sourceName": "行业研究 / ITBear",
           "sourceUrl": "https://m.itbear.com.cn/html/2026-12/1638558.html",
           "impact": "倒逼上游微型丝杠、空心杯电机、六维力传感器及视触觉电子皮肤加速工程降本与耐久验证。",
-          "contributor": "通事情报源 × 副官核验"
+          "contributor": "通事情报源 × 副官核验",
+          "sourceType": "RSS"
         }
       ],
       "lastUpdated": "2026-12-19"
@@ -785,7 +861,92 @@
         ],
         "focusAngle": "重点关注具备「合成数据+真机数据飞轮」且已经锚定清晰付费场景（如工业分拣、无人零售/药房、柔性线束装配）的具身模型团队。"
       },
-      "recentSignals": [],
+      "recentSignals": [
+        {
+          "date": "2026-12-11",
+          "type": "代表公司动态",
+          "title": "NXP Semiconductors（NXPI）：NXP Semiconductors 新增大额债务或财务义务",
+          "summary": "NXP Semiconductors 于 2026-12-11 向美国 SEC 提交 8-K 文件，类型：重大债务。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000066/nxpi-20261207.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「具身大小脑算力与运控模型（RL / VLA）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261211-emb-brain-vla-sec"
+        },
+        {
+          "date": "2026-11-25",
+          "type": "代表公司动态",
+          "title": "NXP Semiconductors（NXPI）：NXP Semiconductors 重要公告（修订） · NXP Semiconductors Announces Quarterly Dividend",
+          "summary": "NXP Semiconductors 于 2026-11-25 向美国 SEC 提交 8-K/A 文件，类型：重要公告。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000064/nxpi-20261118.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「具身大小脑算力与运控模型（RL / VLA）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261125-emb-brain-vla-sec"
+        },
+        {
+          "date": "2026-11-19",
+          "type": "代表公司动态",
+          "title": "NXP Semiconductors（NXPI）：NXP Semiconductors 重要公告 · NXP Semiconductors Announces Quarterly Dividend",
+          "summary": "NXP Semiconductors 于 2026-11-19 向美国 SEC 提交 8-K 文件，类型：重要公告。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000062/nxpi-20261118.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「具身大小脑算力与运控模型（RL / VLA）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261119-emb-brain-vla-sec"
+        },
+        {
+          "date": "2026-11-05",
+          "type": "代表公司动态",
+          "title": "Microchip（MCHP）：Microchip 2027 年第二季度业绩快报",
+          "summary": "Microchip 于 2026-11-05 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000061/mchp-20261105.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「具身大小脑算力与运控模型（RL / VLA）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261105-emb-brain-vla-sec"
+        },
+        {
+          "date": "2026-11-05",
+          "type": "代表公司动态",
+          "title": "Microchip（MCHP）：Microchip 季度财报 10-Q（截至 2026-09-30）",
+          "summary": "Microchip 于 2026-11-05 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000062/mchp-20260930.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「具身大小脑算力与运控模型（RL / VLA）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261105-emb-brain-vla-sec-2"
+        },
+        {
+          "date": "2026-08-06",
+          "type": "代表公司动态",
+          "title": "Microchip（MCHP）：Microchip 2027 年第一季度业绩快报",
+          "summary": "Microchip 于 2026-08-06 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000037/mchp-20260806.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「具身大小脑算力与运控模型（RL / VLA）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260806-emb-brain-vla-sec"
+        },
+        {
+          "date": "2026-08-06",
+          "type": "代表公司动态",
+          "title": "Microchip（MCHP）：Microchip 季度财报 10-Q（截至 2026-06-30）",
+          "summary": "Microchip 于 2026-08-06 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000038/mchp-20260630.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「具身大小脑算力与运控模型（RL / VLA）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260806-emb-brain-vla-sec-2"
+        }
+      ],
       "lastUpdated": "2026-12-24"
     },
     {
@@ -875,7 +1036,8 @@
           "sourceName": "钛媒体",
           "sourceUrl": "https://tmtpost.com/8252522.html",
           "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
-          "contributor": "通事情报源（零消耗自动映射）"
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
         },
         {
           "id": "sig-20261224-emb-humanoid-65",
@@ -886,7 +1048,8 @@
           "sourceName": "IEEE Spectrum",
           "sourceUrl": "https://spectrum.ieee.org/wheeled-humanoid-robot",
           "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
-          "contributor": "通事情报源（零消耗自动映射）"
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
         },
         {
           "id": "sig-20261224-emb-humanoid-21",
@@ -897,7 +1060,8 @@
           "sourceName": "IT之家",
           "sourceUrl": "https://ithome.com/1/046/803.htm",
           "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
-          "contributor": "通事情报源（零消耗自动映射）"
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
         },
         {
           "id": "sig-20261224-emb-humanoid-17",
@@ -908,7 +1072,8 @@
           "sourceName": "InfoQ 中文",
           "sourceUrl": "https://infoq.cn/article/ZMC9DQwdQB1DzvHre7oL",
           "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
-          "contributor": "通事情报源（零消耗自动映射）"
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
         },
         {
           "id": "sig-20261224-emb-humanoid-15",
@@ -919,7 +1084,8 @@
           "sourceName": "IT之家",
           "sourceUrl": "https://ithome.com/1/046/735.htm",
           "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
-          "contributor": "通事情报源（零消耗自动映射）"
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
         },
         {
           "id": "sig-20261224-emb-humanoid-14",
@@ -930,7 +1096,140 @@
           "sourceName": "Pandaily",
           "sourceUrl": "https://pandaily.com/unitree-g1-d-dual-arm-humanoid-auto-parts-production-line-loading-unloading",
           "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
-          "contributor": "通事情报源（零消耗自动映射）"
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "date": "2026-12-07",
+          "type": "代表公司动态",
+          "title": "Tesla（TSLA）：Tesla 宣布终止与 SpaceX 潜在业务合并的谈判",
+          "summary": "Tesla 于 2026-12-07 向美国 SEC 提交 8-K 文件，类型：并购/资产处置。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261207-emb-humanoid-sec"
+        },
+        {
+          "date": "2026-10-30",
+          "type": "代表公司动态",
+          "title": "埃斯顿：2026年三季度报告",
+          "summary": "埃斯顿（002747）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225640534.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261030-emb-humanoid-cninfo"
+        },
+        {
+          "date": "2026-10-27",
+          "type": "代表公司动态",
+          "title": "汇川技术：2026年三季度报告",
+          "summary": "汇川技术（300124）于 2026-10-27 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623209.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261027-emb-humanoid-cninfo"
+        },
+        {
+          "date": "2026-10-22",
+          "type": "代表公司动态",
+          "title": "Tesla（TSLA）：Tesla 季度财报 10-Q（截至 2026-09-30）",
+          "summary": "Tesla 于 2026-10-22 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261022-emb-humanoid-sec"
+        },
+        {
+          "date": "2026-10-21",
+          "type": "代表公司动态",
+          "title": "Tesla（TSLA）：Tesla 2026 年第三季度业绩快报",
+          "summary": "Tesla 于 2026-10-21 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/tsla-20261021.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261021-emb-humanoid-sec"
+        },
+        {
+          "date": "2026-10-02",
+          "type": "代表公司动态",
+          "title": "Tesla（TSLA）：Tesla 2026 年第三季度业绩快报 · Tesla Third Quarter 2026 Production, Deliveries & Deployments",
+          "summary": "Tesla 于 2026-10-02 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026064366/tsla-20261002.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261002-emb-humanoid-sec"
+        },
+        {
+          "date": "2026-09-24",
+          "type": "代表公司动态",
+          "title": "埃斯顿：关于拟收购控股子公司部分股权的公告",
+          "summary": "埃斯顿（002747）于 2026-09-24 在巨潮资讯披露公告，类型：并购重组。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-09-24/1225578928.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260924-emb-humanoid-cninfo"
+        },
+        {
+          "date": "2026-09-08",
+          "type": "代表公司动态",
+          "title": "埃斯顿：关于全资子公司收购埃斯顿酷卓股权交割完成的公告",
+          "summary": "埃斯顿（002747）于 2026-09-08 在巨潮资讯披露公告，类型：并购重组。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-09-08/1225551229.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260908-emb-humanoid-cninfo"
+        },
+        {
+          "date": "2026-08-29",
+          "type": "代表公司动态",
+          "title": "汇川技术：2026年半年度报告",
+          "summary": "汇川技术（300124）于 2026-08-29 在巨潮资讯披露公告，类型：半年报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225524610.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260829-emb-humanoid-cninfo"
+        },
+        {
+          "date": "2026-08-24",
+          "type": "代表公司动态",
+          "title": "汇川技术：2026年半年度业绩快报",
+          "summary": "汇川技术（300124）于 2026-08-24 在巨潮资讯披露公告，类型：业绩快报/预告。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-24/1225498831.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260824-emb-humanoid-cninfo"
+        },
+        {
+          "date": "2026-08-22",
+          "type": "代表公司动态",
+          "title": "埃斯顿：2026年半年度报告",
+          "summary": "埃斯顿（002747）于 2026-08-22 在巨潮资讯披露公告，类型：半年报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225490661.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260822-emb-humanoid-cninfo"
         }
       ],
       "lastUpdated": "2026-12-24"

@@ -115,7 +115,56 @@
           "sourceName": "新浪财经",
           "sourceUrl": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkewqsy1247451.shtml",
           "impact": "明确全固态硫化物主线时间表，上游硫化锂降本与干法成膜/等静压装备迎来 2026–2027 密集验证窗口。",
-          "contributor": "通事情报源 × 副官核验"
+          "contributor": "通事情报源 × 副官核验",
+          "sourceType": "RSS"
+        },
+        {
+          "date": "2026-12-15",
+          "type": "代表公司动态",
+          "title": "当升科技：关于子公司常州当升签订建设项目工程总承包合同暨关联交易的公告",
+          "summary": "当升科技（300073）于 2026-12-15 在巨潮资讯披露公告，类型：重大合同。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225728287.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「固态电解质（硫化物 / 氧化物 / 聚合物）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261215-ssm-electrolyte-cninfo"
+        },
+        {
+          "date": "2026-12-01",
+          "type": "代表公司动态",
+          "title": "当升科技：关于投资建设年产2000吨固态电解质项目的公告",
+          "summary": "当升科技（300073）于 2026-12-01 在巨潮资讯披露公告，类型：扩产/投资。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-12-01/1225696225.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「固态电解质（硫化物 / 氧化物 / 聚合物）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261201-ssm-electrolyte-cninfo"
+        },
+        {
+          "date": "2026-10-27",
+          "type": "代表公司动态",
+          "title": "当升科技：2026年三季度报告",
+          "summary": "当升科技（300073）于 2026-10-27 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225624902.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「固态电解质（硫化物 / 氧化物 / 聚合物）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261027-ssm-electrolyte-cninfo"
+        },
+        {
+          "date": "2026-08-26",
+          "type": "代表公司动态",
+          "title": "当升科技：2026年半年度报告",
+          "summary": "当升科技（300073）于 2026-08-26 在巨潮资讯披露公告，类型：半年报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225502782.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「固态电解质（硫化物 / 氧化物 / 聚合物）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260826-ssm-electrolyte-cninfo"
         }
       ],
       "lastUpdated": "2026-12-21"
@@ -429,19 +478,7 @@
         ],
         "focusAngle": "「卖水给全固态淘金者」的最佳抓手——不论最终哪家固态电芯胜出，前道干法成膜与中道等静压致密化都是绕不开的增量装备。"
       },
-      "recentSignals": [
-        {
-          "id": "sig-20261224-ssm-dry-electrode-wip-67",
-          "date": "2026-12-24",
-          "type": "代表公司动态",
-          "title": "食品厂 CIP 清洗流量计：卫生型电磁、圆齿轮、科氏怎么选",
-          "summary": "食品厂 CIP 清洗，要控制清洗液浓度、温度、流量和时间。",
-          "sourceName": "开源中国 OSChina",
-          "sourceUrl": "https://oschina.net/news/504536",
-          "impact": "自动关联至「干法电极与等静压关键装备」节点，供产业链跟踪参考；事实以原文为准。",
-          "contributor": "通事情报源（零消耗自动映射）"
-        }
-      ],
+      "recentSignals": [],
       "lastUpdated": "2026-12-24"
     },
     {
@@ -537,7 +574,8 @@
           "sourceName": "EE Times",
           "sourceUrl": "https://eetimes.com/wolfspeed-at-electronica-2026-powering-the-future-of-ai-data-centers-and-grid-infrastructure",
           "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
-          "contributor": "通事情报源（零消耗自动映射）"
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
         },
         {
           "id": "sig-20261222-ssm-sic-gan-42",
@@ -548,7 +586,8 @@
           "sourceName": "Semiconductor Digest",
           "sourceUrl": "https://semiconductor-digest.com/infineon-and-resonac-expand-partnership-for-200mm-sic-manufacturing",
           "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
-          "contributor": "通事情报源（零消耗自动映射）"
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
         },
         {
           "id": "sig-20261221-ssm-sic-gan-54",
@@ -559,7 +598,116 @@
           "sourceName": "Power Electronics News (SiC/GaN)",
           "sourceUrl": "https://powerelectronicsnews.com/high-voltage-semi-superjunction-sic-devices-provide-a-path-to-higher-efficiency",
           "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
-          "contributor": "通事情报源（零消耗自动映射）"
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "date": "2026-12-07",
+          "type": "代表公司动态",
+          "title": "onsemi（ON）：onsemi 宣布收购 Ferric（交易金额约 6 亿美元）",
+          "summary": "onsemi 于 2026-12-07 向美国 SEC 提交 8-K 文件，类型：并购/资产处置。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1097864/000114036126047209/ef20087028_8k.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261207-ssm-sic-gan-sec"
+        },
+        {
+          "date": "2026-11-12",
+          "type": "代表公司动态",
+          "title": "onsemi（ON）：onsemi 签订新的循环信贷协议",
+          "summary": "onsemi 于 2026-11-12 向美国 SEC 提交 8-K 文件，类型：重大债务。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1097864/000114036126043431/ef20085485_8k.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261112-ssm-sic-gan-sec"
+        },
+        {
+          "date": "2026-11-05",
+          "type": "代表公司动态",
+          "title": "Wolfspeed（WOLF）：Wolfspeed 季度财报 10-Q（截至 2026-09-27）",
+          "summary": "Wolfspeed 于 2026-11-05 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/895419/000089541926000081/wolf-20260927.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261105-ssm-sic-gan-sec"
+        },
+        {
+          "date": "2026-11-04",
+          "type": "代表公司动态",
+          "title": "Wolfspeed（WOLF）：Wolfspeed 2027 年第一季度业绩快报 · Wolfspeed Reports Financial Results for the First Quarter of Fiscal 2027",
+          "summary": "Wolfspeed 于 2026-11-04 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/895419/000089541926000075/wolf-20261104.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261104-ssm-sic-gan-sec"
+        },
+        {
+          "date": "2026-11-02",
+          "type": "代表公司动态",
+          "title": "onsemi（ON）：onsemi 季度财报 10-Q（截至 2026-10-02）",
+          "summary": "onsemi 于 2026-11-02 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1097864/000109786426000021/on-20261002.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261102-ssm-sic-gan-sec"
+        },
+        {
+          "date": "2026-11-02",
+          "type": "代表公司动态",
+          "title": "onsemi（ON）：onsemi 2026 年第三季度业绩快报 · onsemi Reports Third Quarter 2026 Results",
+          "summary": "onsemi 于 2026-11-02 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1097864/000114036126041580/ef20084671_8k.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261102-ssm-sic-gan-sec-2"
+        },
+        {
+          "date": "2026-10-30",
+          "type": "代表公司动态",
+          "title": "三安光电：三安光电股份有限公司2026年第三季度报告",
+          "summary": "三安光电（600703）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225642261.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261030-ssm-sic-gan-cninfo"
+        },
+        {
+          "date": "2026-08-26",
+          "type": "代表公司动态",
+          "title": "三安光电：三安光电股份有限公司2026年半年度报告",
+          "summary": "三安光电（600703）于 2026-08-26 在巨潮资讯披露公告，类型：半年报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225501696.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260826-ssm-sic-gan-cninfo"
+        },
+        {
+          "date": "2026-07-14",
+          "type": "代表公司动态",
+          "title": "三安光电：三安光电股份有限公司2026年半年度业绩预告",
+          "summary": "三安光电（600703）于 2026-07-14 在巨潮资讯披露公告，类型：业绩快报/预告。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-07-14/1225421778.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260714-ssm-sic-gan-cninfo"
         }
       ],
       "lastUpdated": "2026-12-24"
@@ -754,7 +902,8 @@
           "sourceName": "Charged EVs (Battery Tech)",
           "sourceUrl": "https://chargedevs.com/newswire/chalmers-researchers-develop-three-minute-capacity-test-for-used-battery-cells",
           "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以原文为准。",
-          "contributor": "通事情报源（零消耗自动映射）"
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
         },
         {
           "id": "sig-20261223-ssm-cell-39",
@@ -765,7 +914,8 @@
           "sourceName": "Charged EVs (Battery Tech)",
           "sourceUrl": "https://chargedevs.com/newswire/spc-energy-to-produce-sodium-ion-cells-at-porsches-cellforce-battery-plant-in-germany",
           "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以原文为准。",
-          "contributor": "通事情报源（零消耗自动映射）"
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
         },
         {
           "id": "sig-20261223-ssm-standard",
@@ -776,7 +926,8 @@
           "sourceName": "新浪财经 / 中信建投研报",
           "sourceUrl": "https://finance.sina.com.cn/stock/hyyj/2026-12-23/doc-inkfamze1572340.shtml",
           "impact": "利好已跑通低堆叠压力大电芯安全测试的电芯厂及干法/等静压中试装备供应商。",
-          "contributor": "通事情报源 × 副官核验"
+          "contributor": "通事情报源 × 副官核验",
+          "sourceType": "RSS"
         },
         {
           "id": "sig-20261222-ssm-cell-43",
@@ -787,7 +938,128 @@
           "sourceName": "Battery Power Online",
           "sourceUrl": "https://batterypoweronline.com/news/follow-the-money-beo-raises-47-1m-for-industrial-batteries-jihou-lands-44-7m-for-sodium-ion-cells-lionvolt-closes-33-7m-series-a",
           "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以原文为准。",
-          "contributor": "通事情报源（零消耗自动映射）"
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "date": "2026-12-17",
+          "type": "代表公司动态",
+          "title": "宁德时代：关于参股公司股权重组暨关联交易的公告",
+          "summary": "宁德时代（300750）于 2026-12-17 在巨潮资讯披露公告，类型：并购重组。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-12-17/1225732429.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261217-ssm-cell-cninfo"
+        },
+        {
+          "date": "2026-12-02",
+          "type": "代表公司动态",
+          "title": "宁德时代：关于参与投资的基金完成私募投资基金备案的公告",
+          "summary": "宁德时代（300750）于 2026-12-02 在巨潮资讯披露公告，类型：扩产/投资。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225704377.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261202-ssm-cell-cninfo"
+        },
+        {
+          "date": "2026-11-27",
+          "type": "代表公司动态",
+          "title": "宁德时代：关于全资子公司参与投资产业投资基金的公告",
+          "summary": "宁德时代（300750）于 2026-11-27 在巨潮资讯披露公告，类型：扩产/投资。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-11-27/1225693283.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261127-ssm-cell-cninfo"
+        },
+        {
+          "date": "2026-10-30",
+          "type": "代表公司动态",
+          "title": "比亚迪：2026年三季度报告",
+          "summary": "比亚迪（002594）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641442.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261030-ssm-cell-cninfo"
+        },
+        {
+          "date": "2026-10-24",
+          "type": "代表公司动态",
+          "title": "亿纬锂能：2026年三季度报告",
+          "summary": "亿纬锂能（300014）于 2026-10-24 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620235.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261024-ssm-cell-cninfo"
+        },
+        {
+          "date": "2026-10-21",
+          "type": "代表公司动态",
+          "title": "宁德时代：2026年三季度报告",
+          "summary": "宁德时代（300750）于 2026-10-21 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613175.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261021-ssm-cell-cninfo"
+        },
+        {
+          "date": "2026-10-15",
+          "type": "代表公司动态",
+          "title": "亿纬锂能：2026年前三季度业绩预告",
+          "summary": "亿纬锂能（300014）于 2026-10-15 在巨潮资讯披露公告，类型：业绩快报/预告。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225607397.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261015-ssm-cell-cninfo"
+        },
+        {
+          "date": "2026-08-29",
+          "type": "代表公司动态",
+          "title": "比亚迪：2026年半年度报告",
+          "summary": "比亚迪（002594）于 2026-08-29 在巨潮资讯披露公告，类型：半年报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531835.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260829-ssm-cell-cninfo"
+        },
+        {
+          "date": "2026-08-20",
+          "type": "代表公司动态",
+          "title": "亿纬锂能：2026年半年度报告",
+          "summary": "亿纬锂能（300014）于 2026-08-20 在巨潮资讯披露公告，类型：半年报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225483571.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260820-ssm-cell-cninfo"
+        },
+        {
+          "date": "2026-04-29",
+          "type": "代表公司动态",
+          "title": "比亚迪：2026年一季度报告",
+          "summary": "比亚迪（002594）于 2026-04-29 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225233071.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260429-ssm-cell-cninfo"
         }
       ],
       "lastUpdated": "2026-12-23"

@@ -1,0 +1,959 @@
+{
+  "id": "medtech-biotech",
+  "code": "T07",
+  "name": "高端医疗器械与生物制造",
+  "shortName": "高端医疗与生物制造",
+  "accent": "#DB2777",
+  "overview": "高端医疗器械与生物制造覆盖从生物材料、科研试剂、CXO 外包到医学影像、手术机器人、体外诊断、高值植入物与创新药，再到基因测序和医院临床系统的完整链条。国产替代、集采降价与创新出海共同决定各环节的盈利空间。",
+  "valueChainInsight": "成熟整机与仿制药环节竞争充分，早期 VC 更关注具备平台属性与出海潜力的环节：生命科学试剂与上游耗材、AI 辅助药物研发、手术机器人与高值介入器械、伴随诊断与基因测序工具。",
+  "layers": [
+    {
+      "id": "upstream",
+      "name": "上游 · 生物材料、科研试剂、CXO 与 AI 制药",
+      "shortName": "上游"
+    },
+    {
+      "id": "midstream",
+      "name": "中游 · 医学影像、手术机器人、体外诊断、植入器械与创新药",
+      "shortName": "中游"
+    },
+    {
+      "id": "downstream",
+      "name": "下游 · 基因测序、临床服务与医院系统",
+      "shortName": "下游"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "med-biomaterials",
+      "name": "生物医用材料与药用包装材料",
+      "enName": "Biomedical Materials & Pharmaceutical Packaging",
+      "layer": "upstream",
+      "oneLiner": "用于植入修复、医美与组织工程的生物医用材料，以及药用玻璃、胶塞等直接接触药品的包装材料。",
+      "subSegments": [
+        "胶原蛋白与透明质酸等生物材料",
+        "植入级修复材料",
+        "药用玻璃与预灌封包材",
+        "药用胶塞与包装组件"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "高",
+      "vcOpportunity": "结构性机会",
+      "upstreamIds": [],
+      "downstreamIds": [
+        "med-implantables",
+        "med-biopharma"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "生物材料需兼顾生物相容性、降解速率与力学性能，批次一致性与免疫原性控制决定临床安全；药用包材需长期耐受药物成分而不发生析出与相互作用。",
+      "techRoutes": [
+        {
+          "name": "天然生物材料（胶原 / 透明质酸）",
+          "principle": "从生物组织提取或发酵制备，经交联改性调控性能",
+          "advantage": "生物相容性好",
+          "bottleneck": "原料来源与批次稳定性控制难",
+          "maturity": "规模量产"
+        },
+        {
+          "name": "合成可降解高分子材料",
+          "principle": "聚乳酸等合成材料加工成修复器械",
+          "advantage": "性能可设计、来源稳定",
+          "bottleneck": "降解产物与力学衰减匹配难",
+          "maturity": "加速替代"
+        },
+        {
+          "name": "中硼硅药用玻璃",
+          "principle": "低膨胀硼硅玻璃制成注射剂瓶与预灌封",
+          "advantage": "化学稳定性好",
+          "bottleneck": "成型良率与耐水解等级要求高",
+          "maturity": "加速替代"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "整合素（Integra LifeSciences）",
+          "肖特（SCHOTT）",
+          "艾尔建（Allergan Aesthetics）"
+        ],
+        "domesticListed": [
+          "华熙生物",
+          "昊海生科",
+          "爱美客",
+          "冠昊生物",
+          "正海生物",
+          "锦波生物",
+          "山东药玻",
+          "正川股份",
+          "华兰股份"
+        ],
+        "domesticPrivate": []
+      },
+      "localizationDetail": "国内透明质酸与胶原蛋白原料已具备全球竞争力，药用玻璃与胶塞加速国产替代；高端植入级材料与高品质预灌封包材仍有提升空间。",
+      "vcThesis": {
+        "keyMetrics": [
+          "生物相容性与临床注册进度",
+          "批次一致性与杂质控制",
+          "下游药械客户的稳定供货"
+        ],
+        "redFlags": [
+          "以消费级原料冒充医用级",
+          "缺乏注册证却宣称临床应用"
+        ],
+        "focusAngle": "关注重组胶原、植入级修复材料与高端药用包材的国产替代。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "med-reagents",
+      "name": "生命科学试剂、科研耗材与模式动物",
+      "enName": "Life-Science Reagents, Lab Consumables & Model Animals",
+      "layer": "upstream",
+      "oneLiner": "支撑药物发现与生命科学研究的重组蛋白、酶、抗体、细胞培养、实验耗材与模式动物等科研工具。",
+      "subSegments": [
+        "重组蛋白与抗体试剂",
+        "分子酶与诊断原料酶",
+        "细胞培养基",
+        "实验耗材",
+        "模式动物与临床前模型"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "中",
+      "vcOpportunity": "黄金切入",
+      "upstreamIds": [],
+      "downstreamIds": [
+        "med-cxo",
+        "med-biopharma",
+        "med-ivd",
+        "med-genomics"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "科研试剂的核心在于蛋白活性、批间一致性与纯度，培养基成分复杂且对细胞生长影响敏感；模式动物需要稳定的遗传背景与标准化评价体系。",
+      "techRoutes": [
+        {
+          "name": "重组蛋白表达",
+          "principle": "在工程细胞中表达并纯化目标蛋白",
+          "advantage": "可规模化、批次可控",
+          "bottleneck": "复杂蛋白活性与糖基化控制难",
+          "maturity": "加速替代"
+        },
+        {
+          "name": "无血清 / 化学限定培养基",
+          "principle": "以明确化学成分替代血清支持细胞培养",
+          "advantage": "批次稳定、利于生物药生产",
+          "bottleneck": "配方开发与原料质量控制难",
+          "maturity": "加速替代"
+        },
+        {
+          "name": "基因编辑模式动物",
+          "principle": "通过基因编辑构建疾病模型动物",
+          "advantage": "更贴近人类疾病机制",
+          "bottleneck": "模型验证周期长",
+          "maturity": "快速导入"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "赛默飞世尔（Thermo Fisher）",
+          "丹纳赫（Danaher）",
+          "默克生命科学（Merck KGaA）"
+        ],
+        "domesticListed": [
+          "诺唯赞",
+          "义翘神州",
+          "百普赛斯",
+          "近岸蛋白",
+          "奥浦迈",
+          "药康生物",
+          "百奥赛图",
+          "洁特生物"
+        ],
+        "domesticPrivate": []
+      },
+      "localizationDetail": "国内生命科学试剂与耗材企业在疫情后加速国产替代，部分重组蛋白与分子酶已进入海外供应链；高端培养基与核心科研工具仍以海外品牌为主。",
+      "vcThesis": {
+        "keyMetrics": [
+          "产品批间一致性与客户验证",
+          "SKU 数量与海外收入占比",
+          "生物药客户的工艺锁定"
+        ],
+        "redFlags": [
+          "产品同质化、陷入价格战",
+          "依赖单一大客户或阶段性需求"
+        ],
+        "focusAngle": "关注培养基、重组蛋白与模式动物等具备平台属性的科研工具。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "med-cxo",
+      "name": "CXO 医药研发与生产外包",
+      "enName": "CXO Drug R&D and Manufacturing Services",
+      "layer": "upstream",
+      "oneLiner": "为药企提供药物发现、临床前研究、临床研究与商业化生产外包服务的 CRO / CDMO 平台。",
+      "subSegments": [
+        "药物发现 CRO",
+        "临床前安全性评价",
+        "临床 CRO",
+        "小分子 CDMO",
+        "生物药 CDMO / ADC CDMO"
+      ],
+      "domesticStatus": "基本自主",
+      "techBarrier": "中",
+      "vcOpportunity": "结构性机会",
+      "upstreamIds": [
+        "med-reagents"
+      ],
+      "downstreamIds": [
+        "med-biopharma"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "外包服务的壁垒在于复杂分子合成与生物工艺开发能力、质量体系与全球监管合规，以及产能利用率；订单受全球融资与药企研发投入周期影响。",
+      "techRoutes": [
+        {
+          "name": "小分子 CDMO",
+          "principle": "承接中间体到原料药及制剂的工艺开发与生产",
+          "advantage": "规模效应明显",
+          "bottleneck": "价格竞争与环保约束",
+          "maturity": "成熟量产"
+        },
+        {
+          "name": "生物药 CDMO",
+          "principle": "细胞株构建、工艺开发与抗体等生物药生产",
+          "advantage": "技术壁垒较高",
+          "bottleneck": "产能建设周期长",
+          "maturity": "快速放量"
+        },
+        {
+          "name": "ADC 等偶联药物 CDMO",
+          "principle": "抗体、连接子与毒素偶联的一体化生产",
+          "advantage": "新兴分子需求增长",
+          "bottleneck": "高活性物料生产与质量控制难",
+          "maturity": "快速导入"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "龙沙（Lonza）",
+          "赛默飞世尔（Thermo Fisher）",
+          "IQVIA"
+        ],
+        "domesticListed": [
+          "药明康德",
+          "康龙化成",
+          "凯莱英",
+          "泰格医药",
+          "美迪西",
+          "药明生物",
+          "药明合联"
+        ],
+        "domesticPrivate": []
+      },
+      "localizationDetail": "国内 CXO 已形成具备全球服务能力的龙头集群，工程师红利与产业链配套是核心优势；行业受海外政策与投融资周期影响，订单波动需持续跟踪。",
+      "vcThesis": {
+        "keyMetrics": [
+          "在手订单与新签订单趋势",
+          "产能利用率与毛利率",
+          "海外客户收入结构"
+        ],
+        "redFlags": [
+          "产能扩张快于订单增长",
+          "客户集中度过高"
+        ],
+        "focusAngle": "关注具备新技术平台（ADC、多肽、寡核苷酸）的差异化外包服务商。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "med-ai-pharma",
+      "name": "AI 制药与计算驱动药物研发",
+      "enName": "AI-Driven Drug Discovery",
+      "layer": "upstream",
+      "oneLiner": "利用人工智能、分子模拟与自动化实验平台加速靶点发现、分子设计与递送系统优化的药物研发新范式。",
+      "subSegments": [
+        "AI 分子生成与优化",
+        "靶点发现与蛋白质结构预测",
+        "AI 递送系统优化",
+        "自动化实验与数据平台"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "高",
+      "vcOpportunity": "黄金切入",
+      "upstreamIds": [
+        "med-reagents"
+      ],
+      "downstreamIds": [
+        "med-biopharma",
+        "med-cxo"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "药物研发的瓶颈在于生物体系复杂性与临床转化不确定性，AI 模型预测结果必须经过湿实验与临床验证，数据质量与闭环实验能力决定实际效率提升。",
+      "techRoutes": [
+        {
+          "name": "生成式分子设计",
+          "principle": "用生成模型设计满足多目标性质的候选分子",
+          "advantage": "扩大化学空间探索效率",
+          "bottleneck": "合成可行性与活性预测偏差",
+          "maturity": "早期商业化"
+        },
+        {
+          "name": "结构预测与靶点发现",
+          "principle": "基于蛋白结构预测与多组学数据发现新靶点",
+          "advantage": "降低早期筛选成本",
+          "bottleneck": "预测结构与真实构象存在差异",
+          "maturity": "快速迭代"
+        },
+        {
+          "name": "AI + 自动化湿实验闭环",
+          "principle": "自动化实验产生数据并反馈模型迭代",
+          "advantage": "形成数据飞轮",
+          "bottleneck": "实验平台投入大",
+          "maturity": "前沿导入"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "Schrödinger",
+          "Recursion Pharmaceuticals"
+        ],
+        "domesticListed": [
+          "晶泰控股",
+          "剂泰科技-P"
+        ],
+        "domesticPrivate": [
+          "英矽智能"
+        ]
+      },
+      "localizationDetail": "国内 AI 制药公司已在港股上市并与跨国药企开展合作，商业模式包括自研管线与对外服务；AI 设计药物的临床价值仍需更多后期临床数据验证。",
+      "vcThesis": {
+        "keyMetrics": [
+          "AI 设计管线进入临床的数量与进展",
+          "与药企合作的首付款与里程碑",
+          "湿实验闭环能力"
+        ],
+        "redFlags": [
+          "只展示算法指标、缺乏实验验证",
+          "管线权益不清晰"
+        ],
+        "focusAngle": "关注具备自动化实验平台与对外授权能力的 AI 药物研发公司。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "med-imaging",
+      "name": "医学影像设备与核心部件",
+      "enName": "Medical Imaging Equipment & Core Components",
+      "layer": "midstream",
+      "oneLiner": "CT、磁共振、PET、X 射线与超声等医学影像整机，以及探测器、球管、超导磁体等核心部件。",
+      "subSegments": [
+        "CT / MR / PET 高端影像整机",
+        "超声诊断设备",
+        "X 射线探测器",
+        "超导磁体与射频部件"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "极高",
+      "vcOpportunity": "结构性机会",
+      "upstreamIds": [],
+      "downstreamIds": [
+        "med-clinical-hospital"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "高端影像依赖探测器灵敏度、磁体均匀性与图像重建算法，核心部件长期被海外厂商掌握；设备需通过严格注册审评并建立临床装机口碑。",
+      "techRoutes": [
+        {
+          "name": "多层螺旋 CT",
+          "principle": "X 射线旋转扫描并重建断层图像",
+          "advantage": "扫描速度快、应用广",
+          "bottleneck": "球管与探测器成本高",
+          "maturity": "加速替代"
+        },
+        {
+          "name": "超导磁共振",
+          "principle": "强磁场下射频激发氢原子核共振成像",
+          "advantage": "软组织对比度好、无电离辐射",
+          "bottleneck": "超导磁体与低温系统复杂",
+          "maturity": "加速替代"
+        },
+        {
+          "name": "平板探测器数字化 X 射线",
+          "principle": "探测器将 X 射线转换为数字图像",
+          "advantage": "成像效率高",
+          "bottleneck": "大面积探测器良率",
+          "maturity": "规模量产"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "西门子医疗（Siemens Healthineers）",
+          "GE 医疗（GE HealthCare）",
+          "飞利浦（Philips）"
+        ],
+        "domesticListed": [
+          "联影医疗",
+          "迈瑞医疗",
+          "万东医疗",
+          "奕瑞科技",
+          "祥生医疗",
+          "开立医疗",
+          "健信超导",
+          "东软集团"
+        ],
+        "domesticPrivate": []
+      },
+      "localizationDetail": "国产 CT、磁共振与超声已在国内市场实现较大比例替代，平板探测器等核心部件出现全球竞争力企业；高端超高场磁共振与核心部件仍在追赶。",
+      "vcThesis": {
+        "keyMetrics": [
+          "核心部件自研比例",
+          "高端医院装机与临床认可",
+          "海外注册与销售进展"
+        ],
+        "redFlags": [
+          "依赖外购核心部件、缺乏差异化",
+          "忽视注册与售后服务网络"
+        ],
+        "focusAngle": "关注影像核心部件、便携超声与专科影像设备。"
+      },
+      "recentSignals": [
+        {
+          "date": "2026-10-30",
+          "type": "代表公司动态",
+          "title": "迈瑞医疗：2026年三季度报告",
+          "summary": "迈瑞医疗（300760）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641895.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「医学影像设备与核心部件」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261030-med-imaging-cninfo"
+        },
+        {
+          "date": "2026-10-29",
+          "type": "代表公司动态",
+          "title": "联影医疗：联影医疗2026年第三季度报告",
+          "summary": "联影医疗（688271）于 2026-10-29 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634248.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「医学影像设备与核心部件」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261029-med-imaging-cninfo"
+        },
+        {
+          "date": "2026-08-29",
+          "type": "代表公司动态",
+          "title": "迈瑞医疗：2026年半年度报告",
+          "summary": "迈瑞医疗（300760）于 2026-08-29 在巨潮资讯披露公告，类型：半年报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225529856.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「医学影像设备与核心部件」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260829-med-imaging-cninfo"
+        },
+        {
+          "date": "2026-08-20",
+          "type": "代表公司动态",
+          "title": "联影医疗：联影医疗2026年半年度报告",
+          "summary": "联影医疗（688271）于 2026-08-20 在巨潮资讯披露公告，类型：半年报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225481984.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「医学影像设备与核心部件」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260820-med-imaging-cninfo"
+        }
+      ],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "med-surgical-robot",
+      "name": "手术机器人与智能手术系统",
+      "enName": "Surgical Robots & Intelligent Surgery Systems",
+      "layer": "midstream",
+      "oneLiner": "腔镜、骨科、神经外科、穿刺与血管介入等手术机器人，结合三维影像导航与力反馈提升手术精度。",
+      "subSegments": [
+        "腔镜手术机器人",
+        "骨科手术机器人",
+        "神经外科与穿刺手术机器人",
+        "血管介入手术机器人"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "极高",
+      "vcOpportunity": "黄金切入",
+      "upstreamIds": [
+        "med-imaging"
+      ],
+      "downstreamIds": [
+        "med-clinical-hospital"
+      ],
+      "crossLinks": [
+        {
+          "trackId": "embodied-ai-robotics",
+          "nodeId": "emb-force-sensor",
+          "reason": "手术机器人依赖高精度力反馈与精密传动，与具身智能的力传感、执行器技术同源。"
+        }
+      ],
+      "physicsBottleneck": "手术机器人要求亚毫米级定位精度、低延迟力反馈与高可靠性，机械臂结构、主从控制算法与手术器械耗材共同决定临床效果；注册审评与医生培训周期长。",
+      "techRoutes": [
+        {
+          "name": "多孔腔镜手术机器人",
+          "principle": "主从遥操作控制多支机械臂完成微创手术",
+          "advantage": "操作灵活、视野立体",
+          "bottleneck": "设备与耗材成本高",
+          "maturity": "加速替代"
+        },
+        {
+          "name": "骨科导航手术机器人",
+          "principle": "结合影像导航引导机械臂定位截骨或置钉",
+          "advantage": "定位精度高",
+          "bottleneck": "适应术式相对有限",
+          "maturity": "加速替代"
+        },
+        {
+          "name": "经皮穿刺与介入机器人",
+          "principle": "在影像引导下完成穿刺或导管操控",
+          "advantage": "减少医生辐射暴露",
+          "bottleneck": "临床路径与收费模式待完善",
+          "maturity": "前沿导入"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "直觉外科（Intuitive Surgical）",
+          "史赛克（Stryker）",
+          "美敦力（Medtronic）"
+        ],
+        "domesticListed": [
+          "天智航",
+          "微创机器人-B",
+          "精锋医疗-B",
+          "真健康医疗-B"
+        ],
+        "domesticPrivate": []
+      },
+      "localizationDetail": "国产手术机器人已有多款产品获批上市并进入医院，部分企业推进海外注册；装机后的手术量、耗材收入与医生使用习惯是商业化关键。",
+      "vcThesis": {
+        "keyMetrics": [
+          "注册获批术式范围",
+          "装机量与单台设备手术量",
+          "耗材复购与海外注册进展"
+        ],
+        "redFlags": [
+          "装机后使用率低",
+          "忽视医生培训与临床证据"
+        ],
+        "focusAngle": "关注专科手术机器人与高值手术器械耗材的国产替代。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "med-ivd",
+      "name": "体外诊断（IVD）",
+      "enName": "In Vitro Diagnostics",
+      "layer": "midstream",
+      "oneLiner": "通过血液、体液等样本检测辅助疾病诊断的免疫、分子、生化与 POCT 诊断仪器及试剂。",
+      "subSegments": [
+        "化学发光免疫诊断",
+        "分子诊断（PCR / 测序）",
+        "生化诊断",
+        "POCT 即时检测",
+        "伴随诊断"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "高",
+      "vcOpportunity": "结构性机会",
+      "upstreamIds": [
+        "med-reagents"
+      ],
+      "downstreamIds": [
+        "med-clinical-hospital",
+        "med-genomics"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "诊断试剂的灵敏度、特异性与批间稳定性依赖核心原料与工艺，仪器与试剂封闭系统形成客户粘性；集采影响检测价格。",
+      "techRoutes": [
+        {
+          "name": "化学发光免疫分析",
+          "principle": "标记抗体与抗原结合产生光信号定量检测",
+          "advantage": "灵敏度高、自动化程度高",
+          "bottleneck": "高端项目菜单与原料依赖",
+          "maturity": "加速替代"
+        },
+        {
+          "name": "实时荧光 PCR 分子诊断",
+          "principle": "扩增核酸并实时检测荧光信号",
+          "advantage": "特异性强",
+          "bottleneck": "样本前处理与实验室要求",
+          "maturity": "规模量产"
+        },
+        {
+          "name": "POCT 即时检测",
+          "principle": "小型化设备在床旁快速检测",
+          "advantage": "出结果快、场景灵活",
+          "bottleneck": "精度与通量受限",
+          "maturity": "规模量产"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "罗氏诊断（Roche Diagnostics）",
+          "雅培（Abbott）",
+          "丹纳赫（Danaher）"
+        ],
+        "domesticListed": [
+          "新产业",
+          "安图生物",
+          "迈克生物",
+          "万孚生物",
+          "圣湘生物",
+          "艾德生物",
+          "凯普生物",
+          "达安基因"
+        ],
+        "domesticPrivate": []
+      },
+      "localizationDetail": "国产体外诊断在生化、POCT 等领域替代程度较高，化学发光与分子诊断持续提升高端项目覆盖；集采与检测价格调整影响行业盈利。",
+      "vcThesis": {
+        "keyMetrics": [
+          "检测菜单丰富度与仪器装机",
+          "试剂单产与客户粘性",
+          "集采后的价格与份额变化"
+        ],
+        "redFlags": [
+          "依赖单一检测项目",
+          "缺乏仪器平台、只做试剂"
+        ],
+        "focusAngle": "关注伴随诊断、分子诊断与高端免疫诊断的差异化平台。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "med-implantables",
+      "name": "高值植入与介入医疗器械",
+      "enName": "High-Value Implantable & Interventional Devices",
+      "layer": "midstream",
+      "oneLiner": "心血管介入、电生理、骨科植入、眼科与神经介入等高值医用耗材，直接植入或介入人体，技术与注册壁垒高。",
+      "subSegments": [
+        "冠脉与外周血管介入",
+        "心脏瓣膜与结构性心脏病",
+        "电生理与神经调控",
+        "骨科植入物",
+        "眼科人工晶状体"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "高",
+      "vcOpportunity": "黄金切入",
+      "upstreamIds": [
+        "med-biomaterials"
+      ],
+      "downstreamIds": [
+        "med-clinical-hospital"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "植入器械需长期在体内保持力学强度、生物相容性与抗疲劳性能，微加工、表面处理与输送系统精度决定手术成功率；临床随访数据是注册与入院关键。",
+      "techRoutes": [
+        {
+          "name": "血管介入支架与球囊",
+          "principle": "经导管将支架或球囊送至病变血管扩张支撑",
+          "advantage": "微创、恢复快",
+          "bottleneck": "集采降价与再狭窄风险",
+          "maturity": "规模量产"
+        },
+        {
+          "name": "经导管瓣膜置换",
+          "principle": "经导管将人工瓣膜送入并释放替代病变瓣膜",
+          "advantage": "避免开胸手术",
+          "bottleneck": "输送系统与瓣膜耐久性要求高",
+          "maturity": "快速放量"
+        },
+        {
+          "name": "骨科与运动医学植入物",
+          "principle": "金属或高分子植入物固定或替代骨关节",
+          "advantage": "临床需求稳定",
+          "bottleneck": "集采影响价格",
+          "maturity": "成熟量产"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "美敦力（Medtronic）",
+          "雅培（Abbott）",
+          "波士顿科学（Boston Scientific）",
+          "爱德华生命科学（Edwards Lifesciences）"
+        ],
+        "domesticListed": [
+          "乐普医疗",
+          "心脉医疗",
+          "惠泰医疗",
+          "微电生理",
+          "威高骨科",
+          "春立医疗",
+          "大博医疗",
+          "爱博医疗",
+          "沛嘉医疗-B",
+          "启明医疗-B"
+        ],
+        "domesticPrivate": []
+      },
+      "localizationDetail": "国产冠脉支架、骨科植入物在集采后份额显著提升，心脏瓣膜、电生理与神经介入等高端领域国产产品持续获批；创新器械出海成为新增长方向。",
+      "vcThesis": {
+        "keyMetrics": [
+          "临床随访数据与注册进度",
+          "集采后份额与毛利",
+          "海外注册与商业化"
+        ],
+        "redFlags": [
+          "产品同质化且缺乏临床差异",
+          "忽视集采对价格体系的影响"
+        ],
+        "focusAngle": "关注结构性心脏病、电生理、神经介入等尚未充分国产替代的高值器械。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "med-biopharma",
+      "name": "创新药与生物制品",
+      "enName": "Innovative Drugs & Biologics",
+      "layer": "midstream",
+      "oneLiner": "抗体、双抗、ADC、细胞与基因治疗、疫苗等创新生物药与小分子创新药的研发与商业化。",
+      "subSegments": [
+        "单抗 / 双抗 / ADC",
+        "小分子创新药",
+        "细胞与基因治疗",
+        "疫苗",
+        "重组蛋白药物"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "极高",
+      "vcOpportunity": "结构性机会",
+      "upstreamIds": [
+        "med-cxo",
+        "med-reagents",
+        "med-ai-pharma",
+        "med-biomaterials"
+      ],
+      "downstreamIds": [
+        "med-clinical-hospital"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "创新药研发周期长、临床失败率高，靶点选择、分子成药性与临床设计决定成功率；生物药生产依赖细胞培养工艺与质量一致性。",
+      "techRoutes": [
+        {
+          "name": "抗体与双特异性抗体",
+          "principle": "工程化抗体特异性结合靶点发挥作用",
+          "advantage": "靶向性强",
+          "bottleneck": "同靶点竞争激烈",
+          "maturity": "规模放量"
+        },
+        {
+          "name": "抗体偶联药物（ADC）",
+          "principle": "抗体携带细胞毒药物精准递送至肿瘤",
+          "advantage": "兼顾靶向与杀伤",
+          "bottleneck": "连接子稳定性与毒性平衡",
+          "maturity": "快速放量"
+        },
+        {
+          "name": "细胞与基因治疗",
+          "principle": "改造细胞或导入基因治疗疾病",
+          "advantage": "有望实现持久疗效",
+          "bottleneck": "生产成本高、工艺复杂",
+          "maturity": "早期商业化"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "辉瑞（Pfizer）",
+          "默沙东（Merck & Co.）",
+          "罗氏（Roche）"
+        ],
+        "domesticListed": [
+          "百济神州",
+          "恒瑞医药",
+          "信达生物",
+          "君实生物",
+          "荣昌生物",
+          "康方生物"
+        ],
+        "domesticPrivate": []
+      },
+      "localizationDetail": "国内创新药企业数量快速增加，对外授权交易活跃，部分产品已在海外获批；同靶点内卷与医保支付能力仍是商业化挑战。",
+      "vcThesis": {
+        "keyMetrics": [
+          "临床数据与差异化程度",
+          "对外授权与海外权益",
+          "商业化销售与医保准入"
+        ],
+        "redFlags": [
+          "跟随式靶点、缺乏差异化",
+          "现金流无法覆盖临床开支"
+        ],
+        "focusAngle": "关注具备全球权益与差异化机制的创新药平台。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "med-genomics",
+      "name": "基因测序与多组学",
+      "enName": "Genomic Sequencing & Multi-Omics",
+      "layer": "downstream",
+      "oneLiner": "基因测序仪、测序试剂与基因检测服务，以及多组学数据分析，应用于无创产前检测、肿瘤基因检测与科研。",
+      "subSegments": [
+        "基因测序仪与试剂",
+        "无创产前与生殖遗传检测",
+        "肿瘤基因检测",
+        "多组学数据分析"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "高",
+      "vcOpportunity": "结构性机会",
+      "upstreamIds": [
+        "med-reagents",
+        "med-ivd"
+      ],
+      "downstreamIds": [
+        "med-clinical-hospital"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "测序仪的核心在于生化反应、光学检测与流体控制的协同，测序准确性与通量决定临床应用；检测服务依赖样本质量、解读数据库与临床认可。",
+      "techRoutes": [
+        {
+          "name": "高通量短读长测序",
+          "principle": "边合成边测序实现大规模并行读取",
+          "advantage": "通量高、成本低",
+          "bottleneck": "短读长对复杂结构解析有限",
+          "maturity": "规模量产"
+        },
+        {
+          "name": "单分子长读长测序",
+          "principle": "直接读取单分子长片段序列",
+          "advantage": "适合结构变异与全长转录本",
+          "bottleneck": "准确率与成本仍在优化",
+          "maturity": "快速导入"
+        },
+        {
+          "name": "基因检测服务",
+          "principle": "结合测序与生物信息分析提供临床报告",
+          "advantage": "贴近临床需求",
+          "bottleneck": "支付与合规要求高",
+          "maturity": "成熟量产"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "因美纳（Illumina）",
+          "赛默飞世尔（Thermo Fisher）",
+          "牛津纳米孔（Oxford Nanopore）"
+        ],
+        "domesticListed": [
+          "华大智造",
+          "华大基因",
+          "贝瑞基因"
+        ],
+        "domesticPrivate": []
+      },
+      "localizationDetail": "国产基因测序仪已实现临床级产品上市并拓展海外市场，基因检测服务覆盖产前、肿瘤等领域；高端测序平台与海外市场准入仍在竞争。",
+      "vcThesis": {
+        "keyMetrics": [
+          "测序仪装机与试剂消耗",
+          "检测服务的临床渠道",
+          "海外注册与合规"
+        ],
+        "redFlags": [
+          "依赖单一检测项目收入",
+          "数据合规风险"
+        ],
+        "focusAngle": "关注测序工具国产化与多组学临床应用。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "med-clinical-hospital",
+      "name": "临床服务、医院信息化与智慧药房",
+      "enName": "Clinical Services, Hospital IT & Pharmacy Automation",
+      "layer": "downstream",
+      "oneLiner": "面向医院与患者的临床研究服务、医疗信息化系统、医用自动化物流与智慧药房设备，是医疗器械与药品最终落地的场景端。",
+      "subSegments": [
+        "临床研究与医疗服务",
+        "医院信息系统与电子病历",
+        "医用自动化物流",
+        "智慧药房与发药设备"
+      ],
+      "domesticStatus": "基本自主",
+      "techBarrier": "中",
+      "vcOpportunity": "结构性机会",
+      "upstreamIds": [
+        "med-imaging",
+        "med-surgical-robot",
+        "med-ivd",
+        "med-implantables",
+        "med-biopharma",
+        "med-genomics"
+      ],
+      "downstreamIds": [],
+      "crossLinks": [],
+      "physicsBottleneck": "医院系统涉及多科室流程与数据标准，互联互通与数据安全要求高；自动化药房与物流需要与医院建筑和业务流程深度适配，项目交付周期长。",
+      "techRoutes": [
+        {
+          "name": "医院信息与电子病历系统",
+          "principle": "集成临床、管理与运营数据支持诊疗流程",
+          "advantage": "提升医院管理效率",
+          "bottleneck": "项目定制化程度高",
+          "maturity": "成熟量产"
+        },
+        {
+          "name": "自动化药房与发药系统",
+          "principle": "自动存储、调配与发放药品",
+          "advantage": "减少差错、节省人力",
+          "bottleneck": "前期投入与改造成本",
+          "maturity": "快速放量"
+        },
+        {
+          "name": "医用物流传输系统",
+          "principle": "轨道或机器人自动运输药品与标本",
+          "advantage": "降低院内运输人力",
+          "bottleneck": "与院内流程集成复杂",
+          "maturity": "加速替代"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "Epic Systems",
+          "Oracle Health（原 Cerner）"
+        ],
+        "domesticListed": [
+          "卫宁健康",
+          "创业慧康",
+          "嘉和美康",
+          "麦迪科技",
+          "艾隆科技",
+          "泰格医药"
+        ],
+        "domesticPrivate": []
+      },
+      "localizationDetail": "国内医院信息化以本土厂商为主，电子病历评级推动系统升级；智慧药房与医用物流在医院自动化改造中逐步普及。",
+      "vcThesis": {
+        "keyMetrics": [
+          "医院客户数量与续约",
+          "标准化产品收入占比",
+          "回款周期"
+        ],
+        "redFlags": [
+          "项目制为主、交付成本高",
+          "依赖单一区域医院预算"
+        ],
+        "focusAngle": "关注医院自动化物流、智慧药房与医疗 AI 应用。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-25"
+    }
+  ]
+}

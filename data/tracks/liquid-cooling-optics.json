@@ -180,7 +180,44 @@
         ],
         "focusAngle": "「小零件、高毛利、高安全门槛」的典型卖水人，重点看具备精密流体仿真、自有密封材料配方和盲插 UQDB 自动化检测产线的团队。"
       },
-      "recentSignals": [],
+      "recentSignals": [
+        {
+          "date": "2026-10-27",
+          "type": "代表公司动态",
+          "title": "英维克：2026年三季度报告",
+          "summary": "英维克（002837）于 2026-10-27 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225622456.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「UQD 液冷快接头与机柜分液歧管（Manifold）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261027-lco-uqd-manifold-cninfo"
+        },
+        {
+          "date": "2026-08-25",
+          "type": "代表公司动态",
+          "title": "英维克：2026年半年度报告",
+          "summary": "英维克（002837）于 2026-08-25 在巨潮资讯披露公告，类型：半年报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225495981.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「UQD 液冷快接头与机柜分液歧管（Manifold）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260825-lco-uqd-manifold-cninfo"
+        },
+        {
+          "date": "2026-04-21",
+          "type": "代表公司动态",
+          "title": "英维克：2026年一季度报告",
+          "summary": "英维克（002837）于 2026-04-21 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-21/1225131821.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「UQD 液冷快接头与机柜分液歧管（Manifold）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260421-lco-uqd-manifold-cninfo"
+        }
+      ],
       "lastUpdated": "2026-12-24"
     },
     {
@@ -253,7 +290,32 @@
         ],
         "focusAngle": "伴随 1.6T 与 CPO 落地，重点挖掘「晶圆级微透镜阵列（MLA）、国产磁光法拉第旋光片、以及 CPO 用超高密保偏 FAU 自动化制造」。"
       },
-      "recentSignals": [],
+      "recentSignals": [
+        {
+          "date": "2026-11-23",
+          "type": "代表公司动态",
+          "title": "天孚通信：关于公司签订产业项目投资发展合作协议的公告",
+          "summary": "天孚通信（300394）于 2026-11-23 在巨潮资讯披露公告，类型：重大合同。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-11-23/1225682889.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「无源光器件（FAU 光纤阵列 / MT 插芯 / 光隔离器）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261123-lco-passive-optics-cninfo"
+        },
+        {
+          "date": "2026-10-29",
+          "type": "代表公司动态",
+          "title": "天孚通信：关于泰国子公司签订《土地买卖协议》的公告",
+          "summary": "天孚通信（300394）于 2026-10-29 在巨潮资讯披露公告，类型：重大合同。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225645208.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「无源光器件（FAU 光纤阵列 / MT 插芯 / 光隔离器）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261029-lco-passive-optics-cninfo"
+        }
+      ],
       "lastUpdated": "2026-12-24"
     },
     {
@@ -352,7 +414,8 @@
           "sourceName": "Semiconductor Digest",
           "sourceUrl": "https://semiconductor-digest.com/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics",
           "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
-          "contributor": "通事情报源（零消耗自动映射）"
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
         },
         {
           "id": "sig-20261220-lco-16t",
@@ -363,7 +426,104 @@
           "sourceName": "中时新闻网 / 产业链追踪",
           "sourceUrl": "https://www.chinatimes.com/realtimenews/20261220000020-260410",
           "impact": "高功率 CW DFB 激光器、硅光 PIC 芯片及保偏 FAU 阵列成为光互联确定性最高的紧缺环节。",
-          "contributor": "通事情报源 × 副官核验"
+          "contributor": "通事情报源 × 副官核验",
+          "sourceType": "RSS"
+        },
+        {
+          "date": "2026-11-19",
+          "type": "代表公司动态",
+          "title": "Coherent（COHR）：Coherent 董事会批准股票回购授权（最高约 20 亿美元）",
+          "summary": "Coherent 于 2026-11-19 向美国 SEC 提交 8-K 文件，类型：回购。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/820318/000119312526467737/d867801d8k.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261119-lco-optical-chip-sec"
+        },
+        {
+          "date": "2026-11-04",
+          "type": "代表公司动态",
+          "title": "Coherent（COHR）：Coherent 季度财报 10-Q（截至 2026-09-30）",
+          "summary": "Coherent 于 2026-11-04 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000023/iivi-20260930.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261104-lco-optical-chip-sec"
+        },
+        {
+          "date": "2026-11-04",
+          "type": "代表公司动态",
+          "title": "Coherent（COHR）：Coherent 2027 年第一季度业绩快报 · Coherent Corp.",
+          "summary": "Coherent 于 2026-11-04 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/820318/000119312526447200/d176836d8k.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261104-lco-optical-chip-sec-2"
+        },
+        {
+          "date": "2026-11-03",
+          "type": "代表公司动态",
+          "title": "Lumentum（LITE）：Lumentum 季度财报 10-Q（截至 2026-09-26）",
+          "summary": "Lumentum 于 2026-11-03 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026069615/lite-20260926.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261103-lco-optical-chip-sec"
+        },
+        {
+          "date": "2026-11-02",
+          "type": "代表公司动态",
+          "title": "Lumentum（LITE）：Lumentum 签订重大协议：优先股发行承销协议",
+          "summary": "Lumentum 于 2026-11-02 向美国 SEC 提交 8-K 文件，类型：重大协议。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1633978/000119312526442758/d163169d8k.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261102-lco-optical-chip-sec"
+        },
+        {
+          "date": "2026-11-02",
+          "type": "代表公司动态",
+          "title": "Lumentum（LITE）：Lumentum 2027 年第一季度业绩快报 · LUMENTUM ANNOUNCES FIRST QUARTER OF FISCAL YEAR 2027 FINANCIAL RESULTS",
+          "summary": "Lumentum 于 2026-11-02 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026068655/lite-20261102.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261102-lco-optical-chip-sec-2"
+        },
+        {
+          "date": "2026-08-17",
+          "type": "代表公司动态",
+          "title": "Lumentum（LITE）：Lumentum 年度财报 10-K（截至 2026-06-27）",
+          "summary": "Lumentum 于 2026-08-17 向美国 SEC 提交 10-K 文件，类型：年报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026057358/lite-20260627.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260817-lco-optical-chip-sec"
+        },
+        {
+          "date": "2026-08-14",
+          "type": "代表公司动态",
+          "title": "Coherent（COHR）：Coherent 年度财报 10-K（截至 2026-06-30）",
+          "summary": "Coherent 于 2026-08-14 向美国 SEC 提交 10-K 文件，类型：年报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260814-lco-optical-chip-sec"
         }
       ],
       "lastUpdated": "2026-12-24"
@@ -457,7 +617,8 @@
           "sourceName": "IEEE Spectrum",
           "sourceUrl": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
           "impact": "自动关联至「冷板式液冷模组（Cold Plate）」节点，供产业链跟踪参考；事实以原文为准。",
-          "contributor": "通事情报源（零消耗自动映射）"
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
         }
       ],
       "lastUpdated": "2026-12-24"
@@ -545,7 +706,104 @@
           "sourceName": "浪潮信息官网新闻",
           "sourceUrl": "https://www.ieisystem.com/about/news/23977.html",
           "impact": "兆瓦级 CDU 放量同步拉高对上游大流量无泄漏屏蔽泵、板式换热器与高密盲插 UQD 快接头的可靠性门槛。",
-          "contributor": "通事情报源 × 副官核验"
+          "contributor": "通事情报源 × 副官核验",
+          "sourceType": "RSS"
+        },
+        {
+          "date": "2026-11-13",
+          "type": "代表公司动态",
+          "title": "Vertiv（VRT）：Vertiv 监管披露 · Vertiv Declares Quarterly Dividend",
+          "summary": "Vertiv 于 2026-11-13 向美国 SEC 提交 8-K 文件，类型：监管披露。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026073564/vrt-20261113.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261113-lco-cdu-sec"
+        },
+        {
+          "date": "2026-10-28",
+          "type": "代表公司动态",
+          "title": "Vertiv（VRT）：Vertiv 2026 年第三季度业绩快报 · Vertiv Reports Strong Third Quarter 2026 with Net Sales Growth of 61%, Organic Orders Growth over 100% a",
+          "summary": "Vertiv 于 2026-10-28 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067707/vrt-20261028.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261028-lco-cdu-sec"
+        },
+        {
+          "date": "2026-10-28",
+          "type": "代表公司动态",
+          "title": "Vertiv（VRT）：Vertiv 季度财报 10-Q（截至 2026-09-30）",
+          "summary": "Vertiv 于 2026-10-28 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/vrt-20260930.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261028-lco-cdu-sec-2"
+        },
+        {
+          "date": "2026-10-27",
+          "type": "代表公司动态",
+          "title": "曙光数创：2026年三季度报告",
+          "summary": "曙光数创（920808）于 2026-10-27 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225631920.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261027-lco-cdu-cninfo"
+        },
+        {
+          "date": "2026-10-27",
+          "type": "代表公司动态",
+          "title": "Vertiv（VRT）：Vertiv 并购/资产交易公告 · Vertiv Completes Acquisition of UtilityInnovation Group",
+          "summary": "Vertiv 于 2026-10-27 向美国 SEC 提交 8-K 文件，类型：并购/资产处置。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067393/vrt-20261027.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261027-lco-cdu-sec"
+        },
+        {
+          "date": "2026-10-15",
+          "type": "代表公司动态",
+          "title": "曙光数创：对外投资暨关联交易的公告",
+          "summary": "曙光数创（920808）于 2026-10-15 在巨潮资讯披露公告，类型：扩产/投资。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225607315.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261015-lco-cdu-cninfo"
+        },
+        {
+          "date": "2026-08-25",
+          "type": "代表公司动态",
+          "title": "曙光数创：2026年半年度报告",
+          "summary": "曙光数创（920808）于 2026-08-25 在巨潮资讯披露公告，类型：半年报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225507628.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260825-lco-cdu-cninfo"
+        },
+        {
+          "date": "2026-04-24",
+          "type": "代表公司动态",
+          "title": "曙光数创：2026年一季度报告",
+          "summary": "曙光数创（920808）于 2026-04-24 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225197148.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260424-lco-cdu-cninfo"
         }
       ],
       "lastUpdated": "2026-11-20"
@@ -719,7 +977,8 @@
           "sourceName": "钛媒体",
           "sourceUrl": "https://tmtpost.com/8251652.html",
           "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以原文为准。",
-          "contributor": "通事情报源（零消耗自动映射）"
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
         },
         {
           "id": "sig-20261214-lco-optical-module-48",
@@ -730,7 +989,56 @@
           "sourceName": "Fibre Systems (Optical Networking)",
           "sourceUrl": "https://fibre-systems.com/article/maximising-gpu-use-requires-scalable-reliable-power-efficient-optical-backbone",
           "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以原文为准。",
-          "contributor": "通事情报源（零消耗自动映射）"
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "date": "2026-10-30",
+          "type": "代表公司动态",
+          "title": "新易盛：2026年三季度报告",
+          "summary": "新易盛（300502）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225642947.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261030-lco-optical-module-cninfo"
+        },
+        {
+          "date": "2026-10-30",
+          "type": "代表公司动态",
+          "title": "中际旭创：2026年三季度报告",
+          "summary": "中际旭创（300308）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643953.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261030-lco-optical-module-cninfo-2"
+        },
+        {
+          "date": "2026-08-25",
+          "type": "代表公司动态",
+          "title": "新易盛：2026年半年度报告",
+          "summary": "新易盛（300502）于 2026-08-25 在巨潮资讯披露公告，类型：半年报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225499406.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260825-lco-optical-module-cninfo"
+        },
+        {
+          "date": "2026-08-22",
+          "type": "代表公司动态",
+          "title": "中际旭创：2026年半年度报告",
+          "summary": "中际旭创（300308）于 2026-08-22 在巨潮资讯披露公告，类型：半年报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225491753.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260822-lco-optical-module-cninfo"
         }
       ],
       "lastUpdated": "2026-12-24"
@@ -827,7 +1135,8 @@
           "sourceName": "东方财富网",
           "sourceUrl": "http://finance.eastmoney.com/a/202612043947639338.html",
           "impact": "提前卡位硅光 PIC 设计、纳米级自动耦合装备与保偏 FAU 的上游厂商估值弹性凸显。",
-          "contributor": "通事情报源 × 副官核验"
+          "contributor": "通事情报源 × 副官核验",
+          "sourceType": "RSS"
         }
       ],
       "lastUpdated": "2026-12-04"
@@ -907,7 +1216,32 @@
         ],
         "focusAngle": "下游机房建设偏重资产基础设施投资，早期硬科技 VC 应聚焦「OCS 全光交换机、AI 机房实时能效/热场优化软件及漏液智能监测传感」。"
       },
-      "recentSignals": [],
+      "recentSignals": [
+        {
+          "date": "2026-10-30",
+          "type": "代表公司动态",
+          "title": "Amazon（AMZN）：Amazon 季度财报 10-Q（截至 2026-09-30）",
+          "summary": "Amazon 于 2026-10-30 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「智算中心液冷系统与光网络集成」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261030-lco-dc-system-sec"
+        },
+        {
+          "date": "2026-10-29",
+          "type": "代表公司动态",
+          "title": "Amazon（AMZN）：Amazon 2026 年第三季度业绩快报 · AMAZON.COM ANNOUNCES THIRD QUARTER RESULTS",
+          "summary": "Amazon 于 2026-10-29 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20261029.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「智算中心液冷系统与光网络集成」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261029-lco-dc-system-sec"
+        }
+      ],
       "lastUpdated": "2026-12-24"
     }
   ]

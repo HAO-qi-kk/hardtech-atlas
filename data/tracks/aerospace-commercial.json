@@ -1,0 +1,1018 @@
+{
+  "id": "aerospace-commercial",
+  "code": "T06",
+  "name": "商业航天与航空装备",
+  "shortName": "商业航天与航空",
+  "accent": "#DC2626",
+  "overview": "低轨卫星互联网星座组网、可重复使用运载火箭与低空经济，正在把航天航空从少量型号研制推向批量化制造。上游高温合金、碳纤维复材与航电器件决定成本与性能上限，中游发动机、火箭、卫星与机体的批产能力决定星座和机队的交付节奏。",
+  "valueChainInsight": "整机总装环节以主机厂体系为主，早期 VC 更值得关注能跨型号复用、具备批产降本空间的环节：高温合金与复材构件、星载电子与宇航级元器件、火箭动力与卫星平台的低成本批产，以及卫星通信导航、遥感与低空运营等下游应用。",
+  "layers": [
+    {
+      "id": "upstream",
+      "name": "上游 · 高温合金、复材与航电器件",
+      "shortName": "上游"
+    },
+    {
+      "id": "midstream",
+      "name": "中游 · 发动机、火箭、卫星、无人机与机体",
+      "shortName": "中游"
+    },
+    {
+      "id": "downstream",
+      "name": "下游 · 卫星通信导航、遥感与低空运营",
+      "shortName": "下游"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "aero-superalloy",
+      "name": "高温合金与航空特种金属（钛合金 / 锻铸件）",
+      "enName": "Superalloys, Titanium & Aerospace Forgings",
+      "layer": "upstream",
+      "oneLiner": "航空发动机热端部件、火箭发动机与机体承力结构所依赖的高温合金、钛合金及大型锻铸件，决定耐温等级、疲劳寿命与批产一致性。",
+      "subSegments": [
+        "镍基高温合金（涡轮盘 / 叶片）",
+        "钛合金结构件与紧固件",
+        "航空发动机环形锻件",
+        "大型模锻件与精密铸件"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "高",
+      "vcOpportunity": "结构性机会",
+      "upstreamIds": [],
+      "downstreamIds": [
+        "aero-engine",
+        "aero-rocket",
+        "aero-airframe"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "高温合金在接近熔点的温度下长期承受离心与热疲劳载荷，成分纯净度、晶粒组织控制与大型锻件的变形均匀性直接决定寿命；钛合金需在高强度与可加工性之间兼顾，熔炼与锻造工艺窗口窄。",
+      "techRoutes": [
+        {
+          "name": "变形高温合金",
+          "principle": "通过锻造与热处理获得细晶组织，用于涡轮盘等承力热端件",
+          "advantage": "强度与疲劳性能好、工艺成熟",
+          "bottleneck": "大型盘件组织均匀性与探伤要求高",
+          "maturity": "成熟量产"
+        },
+        {
+          "name": "铸造 / 单晶高温合金",
+          "principle": "定向凝固或单晶铸造消除晶界，用于涡轮叶片",
+          "advantage": "耐温能力更高",
+          "bottleneck": "单晶成品率与复杂冷却内腔铸造难度大",
+          "maturity": "加速替代"
+        },
+        {
+          "name": "粉末高温合金与增材制造",
+          "principle": "粉末冶金或金属 3D 打印成形复杂构件",
+          "advantage": "可成形复杂结构、减少材料浪费",
+          "bottleneck": "粉末纯净度与缺陷控制要求严苛",
+          "maturity": "小批量产"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "精密铸件（PCC）",
+          "ATI",
+          "卡朋特科技（Carpenter Technology）"
+        ],
+        "domesticListed": [
+          "钢研高纳",
+          "图南股份",
+          "西部超导",
+          "航宇科技",
+          "航材股份",
+          "中航重机",
+          "三角防务"
+        ],
+        "domesticPrivate": []
+      },
+      "localizationDetail": "国内高温合金与钛合金已形成较完整的熔炼、锻造产业链，航空发动机与商业航天需求带动批产扩能；高端单晶叶片、大尺寸盘件的长寿命一致性与批次稳定性仍是主要追赶方向。",
+      "vcThesis": {
+        "keyMetrics": [
+          "批次成分与组织一致性及探伤合格率",
+          "主机厂或发动机厂的定型与批量供货记录",
+          "产能爬坡后的单位成本变化"
+        ],
+        "redFlags": [
+          "仅有试样或小批交付、缺乏定型型号",
+          "依赖外购坯料、缺乏熔炼自控能力"
+        ],
+        "focusAngle": "关注面向商业航天与航空发动机批产的高温合金、环形锻件与钛合金精密构件，以及金属增材制造的航空级工艺。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "aero-composites",
+      "name": "碳纤维复合材料与航空结构材料",
+      "enName": "Carbon Fiber Composites & Aerospace Structural Materials",
+      "layer": "upstream",
+      "oneLiner": "用于飞机机体、卫星结构、火箭整流罩与无人机的碳纤维及其复合材料构件，以及隐身与热防护等特种功能材料。",
+      "subSegments": [
+        "高性能碳纤维原丝与织物",
+        "航空复合材料预浸料",
+        "复合材料结构件与蜂窝夹层",
+        "隐身与热防护功能材料"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "高",
+      "vcOpportunity": "黄金切入",
+      "upstreamIds": [],
+      "downstreamIds": [
+        "aero-satellite",
+        "aero-airframe",
+        "aero-drone",
+        "aero-rocket"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "高性能碳纤维要求原丝缺陷极少且碳化过程张力与温度精确可控；复合材料构件的铺层、固化与无损检测决定孔隙率与层间强度，大尺寸整体成形的一致性是批产难点。",
+      "techRoutes": [
+        {
+          "name": "热压罐固化",
+          "principle": "预浸料铺层后在热压罐中加压加温固化",
+          "advantage": "质量稳定、适合大型主承力件",
+          "bottleneck": "设备投资大、固化周期长",
+          "maturity": "成熟量产"
+        },
+        {
+          "name": "液体成形（RTM / VARI）",
+          "principle": "干纤维铺放后注入树脂固化",
+          "advantage": "成本较低、适合批量中小构件",
+          "bottleneck": "树脂流动与浸润控制难度高",
+          "maturity": "加速替代"
+        },
+        {
+          "name": "自动铺放（ATL / AFP）",
+          "principle": "自动铺带或铺丝提高铺层效率与精度",
+          "advantage": "效率高、适合批产",
+          "bottleneck": "设备与工艺软件依赖度高",
+          "maturity": "快速导入"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "东丽（Toray）",
+          "赫氏（Hexcel）",
+          "帝人（Teijin）"
+        ],
+        "domesticListed": [
+          "光威复材",
+          "中简科技",
+          "中复神鹰",
+          "中航高科",
+          "佳力奇",
+          "光启技术",
+          "广联航空"
+        ],
+        "domesticPrivate": []
+      },
+      "localizationDetail": "国产高性能碳纤维已在航空航天领域实现规模化应用，复合材料结构件供应商逐步进入主机厂供应链；高端预浸料体系、大尺寸整体构件与自动化铺放工艺仍在持续提升。",
+      "vcThesis": {
+        "keyMetrics": [
+          "纤维批次强度与模量离散度",
+          "复合材料构件孔隙率与无损检测合格率",
+          "主机厂批产订单与单件成本"
+        ],
+        "redFlags": [
+          "只做低端工业级纤维却包装为航空级",
+          "低估主机厂认证周期的资金占用"
+        ],
+        "focusAngle": "关注商业航天与低空飞行器带来的低成本复材批产需求，以及隐身、热防护等功能复合材料。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "aero-avionics",
+      "name": "航电、惯性导航与星载电子",
+      "enName": "Avionics, Inertial Navigation & Spaceborne Electronics",
+      "layer": "upstream",
+      "oneLiner": "飞机、火箭与卫星上的飞行控制、惯性导航、机载计算与星载电子模块，以及宇航级连接器和高可靠电子元器件。",
+      "subSegments": [
+        "惯性导航与组合导航",
+        "机载嵌入式计算机与显控",
+        "星载电子与宇航级芯片",
+        "宇航级连接器与高可靠元器件"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "高",
+      "vcOpportunity": "黄金切入",
+      "upstreamIds": [],
+      "downstreamIds": [
+        "aero-satellite",
+        "aero-rocket",
+        "aero-drone",
+        "aero-airframe"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "宇航与航空电子需在振动、温度循环与辐射环境下长期可靠工作，惯性器件的零偏稳定性、抗辐照设计与高可靠封装筛选决定系统精度与寿命。",
+      "techRoutes": [
+        {
+          "name": "激光 / 光纤陀螺惯导",
+          "principle": "利用萨格纳克效应测量角速度",
+          "advantage": "精度高、寿命长、无运动部件",
+          "bottleneck": "高精度器件成本高、体积较大",
+          "maturity": "成熟量产"
+        },
+        {
+          "name": "MEMS 惯性器件",
+          "principle": "微机电结构检测角速度与加速度",
+          "advantage": "体积小、成本低、易批量",
+          "bottleneck": "长期稳定性与温漂控制难度大",
+          "maturity": "快速放量"
+        },
+        {
+          "name": "抗辐照星载电子",
+          "principle": "通过工艺加固与系统级容错提升空间辐射耐受性",
+          "advantage": "适配低轨星座批产的成本要求",
+          "bottleneck": "商用器件筛选与在轨验证周期长",
+          "maturity": "加速导入"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "霍尼韦尔（Honeywell）",
+          "柯林斯宇航（Collins Aerospace）",
+          "赛峰（Safran）"
+        ],
+        "domesticListed": [
+          "中航机载",
+          "航天电子",
+          "智明达",
+          "晨曦航空",
+          "航天电器",
+          "理工导航",
+          "星网宇达",
+          "天奥电子",
+          "新光光电"
+        ],
+        "domesticPrivate": []
+      },
+      "localizationDetail": "国内机载计算机、惯性导航与宇航连接器已形成多家上市供应商，低轨星座批产推动宇航级电子向低成本、高可靠方向演进；高端惯性器件与抗辐照核心芯片仍有提升空间。",
+      "vcThesis": {
+        "keyMetrics": [
+          "惯性器件零偏稳定性与温度漂移",
+          "抗辐照与环境试验通过记录",
+          "星座或主机厂批产配套订单"
+        ],
+        "redFlags": [
+          "仅有地面演示、缺乏环境适应性验证",
+          "核心敏感器件完全外购"
+        ],
+        "focusAngle": "关注低轨星座批产所需的低成本星载电子、MEMS 惯导与宇航级元器件。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "aero-engine",
+      "name": "航空发动机与燃气轮机",
+      "enName": "Aero Engines & Gas Turbines",
+      "layer": "midstream",
+      "oneLiner": "军民用飞机与直升机的动力装置及其控制系统、叶片等核心部件，是航空产业链技术壁垒最高的环节之一。",
+      "subSegments": [
+        "涡扇 / 涡轴 / 涡桨发动机整机",
+        "发动机控制系统",
+        "涡轮叶片与热端部件",
+        "发动机零部件制造"
+      ],
+      "domesticStatus": "深度卡脖子",
+      "techBarrier": "极高",
+      "vcOpportunity": "结构性机会",
+      "upstreamIds": [
+        "aero-superalloy",
+        "aero-composites"
+      ],
+      "downstreamIds": [
+        "aero-airframe",
+        "aero-lowalt"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "发动机热端在高温、高压与高转速下工作，涡轮前温度提升依赖高温材料、冷却结构与涂层；整机可靠性需要长时间试车与适航验证，研制周期长。",
+      "techRoutes": [
+        {
+          "name": "大涵道比涡扇发动机",
+          "principle": "风扇提供大部分推力，兼顾推力与燃油经济性",
+          "advantage": "适合干线与支线客机",
+          "bottleneck": "高温材料、制造与适航门槛极高",
+          "maturity": "国产突破期"
+        },
+        {
+          "name": "涡轴 / 涡桨发动机",
+          "principle": "通过动力涡轮输出轴功率驱动旋翼或螺旋桨",
+          "advantage": "适合直升机与部分低空飞行器",
+          "bottleneck": "功重比与可靠性要求高",
+          "maturity": "加速替代"
+        },
+        {
+          "name": "混合电推进",
+          "principle": "燃气轮机发电或电池与电机组合驱动",
+          "advantage": "噪声与排放更低，适配低空飞行器",
+          "bottleneck": "能量密度与适航标准仍在完善",
+          "maturity": "前沿研发"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "通用电气航空航天（GE Aerospace）",
+          "罗尔斯·罗伊斯（Rolls-Royce）",
+          "普惠（Pratt & Whitney）",
+          "赛峰（Safran）"
+        ],
+        "domesticListed": [
+          "航发动力",
+          "航发控制",
+          "航发科技",
+          "航宇科技",
+          "航亚科技",
+          "应流股份"
+        ],
+        "domesticPrivate": []
+      },
+      "localizationDetail": "国内航空发动机整机以主机厂体系为主，零部件与控制系统环节已有多家上市公司配套；民用大涵道比发动机的自主研制与适航仍是长期攻坚方向。",
+      "vcThesis": {
+        "keyMetrics": [
+          "热端部件寿命与批次一致性",
+          "主机厂定型配套与批产交付",
+          "零部件业务的客户结构"
+        ],
+        "redFlags": [
+          "缺乏航空质量体系认证",
+          "以概念性新型动力替代工程验证"
+        ],
+        "focusAngle": "关注发动机热端零部件、控制系统以及低空飞行器动力等配套环节。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "aero-rocket",
+      "name": "商业运载火箭与动力",
+      "enName": "Commercial Launch Vehicles & Propulsion",
+      "layer": "midstream",
+      "oneLiner": "面向低轨星座组网的商业运载火箭整箭、液体与固体动力系统，以及可重复使用技术，核心是降低单位入轨成本并提高发射频次。",
+      "subSegments": [
+        "液体运载火箭",
+        "固体运载火箭",
+        "火箭发动机与动力组件",
+        "可重复使用与回收技术"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "极高",
+      "vcOpportunity": "黄金切入",
+      "upstreamIds": [
+        "aero-superalloy",
+        "aero-composites",
+        "aero-avionics"
+      ],
+      "downstreamIds": [
+        "aero-satcom",
+        "aero-remote-sensing"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "火箭发动机在极端温度与压力下工作，推力室冷却、涡轮泵可靠性与多次起动复用能力决定可重复使用的经济性；箭体结构轻量化与批产质量控制决定发射成功率。",
+      "techRoutes": [
+        {
+          "name": "液氧煤油发动机",
+          "principle": "液氧与煤油燃烧产生推力",
+          "advantage": "推进剂易储存、成本较低",
+          "bottleneck": "积碳与多次复用维护",
+          "maturity": "加速替代"
+        },
+        {
+          "name": "液氧甲烷发动机",
+          "principle": "液氧与甲烷燃烧，燃烧产物较清洁",
+          "advantage": "利于重复使用、便于维护",
+          "bottleneck": "甲烷发动机工程经验仍在积累",
+          "maturity": "中试验证"
+        },
+        {
+          "name": "固体火箭",
+          "principle": "固体推进剂在壳体内燃烧",
+          "advantage": "结构简单、响应快",
+          "bottleneck": "推力调节与复用能力有限",
+          "maturity": "成熟量产"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "SpaceX",
+          "Rocket Lab",
+          "蓝色起源（Blue Origin）"
+        ],
+        "domesticListed": [
+          "中天火箭",
+          "航天动力",
+          "航天科技"
+        ],
+        "domesticPrivate": [
+          "蓝箭航天",
+          "星际荣耀",
+          "天兵科技",
+          "星河动力",
+          "中科宇航"
+        ]
+      },
+      "localizationDetail": "国内商业火箭企业以未上市创业公司为主，液体发动机与可重复使用技术处于密集试验阶段；上市体系内的固体火箭、动力与航天配套企业提供产业链支撑。",
+      "vcThesis": {
+        "keyMetrics": [
+          "发动机试车记录与可靠性",
+          "入轨成功率与发射频次",
+          "单位入轨成本与复用次数"
+        ],
+        "redFlags": [
+          "只有方案宣讲、缺乏发动机试车数据",
+          "低估发射场、测控与保险等配套约束"
+        ],
+        "focusAngle": "关注液体发动机、箭体低成本制造与可重复使用相关的核心部件供应商。"
+      },
+      "recentSignals": [
+        {
+          "id": "sig-20261224-aero-rocket-318",
+          "date": "2026-12-24",
+          "type": "代表公司动态",
+          "title": "SpaceX Catches Ship and Booster in A First",
+          "summary": "SpaceX on Tuesday caught the upper stage of its Starship rocket, a day after catching the booster, the first time Elon Musk’s company has recovered both.",
+          "sourceName": "The Information",
+          "sourceUrl": "https://theinformation.com/briefings/spacex-catches-ship-booster-first",
+          "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "id": "sig-20261224-aero-rocket-310",
+          "date": "2026-12-24",
+          "type": "代表公司动态",
+          "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+          "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+          "sourceName": "Ars Technica",
+          "sourceUrl": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine",
+          "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "id": "sig-20261224-aero-rocket-309",
+          "date": "2026-12-24",
+          "type": "代表公司动态",
+          "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+          "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+          "sourceName": "CNBC Top News",
+          "sourceUrl": "https://cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+          "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "id": "sig-20261224-aero-rocket-308",
+          "date": "2026-12-24",
+          "type": "代表公司动态",
+          "title": "SpaceX Says It Throttled Starlink Internet in Ukraine",
+          "summary": "SpaceX on Wednesday acknowledged it had curbed its Starlink internet service in Ukraine earlier this year, saying it did so after learning that it was being used for drone warfare.",
+          "sourceName": "The Information",
+          "sourceUrl": "https://theinformation.com/briefings/spacex-says-throttled-starlink-internet-ukraine",
+          "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "id": "sig-20261224-aero-rocket-73",
+          "date": "2026-12-24",
+          "type": "代表公司动态",
+          "title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
+          "summary": "SpaceX has issued a lengthy explanation on why it slowed down Ukraine's Starlink internet connection.",
+          "sourceName": "Engadget",
+          "sourceUrl": "https://engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use",
+          "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "id": "sig-20261224-aero-rocket-72",
+          "date": "2026-12-24",
+          "type": "代表公司动态",
+          "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+          "summary": "Elon Musk's SpaceX acknowledged for the first time on Wednesday that it had imposed speed limits on Ukraine's use of its Starlink satellite internet service in October, saying it suspected unauthorised drone use.",
+          "sourceName": "France 24",
+          "sourceUrl": "https://france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+          "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "id": "sig-20261223-aero-rocket-322",
+          "date": "2026-12-23",
+          "type": "代表公司动态",
+          "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+          "summary": "It turns out the holy grail of rocketry is not jeweled and golden.",
+          "sourceName": "Ars Technica",
+          "sourceUrl": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas",
+          "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "id": "sig-20261223-aero-rocket-321",
+          "date": "2026-12-23",
+          "type": "技术突破",
+          "title": "SpaceX 首次成功回收 Starship 的两级",
+          "summary": "SpaceX 首次在单次任务中成功回收了 Starship 火箭的助推器和上面级。",
+          "sourceName": "Solidot",
+          "sourceUrl": "https://solidot.org/story?sid=86235",
+          "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        }
+      ],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "aero-satellite",
+      "name": "卫星制造与星载载荷",
+      "enName": "Satellite Manufacturing & Payloads",
+      "layer": "midstream",
+      "oneLiner": "通信、遥感与导航卫星的平台与有效载荷制造，低轨星座推动卫星从单件研制转向标准化、批量化生产。",
+      "subSegments": [
+        "卫星平台与整星制造",
+        "通信与遥感有效载荷",
+        "星载相控阵天线",
+        "卫星结构与地面测试设备"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "高",
+      "vcOpportunity": "黄金切入",
+      "upstreamIds": [
+        "aero-composites",
+        "aero-avionics"
+      ],
+      "downstreamIds": [
+        "aero-satcom",
+        "aero-remote-sensing"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "卫星需在真空、温度交变与辐射环境中长期工作，载荷的功耗、热控与天线波束性能相互制约；批产要求标准化接口、自动化测试与一致的元器件质量。",
+      "techRoutes": [
+        {
+          "name": "高通量通信卫星",
+          "principle": "多波束与频率复用提升单星通信容量",
+          "advantage": "单位带宽成本低",
+          "bottleneck": "载荷功耗与热控复杂",
+          "maturity": "快速放量"
+        },
+        {
+          "name": "低轨星座小卫星批产",
+          "principle": "标准化平台与流水线总装测试",
+          "advantage": "单星成本低、组网快",
+          "bottleneck": "批产质量一致性与在轨可靠性",
+          "maturity": "快速导入"
+        },
+        {
+          "name": "合成孔径雷达与光学遥感载荷",
+          "principle": "主动微波成像或高分辨率光学成像",
+          "advantage": "全天时或高分辨率观测",
+          "bottleneck": "载荷功耗、数据率与成本平衡",
+          "maturity": "成熟量产"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "SpaceX（星链）",
+          "空客防务与航天（Airbus Defence and Space）",
+          "泰雷兹阿莱尼亚宇航（Thales Alenia Space）"
+        ],
+        "domesticListed": [
+          "中国卫星",
+          "航天环宇",
+          "上海瀚讯",
+          "航天电子",
+          "雷科防务"
+        ],
+        "domesticPrivate": [
+          "银河航天",
+          "长光卫星",
+          "微纳星空"
+        ]
+      },
+      "localizationDetail": "国内卫星制造形成国家队与商业卫星公司并行格局，地面测试、结构与载荷配套企业逐步上市；低轨星座批产对低成本载荷与自动化总装测试提出新要求。",
+      "vcThesis": {
+        "keyMetrics": [
+          "单星研制成本与批产节拍",
+          "载荷在轨性能与寿命",
+          "星座客户订单与交付节奏"
+        ],
+        "redFlags": [
+          "只展示单星样机、缺乏批产能力",
+          "忽视频谱与轨道资源约束"
+        ],
+        "focusAngle": "关注星载相控阵、低成本卫星平台与地面测试装备等批产瓶颈环节。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "aero-drone",
+      "name": "无人机与低空飞行器",
+      "enName": "UAVs, eVTOL & Low-Altitude Aircraft",
+      "layer": "midstream",
+      "oneLiner": "工业级与大型无人机、电动垂直起降飞行器（eVTOL）等低空飞行器整机及其飞控、动力与任务载荷。",
+      "subSegments": [
+        "工业级与大型固定翼无人机",
+        "eVTOL 与电动航空器",
+        "飞控与导航系统",
+        "任务载荷与地面站"
+      ],
+      "domesticStatus": "基本自主",
+      "techBarrier": "高",
+      "vcOpportunity": "结构性机会",
+      "upstreamIds": [
+        "aero-composites",
+        "aero-avionics"
+      ],
+      "downstreamIds": [
+        "aero-lowalt"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "低空飞行器需要在有限能源下兼顾航程、载荷与安全冗余，电池能量密度、动力系统可靠性与飞控安全性是核心约束，适航审定周期影响商业化节奏。",
+      "techRoutes": [
+        {
+          "name": "固定翼工业无人机",
+          "principle": "依靠机翼升力实现长航时飞行",
+          "advantage": "航程长、载荷能力较强",
+          "bottleneck": "起降依赖跑道或弹射回收",
+          "maturity": "成熟量产"
+        },
+        {
+          "name": "多旋翼与复合翼无人机",
+          "principle": "旋翼垂直起降，复合翼兼顾巡航效率",
+          "advantage": "部署灵活、适合巡检物流",
+          "bottleneck": "航程与载重受限",
+          "maturity": "规模量产"
+        },
+        {
+          "name": "eVTOL 电动垂直起降",
+          "principle": "分布式电推进实现垂直起降与巡航",
+          "advantage": "噪声低、适合城市空中交通",
+          "bottleneck": "电池能量密度与适航审定",
+          "maturity": "前沿导入"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "Joby Aviation",
+          "Archer Aviation"
+        ],
+        "domesticListed": [
+          "中无人机",
+          "纵横股份",
+          "航天彩虹"
+        ],
+        "domesticPrivate": [
+          "大疆创新",
+          "峰飞航空",
+          "沃兰特航空"
+        ]
+      },
+      "localizationDetail": "国内工业无人机产业链完整、供应链自主程度高，大型无人机与 eVTOL 企业在适航审定与商业化运营方面持续推进。",
+      "vcThesis": {
+        "keyMetrics": [
+          "适航审定进度",
+          "单机成本与可靠性指标",
+          "运营客户的真实采购与复购"
+        ],
+        "redFlags": [
+          "以演示飞行替代适航与安全验证",
+          "忽视空域管理与运营资质"
+        ],
+        "focusAngle": "关注低空飞行器的飞控、动力与适航验证服务，以及工业无人机的行业应用。"
+      },
+      "recentSignals": [
+        {
+          "id": "sig-20261224-aero-drone-312",
+          "date": "2026-12-24",
+          "type": "代表公司动态",
+          "title": "SpaceX：乌克兰无人机未获得使用Starlink和Starshield服务的权限",
+          "summary": "SpaceX公司周三详细解释了为何限制乌克兰用于对抗俄罗斯的无人机系统的网速。",
+          "sourceName": "德国之声中文",
+          "sourceUrl": "https://dw.com/zh/spacex：乌克兰无人机未获得使用starlink和starshield服务的权限/a-80292515?maca=chi-rss-chi-all-1127-rdf",
+          "impact": "自动关联至「无人机与低空飞行器」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        }
+      ],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "aero-airframe",
+      "name": "飞机机体与航空结构件",
+      "enName": "Airframes & Aerostructures",
+      "layer": "midstream",
+      "oneLiner": "民用与军用飞机、直升机的整机总装，以及机身、机翼、起落架等大部件与精密结构件制造。",
+      "subSegments": [
+        "干线 / 支线飞机与直升机总装",
+        "机身机翼大部件",
+        "航空精密机加结构件",
+        "起落架与刹车系统"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "高",
+      "vcOpportunity": "结构性机会",
+      "upstreamIds": [
+        "aero-superalloy",
+        "aero-composites",
+        "aero-avionics",
+        "aero-engine"
+      ],
+      "downstreamIds": [
+        "aero-lowalt"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "机体结构需在轻量化前提下满足疲劳、损伤容限与鸟撞等安全要求，大型整体结构件的加工变形控制与装配精度决定批产质量。",
+      "techRoutes": [
+        {
+          "name": "金属机体结构",
+          "principle": "铝合金与钛合金零件铆接或焊接装配",
+          "advantage": "工艺成熟、维修性好",
+          "bottleneck": "减重空间有限",
+          "maturity": "成熟量产"
+        },
+        {
+          "name": "复合材料机体结构",
+          "principle": "碳纤维复材整体成形制造机身机翼",
+          "advantage": "减重明显、耐疲劳",
+          "bottleneck": "制造成本与损伤检测要求高",
+          "maturity": "快速放量"
+        },
+        {
+          "name": "大型整体机加结构件",
+          "principle": "从整体毛坯数控加工出整体框梁",
+          "advantage": "零件数量少、结构效率高",
+          "bottleneck": "材料利用率低、加工变形控制难",
+          "maturity": "成熟量产"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "波音（Boeing）",
+          "空客（Airbus）",
+          "势必锐航空系统（Spirit AeroSystems）"
+        ],
+        "domesticListed": [
+          "中航西飞",
+          "中航沈飞",
+          "中航成飞",
+          "洪都航空",
+          "中直股份",
+          "爱乐达",
+          "迈信林",
+          "北摩高科",
+          "炼石航空",
+          "江航装备"
+        ],
+        "domesticPrivate": []
+      },
+      "localizationDetail": "国产干线与支线客机已投入商业运营，机体大部件与精密结构件形成较完整的国内配套体系；民用飞机批产爬坡与供应链效率仍是关注重点。",
+      "vcThesis": {
+        "keyMetrics": [
+          "主机厂批产交付节奏",
+          "结构件加工合格率与交付准时率",
+          "单一客户依赖度"
+        ],
+        "redFlags": [
+          "过度依赖单一型号订单",
+          "缺乏航空质量体系与特种工艺认证"
+        ],
+        "focusAngle": "关注民机批产带来的结构件、起落架与刹车系统等配套机会。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "aero-satcom",
+      "name": "卫星通信与卫星导航应用",
+      "enName": "Satellite Communications & Navigation Applications",
+      "layer": "downstream",
+      "oneLiner": "卫星通信运营、卫星互联网终端与地面设备，以及北斗等卫星导航芯片、终端与高精度定位服务。",
+      "subSegments": [
+        "卫星通信运营与卫星互联网",
+        "卫星通信终端与地面站设备",
+        "北斗导航芯片与终端",
+        "高精度定位服务"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "高",
+      "vcOpportunity": "黄金切入",
+      "upstreamIds": [
+        "aero-satellite",
+        "aero-rocket"
+      ],
+      "downstreamIds": [],
+      "crossLinks": [],
+      "physicsBottleneck": "低轨卫星通信要求终端天线在卫星快速过顶时保持跟踪，相控阵天线的成本、功耗与散热决定普及速度；高精度导航依赖增强系统与多频信号处理。",
+      "techRoutes": [
+        {
+          "name": "高轨卫星通信",
+          "principle": "地球静止轨道卫星覆盖广域",
+          "advantage": "单星覆盖大、系统稳定",
+          "bottleneck": "时延较高",
+          "maturity": "成熟量产"
+        },
+        {
+          "name": "低轨卫星互联网",
+          "principle": "低轨星座提供低时延宽带接入",
+          "advantage": "时延低、覆盖全球",
+          "bottleneck": "星座规模与终端成本要求高",
+          "maturity": "快速导入"
+        },
+        {
+          "name": "北斗高精度定位",
+          "principle": "多频信号结合地基或星基增强实现高精度定位",
+          "advantage": "精度高、应用广",
+          "bottleneck": "增强网络覆盖与终端成本",
+          "maturity": "规模量产"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "SpaceX（星链）",
+          "Viasat",
+          "铱星（Iridium）"
+        ],
+        "domesticListed": [
+          "中国卫通",
+          "海格通信",
+          "华力创通",
+          "北斗星通",
+          "华测导航",
+          "司南导航",
+          "合众思壮",
+          "振芯科技"
+        ],
+        "domesticPrivate": []
+      },
+      "localizationDetail": "北斗导航芯片、终端与高精度应用已形成完整产业链并规模化应用；低轨卫星互联网处于建设与终端降本阶段。",
+      "vcThesis": {
+        "keyMetrics": [
+          "终端成本与功耗",
+          "在网用户与运营收入",
+          "高精度服务的行业客户复购"
+        ],
+        "redFlags": [
+          "依赖补贴的终端出货",
+          "缺乏频谱与运营资质"
+        ],
+        "focusAngle": "关注低轨卫星互联网终端相控阵天线与北斗高精度行业应用。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "aero-remote-sensing",
+      "name": "卫星遥感与时空信息服务",
+      "enName": "Remote Sensing & Geospatial Services",
+      "layer": "downstream",
+      "oneLiner": "基于光学、雷达等遥感卫星数据的处理、解译与时空信息平台，服务自然资源、农业、应急与数字地球等场景。",
+      "subSegments": [
+        "遥感数据处理与解译",
+        "数字地球与时空大数据平台",
+        "卫星测控与地面系统",
+        "行业遥感应用服务"
+      ],
+      "domesticStatus": "基本自主",
+      "techBarrier": "中",
+      "vcOpportunity": "结构性机会",
+      "upstreamIds": [
+        "aero-satellite"
+      ],
+      "downstreamIds": [],
+      "crossLinks": [],
+      "physicsBottleneck": "遥感数据量大、重访周期与分辨率相互制约，云层遮挡影响光学成像；数据解译精度依赖样本与算法，商业化取决于行业客户的持续付费。",
+      "techRoutes": [
+        {
+          "name": "光学遥感",
+          "principle": "被动接收地物反射光成像",
+          "advantage": "图像直观、分辨率高",
+          "bottleneck": "受云层与光照影响",
+          "maturity": "成熟量产"
+        },
+        {
+          "name": "合成孔径雷达遥感",
+          "principle": "主动发射微波并接收回波成像",
+          "advantage": "全天时全天候",
+          "bottleneck": "图像解译门槛较高",
+          "maturity": "快速放量"
+        },
+        {
+          "name": "AI 遥感解译平台",
+          "principle": "用深度学习自动识别地物与变化",
+          "advantage": "处理效率高",
+          "bottleneck": "样本标注与泛化能力",
+          "maturity": "快速导入"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "Maxar",
+          "Planet Labs"
+        ],
+        "domesticListed": [
+          "中科星图",
+          "超图软件"
+        ],
+        "domesticPrivate": [
+          "长光卫星"
+        ]
+      },
+      "localizationDetail": "国内遥感卫星数据源持续丰富，数字地球与时空信息平台企业已上市；行业应用的标准化产品与持续付费模式仍在培育。",
+      "vcThesis": {
+        "keyMetrics": [
+          "数据获取成本与更新频率",
+          "行业客户续约率",
+          "标准化产品收入占比"
+        ],
+        "redFlags": [
+          "项目制收入为主、缺乏可复制产品",
+          "数据源依赖单一"
+        ],
+        "focusAngle": "关注遥感 AI 解译与时空大数据平台在行业场景的产品化。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "aero-lowalt",
+      "name": "低空经济运营与航空维修保障",
+      "enName": "Low-Altitude Operations & Aviation MRO",
+      "layer": "downstream",
+      "oneLiner": "低空飞行的运营服务、空域管理与基础设施，以及飞机的维修、检测与地面保障装备。",
+      "subSegments": [
+        "低空运营与物流巡检服务",
+        "低空空管与监视系统",
+        "航空维修与检测（MRO）",
+        "机场地面保障装备"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "中",
+      "vcOpportunity": "结构性机会",
+      "upstreamIds": [
+        "aero-drone",
+        "aero-airframe",
+        "aero-engine"
+      ],
+      "downstreamIds": [],
+      "crossLinks": [],
+      "physicsBottleneck": "低空运营依赖空域划设、通信监视与安全监管体系，规模化需要基础设施与运营资质配套；航空维修则受制于维修资质、零部件供应与技术资料授权。",
+      "techRoutes": [
+        {
+          "name": "低空监视与管理系统",
+          "principle": "融合雷达、广播式自动相关监视与通信实现对低空目标的监视调度",
+          "advantage": "支撑规模化低空飞行安全",
+          "bottleneck": "跨区域数据互通与标准仍在完善",
+          "maturity": "示范试点"
+        },
+        {
+          "name": "航空维修与部附件修理",
+          "principle": "对机体、发动机与部附件进行检测、修理与翻修",
+          "advantage": "存量机队带来稳定需求",
+          "bottleneck": "资质与技术资料门槛高",
+          "maturity": "成熟量产"
+        },
+        {
+          "name": "机场地面保障装备",
+          "principle": "电源、气源、牵引与除冰等地面设备",
+          "advantage": "需求稳定",
+          "bottleneck": "电动化与智能化升级",
+          "maturity": "成熟量产"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "汉莎技术（Lufthansa Technik）",
+          "标准宇航（StandardAero）"
+        ],
+        "domesticListed": [
+          "航新科技",
+          "海特高新",
+          "威海广泰",
+          "莱斯信息"
+        ],
+        "domesticPrivate": []
+      },
+      "localizationDetail": "国内低空经济处于政策试点与基础设施布局阶段，航空维修与地面保障装备已有多家上市企业；低空运营的商业模式与盈利能力仍待验证。",
+      "vcThesis": {
+        "keyMetrics": [
+          "运营服务的真实订单",
+          "空管系统的区域落地项目",
+          "维修业务的资质与客户结构"
+        ],
+        "redFlags": [
+          "以政策概念替代真实运营收入",
+          "忽视安全责任与保险成本"
+        ],
+        "focusAngle": "关注低空监视管理、航空维修与地面保障等确定性较强的配套环节。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-25"
+    }
+  ]
+}

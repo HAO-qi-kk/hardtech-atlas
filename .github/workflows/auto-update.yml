@@ -45,12 +45,15 @@ jobs:
         run: |
           python3 - <<'PY'
           import json, pathlib
-          for p in ["data/updates.json", "data/manifest.json", "data/node_keywords.json", *map(str, pathlib.Path("data/tracks").glob("*.json"))]:
+          for p in ["data/updates.json", "data/manifest.json", "data/node_keywords.json", "data/ecosystem_companies.json", "data/growth_state.json", *map(str, pathlib.Path("data/tracks").glob("*.json"))]:
               json.loads(pathlib.Path(p).read_text(encoding="utf-8"))
           txt = pathlib.Path("data/bundle.js").read_text(encoding="utf-8")
           json.loads(txt.split("=", 1)[1].strip().rstrip(";").strip())
           print("data files valid")
           PY
+
+      - name: Run unit tests
+        run: python3 -m unittest discover -s tests
 
       - name: Commit and push if changed
         if: ${{ github.event.inputs.dry_run != 'true' }}

@@ -1,0 +1,1318 @@
+{
+  "id": "industrial-software-eda",
+  "code": "T08",
+  "name": "工业软件与 EDA / 基础软件",
+  "shortName": "工业软件与 EDA",
+  "accent": "#4F46E5",
+  "overview": "工业软件与基础软件是制造业数字化与芯片设计自主可控的底座：上游包括 EDA 与半导体 IP、操作系统和数据库，中游包括 CAD/CAE 研发设计、工业控制与制造执行软件以及 AI 基础模型，下游延伸到智能工厂、网络安全与企业级应用。",
+  "valueChainInsight": "基础软件与工业软件的壁垒来自长期工程经验积累、工艺与行业知识沉淀以及生态兼容，早期 VC 更关注国产替代空间大、客户切换意愿增强的 EDA 点工具、CAE 仿真、工业控制软件与安全软件。",
+  "layers": [
+    {
+      "id": "upstream",
+      "name": "上游 · EDA / IP、操作系统与数据库",
+      "shortName": "上游"
+    },
+    {
+      "id": "midstream",
+      "name": "中游 · CAD / CAE、工业控制软件与 AI 基础模型",
+      "shortName": "中游"
+    },
+    {
+      "id": "downstream",
+      "name": "下游 · 智能工厂、网络安全与企业应用",
+      "shortName": "下游"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "sw-eda-ip",
+      "name": "EDA 电子设计自动化与半导体 IP",
+      "enName": "EDA & Semiconductor IP",
+      "layer": "upstream",
+      "oneLiner": "用于芯片设计、仿真、验证、物理实现与制造良率分析的 EDA 工具，以及可复用的处理器、接口等半导体 IP。",
+      "subSegments": [
+        "模拟 / 数字芯片设计 EDA",
+        "器件建模与晶圆级电性测试 EDA",
+        "芯片验证与签核工具",
+        "处理器与接口半导体 IP"
+      ],
+      "domesticStatus": "深度卡脖子",
+      "techBarrier": "极高",
+      "vcOpportunity": "黄金切入",
+      "upstreamIds": [],
+      "downstreamIds": [
+        "sw-cad-cae",
+        "sw-smart-factory"
+      ],
+      "crossLinks": [
+        {
+          "trackId": "semi-equipment-parts",
+          "nodeId": "semi-fab-line",
+          "reason": "EDA 与晶圆制造工艺协同，工艺设计套件（PDK）依赖产线工艺数据。"
+        }
+      ],
+      "physicsBottleneck": "EDA 需要将电路物理效应抽象为可计算模型，并在数十亿晶体管规模下保证求解精度与速度；工具链完整性与先进工艺 PDK 生态是核心壁垒。",
+      "techRoutes": [
+        {
+          "name": "点工具突破",
+          "principle": "聚焦仿真、版图或良率分析等单点环节做到可用",
+          "advantage": "切入快、易形成差异化",
+          "bottleneck": "难以覆盖全流程",
+          "maturity": "加速替代"
+        },
+        {
+          "name": "全流程 EDA 平台",
+          "principle": "覆盖设计、验证、物理实现与签核的完整工具链",
+          "advantage": "客户粘性强",
+          "bottleneck": "研发投入大、生态建设周期长",
+          "maturity": "国产突破期"
+        },
+        {
+          "name": "半导体 IP 授权",
+          "principle": "提供经过硅验证的可复用功能模块",
+          "advantage": "缩短芯片设计周期",
+          "bottleneck": "先进工艺适配与生态认证",
+          "maturity": "加速替代"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "新思科技（Synopsys）",
+          "铿腾电子（Cadence）",
+          "西门子 EDA（Siemens EDA）",
+          "Arm"
+        ],
+        "domesticListed": [
+          "华大九天",
+          "概伦电子",
+          "广立微",
+          "芯原股份",
+          "灿芯股份"
+        ],
+        "domesticPrivate": []
+      },
+      "localizationDetail": "国产 EDA 在部分点工具上已实现商用并进入晶圆厂与设计公司流程，全流程数字设计工具与先进制程支持仍在追赶；半导体 IP 企业已具备多工艺节点授权能力。",
+      "vcThesis": {
+        "keyMetrics": [
+          "工具在客户设计流程中的实际使用环节",
+          "先进工艺节点支持能力",
+          "订阅收入与客户续约"
+        ],
+        "redFlags": [
+          "仅能用于教学或低端设计",
+          "缺乏与晶圆厂 PDK 的协同"
+        ],
+        "focusAngle": "关注模拟、存储、先进封装与良率分析等国产 EDA 点工具，以及特色工艺 IP。"
+      },
+      "recentSignals": [
+        {
+          "id": "sig-20261224-sw-eda-ip-320",
+          "date": "2026-12-24",
+          "type": "代表公司动态",
+          "title": "OpenPDK: Sharing Analog and Digital Circuit Designs in Commercial EDA Flows with an Open-Source PDK Development Kit",
+          "summary": "论文摘要：Publishing analog circuits raises two concerns: redistribution rights and usability without the original process design kit (PDK).",
+          "sourceName": "arXiv cs.AR",
+          "sourceUrl": "https://arxiv.org/abs/2612.38515",
+          "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "date": "2026-12-17",
+          "type": "代表公司动态",
+          "title": "Synopsys（SNPS）：Synopsys 年度财报 10-K（截至 2026-10-31）",
+          "summary": "Synopsys 于 2026-12-17 向美国 SEC 提交 10-K 文件，类型：年报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/snps-20261031.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261217-sw-eda-ip-sec"
+        },
+        {
+          "date": "2026-12-17",
+          "type": "代表公司动态",
+          "title": "Synopsys（SNPS）：Synopsys 董事会批准股票回购授权（最高约 25 亿美元）",
+          "summary": "Synopsys 于 2026-12-17 向美国 SEC 提交 8-K 文件，类型：回购。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/883241/000119312526500401/d14631d8k.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261217-sw-eda-ip-sec-2"
+        },
+        {
+          "date": "2026-12-08",
+          "type": "代表公司动态",
+          "title": "Synopsys（SNPS）：Synopsys 季度业绩快报",
+          "summary": "Synopsys 于 2026-12-08 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275d8k.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261208-sw-eda-ip-sec"
+        },
+        {
+          "date": "2026-11-23",
+          "type": "代表公司动态",
+          "title": "Arm Holdings（ARM）：Arm Holdings 重要公告 · Arm CEO Rene Haas Affirms Long-Term Commitment to Lead Company’s Next Phase of Growth",
+          "summary": "Arm Holdings 于 2026-11-23 向美国 SEC 提交 6-K 文件，类型：重要公告。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000155/arm-20261123.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261123-sw-eda-ip-sec"
+        },
+        {
+          "date": "2026-11-04",
+          "type": "代表公司动态",
+          "title": "Arm Holdings（ARM）：Arm Holdings 重要公告 · Arm Holdings plc Reports Results for the Second Quarter of the Fiscal Year Ending 2027",
+          "summary": "Arm Holdings 于 2026-11-04 向美国 SEC 提交 6-K 文件，类型：重要公告。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000141/arm-20261104.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261104-sw-eda-ip-sec"
+        },
+        {
+          "date": "2026-11-02",
+          "type": "代表公司动态",
+          "title": "华大九天：关于对外投资暨收购奇捷科技（深圳）有限公司控制权的公告",
+          "summary": "华大九天（301269）于 2026-11-02 在巨潮资讯披露公告，类型：扩产/投资。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-11-02/1225650496.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261102-sw-eda-ip-cninfo"
+        },
+        {
+          "date": "2026-10-30",
+          "type": "代表公司动态",
+          "title": "华大九天：2026年三季度报告",
+          "summary": "华大九天（301269）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641220.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261030-sw-eda-ip-cninfo"
+        },
+        {
+          "date": "2026-10-28",
+          "type": "代表公司动态",
+          "title": "Cadence（CDNS）：Cadence 季度财报 10-Q（截至 2026-09-30）",
+          "summary": "Cadence 于 2026-10-28 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000121/cdns-20260930.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261028-sw-eda-ip-sec"
+        },
+        {
+          "date": "2026-10-26",
+          "type": "代表公司动态",
+          "title": "Cadence（CDNS）：Cadence 2026 年第三季度业绩快报 · Cadence Reports Third Quarter 2026 Financial Results",
+          "summary": "Cadence 于 2026-10-26 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000116/cdns-20261023.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261026-sw-eda-ip-sec"
+        },
+        {
+          "date": "2026-10-13",
+          "type": "代表公司动态",
+          "title": "华大九天：关于终止投资合肥中湾聚芯创业投资基金合伙企业（有限合伙）暨关联交易的公告",
+          "summary": "华大九天（301269）于 2026-10-13 在巨潮资讯披露公告，类型：扩产/投资。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-13/1225604132.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261013-sw-eda-ip-cninfo"
+        },
+        {
+          "date": "2026-10-05",
+          "type": "代表公司动态",
+          "title": "Synopsys（SNPS）：Synopsys 签订加速股票回购协议（约 10 亿美元）",
+          "summary": "Synopsys 于 2026-10-05 向美国 SEC 提交 8-K 文件，类型：回购。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/883241/000119312526413359/d830308d8k.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261005-sw-eda-ip-sec"
+        },
+        {
+          "date": "2026-08-29",
+          "type": "代表公司动态",
+          "title": "华大九天：2026年半年度报告",
+          "summary": "华大九天（301269）于 2026-08-29 在巨潮资讯披露公告，类型：半年报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225525615.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260829-sw-eda-ip-cninfo"
+        },
+        {
+          "date": "2026-07-29",
+          "type": "代表公司动态",
+          "title": "Arm Holdings（ARM）：Arm Holdings 重要公告 · Arm Holdings plc Reports Results for the First Quarter of the Fiscal Year Ending 2027",
+          "summary": "Arm Holdings 于 2026-07-29 向美国 SEC 提交 6-K 文件，类型：重要公告。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000113/arm-20260729.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260729-sw-eda-ip-sec"
+        },
+        {
+          "date": "2026-07-29",
+          "type": "代表公司动态",
+          "title": "Cadence（CDNS）：Cadence 季度财报 10-Q（截至 2026-06-30）",
+          "summary": "Cadence 于 2026-07-29 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000092/cdns-20260630.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260729-sw-eda-ip-sec-2"
+        },
+        {
+          "date": "2026-07-27",
+          "type": "代表公司动态",
+          "title": "Cadence（CDNS）：Cadence 2026 年第二季度业绩快报 · Cadence Reports Second Quarter 2026 Financial Results",
+          "summary": "Cadence 于 2026-07-27 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000089/cdns-20260727.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260727-sw-eda-ip-sec"
+        },
+        {
+          "date": "2026-05-26",
+          "type": "代表公司动态",
+          "title": "Arm Holdings（ARM）：Arm Holdings 年度财报 20-F（截至 2026-03-31）",
+          "summary": "Arm Holdings 于 2026-05-26 向美国 SEC 提交 20-F 文件，类型：年报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260526-sw-eda-ip-sec"
+        }
+      ],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "sw-os",
+      "name": "操作系统与基础中间件",
+      "enName": "Operating Systems & Middleware",
+      "layer": "upstream",
+      "oneLiner": "服务器、桌面、工业与嵌入式操作系统，以及连接应用与系统的基础中间件，是信创与工业控制系统的软件底座。",
+      "subSegments": [
+        "服务器与桌面操作系统",
+        "工业与嵌入式实时操作系统",
+        "中间件",
+        "虚拟化与云基础软件"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "高",
+      "vcOpportunity": "结构性机会",
+      "upstreamIds": [],
+      "downstreamIds": [
+        "sw-industrial-control",
+        "sw-cybersecurity",
+        "sw-enterprise-apps"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "操作系统的难点在于硬件生态适配、驱动兼容、长期稳定性与安全，工业场景还要求实时性与确定性；生态迁移成本决定客户替换速度。",
+      "techRoutes": [
+        {
+          "name": "通用服务器 / 桌面操作系统",
+          "principle": "基于 Linux 等内核构建面向政企的操作系统",
+          "advantage": "生态逐步完善",
+          "bottleneck": "应用与外设兼容性",
+          "maturity": "加速替代"
+        },
+        {
+          "name": "实时操作系统（RTOS）",
+          "principle": "以确定性调度满足工业控制实时要求",
+          "advantage": "实时性强、资源占用小",
+          "bottleneck": "工业生态与认证",
+          "maturity": "加速替代"
+        },
+        {
+          "name": "云原生与虚拟化平台",
+          "principle": "通过虚拟化与容器编排管理计算资源",
+          "advantage": "资源利用率高",
+          "bottleneck": "大规模稳定性与运维复杂度",
+          "maturity": "快速放量"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "微软（Microsoft）",
+          "红帽（Red Hat）",
+          "风河（Wind River）"
+        ],
+        "domesticListed": [
+          "中国软件",
+          "麒麟信安",
+          "太极股份",
+          "中科创达",
+          "诚迈科技",
+          "卓易信息",
+          "宝兰德",
+          "普元信息"
+        ],
+        "domesticPrivate": [
+          "华为（鸿蒙 / 欧拉）"
+        ]
+      },
+      "localizationDetail": "国产操作系统在党政与关键行业信创替换中持续推进，嵌入式与工业操作系统也在智能终端和工业控制中扩展；通用生态与开发者规模仍需长期建设。",
+      "vcThesis": {
+        "keyMetrics": [
+          "生态适配的软硬件数量",
+          "行业客户替换进度",
+          "订阅与服务收入"
+        ],
+        "redFlags": [
+          "缺乏生态、只做界面包装",
+          "过度依赖单一信创采购周期"
+        ],
+        "focusAngle": "关注工业实时操作系统、嵌入式操作系统与基础中间件。"
+      },
+      "recentSignals": [
+        {
+          "date": "2026-11-03",
+          "type": "代表公司动态",
+          "title": "Apple（AAPL）：Apple 年度财报 10-K（截至 2026-09-26）",
+          "summary": "Apple 于 2026-11-03 向美国 SEC 提交 10-K 文件，类型：年报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「操作系统与基础中间件」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261103-sw-os-sec"
+        },
+        {
+          "date": "2026-11-02",
+          "type": "代表公司动态",
+          "title": "Apple（AAPL）：Apple 2026 年第四季度业绩快报 · Apple reports fourth quarter results（营收 1145 亿美元，同比增 12%）",
+          "summary": "Apple 于 2026-11-02 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/aapl-20261102.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「操作系统与基础中间件」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261102-sw-os-sec"
+        },
+        {
+          "date": "2026-07-31",
+          "type": "代表公司动态",
+          "title": "Apple（AAPL）：Apple 季度财报 10-Q（截至 2026-06-27）",
+          "summary": "Apple 于 2026-07-31 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「操作系统与基础中间件」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260731-sw-os-sec"
+        }
+      ],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "sw-database",
+      "name": "数据库与数据基础软件",
+      "enName": "Databases & Data Infrastructure Software",
+      "layer": "upstream",
+      "oneLiner": "关系型、分布式与大数据基础软件，支撑金融、电信、政务与工业场景的核心交易与数据分析。",
+      "subSegments": [
+        "集中式关系型数据库",
+        "分布式数据库",
+        "大数据基础平台",
+        "时序与工业数据库"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "高",
+      "vcOpportunity": "结构性机会",
+      "upstreamIds": [],
+      "downstreamIds": [
+        "sw-enterprise-apps",
+        "sw-smart-factory"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "数据库需要在高并发下保证事务一致性、可靠性与性能，分布式架构还要处理一致性与扩展性的权衡；核心系统迁移对兼容性与稳定性要求极高。",
+      "techRoutes": [
+        {
+          "name": "集中式关系型数据库",
+          "principle": "单机或主备架构处理事务",
+          "advantage": "成熟稳定",
+          "bottleneck": "扩展能力有限",
+          "maturity": "加速替代"
+        },
+        {
+          "name": "分布式数据库",
+          "principle": "数据分片与多副本实现水平扩展",
+          "advantage": "扩展性强、适合大规模业务",
+          "bottleneck": "分布式事务性能与运维复杂",
+          "maturity": "快速放量"
+        },
+        {
+          "name": "云原生数据库",
+          "principle": "存算分离并与云平台弹性结合",
+          "advantage": "弹性好、运维简化",
+          "bottleneck": "依赖云基础设施",
+          "maturity": "快速导入"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "甲骨文（Oracle）",
+          "微软（Microsoft）",
+          "IBM"
+        ],
+        "domesticListed": [
+          "达梦数据",
+          "星环科技",
+          "海量数据",
+          "太极股份"
+        ],
+        "domesticPrivate": [
+          "华为（GaussDB）",
+          "蚂蚁集团（OceanBase）",
+          "平凯星辰（TiDB）"
+        ]
+      },
+      "localizationDetail": "国产数据库在金融、电信与政务核心系统中逐步替换海外产品，分布式与云原生路线发展较快；生态工具、迁移服务与高端人才仍是推广关键。",
+      "vcThesis": {
+        "keyMetrics": [
+          "核心系统上线案例与稳定运行记录",
+          "兼容性与迁移工具成熟度",
+          "订阅与服务收入占比"
+        ],
+        "redFlags": [
+          "只在边缘系统使用",
+          "缺乏迁移服务能力"
+        ],
+        "focusAngle": "关注分布式数据库、工业时序数据库与数据库迁移工具。"
+      },
+      "recentSignals": [
+        {
+          "date": "2026-12-15",
+          "type": "代表公司动态",
+          "title": "Oracle（ORCL）：Oracle 季度财报 10-Q（截至 2026-11-30）",
+          "summary": "Oracle 于 2026-12-15 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「数据库与数据基础软件」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261215-sw-database-sec"
+        },
+        {
+          "date": "2026-12-14",
+          "type": "代表公司动态",
+          "title": "Oracle（ORCL）：Oracle 2027 年第二季度业绩快报",
+          "summary": "Oracle 于 2026-12-14 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「数据库与数据基础软件」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261214-sw-database-sec"
+        },
+        {
+          "date": "2026-10-28",
+          "type": "代表公司动态",
+          "title": "Oracle（ORCL）：Oracle 举办 2026 投资者日",
+          "summary": "Oracle 于 2026-10-28 向美国 SEC 提交 8-K 文件，类型：重要公告。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526435853/d75538d8k.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「数据库与数据基础软件」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261028-sw-database-sec"
+        }
+      ],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "sw-cad-cae",
+      "name": "CAD / CAE 研发设计与仿真软件",
+      "enName": "CAD / CAE Design & Simulation Software",
+      "layer": "midstream",
+      "oneLiner": "用于产品二维三维设计的 CAD 软件与用于结构、流体、电磁等物理仿真的 CAE 软件，是工业研发设计的核心工具。",
+      "subSegments": [
+        "二维 CAD",
+        "三维 CAD 与几何内核",
+        "CAE 仿真（结构 / 流体 / 电磁）",
+        "建筑与工程设计软件"
+      ],
+      "domesticStatus": "深度卡脖子",
+      "techBarrier": "极高",
+      "vcOpportunity": "黄金切入",
+      "upstreamIds": [
+        "sw-eda-ip"
+      ],
+      "downstreamIds": [
+        "sw-smart-factory"
+      ],
+      "crossLinks": [],
+      "physicsBottleneck": "三维 CAD 依赖几何内核与约束求解器的稳定性，CAE 依赖物理模型、数值算法与大规模并行求解能力；工业客户的历史数据与使用习惯形成高迁移成本。",
+      "techRoutes": [
+        {
+          "name": "二维 CAD",
+          "principle": "以二维图纸完成工程设计",
+          "advantage": "普及度高、替换难度较低",
+          "bottleneck": "功能同质化",
+          "maturity": "加速替代"
+        },
+        {
+          "name": "三维 CAD 与几何建模内核",
+          "principle": "基于几何内核进行参数化三维建模",
+          "advantage": "支持复杂产品设计",
+          "bottleneck": "内核稳定性与大型装配性能",
+          "maturity": "国产突破期"
+        },
+        {
+          "name": "多物理场 CAE 仿真",
+          "principle": "用数值方法求解结构、流体、电磁等物理方程",
+          "advantage": "减少物理试验成本",
+          "bottleneck": "求解器精度与行业验证",
+          "maturity": "国产突破期"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "达索系统（Dassault Systèmes）",
+          "西门子数字化工业软件（Siemens DISW）",
+          "欧特克（Autodesk）",
+          "Ansys"
+        ],
+        "domesticListed": [
+          "中望软件",
+          "浩辰软件",
+          "索辰科技",
+          "品茗科技",
+          "盈建科"
+        ],
+        "domesticPrivate": []
+      },
+      "localizationDetail": "国产二维 CAD 已具备较强竞争力并拓展海外市场，三维 CAD 与高端 CAE 仍以海外软件为主，国产厂商在重点行业仿真领域持续突破。",
+      "vcThesis": {
+        "keyMetrics": [
+          "几何内核自主程度",
+          "大型装配与复杂仿真案例",
+          "工业客户付费与续约"
+        ],
+        "redFlags": [
+          "基于开源内核却宣称完全自主",
+          "缺乏行业验证案例"
+        ],
+        "focusAngle": "关注三维几何内核、CAE 求解器与行业专用仿真软件。"
+      },
+      "recentSignals": [
+        {
+          "id": "sig-20261222-sw-cad-cae-76",
+          "date": "2026-12-22",
+          "type": "代表公司动态",
+          "title": "Designing Quieter Ships With Acoustic Simulation Software",
+          "summary": "No single computational method can resolve the full frequency spectrum of marine acoustics, so a hybrid of deterministic and statistical methods is essential.",
+          "sourceName": "Semiconductor Engineering",
+          "sourceUrl": "https://semiengineering.com/designing-quieter-ships-with-acoustic-simulation-software",
+          "impact": "自动关联至「CAD / CAE 研发设计与仿真软件」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "date": "2026-10-27",
+          "type": "代表公司动态",
+          "title": "中望软件：2026年第三季度报告",
+          "summary": "中望软件（688083）于 2026-10-27 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623368.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「CAD / CAE 研发设计与仿真软件」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261027-sw-cad-cae-cninfo"
+        },
+        {
+          "date": "2026-08-15",
+          "type": "代表公司动态",
+          "title": "中望软件：2026年半年度报告",
+          "summary": "中望软件（688083）于 2026-08-15 在巨潮资讯披露公告，类型：半年报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-15/1225475393.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「CAD / CAE 研发设计与仿真软件」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260815-sw-cad-cae-cninfo"
+        }
+      ],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "sw-industrial-control",
+      "name": "工业控制、PLC 与制造执行软件（MES / ERP）",
+      "enName": "Industrial Control, PLC, MES & ERP Software",
+      "layer": "midstream",
+      "oneLiner": "面向生产现场的 PLC、DCS 等工业控制系统与软件，以及连接生产与经营的制造执行系统（MES）和企业资源计划（ERP）。",
+      "subSegments": [
+        "PLC / DCS 控制系统软件",
+        "运动控制软件",
+        "制造执行系统 MES",
+        "工业 ERP"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "高",
+      "vcOpportunity": "结构性机会",
+      "upstreamIds": [
+        "sw-os"
+      ],
+      "downstreamIds": [
+        "sw-smart-factory"
+      ],
+      "crossLinks": [
+        {
+          "trackId": "embodied-ai-robotics",
+          "nodeId": "emb-actuator",
+          "reason": "运动控制软件与机器人执行器、伺服系统协同，是智能制造装备的控制核心。"
+        }
+      ],
+      "physicsBottleneck": "工业控制要求毫秒级甚至更高的实时性、长期可靠运行与抗干扰能力，控制算法与行业工艺知识积累决定性能；MES/ERP 需要深度适配企业流程。",
+      "techRoutes": [
+        {
+          "name": "DCS 分散控制系统",
+          "principle": "分布式控制器协同完成流程工业控制",
+          "advantage": "适合大型流程工业",
+          "bottleneck": "系统集成复杂",
+          "maturity": "加速替代"
+        },
+        {
+          "name": "PLC 与运动控制",
+          "principle": "可编程控制器执行逻辑与运动控制",
+          "advantage": "灵活可靠",
+          "bottleneck": "高端大型 PLC 生态壁垒高",
+          "maturity": "加速替代"
+        },
+        {
+          "name": "MES / ERP 制造运营管理",
+          "principle": "采集生产数据并管理计划、质量与资源",
+          "advantage": "提升生产透明度",
+          "bottleneck": "实施周期长、定制化高",
+          "maturity": "成熟量产"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "西门子（Siemens）",
+          "罗克韦尔自动化（Rockwell Automation）",
+          "施耐德电气（Schneider Electric）",
+          "SAP"
+        ],
+        "domesticListed": [
+          "中控技术",
+          "宝信软件",
+          "柏楚电子",
+          "鼎捷数智",
+          "赛意信息",
+          "用友网络",
+          "金蝶国际"
+        ],
+        "domesticPrivate": []
+      },
+      "localizationDetail": "国产 DCS 在流程工业中份额较高，大型 PLC 与高端运动控制仍以海外厂商为主；国产 ERP 与 MES 在制造业数字化中持续渗透。",
+      "vcThesis": {
+        "keyMetrics": [
+          "控制系统在大型项目中的应用",
+          "实时性与可靠性指标",
+          "软件与服务收入占比"
+        ],
+        "redFlags": [
+          "缺乏行业工艺 know-how",
+          "项目定制化导致难以复制"
+        ],
+        "focusAngle": "关注高端 PLC、运动控制软件与行业化 MES。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "sw-ai-foundation",
+      "name": "AI 基础模型与开发平台",
+      "enName": "AI Foundation Models & Development Platforms",
+      "layer": "midstream",
+      "oneLiner": "大语言模型、多模态模型及其训练推理平台、开发框架与行业模型服务，正在成为工业与企业软件的新智能底座。",
+      "subSegments": [
+        "通用大语言模型",
+        "多模态与视觉模型",
+        "AI 开发框架与平台",
+        "行业大模型与智能体"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "高",
+      "vcOpportunity": "结构性机会",
+      "upstreamIds": [],
+      "downstreamIds": [
+        "sw-enterprise-apps",
+        "sw-smart-factory"
+      ],
+      "crossLinks": [
+        {
+          "trackId": "ai-server-packaging",
+          "nodeId": "ai-gpu-asic",
+          "reason": "基础模型训练与推理依赖 AI 算力芯片与服务器集群。"
+        }
+      ],
+      "physicsBottleneck": "基础模型能力受训练数据质量、算力规模与算法效率共同制约，推理成本与行业落地效果决定商业化；模型迭代快，生态与应用场景是竞争关键。",
+      "techRoutes": [
+        {
+          "name": "通用大语言模型",
+          "principle": "基于海量文本预训练并通过对齐提升指令遵循能力",
+          "advantage": "通用能力强",
+          "bottleneck": "训练与推理算力成本高",
+          "maturity": "快速迭代"
+        },
+        {
+          "name": "多模态模型",
+          "principle": "统一处理文本、图像、语音等多种模态",
+          "advantage": "适配复杂场景",
+          "bottleneck": "模态对齐与数据质量",
+          "maturity": "快速迭代"
+        },
+        {
+          "name": "行业模型与智能体",
+          "principle": "在行业数据上微调并结合工具执行任务",
+          "advantage": "贴近业务价值",
+          "bottleneck": "行业数据获取与效果评估",
+          "maturity": "快速导入"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "OpenAI",
+          "谷歌（Google）",
+          "Anthropic"
+        ],
+        "domesticListed": [
+          "科大讯飞",
+          "商汤-W",
+          "智谱",
+          "MINIMAX-W",
+          "云从科技",
+          "虹软科技"
+        ],
+        "domesticPrivate": [
+          "深度求索（DeepSeek）",
+          "月之暗面"
+        ]
+      },
+      "localizationDetail": "国内多家大模型公司已上市或推进商业化，开源模型推动生态扩散；基础模型商业化收入与盈利模式仍在探索。",
+      "vcThesis": {
+        "keyMetrics": [
+          "模型能力与推理成本",
+          "企业客户付费与续约",
+          "行业落地案例"
+        ],
+        "redFlags": [
+          "缺乏差异化、依赖价格竞争",
+          "算力成本高于收入"
+        ],
+        "focusAngle": "关注行业模型、智能体平台与推理优化工具。"
+      },
+      "recentSignals": [
+        {
+          "id": "sig-20261224-sw-ai-foundation-311",
+          "date": "2026-12-24",
+          "type": "代表公司动态",
+          "title": "腾讯开源 Hy4.1 flash，混元系列迄今性价比最高的多模态模型",
+          "summary": "腾讯刚刚发布并开源了混元 Hy4.1 flash，称该版本通过进一步扩大后训练的规模，在日常办公、前端生成和电脑操作三类任务上实现了显著改进，同时维持了上一代 Hy4 flash 的定价，Hy4 的价格也没有变。",
+          "sourceName": "开源中国 OSChina",
+          "sourceUrl": "https://oschina.net/news/504513/hunyuan-hy-4-1-flash",
+          "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "id": "sig-20261223-sw-ai-foundation-74",
+          "date": "2026-12-23",
+          "type": "代表公司动态",
+          "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+          "summary": "12 月 21 日，OpenAI 发布 GPT-Ada，从芯片设计到整机建模，前沿大模型正加速走向工业研发。",
+          "sourceName": "雷峰网",
+          "sourceUrl": "https://leiphone.com/category/industrynews/SnglVzdmhInusNy0.html",
+          "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "date": "2026-11-03",
+          "type": "代表公司动态",
+          "title": "Palantir（PLTR）：Palantir 季度财报 10-Q（截至 2026-09-30）",
+          "summary": "Palantir 于 2026-11-03 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261103-sw-ai-foundation-sec"
+        },
+        {
+          "date": "2026-11-02",
+          "type": "代表公司动态",
+          "title": "Palantir（PLTR）：Palantir 2026 年第三季度业绩快报 · Palantir Reports Q3 2026 U.S. Comm Revenue Growth of 148% Y/Y and Revenue Growth of 96% Y/Y; Raises",
+          "summary": "Palantir 于 2026-11-02 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/pltr-20261102.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261102-sw-ai-foundation-sec"
+        },
+        {
+          "date": "2026-10-29",
+          "type": "代表公司动态",
+          "title": "Meta Platforms（META）：Meta Platforms 签订重大协议：强制可转换优先股发行承销协议",
+          "summary": "Meta Platforms 于 2026-10-29 向美国 SEC 提交 8-K 文件，类型：重大协议。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526438017/d183592d8k.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261029-sw-ai-foundation-sec"
+        },
+        {
+          "date": "2026-10-29",
+          "type": "代表公司动态",
+          "title": "Alphabet（GOOGL）：Alphabet 季度财报 10-Q（截至 2026-09-30）",
+          "summary": "Alphabet 于 2026-10-29 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261029-sw-ai-foundation-sec-2"
+        },
+        {
+          "date": "2026-10-28",
+          "type": "代表公司动态",
+          "title": "Alphabet（GOOGL）：Alphabet 2026 年第三季度业绩快报 · Alphabet Announces Third Quarter 2026 Results",
+          "summary": "Alphabet 于 2026-10-28 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/goog-20261028.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261028-sw-ai-foundation-sec"
+        },
+        {
+          "date": "2026-10-28",
+          "type": "代表公司动态",
+          "title": "Microsoft（MSFT）：Microsoft 第一季度业绩快报 · Microsoft Announces First Quarter Results（营收 923 亿美元，同比增 19%）",
+          "summary": "Microsoft 于 2026-10-28 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/msft-20261028.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261028-sw-ai-foundation-sec-2"
+        },
+        {
+          "date": "2026-10-28",
+          "type": "代表公司动态",
+          "title": "Microsoft（MSFT）：Microsoft 季度财报 10-Q（截至 2026-09-30）",
+          "summary": "Microsoft 于 2026-10-28 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261028-sw-ai-foundation-sec-3"
+        },
+        {
+          "date": "2026-10-28",
+          "type": "代表公司动态",
+          "title": "Microsoft（MSFT）：Microsoft 因业务分部调整重述此前报告的分部财务数据",
+          "summary": "Microsoft 于 2026-10-28 向美国 SEC 提交 8-K 文件，类型：重要公告。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436149/msft-20261028.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261028-sw-ai-foundation-sec-4"
+        },
+        {
+          "date": "2026-10-20",
+          "type": "代表公司动态",
+          "title": "科大讯飞：2026年三季度报告",
+          "summary": "科大讯飞（002230）于 2026-10-20 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-20/1225611744.pdf",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261020-sw-ai-foundation-cninfo"
+        },
+        {
+          "date": "2026-08-21",
+          "type": "代表公司动态",
+          "title": "科大讯飞：2026年半年度报告",
+          "summary": "科大讯飞（002230）于 2026-08-21 在巨潮资讯披露公告，类型：半年报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225485550.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260821-sw-ai-foundation-cninfo"
+        },
+        {
+          "date": "2026-08-04",
+          "type": "代表公司动态",
+          "title": "Palantir（PLTR）：Palantir 季度财报 10-Q（截至 2026-06-30）",
+          "summary": "Palantir 于 2026-08-04 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000041/pltr-20260630.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260804-sw-ai-foundation-sec"
+        },
+        {
+          "date": "2026-08-03",
+          "type": "代表公司动态",
+          "title": "Palantir（PLTR）：Palantir 2026 年第二季度业绩快报 · Palantir Reports Q2 2026 U.S. Comm Revenue Growth of 149% Y/Y and Revenue Growth of 93% Y/Y; Raises",
+          "summary": "Palantir 于 2026-08-03 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000039/pltr-20260803.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260803-sw-ai-foundation-sec"
+        }
+      ],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "sw-smart-factory",
+      "name": "智能工厂与工业互联网平台",
+      "enName": "Smart Factories & Industrial Internet Platforms",
+      "layer": "downstream",
+      "oneLiner": "面向工厂的工业互联网平台、数字孪生、设备联网与生产智能化解决方案，整合设计、控制与管理系统实现柔性制造。",
+      "subSegments": [
+        "工业互联网平台",
+        "数字孪生工厂",
+        "设备联网与数据采集",
+        "智能制造系统集成"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "中",
+      "vcOpportunity": "结构性机会",
+      "upstreamIds": [
+        "sw-industrial-control",
+        "sw-cad-cae",
+        "sw-ai-foundation",
+        "sw-eda-ip"
+      ],
+      "downstreamIds": [],
+      "crossLinks": [],
+      "physicsBottleneck": "工厂设备品牌与协议多样，数据采集与互联互通难度大；智能化改造需要与工艺流程深度结合，投资回报周期影响客户决策。",
+      "techRoutes": [
+        {
+          "name": "工业互联网平台",
+          "principle": "连接设备、系统与数据并提供工业应用",
+          "advantage": "促进数据共享",
+          "bottleneck": "平台标准化与行业适配",
+          "maturity": "快速放量"
+        },
+        {
+          "name": "数字孪生",
+          "principle": "构建物理工厂的虚拟映射进行仿真优化",
+          "advantage": "支持虚拟调试与优化",
+          "bottleneck": "建模成本与实时数据同步",
+          "maturity": "快速导入"
+        },
+        {
+          "name": "智能制造系统集成",
+          "principle": "集成自动化设备与软件交付整体产线",
+          "advantage": "贴近客户需求",
+          "bottleneck": "项目制交付、复制性有限",
+          "maturity": "成熟量产"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "西门子（Siemens）",
+          "罗克韦尔自动化（Rockwell Automation）",
+          "施耐德电气（Schneider Electric）"
+        ],
+        "domesticListed": [
+          "宝信软件",
+          "能科科技",
+          "中控技术",
+          "赛意信息",
+          "航天软件"
+        ],
+        "domesticPrivate": [
+          "树根互联",
+          "卡奥斯"
+        ]
+      },
+      "localizationDetail": "国内智能制造与工业互联网平台在重点行业持续落地，本土厂商依托行业客户与集成能力发展；平台标准化与规模化复制仍是挑战。",
+      "vcThesis": {
+        "keyMetrics": [
+          "标杆工厂案例与复制能力",
+          "设备连接规模与数据价值",
+          "软件收入占比"
+        ],
+        "redFlags": [
+          "以集成项目包装为平台",
+          "投资回报不清晰"
+        ],
+        "focusAngle": "关注行业数字孪生、设备数据采集与工业 AI 应用。"
+      },
+      "recentSignals": [],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "sw-cybersecurity",
+      "name": "网络安全与数据安全",
+      "enName": "Cybersecurity & Data Security",
+      "layer": "downstream",
+      "oneLiner": "网络边界安全、终端安全、云安全、数据安全与密码安全产品及服务，保障工业系统、政企与关键基础设施安全。",
+      "subSegments": [
+        "边界与网络安全",
+        "终端与云安全",
+        "数据安全",
+        "密码与身份安全",
+        "工业控制系统安全"
+      ],
+      "domesticStatus": "基本自主",
+      "techBarrier": "高",
+      "vcOpportunity": "结构性机会",
+      "upstreamIds": [
+        "sw-os"
+      ],
+      "downstreamIds": [],
+      "crossLinks": [],
+      "physicsBottleneck": "攻防对抗持续演化，安全产品需要持续的威胁情报、检测能力与响应速度；工业控制系统对实时性与可用性要求高，安全措施不能影响生产。",
+      "techRoutes": [
+        {
+          "name": "边界安全与防火墙",
+          "principle": "通过访问控制与入侵检测保护网络边界",
+          "advantage": "部署成熟",
+          "bottleneck": "难以应对内部威胁",
+          "maturity": "成熟量产"
+        },
+        {
+          "name": "零信任与身份安全",
+          "principle": "以身份为中心持续验证访问请求",
+          "advantage": "适应云与远程办公",
+          "bottleneck": "改造成本与兼容性",
+          "maturity": "快速导入"
+        },
+        {
+          "name": "数据安全与密码技术",
+          "principle": "通过加密、脱敏与访问控制保护数据",
+          "advantage": "满足合规要求",
+          "bottleneck": "性能与易用性平衡",
+          "maturity": "加速替代"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "Palo Alto Networks",
+          "CrowdStrike",
+          "Fortinet"
+        ],
+        "domesticListed": [
+          "奇安信",
+          "深信服",
+          "安恒信息",
+          "绿盟科技",
+          "启明星辰",
+          "三六零",
+          "格尔软件"
+        ],
+        "domesticPrivate": []
+      },
+      "localizationDetail": "国内网络安全市场以本土厂商为主，数据安全、云安全与工业安全成为新增长方向；行业预算与项目周期影响收入节奏。",
+      "vcThesis": {
+        "keyMetrics": [
+          "产品检测能力与威胁情报",
+          "订阅化收入占比",
+          "行业客户续约"
+        ],
+        "redFlags": [
+          "产品同质化、依赖渠道",
+          "回款周期长"
+        ],
+        "focusAngle": "关注数据安全、工业安全与 AI 安全等新兴方向。"
+      },
+      "recentSignals": [
+        {
+          "id": "sig-20261225-sw-cybersecurity-307",
+          "date": "2026-12-25",
+          "type": "代表公司动态",
+          "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+          "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+          "sourceName": "CNBC Top News",
+          "sourceUrl": "https://cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+          "impact": "自动关联至「网络安全与数据安全」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "id": "sig-20261224-sw-cybersecurity-70",
+          "date": "2026-12-24",
+          "type": "代表公司动态",
+          "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+          "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+          "sourceName": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
+          "impact": "自动关联至「网络安全与数据安全」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "id": "sig-20261224-sw-cybersecurity-69",
+          "date": "2026-12-24",
+          "type": "代表公司动态",
+          "title": "Palo Alto Networks to Buy Cybersecurity Startup Terra Security",
+          "summary": "Palo Alto Networks extended its dealmaking streak with an agreement to buy Terra Security, an Israeli startup that uses AI agents to test corporate cybersecurity defenses.",
+          "sourceName": "The Information",
+          "sourceUrl": "https://theinformation.com/briefings/palo-alto-networks-buy-cybersecurity-startup-terra-security",
+          "impact": "自动关联至「网络安全与数据安全」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        }
+      ],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "sw-enterprise-apps",
+      "name": "企业级应用与办公软件",
+      "enName": "Enterprise Applications & Office Software",
+      "layer": "downstream",
+      "oneLiner": "办公软件、协同办公、财务与企业管理应用，以及面向行业的应用软件，是企业数字化的直接使用层。",
+      "subSegments": [
+        "办公软件与文档协作",
+        "协同办公平台",
+        "财务与企业管理应用",
+        "行业应用软件"
+      ],
+      "domesticStatus": "加速替代中",
+      "techBarrier": "中",
+      "vcOpportunity": "结构性机会",
+      "upstreamIds": [
+        "sw-os",
+        "sw-database",
+        "sw-ai-foundation"
+      ],
+      "downstreamIds": [],
+      "crossLinks": [],
+      "physicsBottleneck": "企业应用的壁垒在于用户习惯、文档格式兼容与业务流程沉淀，AI 助手正在改变交互方式并重塑产品价值。",
+      "techRoutes": [
+        {
+          "name": "桌面与云办公软件",
+          "principle": "提供文档、表格与演示等办公能力并支持云协作",
+          "advantage": "用户基数大",
+          "bottleneck": "格式兼容与生态",
+          "maturity": "加速替代"
+        },
+        {
+          "name": "SaaS 协同与管理应用",
+          "principle": "通过云端订阅提供协同与管理功能",
+          "advantage": "部署快、持续迭代",
+          "bottleneck": "客户付费意愿与获客成本",
+          "maturity": "快速放量"
+        },
+        {
+          "name": "AI 原生企业应用",
+          "principle": "将大模型能力嵌入办公与业务流程",
+          "advantage": "提升知识工作效率",
+          "bottleneck": "效果稳定性与数据安全",
+          "maturity": "快速导入"
+        }
+      ],
+      "companies": {
+        "overseas": [
+          "微软（Microsoft）",
+          "Salesforce",
+          "SAP"
+        ],
+        "domesticListed": [
+          "金山办公",
+          "用友网络",
+          "金蝶国际",
+          "福昕软件",
+          "致远互联",
+          "泛微网络"
+        ],
+        "domesticPrivate": []
+      },
+      "localizationDetail": "国产办公软件在政企市场持续替代并拓展个人订阅与海外市场，企业管理软件向云订阅转型；AI 功能成为产品升级重点。",
+      "vcThesis": {
+        "keyMetrics": [
+          "订阅用户与付费转化",
+          "AI 功能使用与留存",
+          "海外收入"
+        ],
+        "redFlags": [
+          "获客成本过高",
+          "功能同质化"
+        ],
+        "focusAngle": "关注 AI 原生办公与垂直行业企业应用。"
+      },
+      "recentSignals": [
+        {
+          "date": "2026-10-28",
+          "type": "代表公司动态",
+          "title": "金山办公：金山办公2026年第三季度报告",
+          "summary": "金山办公（688111）于 2026-10-28 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630176.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「企业级应用与办公软件」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261028-sw-enterprise-apps-cninfo"
+        },
+        {
+          "date": "2026-08-20",
+          "type": "代表公司动态",
+          "title": "金山办公：金山办公2026年半年度报告",
+          "summary": "金山办公（688111）于 2026-08-20 在巨潮资讯披露公告，类型：半年报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225482678.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「企业级应用与办公软件」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260820-sw-enterprise-apps-cninfo"
+        },
+        {
+          "date": "2026-07-29",
+          "type": "代表公司动态",
+          "title": "金山办公：金山办公关于2026年半年度业绩预告的自愿性披露公告",
+          "summary": "金山办公（688111）于 2026-07-29 在巨潮资讯披露公告，类型：业绩快报/预告。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-07-29/1225444795.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「企业级应用与办公软件」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260729-sw-enterprise-apps-cninfo"
+        }
+      ],
+      "lastUpdated": "2026-12-25"
+    }
+  ]
+}

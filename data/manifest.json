@@ -1,7 +1,7 @@
 {
   "appName": "HardTech Atlas",
   "appSubtitle": "硬科技产业链交互图谱",
-  "version": "3.0.0",
+  "version": "4.0.0",
   "author": "Astor",
   "updatedAt": "2026-12-25",
   "tracks": [
@@ -49,6 +49,33 @@
       "code": "T05",
       "accent": "#D97706",
       "summary": "覆盖光刻、刻蚀、薄膜沉积、量检测、CMP/清洗整机设备，以及 EFEM/机械手、真空泵、射频电源、ESC 静电吸盘与 MFC 阀门。"
+    },
+    {
+      "id": "aerospace-commercial",
+      "file": "data/tracks/aerospace-commercial.json",
+      "name": "商业航天与航空装备",
+      "shortName": "商业航天与航空",
+      "code": "T06",
+      "accent": "#DC2626",
+      "summary": "覆盖高温合金、碳纤维复材、航电与星载电子，航空发动机、商业运载火箭、卫星制造、无人机与飞机机体，以及卫星通信导航、遥感与低空运营。"
+    },
+    {
+      "id": "medtech-biotech",
+      "file": "data/tracks/medtech-biotech.json",
+      "name": "高端医疗器械与生物制造",
+      "shortName": "高端医疗与生物制造",
+      "code": "T07",
+      "accent": "#DB2777",
+      "summary": "覆盖生物医用材料、生命科学试剂、CXO 与 AI 制药，医学影像、手术机器人、体外诊断、高值植入器械与创新药，以及基因测序与医院临床系统。"
+    },
+    {
+      "id": "industrial-software-eda",
+      "file": "data/tracks/industrial-software-eda.json",
+      "name": "工业软件与 EDA / 基础软件",
+      "shortName": "工业软件与 EDA",
+      "code": "T08",
+      "accent": "#4F46E5",
+      "summary": "覆盖 EDA 与半导体 IP、操作系统、数据库，CAD/CAE 研发设计仿真、工业控制与 MES/ERP、AI 基础模型，以及智能工厂、网络安全与企业级应用。"
     }
   ]
 }

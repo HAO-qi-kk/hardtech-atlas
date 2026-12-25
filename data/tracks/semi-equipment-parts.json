@@ -104,7 +104,56 @@
         ],
         "focusAngle": "跨刻蚀/薄膜/量测全机台通用的「平台型卖水人」，重点关注「真空机械手/VTM、高精度 Load Port 以及面向 2.5D/3D 先进封装翘曲晶圆的专用传输分选设备」。"
       },
-      "recentSignals": [],
+      "recentSignals": [
+        {
+          "date": "2026-10-30",
+          "type": "代表公司动态",
+          "title": "北方华创：2026年三季度报告",
+          "summary": "北方华创（002371）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641389.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「晶圆传输系统（EFEM / Sorter / 洁净机械手）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261030-semi-efem-robot-cninfo"
+        },
+        {
+          "date": "2026-10-16",
+          "type": "代表公司动态",
+          "title": "北方华创：关于收购北京诺合键维设备有限公司100%股权暨关联交易的公告",
+          "summary": "北方华创（002371）于 2026-10-16 在巨潮资讯披露公告，类型：并购重组。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607509.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「晶圆传输系统（EFEM / Sorter / 洁净机械手）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261016-semi-efem-robot-cninfo"
+        },
+        {
+          "date": "2026-08-26",
+          "type": "代表公司动态",
+          "title": "北方华创：2026年半年度报告",
+          "summary": "北方华创（002371）于 2026-08-26 在巨潮资讯披露公告，类型：半年报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225501903.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「晶圆传输系统（EFEM / Sorter / 洁净机械手）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260826-semi-efem-robot-cninfo"
+        },
+        {
+          "date": "2026-04-30",
+          "type": "代表公司动态",
+          "title": "北方华创：2026年一季度报告",
+          "summary": "北方华创（002371）于 2026-04-30 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225259650.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「晶圆传输系统（EFEM / Sorter / 洁净机械手）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260430-semi-efem-robot-cninfo"
+        }
+      ],
       "lastUpdated": "2026-12-24"
     },
     {
@@ -430,7 +479,8 @@
           "sourceName": "CNBC Top News",
           "sourceUrl": "https://cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
           "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
-          "contributor": "通事情报源（零消耗自动映射）"
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
         },
         {
           "id": "sig-20261019-semi-overview",
@@ -441,7 +491,56 @@
           "sourceName": "科技棱镜 / 今日头条",
           "sourceUrl": "https://www.toutiao.com/article/7698217537045430818/",
           "impact": "加速推动射频电源、ESC 静电吸盘、磁悬浮分子泵与精密光学子系统的一级市场国产替代投融资。",
-          "contributor": "通事情报源 × 副官核验"
+          "contributor": "通事情报源 × 副官核验",
+          "sourceType": "RSS"
+        },
+        {
+          "date": "2026-10-14",
+          "type": "代表公司动态",
+          "title": "ASML（ASML）：ASML 2026 年第三季度业绩：净销售额 117 亿欧元，净利润 50 亿欧元；2026 全年净销售额预期 44–45 亿欧元",
+          "summary": "ASML 于 2026-10-14 向美国 SEC 提交 6-K 文件，类型：业绩快报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/form6-kquarterlyfilings.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261014-semi-lithography-sec"
+        },
+        {
+          "date": "2026-07-15",
+          "type": "代表公司动态",
+          "title": "ASML（ASML）：ASML 2026 年第二季度业绩：净销售额 93 亿欧元，净利润 29 亿欧元；2026 全年净销售额预期 43–45 亿欧元",
+          "summary": "ASML 于 2026-07-15 向美国 SEC 提交 6-K 文件，类型：业绩快报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/form6-kquarterlyfilings.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260715-semi-lithography-sec"
+        },
+        {
+          "date": "2026-04-15",
+          "type": "代表公司动态",
+          "title": "ASML（ASML）：ASML 2026 年第一季度业绩：净销售额 88 亿欧元，净利润 28 亿欧元；2026 全年净销售额预期 36–40 亿欧元",
+          "summary": "ASML 于 2026-04-15 向美国 SEC 提交 6-K 文件，类型：业绩快报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/937966/000162828026025147/form6-kquarterlyfilings.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260415-semi-lithography-sec"
+        },
+        {
+          "date": "2026-02-25",
+          "type": "代表公司动态",
+          "title": "ASML（ASML）：ASML 年度财报 20-F（截至 2025-12-31）",
+          "summary": "ASML 于 2026-02-25 向美国 SEC 提交 20-F 文件，类型：年报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260225-semi-lithography-sec"
         }
       ],
       "lastUpdated": "2026-12-24"
@@ -531,7 +630,80 @@
           "sourceName": "电子创新网",
           "sourceUrl": "https://www.eetrend.com/content/2026-12/1c60fa28-dc14-4761-b289-bacf2132f4a2-100606619.html",
           "impact": "强化国产刻蚀、薄膜混合键合及上游射频电源/ESC/干泵的本土晶圆厂刚性替代逻辑。",
-          "contributor": "通事情报源 × 副官核验"
+          "contributor": "通事情报源 × 副官核验",
+          "sourceType": "RSS"
+        },
+        {
+          "date": "2026-11-05",
+          "type": "代表公司动态",
+          "title": "Lam Research（LRCX）：Lam Research 年度股东大会投票结果；董事会批准股票回购与季度股息",
+          "summary": "Lam Research 于 2026-11-05 向美国 SEC 提交 8-K 文件，类型：回购。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000057/lrcx-20261103.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「刻蚀设备（CCP 介质 / ICP 硅与金属刻蚀）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261105-semi-etch-sec"
+        },
+        {
+          "date": "2026-10-31",
+          "type": "代表公司动态",
+          "title": "中微公司：2026年第三季度报告",
+          "summary": "中微公司（688012）于 2026-10-31 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225742273.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「刻蚀设备（CCP 介质 / ICP 硅与金属刻蚀）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261031-semi-etch-cninfo"
+        },
+        {
+          "date": "2026-10-22",
+          "type": "代表公司动态",
+          "title": "Lam Research（LRCX）：Lam Research 季度财报 10-Q（截至 2026-09-27）",
+          "summary": "Lam Research 于 2026-10-22 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「刻蚀设备（CCP 介质 / ICP 硅与金属刻蚀）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261022-semi-etch-sec"
+        },
+        {
+          "date": "2026-10-21",
+          "type": "代表公司动态",
+          "title": "Lam Research（LRCX）：Lam Research 季度业绩快报 · Lam Research Corporation Reports Financial Results for the Quarter Ended",
+          "summary": "Lam Research 于 2026-10-21 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000052/lrcx-20261021.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「刻蚀设备（CCP 介质 / ICP 硅与金属刻蚀）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261021-semi-etch-sec"
+        },
+        {
+          "date": "2026-10-13",
+          "type": "代表公司动态",
+          "title": "中微公司：关于公司对外投资暨关联交易的公告",
+          "summary": "中微公司（688012）于 2026-10-13 在巨潮资讯披露公告，类型：扩产/投资。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-13/1225601964.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「刻蚀设备（CCP 介质 / ICP 硅与金属刻蚀）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261013-semi-etch-cninfo"
+        },
+        {
+          "date": "2026-08-07",
+          "type": "代表公司动态",
+          "title": "Lam Research（LRCX）：Lam Research 年度财报 10-K（截至 2026-06-28）",
+          "summary": "Lam Research 于 2026-08-07 向美国 SEC 提交 10-K 文件，类型：年报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「刻蚀设备（CCP 介质 / ICP 硅与金属刻蚀）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260807-semi-etch-sec"
         }
       ],
       "lastUpdated": "2026-12-14"
@@ -629,7 +801,116 @@
         ],
         "focusAngle": "通用 PECVD 整机已有上市龙头，早期 VC 重点挖掘「3D 混合键合/临时键合设备、面向光芯片/第三代半导体的特种高真空镀膜专机，以及核心陶瓷加热盘（Ceramic Heater）与高频 ALD 阀」。"
       },
-      "recentSignals": [],
+      "recentSignals": [
+        {
+          "date": "2026-12-12",
+          "type": "代表公司动态",
+          "title": "拓荆科技：关于发行股份及支付现金购买资产并募集配套资金之标的资产过户完成的公告",
+          "summary": "拓荆科技（688072）于 2026-12-12 在巨潮资讯披露公告，类型：并购重组。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722195.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261212-semi-deposition-cninfo"
+        },
+        {
+          "date": "2026-12-11",
+          "type": "代表公司动态",
+          "title": "Applied Materials（AMAT）：Applied Materials 年度财报 10-K（截至 2026-10-25）",
+          "summary": "Applied Materials 于 2026-12-11 向美国 SEC 提交 10-K 文件，类型：年报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261211-semi-deposition-sec"
+        },
+        {
+          "date": "2026-11-21",
+          "type": "代表公司动态",
+          "title": "拓荆科技：拓荆科技股份有限公司发行股份及支付现金购买资产并募集配套资金报告书",
+          "summary": "拓荆科技（688072）于 2026-11-21 在巨潮资讯披露公告，类型：并购重组。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-11-21/1225682661.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261121-semi-deposition-cninfo"
+        },
+        {
+          "date": "2026-11-12",
+          "type": "代表公司动态",
+          "title": "Applied Materials（AMAT）：Applied Materials 2026 年第四季度业绩快报",
+          "summary": "Applied Materials 于 2026-11-12 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/amat-20261112.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261112-semi-deposition-sec"
+        },
+        {
+          "date": "2026-10-29",
+          "type": "代表公司动态",
+          "title": "盛美上海：2026年第三季度报告",
+          "summary": "盛美上海（688082）于 2026-10-29 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225635956.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261029-semi-deposition-cninfo"
+        },
+        {
+          "date": "2026-10-26",
+          "type": "代表公司动态",
+          "title": "Applied Materials（AMAT）：Applied Materials 重要公告 · Applied Materials to Increase its Strategic Investment in BE Semiconductor Industries",
+          "summary": "Applied Materials 于 2026-10-26 向美国 SEC 提交 8-K 文件，类型：重要公告。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6951/000162828026067303/amat-20261026.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261026-semi-deposition-sec"
+        },
+        {
+          "date": "2026-08-20",
+          "type": "代表公司动态",
+          "title": "Applied Materials（AMAT）：Applied Materials 季度财报 10-Q（截至 2026-07-26）",
+          "summary": "Applied Materials 于 2026-08-20 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260820-semi-deposition-sec"
+        },
+        {
+          "date": "2026-08-08",
+          "type": "代表公司动态",
+          "title": "盛美上海：2026年半年度报告",
+          "summary": "盛美上海（688082）于 2026-08-08 在巨潮资讯披露公告，类型：半年报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-08/1225464428.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260808-semi-deposition-cninfo"
+        },
+        {
+          "date": "2026-04-28",
+          "type": "代表公司动态",
+          "title": "盛美上海：2026年第一季度报告",
+          "summary": "盛美上海（688082）于 2026-04-28 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225214466.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260428-semi-deposition-cninfo"
+        }
+      ],
       "lastUpdated": "2026-12-24"
     },
     {
@@ -724,7 +1005,44 @@
           "sourceName": "半导体产业观察 / 今日头条",
           "sourceUrl": "https://www.toutiao.com/article/7713904314313458217/",
           "impact": "指明早期 VC 在半导体设备整机领域的最高赔率方向：高端明暗场光学/电子束及先进封装 3D 量测。",
-          "contributor": "通事情报源 × 副官核验"
+          "contributor": "通事情报源 × 副官核验",
+          "sourceType": "RSS"
+        },
+        {
+          "date": "2026-10-29",
+          "type": "代表公司动态",
+          "title": "KLA（KLAC）：KLA 季度财报 10-Q（截至 2026-09-30）",
+          "summary": "KLA 于 2026-10-29 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/klac-20260930.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「前道量检测设备（明暗场光学 / 电子束 / 套刻）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261029-semi-metrology-sec"
+        },
+        {
+          "date": "2026-10-28",
+          "type": "代表公司动态",
+          "title": "KLA（KLAC）：KLA 2027 年第一季度业绩快报",
+          "summary": "KLA 于 2026-10-28 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000032/klac-20261028.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「前道量检测设备（明暗场光学 / 电子束 / 套刻）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261028-semi-metrology-sec"
+        },
+        {
+          "date": "2026-08-06",
+          "type": "代表公司动态",
+          "title": "KLA（KLAC）：KLA 年度财报 10-K（截至 2026-06-30）",
+          "summary": "KLA 于 2026-08-06 向美国 SEC 提交 10-K 文件，类型：年报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「前道量检测设备（明暗场光学 / 电子束 / 套刻）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260806-semi-metrology-sec"
         }
       ],
       "lastUpdated": "2026-11-30"
@@ -806,7 +1124,68 @@
         ],
         "focusAngle": "整机格局已稳，早期 VC 应切入「超临界 CO2 清洗等前沿工艺专机」以及「金刚石修整盘、过滤滤芯、面向混合键合与 SiC 的特种抛光耗材」。"
       },
-      "recentSignals": [],
+      "recentSignals": [
+        {
+          "date": "2026-10-31",
+          "type": "代表公司动态",
+          "title": "安集科技：2026年第三季度报告",
+          "summary": "安集科技（688019）于 2026-10-31 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225646767.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「CMP 化学机械抛光与清洗设备」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261031-semi-cmp-clean-cninfo"
+        },
+        {
+          "date": "2026-10-31",
+          "type": "代表公司动态",
+          "title": "华海清科：2026年第三季度报告",
+          "summary": "华海清科（688120）于 2026-10-31 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225648256.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「CMP 化学机械抛光与清洗设备」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261031-semi-cmp-clean-cninfo-2"
+        },
+        {
+          "date": "2026-10-17",
+          "type": "代表公司动态",
+          "title": "华海清科：华海清科股份有限公司向特定对象发行股票上市公告书",
+          "summary": "华海清科（688120）于 2026-10-17 在巨潮资讯披露公告，类型：定增融资。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-17/1225609137.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「CMP 化学机械抛光与清洗设备」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261017-semi-cmp-clean-cninfo"
+        },
+        {
+          "date": "2026-08-27",
+          "type": "代表公司动态",
+          "title": "安集科技：2026年半年度报告",
+          "summary": "安集科技（688019）于 2026-08-27 在巨潮资讯披露公告，类型：半年报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225513853.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「CMP 化学机械抛光与清洗设备」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260827-semi-cmp-clean-cninfo"
+        },
+        {
+          "date": "2026-04-29",
+          "type": "代表公司动态",
+          "title": "安集科技：2026年第一季度报告",
+          "summary": "安集科技（688019）于 2026-04-29 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225224914.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「CMP 化学机械抛光与清洗设备」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260429-semi-cmp-clean-cninfo"
+        }
+      ],
       "lastUpdated": "2026-12-24"
     },
     {
@@ -901,7 +1280,8 @@
           "sourceName": "Tom's Hardware",
           "sourceUrl": "https://tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other",
           "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
-          "contributor": "通事情报源（零消耗自动映射）"
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
         },
         {
           "id": "sig-20261224-semi-fab-line-58",
@@ -912,7 +1292,8 @@
           "sourceName": "EE News Europe",
           "sourceUrl": "https://eenewseurope.com/en/semi-backs-samsung-and-tsmcs-119-billion-us-chip-expansion",
           "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
-          "contributor": "通事情报源（零消耗自动映射）"
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
         },
         {
           "id": "sig-20261224-semi-fab-line-16",
@@ -923,7 +1304,20 @@
           "sourceName": "虎嗅",
           "sourceUrl": "https://huxiu.com/article/4916522.html",
           "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
-          "contributor": "通事情报源（零消耗自动映射）"
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "date": "2026-12-24",
+          "type": "代表公司动态",
+          "title": "华虹宏力：关于使用募集资金向全资子公司增资以实施募投项目的公告",
+          "summary": "华虹宏力（688347）于 2026-12-24 在巨潮资讯披露公告，类型：扩产/投资。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740744.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261224-semi-fab-line-cninfo"
         },
         {
           "id": "sig-20261223-semi-fab-line-29",
@@ -934,7 +1328,8 @@
           "sourceName": "Tom's Hardware",
           "sourceUrl": "https://tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
           "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
-          "contributor": "通事情报源（零消耗自动映射）"
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
         },
         {
           "id": "sig-20261219-semi-fab-line-57",
@@ -945,7 +1340,8 @@
           "sourceName": "Semiconductor Digest",
           "sourceUrl": "https://semiconductor-digest.com/cea-leti-demonstrates-hybrid-bonding-of-gan-rf-transistors-on-300-mm-wafers",
           "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
-          "contributor": "通事情报源（零消耗自动映射）"
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
         },
         {
           "id": "sig-20261219-semi-fab-line-55",
@@ -956,7 +1352,8 @@
           "sourceName": "Semiconductor Digest",
           "sourceUrl": "https://semiconductor-digest.com/imec-demonstrates-high-voltage-finfet-technology-for-3d-nand-flash",
           "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
-          "contributor": "通事情报源（零消耗自动映射）"
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
         },
         {
           "id": "sig-20261219-semi-fab-line-45",
@@ -967,7 +1364,8 @@
           "sourceName": "Semiconductor Digest",
           "sourceUrl": "https://semiconductor-digest.com/siemens-and-globalfoundries-advance-production-ready-emram-testing",
           "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
-          "contributor": "通事情报源（零消耗自动映射）"
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
         },
         {
           "id": "sig-20261210-semi-fab-line-37",
@@ -978,7 +1376,128 @@
           "sourceName": "SemiAnalysis",
           "sourceUrl": "https://newsletter.semianalysis.com/p/vlsi2026",
           "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
-          "contributor": "通事情报源（零消耗自动映射）"
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "date": "2026-12-05",
+          "type": "代表公司动态",
+          "title": "华虹宏力：发行股份购买资产并募集配套资金暨关联交易之募集配套资金向特定对象发行股票发行结果暨股本变动的公告",
+          "summary": "华虹宏力（688347）于 2026-12-05 在巨潮资讯披露公告，类型：并购重组。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225708986.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261205-semi-fab-line-cninfo"
+        },
+        {
+          "date": "2026-12-05",
+          "type": "代表公司动态",
+          "title": "华虹宏力：华虹宏力半导体有限公司发行股份购买资产并募集配套资金暨关联交易实施情况暨新增股份上市公告书",
+          "summary": "华虹宏力（688347）于 2026-12-05 在巨潮资讯披露公告，类型：并购重组。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225708995.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261205-semi-fab-line-cninfo-2"
+        },
+        {
+          "date": "2026-11-13",
+          "type": "代表公司动态",
+          "title": "中芯国际：中芯国际2026年第三季度报告",
+          "summary": "中芯国际（688981）于 2026-11-13 在巨潮资讯披露公告，类型：季报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-11-13/1225669092.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261113-semi-fab-line-cninfo"
+        },
+        {
+          "date": "2026-10-30",
+          "type": "代表公司动态",
+          "title": "Intel（INTC）：Intel 季度财报 10-Q（截至 2026-09-26）",
+          "summary": "Intel 于 2026-10-30 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261030-semi-fab-line-sec"
+        },
+        {
+          "date": "2026-10-29",
+          "type": "代表公司动态",
+          "title": "Intel（INTC）：Intel 2026 年第四季度业绩快报 · Intel Corporation（营收 165 亿美元，同比增 21%）",
+          "summary": "Intel 于 2026-10-29 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/intc-20261029.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20261029-semi-fab-line-sec"
+        },
+        {
+          "date": "2026-08-28",
+          "type": "代表公司动态",
+          "title": "中芯国际：中芯国际2026年半年度报告",
+          "summary": "中芯国际（688981）于 2026-08-28 在巨潮资讯披露公告，类型：半年报。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225520297.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260828-semi-fab-line-cninfo"
+        },
+        {
+          "date": "2026-08-12",
+          "type": "代表公司动态",
+          "title": "Intel（INTC）：Intel 完成定价普通股增发（约 150 亿美元）",
+          "summary": "Intel 于 2026-08-12 向美国 SEC 提交 8-K 文件，类型：增发融资。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/50863/000119312526346806/d117670d8k.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260812-semi-fab-line-sec"
+        },
+        {
+          "date": "2026-07-24",
+          "type": "代表公司动态",
+          "title": "Intel（INTC）：Intel 季度财报 10-Q（截至 2026-06-27）",
+          "summary": "Intel 于 2026-07-24 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000157/intc-20260627.htm",
+          "sourceType": "SEC",
+          "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260724-semi-fab-line-sec"
+        },
+        {
+          "date": "2026-06-25",
+          "type": "代表公司动态",
+          "title": "中芯国际：中芯国际关于发行股份购买资产暨关联交易之发行结果暨股本变动的公告",
+          "summary": "中芯国际（688981）于 2026-06-25 在巨潮资讯披露公告，类型：并购重组。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-06-25/1225386195.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260625-semi-fab-line-cninfo"
+        },
+        {
+          "date": "2026-06-25",
+          "type": "代表公司动态",
+          "title": "中芯国际：中芯国际集成电路制造有限公司发行股份购买资产暨关联交易实施情况暨新增股份上市公告书",
+          "summary": "中芯国际（688981）于 2026-06-25 在巨潮资讯披露公告，类型：并购重组。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-06-25/1225386200.PDF",
+          "sourceType": "巨潮PDF",
+          "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20260625-semi-fab-line-cninfo-2"
         }
       ],
       "lastUpdated": "2026-12-24"

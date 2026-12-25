@@ -1,0 +1,85 @@
+{
+  "generatedBy": "hardtech-atlas/scripts/sync_from_tongshi.py",
+  "generatedAt": "2026-12-25 10:27 (Asia/Shanghai)",
+  "mode": "github-actions",
+  "operations": [
+    {
+      "op": "append_signal",
+      "date": "2026-12-25",
+      "trackId": "industrial-software-eda",
+      "nodeId": "sw-cad-cae",
+      "type": "代表公司动态",
+      "title": "Western Gold closes first tranche, raises CAD$1.56M",
+      "summary": "Western Gold closes first tranche, raises CAD$1.56M.",
+      "sourceName": "Investing.com News",
+      "sourceUrl": "https://investing.com/news/company-news/western-gold-closes-first-tranche-raises-cad156m-93CH-5104041",
+      "impact": "自动关联至「CAD / CAE 研发设计与仿真软件」节点，供产业链跟踪参考；事实以原文为准。",
+      "contributor": "通事情报源（零消耗自动映射）"
+    },
+    {
+      "op": "append_signal",
+      "date": "2026-12-24",
+      "trackId": "aerospace-commercial",
+      "nodeId": "aero-rocket",
+      "type": "代表公司动态",
+      "title": "SpaceX Catches Ship and Booster in A First",
+      "summary": "SpaceX on Tuesday caught the upper stage of its Starship rocket, a day after catching the booster, the first time Elon Musk’s company has recovered both.",
+      "sourceName": "The Information",
+      "sourceUrl": "https://theinformation.com/briefings/spacex-catches-ship-booster-first",
+      "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+      "contributor": "通事情报源（零消耗自动映射）"
+    },
+    {
+      "op": "append_signal",
+      "date": "2026-12-24",
+      "trackId": "industrial-software-eda",
+      "nodeId": "sw-cad-cae",
+      "type": "代表公司动态",
+      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+      "summary": "亮出中国版“AI联合科学家”。",
+      "sourceName": "量子位",
+      "sourceUrl": "https://qbitai.com/2026/12/519324.html",
+      "impact": "自动关联至「CAD / CAE 研发设计与仿真软件」节点，供产业链跟踪参考；事实以原文为准。",
+      "contributor": "通事情报源（零消耗自动映射）"
+    },
+    {
+      "op": "append_signal",
+      "date": "2026-12-24",
+      "trackId": "industrial-software-eda",
+      "nodeId": "sw-eda-ip",
+      "type": "代表公司动态",
+      "title": "OpenPDK: Sharing Analog and Digital Circuit Designs in Commercial EDA Flows with an Open-Source PDK Development Kit",
+      "summary": "论文摘要：Publishing analog circuits raises two concerns: redistribution rights and usability without the original process design kit (PDK).",
+      "sourceName": "arXiv cs.AR",
+      "sourceUrl": "https://arxiv.org/abs/2612.38515",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+      "contributor": "通事情报源（零消耗自动映射）"
+    },
+    {
+      "op": "append_signal",
+      "date": "2026-12-23",
+      "trackId": "aerospace-commercial",
+      "nodeId": "aero-rocket",
+      "type": "技术突破",
+      "title": "SpaceX 首次成功回收 Starship 的两级",
+      "summary": "SpaceX 首次在单次任务中成功回收了 Starship 火箭的助推器和上面级。",
+      "sourceName": "Solidot",
+      "sourceUrl": "https://solidot.org/story?sid=86235",
+      "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+      "contributor": "通事情报源（零消耗自动映射）"
+    },
+    {
+      "op": "append_signal",
+      "date": "2026-12-23",
+      "trackId": "aerospace-commercial",
+      "nodeId": "aero-rocket",
+      "type": "代表公司动态",
+      "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+      "summary": "It turns out the holy grail of rocketry is not jeweled and golden.",
+      "sourceName": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas",
+      "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+      "contributor": "通事情报源（零消耗自动映射）"
+    }
+  ]
+}
