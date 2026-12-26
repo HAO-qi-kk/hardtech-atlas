@@ -566,6 +566,18 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261225-ssm-sic-gan-325",
+          "date": "2026-12-25",
+          "type": "代表公司动态",
+          "title": "Why DC-Link Capacitor Film Is Becoming a Limit in SiC and GaN Converters",
+          "summary": "Peak Nano argues that high-voltage SiC and GaN converters strain BOPP DC-link films, favoring nanolayered alternatives.",
+          "sourceName": "Power Electronics News (SiC/GaN)",
+          "sourceUrl": "https://powerelectronicsnews.com/why-dc-link-capacitor-film-is-becoming-a-limit-in-sic-and-gan-converters",
+          "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261223-ssm-sic-gan-27",
           "date": "2026-12-23",
           "type": "代表公司动态",
@@ -710,7 +722,7 @@
           "id": "sig-20260714-ssm-sic-gan-cninfo"
         }
       ],
-      "lastUpdated": "2026-12-24"
+      "lastUpdated": "2026-12-25"
     },
     {
       "id": "ssm-special-polymer",

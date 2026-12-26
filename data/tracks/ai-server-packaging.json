@@ -364,6 +364,18 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261225-ai-power-vrm-330",
+          "date": "2026-12-25",
+          "type": "代表公司动态",
+          "title": "MIT Lincoln Laboratory scales up GaN and 2D materials research",
+          "summary": "MIT Lincoln Laboratory is expanding its semiconductor pilot-line capabilities with two advanced metal-organic chemical vapor deposition (MOCVD) systems from German equipment manufacturer AIXTRON.",
+          "sourceName": "EE News Europe",
+          "sourceUrl": "https://eenewseurope.com/en/mit-lincoln-laboratory-scales-up-gan-and-2d-materials-research",
+          "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261222-ai-power-vrm-44",
           "date": "2026-12-22",
           "type": "代表公司动态",
@@ -460,7 +472,7 @@
           "id": "sig-20260909-ai-power-vrm-sec"
         }
       ],
-      "lastUpdated": "2026-12-24"
+      "lastUpdated": "2026-12-25"
     },
     {
       "id": "ai-copper-interconnect",
@@ -1142,6 +1154,30 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261226-ai-gpu-asic-323",
+          "date": "2026-12-26",
+          "type": "代表公司动态",
+          "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+          "summary": "HN 热榜第 25 位 · 35 分 · 1 条讨论。",
+          "sourceName": "Hacker News 热榜",
+          "sourceUrl": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "id": "sig-20261225-ai-gpu-asic-332",
+          "date": "2026-12-25",
+          "type": "代表公司动态",
+          "title": "eTorch-QNN: An Open and Extendable Low-Bit LLM Deployment Framework with ExecuTorch and QNN on Qualcomm NPUs",
+          "summary": "论文摘要：Deploying large language models on smartphones and automotive NPUs is bounded by memory capacity and decoding bandwidth.",
+          "sourceName": "arXiv cs.AR",
+          "sourceUrl": "https://arxiv.org/abs/2612.40642",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261225-ai-gpu-asic-317",
           "date": "2026-12-25",
           "type": "代表公司动态",
@@ -1454,7 +1490,7 @@
           "id": "sig-20260430-ai-gpu-asic-cninfo"
         }
       ],
-      "lastUpdated": "2026-12-25"
+      "lastUpdated": "2026-12-26"
     },
     {
       "id": "ai-switch-chip",
@@ -1534,6 +1570,18 @@
         "focusAngle": "国产算力超节点爆发将直接催生 Scale-Up（柜内）与 Scale-Out（柜间）自主高速交换与 DPU/RDMA 网卡的黄金替代窗口。"
       },
       "recentSignals": [
+        {
+          "id": "sig-20261225-ai-switch-chip-331",
+          "date": "2026-12-25",
+          "type": "代表公司动态",
+          "title": "An Onboard Earth-Observation Processing Chain on a Dual-DPU CubeSat Module",
+          "summary": "论文摘要：Neural networks for Earth observation are reported by benchmark accuracy and parameter count, and neither tells whether a model will run on the accelerator a CubeSat carries.",
+          "sourceName": "arXiv cs.AR",
+          "sourceUrl": "https://arxiv.org/abs/2612.40572",
+          "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
         {
           "id": "sig-20261216-ai-switch-chip-34",
           "date": "2026-12-16",
@@ -1715,7 +1763,7 @@
           "id": "sig-20260425-ai-switch-chip-cninfo"
         }
       ],
-      "lastUpdated": "2026-12-24"
+      "lastUpdated": "2026-12-25"
     },
     {
       "id": "ai-server-oem",

@@ -1,6 +1,6 @@
 {
   "generatedBy": "scripts/growth_engine.py",
-  "lastSyncAt": "2026-12-25 21:26",
+  "lastSyncAt": "2026-12-26 09:33",
   "timezone": "Asia/Shanghai (UTC+8)",
   "baselineDate": "2026-12-25",
   "firstSeen": {
@@ -877,6 +877,18 @@
   },
   "growth_log": [
     {
+      "at": "2026-12-26 09:33",
+      "tz": "UTC+8",
+      "baseline": false,
+      "newCompanies": 0,
+      "newCninfo": 0,
+      "newSec": 0,
+      "ecosystemTotal": 514,
+      "signalsTotal": 332,
+      "chinaSourceUpdated": "2026-12-26 08:29",
+      "feedSourceUpdated": "2026-12-26 08:29"
+    },
+    {
       "at": "2026-12-25 21:26",
       "tz": "UTC+8",
       "baseline": false,
@@ -948,9 +960,9 @@
     "signals": {
       "巨潮PDF": 114,
       "SEC": 121,
-      "RSS": 87
+      "RSS": 97
     },
-    "signalsTotal": 322
+    "signalsTotal": 332
   },
   "trackStats": {
     "ai-server-packaging": {
@@ -958,7 +970,7 @@
       "nodes": 10,
       "curated": 107,
       "ecosystem": 8,
-      "signals": 102
+      "signals": 106
     },
     "liquid-cooling-optics": {
       "name": "数据中心液冷与高速光互联",
@@ -979,21 +991,21 @@
       "nodes": 10,
       "curated": 138,
       "ecosystem": 9,
-      "signals": 31
+      "signals": 32
     },
     "semi-equipment-parts": {
       "name": "半导体关键设备与核心零部件",
       "nodes": 10,
       "curated": 122,
       "ecosystem": 9,
-      "signals": 54
+      "signals": 55
     },
     "aerospace-commercial": {
       "name": "商业航天与航空装备",
       "nodes": 11,
       "curated": 107,
       "ecosystem": 13,
-      "signals": 10
+      "signals": 12
     },
     "medtech-biotech": {
       "name": "高端医疗器械与生物制造",
@@ -1007,7 +1019,7 @@
       "nodes": 9,
       "curated": 91,
       "ecosystem": 225,
-      "signals": 50
+      "signals": 52
     }
   },
   "nodeStats": {
@@ -1033,7 +1045,7 @@
       "curated": 11,
       "ecosystem": 0,
       "newEcosystem": 0,
-      "signals": 8
+      "signals": 9
     },
     "ai-copper-interconnect": {
       "trackId": "ai-server-packaging",
@@ -1065,7 +1077,7 @@
       "curated": 14,
       "ecosystem": 2,
       "newEcosystem": 0,
-      "signals": 26
+      "signals": 28
     },
     "ai-switch-chip": {
       "trackId": "ai-server-packaging",
@@ -1073,7 +1085,7 @@
       "curated": 11,
       "ecosystem": 0,
       "newEcosystem": 0,
-      "signals": 15
+      "signals": 16
     },
     "ai-server-oem": {
       "trackId": "ai-server-packaging",
@@ -1297,7 +1309,7 @@
       "curated": 15,
       "ecosystem": 1,
       "newEcosystem": 0,
-      "signals": 12
+      "signals": 13
     },
     "ssm-special-polymer": {
       "trackId": "solid-state-materials",
@@ -1369,7 +1381,7 @@
       "curated": 15,
       "ecosystem": 0,
       "newEcosystem": 0,
-      "signals": 6
+      "signals": 7
     },
     "semi-etch": {
       "trackId": "semi-equipment-parts",
@@ -1465,7 +1477,7 @@
       "curated": 8,
       "ecosystem": 0,
       "newEcosystem": 0,
-      "signals": 1
+      "signals": 2
     },
     "aero-airframe": {
       "trackId": "aerospace-commercial",
@@ -1489,7 +1501,7 @@
       "curated": 5,
       "ecosystem": 1,
       "newEcosystem": 0,
-      "signals": 0
+      "signals": 1
     },
     "aero-lowalt": {
       "trackId": "aerospace-commercial",
@@ -1609,7 +1621,7 @@
       "curated": 10,
       "ecosystem": 0,
       "newEcosystem": 0,
-      "signals": 3
+      "signals": 4
     },
     "sw-cad-cae": {
       "trackId": "industrial-software-eda",
@@ -1657,7 +1669,7 @@
       "curated": 9,
       "ecosystem": 198,
       "newEcosystem": 0,
-      "signals": 4
+      "signals": 5
     }
   },
   "unmapped_pool": {

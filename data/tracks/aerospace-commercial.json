@@ -700,6 +700,18 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261225-aero-drone-328",
+          "date": "2026-12-25",
+          "type": "代表公司动态",
+          "title": "伊朗无人机里惊现NVIDIA芯片",
+          "summary": "据《纽约时报》报道，美国情报机构近期在检查一批伊朗无人机时，发现内部装载有NVIDIA的Jetson Thor等芯片。",
+          "sourceName": "德国之声中文",
+          "sourceUrl": "https://dw.com/zh/伊朗无人机里惊现nvidia芯片/a-80296213?maca=chi-rss-chi-all-1127-rdf",
+          "impact": "自动关联至「无人机与低空飞行器」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261224-aero-drone-312",
           "date": "2026-12-24",
           "type": "代表公司动态",
@@ -948,7 +960,20 @@
         ],
         "focusAngle": "关注遥感 AI 解译与时空大数据平台在行业场景的产品化。"
       },
-      "recentSignals": [],
+      "recentSignals": [
+        {
+          "id": "sig-20261225-aero-remote-sensing-326",
+          "date": "2026-12-25",
+          "type": "代表公司动态",
+          "title": "China launches remote-sensing satellites",
+          "summary": "China launches remote-sensing satellites.",
+          "sourceName": "Al Jazeera",
+          "sourceUrl": "https://aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites",
+          "impact": "自动关联至「卫星遥感与时空信息服务」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        }
+      ],
       "lastUpdated": "2026-12-25"
     },
     {

@@ -471,6 +471,18 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261225-semi-lithography-329",
+          "date": "2026-12-25",
+          "type": "代表公司动态",
+          "title": "东方嘉盛：不销售光刻机及零部件，不涉及光刻机及零部件的研发、生产、制造",
+          "summary": "东方嘉盛公告，公司股票连续三个交易日收盘价格涨幅偏离值累计超过20%，属于股票交易异常波动。",
+          "sourceName": "36氪",
+          "sourceUrl": "https://36kr.com/newsflashes/4127624338463494",
+          "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261224-semi-lithography-20",
           "date": "2026-12-24",
           "type": "代表公司动态",
@@ -543,7 +555,7 @@
           "id": "sig-20260225-semi-lithography-sec"
         }
       ],
-      "lastUpdated": "2026-12-24"
+      "lastUpdated": "2026-12-25"
     },
     {
       "id": "semi-etch",

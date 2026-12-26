@@ -533,6 +533,18 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261225-sw-database-327",
+          "date": "2026-12-25",
+          "type": "代表公司动态",
+          "title": "Solaris 11.4 将成为甲骨文唯一支持的版本",
+          "summary": "甲骨文在 2017 年大幅削减了 Solaris 团队，将 Solaris v11.4 作为 Solaris 操作系统的最后一个大版本。",
+          "sourceName": "Solidot",
+          "sourceUrl": "https://solidot.org/story?sid=86257",
+          "impact": "自动关联至「数据库与数据基础软件」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "date": "2026-12-15",
           "type": "代表公司动态",
           "title": "Oracle（ORCL）：Oracle 季度财报 10-Q（截至 2026-11-30）",
@@ -1311,6 +1323,18 @@
         "focusAngle": "关注 AI 原生办公与垂直行业企业应用。"
       },
       "recentSignals": [
+        {
+          "id": "sig-20261226-sw-enterprise-apps-324",
+          "date": "2026-12-26",
+          "type": "代表公司动态",
+          "title": "XPeng: Overseas EV Boom, Rich SaaS Opportunities, And Technical Bottoming - Reiterate Buy",
+          "summary": "XPeng: Overseas EV Boom, Rich SaaS Opportunities, And Technical Bottoming - Reiterate Buy.",
+          "sourceName": "Seeking Alpha",
+          "sourceUrl": "https://seekingalpha.com/article/4980282-xpeng-overseas-ev-boom-rich-saas-opportunities-and-technical-bottoming-reiterate-buy",
+          "impact": "自动关联至「企业级应用与办公软件」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
         {
           "id": "sig-20261226-sw-enterprise-apps-313",
           "date": "2026-12-26",
