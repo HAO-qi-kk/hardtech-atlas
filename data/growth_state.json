@@ -1,6 +1,6 @@
 {
   "generatedBy": "scripts/growth_engine.py",
-  "lastSyncAt": "2026-12-26 09:33",
+  "lastSyncAt": "2026-12-26 21:20",
   "timezone": "Asia/Shanghai (UTC+8)",
   "baselineDate": "2026-12-25",
   "firstSeen": {
@@ -877,6 +877,18 @@
   },
   "growth_log": [
     {
+      "at": "2026-12-26 21:20",
+      "tz": "UTC+8",
+      "baseline": false,
+      "newCompanies": 0,
+      "newCninfo": 0,
+      "newSec": 0,
+      "ecosystemTotal": 514,
+      "signalsTotal": 339,
+      "chinaSourceUpdated": "2026-12-26 20:27",
+      "feedSourceUpdated": "2026-12-26 20:27"
+    },
+    {
       "at": "2026-12-26 09:33",
       "tz": "UTC+8",
       "baseline": false,
@@ -960,9 +972,9 @@
     "signals": {
       "巨潮PDF": 114,
       "SEC": 121,
-      "RSS": 97
+      "RSS": 104
     },
-    "signalsTotal": 332
+    "signalsTotal": 339
   },
   "trackStats": {
     "ai-server-packaging": {
@@ -970,21 +982,21 @@
       "nodes": 10,
       "curated": 107,
       "ecosystem": 8,
-      "signals": 106
+      "signals": 108
     },
     "liquid-cooling-optics": {
       "name": "数据中心液冷与高速光互联",
       "nodes": 10,
       "curated": 125,
       "ecosystem": 10,
-      "signals": 35
+      "signals": 36
     },
     "embodied-ai-robotics": {
       "name": "具身智能 / 人形机器人",
       "nodes": 10,
       "curated": 135,
       "ecosystem": 28,
-      "signals": 34
+      "signals": 35
     },
     "solid-state-materials": {
       "name": "固态电池与关键新材料",
@@ -998,7 +1010,7 @@
       "nodes": 10,
       "curated": 122,
       "ecosystem": 9,
-      "signals": 55
+      "signals": 56
     },
     "aerospace-commercial": {
       "name": "商业航天与航空装备",
@@ -1012,14 +1024,14 @@
       "nodes": 11,
       "curated": 104,
       "ecosystem": 212,
-      "signals": 6
+      "signals": 7
     },
     "industrial-software-eda": {
       "name": "工业软件与 EDA / 基础软件",
       "nodes": 9,
       "curated": 91,
       "ecosystem": 225,
-      "signals": 52
+      "signals": 53
     }
   },
   "nodeStats": {
@@ -1077,7 +1089,7 @@
       "curated": 14,
       "ecosystem": 2,
       "newEcosystem": 0,
-      "signals": 28
+      "signals": 30
     },
     "ai-switch-chip": {
       "trackId": "ai-server-packaging",
@@ -1173,7 +1185,7 @@
       "curated": 15,
       "ecosystem": 1,
       "newEcosystem": 0,
-      "signals": 1
+      "signals": 2
     },
     "lco-dc-system": {
       "trackId": "liquid-cooling-optics",
@@ -1261,7 +1273,7 @@
       "curated": 14,
       "ecosystem": 21,
       "newEcosystem": 0,
-      "signals": 17
+      "signals": 18
     },
     "ssm-electrolyte": {
       "trackId": "solid-state-materials",
@@ -1381,7 +1393,7 @@
       "curated": 15,
       "ecosystem": 0,
       "newEcosystem": 0,
-      "signals": 7
+      "signals": 8
     },
     "semi-etch": {
       "trackId": "semi-equipment-parts",
@@ -1517,7 +1529,7 @@
       "curated": 12,
       "ecosystem": 5,
       "newEcosystem": 0,
-      "signals": 0
+      "signals": 1
     },
     "med-reagents": {
       "trackId": "medtech-biotech",
@@ -1629,7 +1641,7 @@
       "curated": 9,
       "ecosystem": 0,
       "newEcosystem": 0,
-      "signals": 3
+      "signals": 4
     },
     "sw-industrial-control": {
       "trackId": "industrial-software-eda",
@@ -1743,7 +1755,7 @@
       {
         "sector": "semi",
         "subseg": "芯片设计",
-        "count": 87,
+        "count": 86,
         "samples": [
           "乐鑫科技",
           "必易微",
@@ -1923,6 +1935,19 @@
         ]
       },
       {
+        "sector": "energy_mat",
+        "subseg": "化工新材料",
+        "count": 29,
+        "samples": [
+          "德邦科技",
+          "凯赛生物",
+          "中船特气",
+          "杭华股份",
+          "金博股份",
+          "佳驰科技"
+        ]
+      },
+      {
         "sector": "semi",
         "subseg": "显示面板/器件",
         "count": 29,
@@ -1946,19 +1971,6 @@
           "长阳科技",
           "中润光学",
           "奥来德"
-        ]
-      },
-      {
-        "sector": "energy_mat",
-        "subseg": "化工新材料",
-        "count": 28,
-        "samples": [
-          "德邦科技",
-          "凯赛生物",
-          "中船特气",
-          "杭华股份",
-          "金博股份",
-          "佳驰科技"
         ]
       },
       {

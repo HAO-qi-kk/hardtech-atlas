@@ -1166,6 +1166,30 @@
           "sourceType": "RSS"
         },
         {
+          "id": "sig-20261225-ai-gpu-asic-338",
+          "date": "2026-12-25",
+          "type": "代表公司动态",
+          "title": "PlateauTree: Hardware-Tile-Aligned Draft-Tree Speculative Decoding on Ascend NPUs",
+          "summary": "论文摘要：Draft-tree speculative decoding boosts token acceptance over linear chains, yet rarely speeds up modern hybrid-attention LLMs running inside static accelerator graphs.",
+          "sourceName": "arXiv cs.AR",
+          "sourceUrl": "https://arxiv.org/abs/2612.40521",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "id": "sig-20261225-ai-gpu-asic-337",
+          "date": "2026-12-25",
+          "type": "代表公司动态",
+          "title": "NDGuard: Detecting and Fixing LLM Inference Nondeterminism on Edge NPUs",
+          "summary": "论文摘要：On-device language-model agents assume that greedy decoding is deterministic, so the same prompt on the same device should always return the same answer.",
+          "sourceName": "arXiv cs.AR",
+          "sourceUrl": "https://arxiv.org/abs/2612.40881",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261225-ai-gpu-asic-332",
           "date": "2026-12-25",
           "type": "代表公司动态",

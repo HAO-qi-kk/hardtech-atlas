@@ -471,6 +471,18 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261226-semi-lithography-335",
+          "date": "2026-12-26",
+          "type": "代表公司动态",
+          "title": "ASML: Chip Controls Vs. Rare Earth Metallica, And Why Nothing Else Matters",
+          "summary": "ASML: Chip Controls Vs. Rare Earth Metallica, And Why Nothing Else Matters.",
+          "sourceName": "Seeking Alpha",
+          "sourceUrl": "https://seekingalpha.com/article/4980379-asml-chip-controls-vs-rare-earth-metallica-nothing-else-matters",
+          "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261225-semi-lithography-329",
           "date": "2026-12-25",
           "type": "代表公司动态",
@@ -555,7 +567,7 @@
           "id": "sig-20260225-semi-lithography-sec"
         }
       ],
-      "lastUpdated": "2026-12-25"
+      "lastUpdated": "2026-12-26"
     },
     {
       "id": "semi-etch",

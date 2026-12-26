@@ -1139,6 +1139,18 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261226-lco-silicon-cpo-333",
+          "date": "2026-12-26",
+          "type": "代表公司动态",
+          "title": "Suzhou's First 8-Inch Silicon Photonics Mass-Production Line Goes Into Operation",
+          "summary": "An 8-inch 90nm silicon photonics mass-production line in Suzhou's Taihu Photonics Valley went into operation on December 26, with its first production wafer unveiled.",
+          "sourceName": "Pandaily",
+          "sourceUrl": "https://pandaily.com/suzhou-taihu-photonics-valley-8-inch-silicon-photonics-mass-production-line",
+          "impact": "自动关联至「硅光集成与 CPO（光电共封装）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261204-lco-cpo",
           "date": "2026-12-04",
           "type": "技术突破",
@@ -1151,7 +1163,7 @@
           "sourceType": "RSS"
         }
       ],
-      "lastUpdated": "2026-12-04"
+      "lastUpdated": "2026-12-26"
     },
     {
       "id": "lco-dc-system",

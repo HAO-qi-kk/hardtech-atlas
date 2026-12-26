@@ -1040,6 +1040,18 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261226-emb-humanoid-336",
+          "date": "2026-12-26",
+          "type": "代表公司动态",
+          "title": "2026年我国人形机器人出货量占全球九成以上",
+          "summary": "从中国电子信息产业发展研究院了解到，2026年我国人形机器人产量再创新高，出货量占到全球九成以上。",
+          "sourceName": "36氪",
+          "sourceUrl": "https://36kr.com/newsflashes/4128752051955461",
+          "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261224-emb-humanoid-66",
           "date": "2026-12-24",
           "type": "代表公司动态",
@@ -1244,7 +1256,7 @@
           "id": "sig-20260822-emb-humanoid-cninfo"
         }
       ],
-      "lastUpdated": "2026-12-24"
+      "lastUpdated": "2026-12-26"
     }
   ]
 }

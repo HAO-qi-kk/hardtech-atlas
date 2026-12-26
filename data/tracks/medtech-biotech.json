@@ -101,8 +101,21 @@
         ],
         "focusAngle": "关注重组胶原、植入级修复材料与高端药用包材的国产替代。"
       },
-      "recentSignals": [],
-      "lastUpdated": "2026-12-25"
+      "recentSignals": [
+        {
+          "id": "sig-20261226-med-biomaterials-334",
+          "date": "2026-12-26",
+          "type": "代表公司动态",
+          "title": "华熙生物推出国内首款口服麦角硫因ECM细胞饮",
+          "summary": "12月21日，华熙生物旗下华熙当康在京东健康独家首发国内首款L-麦角硫因饮——美丽肌因ECM细胞饮。",
+          "sourceName": "36氪",
+          "sourceUrl": "https://36kr.com/newsflashes/4128842112280071",
+          "impact": "自动关联至「生物医用材料与药用包装材料」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        }
+      ],
+      "lastUpdated": "2026-12-26"
     },
     {
       "id": "med-reagents",

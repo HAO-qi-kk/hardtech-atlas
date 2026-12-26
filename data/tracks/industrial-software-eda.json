@@ -660,6 +660,18 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261224-sw-cad-cae-339",
+          "date": "2026-12-24",
+          "type": "代表公司动态",
+          "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+          "summary": "论文摘要：Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows.",
+          "sourceName": "Hugging Face Daily Papers",
+          "sourceUrl": "https://huggingface.co/papers/2612.41332",
+          "impact": "自动关联至「CAD / CAE 研发设计与仿真软件」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261222-sw-cad-cae-76",
           "date": "2026-12-22",
           "type": "代表公司动态",
