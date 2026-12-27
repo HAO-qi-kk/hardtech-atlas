@@ -1,0 +1,85 @@
+{
+  "generatedBy": "hardtech-atlas/scripts/sync_from_tongshi.py",
+  "generatedAt": "2026-12-27 21:22 (Asia/Shanghai)",
+  "mode": "github-actions",
+  "operations": [
+    {
+      "op": "append_signal",
+      "date": "2026-12-27",
+      "trackId": "aerospace-commercial",
+      "nodeId": "aero-drone",
+      "type": "代表公司动态",
+      "title": "北航系团队做全倾转eVTOL，对标Joby Aviation、半年再获数千万融资｜硬氪首发",
+      "summary": "硬氪获悉，全倾转eVTOL企业「蜻蜓翼行」近日完成Pre-A+轮数千万元融资，本轮由中关村资本、航投集团、顺德科创联合出手。",
+      "sourceName": "36氪",
+      "sourceUrl": "https://36kr.com/p/4128879541675783",
+      "impact": "自动关联至「无人机与低空飞行器」节点，供产业链跟踪参考；事实以原文为准。",
+      "contributor": "通事情报源（零消耗自动映射）"
+    },
+    {
+      "op": "append_signal",
+      "date": "2026-12-27",
+      "trackId": "ai-server-packaging",
+      "nodeId": "ai-gpu-asic",
+      "type": "代表公司动态",
+      "title": "路透独家：英伟达在华受挫之际，英特尔获得中国AI芯片大额采购承诺",
+      "summary": "美国芯片巨头英伟达在中国市场接连受挫，竞争对手英特尔迎来新商机。",
+      "sourceName": "德国之声中文",
+      "sourceUrl": "https://dw.com/zh/路透独家：英伟达在华受挫之际，英特尔获得中国ai芯片大额采购承诺/a-80284611?maca=chi-rss-chi-all-1127-rdf",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "contributor": "通事情报源（零消耗自动映射）"
+    },
+    {
+      "op": "append_signal",
+      "date": "2026-12-27",
+      "trackId": "industrial-software-eda",
+      "nodeId": "sw-os",
+      "type": "代表公司动态",
+      "title": "鸿蒙的第一个 1 亿，属于谁？",
+      "summary": "一个操作系统的生长，千千万万人的接力。",
+      "sourceName": "爱范儿",
+      "sourceUrl": "https://ifanr.com/1704626",
+      "impact": "自动关联至「操作系统与基础中间件」节点，供产业链跟踪参考；事实以原文为准。",
+      "contributor": "通事情报源（零消耗自动映射）"
+    },
+    {
+      "op": "append_signal",
+      "date": "2026-12-27",
+      "trackId": "aerospace-commercial",
+      "nodeId": "aero-drone",
+      "type": "代表公司动态",
+      "title": "飞行时代李德彪：增程+全倾转，捅破eVTOL商业化的窗户纸 | 钛资本航空航天组",
+      "summary": "增程+全倾转，捅破eVTOL商业化的窗户纸。",
+      "sourceName": "钛媒体",
+      "sourceUrl": "https://tmtpost.com/8238826.html",
+      "impact": "自动关联至「无人机与低空飞行器」节点，供产业链跟踪参考；事实以原文为准。",
+      "contributor": "通事情报源（零消耗自动映射）"
+    },
+    {
+      "op": "append_signal",
+      "date": "2026-12-27",
+      "trackId": "industrial-software-eda",
+      "nodeId": "sw-cad-cae",
+      "type": "代表公司动态",
+      "title": "北理智车：世界首创车载电磁弹射系统的技术和应用 | 钛资本航空航天组",
+      "summary": "北理智车：世界首创车载电磁弹射系统。",
+      "sourceName": "钛媒体",
+      "sourceUrl": "https://tmtpost.com/8254397.html",
+      "impact": "自动关联至「CAD / CAE 研发设计与仿真软件」节点，供产业链跟踪参考；事实以原文为准。",
+      "contributor": "通事情报源（零消耗自动映射）"
+    },
+    {
+      "op": "append_signal",
+      "date": "2026-12-27",
+      "trackId": "ai-server-packaging",
+      "nodeId": "ai-hbm",
+      "type": "代表公司动态",
+      "title": "繁荣的HBM市场，难救存储毛利率",
+      "summary": "存储芯片盈利的达摩克利斯之剑仍悬于头顶。",
+      "sourceName": "钛媒体",
+      "sourceUrl": "https://tmtpost.com/8254393.html",
+      "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+      "contributor": "通事情报源（零消耗自动映射）"
+    }
+  ]
+}

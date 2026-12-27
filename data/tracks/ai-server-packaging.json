@@ -649,6 +649,18 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261227-ai-hbm-349",
+          "date": "2026-12-27",
+          "type": "代表公司动态",
+          "title": "繁荣的HBM市场，难救存储毛利率",
+          "summary": "存储芯片盈利的达摩克利斯之剑仍悬于头顶。",
+          "sourceName": "钛媒体",
+          "sourceUrl": "https://tmtpost.com/8254393.html",
+          "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261225-ai-hbm-63",
           "date": "2026-12-25",
           "type": "代表公司动态",
@@ -817,7 +829,7 @@
           "id": "sig-20260930-ai-hbm-sec"
         }
       ],
-      "lastUpdated": "2026-12-25"
+      "lastUpdated": "2026-12-27"
     },
     {
       "id": "ai-cowos",
@@ -1153,6 +1165,18 @@
         "focusAngle": "通用云端大芯片已进入资本与巨头淘汰赛；早期 VC 应聚焦「特定推理架构创新（如低延迟/存算一体）、端侧 AI 芯片、以及芯片互联 IP/EDA 工具链」。"
       },
       "recentSignals": [
+        {
+          "id": "sig-20261227-ai-gpu-asic-345",
+          "date": "2026-12-27",
+          "type": "代表公司动态",
+          "title": "路透独家：英伟达在华受挫之际，英特尔获得中国AI芯片大额采购承诺",
+          "summary": "美国芯片巨头英伟达在中国市场接连受挫，竞争对手英特尔迎来新商机。",
+          "sourceName": "德国之声中文",
+          "sourceUrl": "https://dw.com/zh/路透独家：英伟达在华受挫之际，英特尔获得中国ai芯片大额采购承诺/a-80284611?maca=chi-rss-chi-all-1127-rdf",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
         {
           "id": "sig-20261226-ai-gpu-asic-342",
           "date": "2026-12-26",
@@ -1526,7 +1550,7 @@
           "id": "sig-20260430-ai-gpu-asic-cninfo"
         }
       ],
-      "lastUpdated": "2026-12-26"
+      "lastUpdated": "2026-12-27"
     },
     {
       "id": "ai-switch-chip",

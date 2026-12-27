@@ -417,6 +417,18 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261227-sw-os-346",
+          "date": "2026-12-27",
+          "type": "代表公司动态",
+          "title": "鸿蒙的第一个 1 亿，属于谁？",
+          "summary": "一个操作系统的生长，千千万万人的接力。",
+          "sourceName": "爱范儿",
+          "sourceUrl": "https://ifanr.com/1704626",
+          "impact": "自动关联至「操作系统与基础中间件」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "date": "2026-11-03",
           "type": "代表公司动态",
           "title": "Apple（AAPL）：Apple 年度财报 10-K（截至 2026-09-26）",
@@ -453,7 +465,7 @@
           "id": "sig-20260731-sw-os-sec"
         }
       ],
-      "lastUpdated": "2026-12-25"
+      "lastUpdated": "2026-12-27"
     },
     {
       "id": "sw-database",
@@ -660,6 +672,18 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261227-sw-cad-cae-348",
+          "date": "2026-12-27",
+          "type": "代表公司动态",
+          "title": "北理智车：世界首创车载电磁弹射系统的技术和应用 | 钛资本航空航天组",
+          "summary": "北理智车：世界首创车载电磁弹射系统。",
+          "sourceName": "钛媒体",
+          "sourceUrl": "https://tmtpost.com/8254397.html",
+          "impact": "自动关联至「CAD / CAE 研发设计与仿真软件」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261224-sw-cad-cae-339",
           "date": "2026-12-24",
           "type": "代表公司动态",
@@ -708,7 +732,7 @@
           "id": "sig-20260815-sw-cad-cae-cninfo"
         }
       ],
-      "lastUpdated": "2026-12-25"
+      "lastUpdated": "2026-12-27"
     },
     {
       "id": "sw-industrial-control",

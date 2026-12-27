@@ -712,6 +712,30 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261227-aero-drone-347",
+          "date": "2026-12-27",
+          "type": "代表公司动态",
+          "title": "飞行时代李德彪：增程+全倾转，捅破eVTOL商业化的窗户纸 | 钛资本航空航天组",
+          "summary": "增程+全倾转，捅破eVTOL商业化的窗户纸。",
+          "sourceName": "钛媒体",
+          "sourceUrl": "https://tmtpost.com/8238826.html",
+          "impact": "自动关联至「无人机与低空飞行器」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "id": "sig-20261227-aero-drone-344",
+          "date": "2026-12-27",
+          "type": "代表公司动态",
+          "title": "北航系团队做全倾转eVTOL，对标Joby Aviation、半年再获数千万融资｜硬氪首发",
+          "summary": "硬氪获悉，全倾转eVTOL企业「蜻蜓翼行」近日完成Pre-A+轮数千万元融资，本轮由中关村资本、航投集团、顺德科创联合出手。",
+          "sourceName": "36氪",
+          "sourceUrl": "https://36kr.com/p/4128879541675783",
+          "impact": "自动关联至「无人机与低空飞行器」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261225-aero-drone-328",
           "date": "2026-12-25",
           "type": "代表公司动态",
@@ -736,7 +760,7 @@
           "sourceType": "RSS"
         }
       ],
-      "lastUpdated": "2026-12-25"
+      "lastUpdated": "2026-12-27"
     },
     {
       "id": "aero-airframe",

@@ -1,6 +1,6 @@
 {
   "generatedBy": "scripts/growth_engine.py",
-  "lastSyncAt": "2026-12-27 09:33",
+  "lastSyncAt": "2026-12-27 21:22",
   "timezone": "Asia/Shanghai (UTC+8)",
   "baselineDate": "2026-12-25",
   "firstSeen": {
@@ -877,6 +877,18 @@
   },
   "growth_log": [
     {
+      "at": "2026-12-27 21:22",
+      "tz": "UTC+8",
+      "baseline": false,
+      "newCompanies": 0,
+      "newCninfo": 0,
+      "newSec": 0,
+      "ecosystemTotal": 514,
+      "signalsTotal": 349,
+      "chinaSourceUpdated": "2026-12-27 20:27",
+      "feedSourceUpdated": "2026-12-27 20:26"
+    },
+    {
       "at": "2026-12-27 09:33",
       "tz": "UTC+8",
       "baseline": false,
@@ -984,9 +996,9 @@
     "signals": {
       "巨潮PDF": 114,
       "SEC": 121,
-      "RSS": 108
+      "RSS": 114
     },
-    "signalsTotal": 343
+    "signalsTotal": 349
   },
   "trackStats": {
     "ai-server-packaging": {
@@ -994,7 +1006,7 @@
       "nodes": 10,
       "curated": 107,
       "ecosystem": 8,
-      "signals": 110
+      "signals": 112
     },
     "liquid-cooling-optics": {
       "name": "数据中心液冷与高速光互联",
@@ -1029,7 +1041,7 @@
       "nodes": 11,
       "curated": 107,
       "ecosystem": 13,
-      "signals": 13
+      "signals": 15
     },
     "medtech-biotech": {
       "name": "高端医疗器械与生物制造",
@@ -1043,7 +1055,7 @@
       "nodes": 9,
       "curated": 91,
       "ecosystem": 225,
-      "signals": 53
+      "signals": 55
     }
   },
   "nodeStats": {
@@ -1085,7 +1097,7 @@
       "curated": 8,
       "ecosystem": 0,
       "newEcosystem": 0,
-      "signals": 14
+      "signals": 15
     },
     "ai-cowos": {
       "trackId": "ai-server-packaging",
@@ -1101,7 +1113,7 @@
       "curated": 14,
       "ecosystem": 2,
       "newEcosystem": 0,
-      "signals": 31
+      "signals": 32
     },
     "ai-switch-chip": {
       "trackId": "ai-server-packaging",
@@ -1501,7 +1513,7 @@
       "curated": 8,
       "ecosystem": 0,
       "newEcosystem": 0,
-      "signals": 2
+      "signals": 4
     },
     "aero-airframe": {
       "trackId": "aerospace-commercial",
@@ -1637,7 +1649,7 @@
       "curated": 12,
       "ecosystem": 3,
       "newEcosystem": 0,
-      "signals": 3
+      "signals": 4
     },
     "sw-database": {
       "trackId": "industrial-software-eda",
@@ -1653,7 +1665,7 @@
       "curated": 9,
       "ecosystem": 0,
       "newEcosystem": 0,
-      "signals": 4
+      "signals": 5
     },
     "sw-industrial-control": {
       "trackId": "industrial-software-eda",
