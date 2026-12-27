@@ -1,0 +1,59 @@
+{
+  "generatedBy": "hardtech-atlas/scripts/sync_from_tongshi.py",
+  "generatedAt": "2026-12-27 09:33 (Asia/Shanghai)",
+  "mode": "github-actions",
+  "operations": [
+    {
+      "op": "append_signal",
+      "date": "2026-12-27",
+      "trackId": "aerospace-commercial",
+      "nodeId": "aero-rocket",
+      "type": "代表公司动态",
+      "title": "Why doesn't SpaceX's Starship rocket have landing legs?",
+      "summary": "How do you 'catch' a spaceship? And how do you do it consistently?",
+      "sourceName": "Engadget",
+      "sourceUrl": "https://engadget.com/2352646/why-spacex-starship-no-landing-legs",
+      "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+      "contributor": "通事情报源（零消耗自动映射）"
+    },
+    {
+      "op": "append_signal",
+      "date": "2026-12-27",
+      "trackId": "ai-server-packaging",
+      "nodeId": "ai-memory-interface",
+      "type": "代表公司动态",
+      "title": "An empty PCIe x1 slot can add 2.5GbE, extra USB, or another SSD, and most PCs have one sitting unused",
+      "summary": "Your motherboard's vacant PCIe x1 slots are hiding some neat PC upgrades.",
+      "sourceName": "XDA Developers",
+      "sourceUrl": "https://xda-developers.com/an-empty-pcie-x1-slot-can-add-25gbe-extra-usb-or-another-ssd-and-most-pcs-have-one-sitting-unused",
+      "impact": "自动关联至「内存接口芯片与高速互连芯片（RCD / CXL）」节点，供产业链跟踪参考；事实以原文为准。",
+      "contributor": "通事情报源（零消耗自动映射）"
+    },
+    {
+      "op": "append_signal",
+      "date": "2026-12-26",
+      "trackId": "ai-server-packaging",
+      "nodeId": "ai-gpu-asic",
+      "type": "代表公司动态",
+      "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs",
+      "summary": "Fermion Research’s Neutrino-2 shrinks Thinking Machines Lab’s Inkling 2 Mini to 4.8GB, small enough for a 16GB MacBook Air.",
+      "sourceName": "Tom's Hardware",
+      "sourceUrl": "https://tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "contributor": "通事情报源（零消耗自动映射）"
+    },
+    {
+      "op": "append_signal",
+      "date": "2026-12-26",
+      "trackId": "solid-state-materials",
+      "nodeId": "ssm-sic-gan",
+      "type": "量产进展",
+      "title": "EPC begins mass production of 100 V EPC2375 GaN FET for motor drives and DC-DC converters",
+      "summary": "Efficient Power Conversion (EPC) has begun mass production of the EPC2375, a 100 V gallium nitride (GaN) FET for high-current power conversion applications, including motor drives, industrial power supplies.",
+      "sourceName": "Charged EVs (Battery Tech)",
+      "sourceUrl": "https://chargedevs.com/newswire/epc-begins-mass-production-of-100-v-epc2375-gan-fet-for-motor-drives-and-dc-dc-converters",
+      "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+      "contributor": "通事情报源（零消耗自动映射）"
+    }
+  ]
+}

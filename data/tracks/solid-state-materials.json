@@ -566,6 +566,18 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261226-ssm-sic-gan-343",
+          "date": "2026-12-26",
+          "type": "量产进展",
+          "title": "EPC begins mass production of 100 V EPC2375 GaN FET for motor drives and DC-DC converters",
+          "summary": "Efficient Power Conversion (EPC) has begun mass production of the EPC2375, a 100 V gallium nitride (GaN) FET for high-current power conversion applications, including motor drives, industrial power supplies.",
+          "sourceName": "Charged EVs (Battery Tech)",
+          "sourceUrl": "https://chargedevs.com/newswire/epc-begins-mass-production-of-100-v-epc2375-gan-fet-for-motor-drives-and-dc-dc-converters",
+          "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261225-ssm-sic-gan-325",
           "date": "2026-12-25",
           "type": "代表公司动态",
@@ -722,7 +734,7 @@
           "id": "sig-20260714-ssm-sic-gan-cninfo"
         }
       ],
-      "lastUpdated": "2026-12-25"
+      "lastUpdated": "2026-12-26"
     },
     {
       "id": "ssm-special-polymer",

@@ -429,6 +429,18 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261227-aero-rocket-340",
+          "date": "2026-12-27",
+          "type": "代表公司动态",
+          "title": "Why doesn't SpaceX's Starship rocket have landing legs?",
+          "summary": "How do you 'catch' a spaceship? And how do you do it consistently?",
+          "sourceName": "Engadget",
+          "sourceUrl": "https://engadget.com/2352646/why-spacex-starship-no-landing-legs",
+          "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261224-aero-rocket-318",
           "date": "2026-12-24",
           "type": "代表公司动态",
@@ -537,7 +549,7 @@
           "sourceType": "RSS"
         }
       ],
-      "lastUpdated": "2026-12-25"
+      "lastUpdated": "2026-12-27"
     },
     {
       "id": "aero-satellite",

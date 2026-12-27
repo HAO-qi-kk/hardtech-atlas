@@ -1154,6 +1154,18 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261226-ai-gpu-asic-342",
+          "date": "2026-12-26",
+          "type": "代表公司动态",
+          "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs",
+          "summary": "Fermion Research’s Neutrino-2 shrinks Thinking Machines Lab’s Inkling 2 Mini to 4.8GB, small enough for a 16GB MacBook Air.",
+          "sourceName": "Tom's Hardware",
+          "sourceUrl": "https://tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261226-ai-gpu-asic-323",
           "date": "2026-12-26",
           "type": "代表公司动态",
@@ -2135,6 +2147,18 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261227-ai-memory-interface-341",
+          "date": "2026-12-27",
+          "type": "代表公司动态",
+          "title": "An empty PCIe x1 slot can add 2.5GbE, extra USB, or another SSD, and most PCs have one sitting unused",
+          "summary": "Your motherboard's vacant PCIe x1 slots are hiding some neat PC upgrades.",
+          "sourceName": "XDA Developers",
+          "sourceUrl": "https://xda-developers.com/an-empty-pcie-x1-slot-can-add-25gbe-extra-usb-or-another-ssd-and-most-pcs-have-one-sitting-unused",
+          "impact": "自动关联至「内存接口芯片与高速互连芯片（RCD / CXL）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261218-ai-memory-interface-47",
           "date": "2026-12-18",
           "type": "代表公司动态",
@@ -2159,7 +2183,7 @@
           "id": "sig-20261030-ai-memory-interface-cninfo"
         }
       ],
-      "lastUpdated": "2026-12-24"
+      "lastUpdated": "2026-12-27"
     }
   ]
 }
