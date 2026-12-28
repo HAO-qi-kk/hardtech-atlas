@@ -343,8 +343,21 @@
         ],
         "focusAngle": "关注发动机热端零部件、控制系统以及低空飞行器动力等配套环节。"
       },
-      "recentSignals": [],
-      "lastUpdated": "2026-12-25"
+      "recentSignals": [
+        {
+          "id": "sig-20261228-aero-engine-363",
+          "date": "2026-12-28",
+          "type": "代表公司动态",
+          "title": "Gas turbines as prime power: what changes when the on-site plant is the utility",
+          "summary": "Many hyperscale campuses plan to run on on-site gas turbines for years, presenting a new engineering problem.",
+          "sourceName": "Data Center Dynamics",
+          "sourceUrl": "https://datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility",
+          "impact": "自动关联至「航空发动机与燃气轮机」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        }
+      ],
+      "lastUpdated": "2026-12-28"
     },
     {
       "id": "aero-rocket",

@@ -1166,6 +1166,42 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261228-ai-gpu-asic-364",
+          "date": "2026-12-28",
+          "type": "代表公司动态",
+          "title": "涉转运英伟达芯片：Megaspeed在新加坡被起诉",
+          "summary": "位于新加坡的Megaspeed公司受到指控，非法转运价值超过1.6亿美元的使用英伟达芯片的服务器。",
+          "sourceName": "德国之声中文",
+          "sourceUrl": "https://dw.com/zh/涉转运英伟达芯片：megaspeed在新加坡被起诉/a-80306471?maca=chi-rss-chi-all-1127-rdf",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "id": "sig-20261228-ai-gpu-asic-360",
+          "date": "2026-12-28",
+          "type": "代表公司动态",
+          "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
+          "summary": "Authorities said the company whose executive had an affair with Jensen Huang conspired to illegally transfer nearly $162 million worth of servers.",
+          "sourceName": "WSJ World News",
+          "sourceUrl": "https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "id": "sig-20261228-ai-gpu-asic-359",
+          "date": "2026-12-28",
+          "type": "代表公司动态",
+          "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+          "summary": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips.",
+          "sourceName": "NPR World",
+          "sourceUrl": "https://npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261228-ai-gpu-asic-350",
           "date": "2026-12-28",
           "type": "代表公司动态",

@@ -106,6 +106,18 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261228-sw-eda-ip-366",
+          "date": "2026-12-28",
+          "type": "代表公司动态",
+          "title": "海量用户设备运行于 Arm 架构，你的软件做好专属优化了吗？",
+          "summary": "海量用户设备运行于 Arm 架构，你的软件做好专属优化了吗？",
+          "sourceName": "InfoQ 中文",
+          "sourceUrl": "https://infoq.cn/article/E31vw6hU1RLvEwPOGBQP",
+          "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261225-sw-eda-ip-321",
           "date": "2026-12-25",
           "type": "代表公司动态",
@@ -334,7 +346,7 @@
           "id": "sig-20260526-sw-eda-ip-sec"
         }
       ],
-      "lastUpdated": "2026-12-25"
+      "lastUpdated": "2026-12-28"
     },
     {
       "id": "sw-os",
@@ -917,6 +929,30 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261228-sw-ai-foundation-362",
+          "date": "2026-12-28",
+          "type": "代表公司动态",
+          "title": "OpenAI 复盘 17 个 agent 的意外行为：给彼此起昵称、训练小模型「女儿」、办了场婚礼",
+          "summary": "12 月 17 日，OpenAI 员工让一组 AI agent 去做芯片软件优化。",
+          "sourceName": "开源中国 OSChina",
+          "sourceUrl": "https://oschina.net/news/504591/surprising-agent-behavior-in-eim1",
+          "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "id": "sig-20261228-sw-ai-foundation-361",
+          "date": "2026-12-28",
+          "type": "代表公司动态",
+          "title": "《大教堂与集市》作者重新出山：发起“OSAI Defense”组织、声称要击败 Anthropic",
+          "summary": "写《大教堂与集市》的那位开源软件运动领袖 Eric S. Raymond（下简称 ESR），近日在社交媒体发表长文「击败 Anthropic 的计划 」，正式向阻止开源 AI 的“邪恶势力”宣战。",
+          "sourceName": "开源中国 OSChina",
+          "sourceUrl": "https://oschina.net/news/504594/esr-osai-defense",
+          "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261228-sw-ai-foundation-353",
           "date": "2026-12-28",
           "type": "代表公司动态",
@@ -1257,6 +1293,18 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261228-sw-cybersecurity-368",
+          "date": "2026-12-28",
+          "type": "代表公司动态",
+          "title": "University of Arizona Systems Down After Cybersecurity Incident",
+          "summary": "HN 热榜第 7 位 · 125 分 · 10 条讨论。",
+          "sourceName": "Hacker News 热榜",
+          "sourceUrl": "https://it.arizona.edu/incident",
+          "impact": "自动关联至「网络安全与数据安全」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261225-sw-cybersecurity-315",
           "date": "2026-12-25",
           "type": "代表公司动态",
@@ -1305,7 +1353,7 @@
           "sourceType": "RSS"
         }
       ],
-      "lastUpdated": "2026-12-25"
+      "lastUpdated": "2026-12-28"
     },
     {
       "id": "sw-enterprise-apps",
