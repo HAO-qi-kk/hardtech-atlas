@@ -226,8 +226,21 @@
         ],
         "focusAngle": "「设备卖一次、维保赚十年」的绝佳商业模式，重点投能过前道严苛工艺验证的干泵与磁悬浮分子泵团队。"
       },
-      "recentSignals": [],
-      "lastUpdated": "2026-12-24"
+      "recentSignals": [
+        {
+          "id": "sig-20261228-semi-vacuum-pump-352",
+          "date": "2026-12-28",
+          "type": "代表公司动态",
+          "title": "特朗普发文称不会签署芯片管制法案，因为它“没有必要”且会严重损害美中关系",
+          "summary": "美国总统特朗普当地时间12月27日在社交媒体平台上发文称，自己不会签署《2026年出口管制现代化法案》，理由是“它没有必要，且会严重损害美中关系”。",
+          "sourceName": "36氪",
+          "sourceUrl": "https://36kr.com/newsflashes/4131100060215048",
+          "impact": "自动关联至「半导体干式真空泵与尾气处理（Scrubber）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        }
+      ],
+      "lastUpdated": "2026-12-28"
     },
     {
       "id": "semi-rf-power",
@@ -471,6 +484,18 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261227-semi-lithography-358",
+          "date": "2026-12-27",
+          "type": "代表公司动态",
+          "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "summary": "HN 热榜第 5 位 · 343 分 · 270 条讨论。",
+          "sourceName": "Hacker News 热榜",
+          "sourceUrl": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261226-semi-lithography-335",
           "date": "2026-12-26",
           "type": "代表公司动态",
@@ -567,7 +592,7 @@
           "id": "sig-20260225-semi-lithography-sec"
         }
       ],
-      "lastUpdated": "2026-12-26"
+      "lastUpdated": "2026-12-27"
     },
     {
       "id": "semi-etch",

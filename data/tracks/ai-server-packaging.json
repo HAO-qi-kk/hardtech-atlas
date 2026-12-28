@@ -1166,6 +1166,30 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261228-ai-gpu-asic-350",
+          "date": "2026-12-28",
+          "type": "代表公司动态",
+          "title": "HW News - NZXT Rips Off RMA Customers, NVIDIA's $5/Hr GPU Rentals, Epic's AI Hypocrisy",
+          "summary": "Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY In hardware news this past week, NZXT is back in the headlines for its nightmarish RMA process, NVIDIA is looking at rental GPU prices as it explores reta…",
+          "sourceName": "Gamers Nexus",
+          "sourceUrl": "https://www.youtube.com/watch?v=dq1M4FwWnoA",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "id": "sig-20261227-ai-gpu-asic-356",
+          "date": "2026-12-27",
+          "type": "代表公司动态",
+          "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades",
+          "summary": "Nvidia to become a frontier AI model company and rent out its AI chips, therefore compete with AWS, OpenAI, and others.",
+          "sourceName": "Tom's Hardware",
+          "sourceUrl": "https://tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261227-ai-gpu-asic-345",
           "date": "2026-12-27",
           "type": "代表公司动态",
@@ -1550,7 +1574,7 @@
           "id": "sig-20260430-ai-gpu-asic-cninfo"
         }
       ],
-      "lastUpdated": "2026-12-27"
+      "lastUpdated": "2026-12-28"
     },
     {
       "id": "ai-switch-chip",
@@ -2170,6 +2194,18 @@
         "focusAngle": "内存接口大格局已集中，早期 VC 可重点发掘下一代「PCIe 6.0/7.0 互连、CXL 内存池化交换芯片及光互连电芯片（DSP/TIA/Driver）」。"
       },
       "recentSignals": [
+        {
+          "id": "sig-20261227-ai-memory-interface-357",
+          "date": "2026-12-27",
+          "type": "代表公司动态",
+          "title": "Asus server motherboard ditches onboard PCIe slots entirely for copper cables",
+          "summary": "Not the first in the world, but one of the first platforms from a renowned maker to feature MCIO and MXIO connectors to route 192 PCIe 6.0 lanes.",
+          "sourceName": "Tom's Hardware",
+          "sourceUrl": "https://tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead",
+          "impact": "自动关联至「内存接口芯片与高速互连芯片（RCD / CXL）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
         {
           "id": "sig-20261227-ai-memory-interface-341",
           "date": "2026-12-27",

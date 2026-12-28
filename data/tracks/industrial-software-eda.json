@@ -672,6 +672,18 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261228-sw-cad-cae-355",
+          "date": "2026-12-28",
+          "type": "代表公司动态",
+          "title": "I can't use CAD, so I gave Claude my caliper measurements and printed what it designed",
+          "summary": "Good enough beats perfect for my mother's plants.",
+          "sourceName": "XDA Developers",
+          "sourceUrl": "https://xda-developers.com/cant-use-cad-so-gave-claude-caliper-measurements-printed-what-it-designed",
+          "impact": "自动关联至「CAD / CAE 研发设计与仿真软件」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261227-sw-cad-cae-348",
           "date": "2026-12-27",
           "type": "代表公司动态",
@@ -732,7 +744,7 @@
           "id": "sig-20260815-sw-cad-cae-cninfo"
         }
       ],
-      "lastUpdated": "2026-12-27"
+      "lastUpdated": "2026-12-28"
     },
     {
       "id": "sw-industrial-control",
@@ -905,6 +917,18 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261228-sw-ai-foundation-353",
+          "date": "2026-12-28",
+          "type": "代表公司动态",
+          "title": "XXL-AI v2.1.1 发布｜AI应用开发平台",
+          "summary": "Release Notes 【本地版（Desk 桌面端）】 1、【优化】客户端更新检测调整：改为请求 GitHub Release Atom Feed 检测版本。",
+          "sourceName": "开源中国 OSChina",
+          "sourceUrl": "https://oschina.net/news/504566",
+          "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261224-sw-ai-foundation-311",
           "date": "2026-12-24",
           "type": "代表公司动态",
@@ -1073,7 +1097,7 @@
           "id": "sig-20260803-sw-ai-foundation-sec"
         }
       ],
-      "lastUpdated": "2026-12-25"
+      "lastUpdated": "2026-12-28"
     },
     {
       "id": "sw-smart-factory",
