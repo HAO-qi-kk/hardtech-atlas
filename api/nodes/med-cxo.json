@@ -1,0 +1,85 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "药明康德",
+        "康龙化成",
+        "凯莱英",
+        "泰格医药",
+        "美迪西",
+        "药明生物",
+        "药明合联"
+      ],
+      "domesticPrivate": [],
+      "overseas": [
+        "龙沙（Lonza）",
+        "赛默飞世尔（Thermo Fisher）",
+        "IQVIA"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "基本自主",
+    "downstreamIds": [
+      "med-biopharma"
+    ],
+    "enName": "CXO Drug R&D and Manufacturing Services",
+    "id": "med-cxo",
+    "lastUpdated": "2026-12-25",
+    "layer": "upstream",
+    "localizationDetail": "国内 CXO 已形成具备全球服务能力的龙头集群，工程师红利与产业链配套是核心优势；行业受海外政策与投融资周期影响，订单波动需持续跟踪。",
+    "name": "CXO 医药研发与生产外包",
+    "oneLiner": "为药企提供药物发现、临床前研究、临床研究与商业化生产外包服务的 CRO / CDMO 平台。",
+    "physicsBottleneck": "外包服务的壁垒在于复杂分子合成与生物工艺开发能力、质量体系与全球监管合规，以及产能利用率；订单受全球融资与药企研发投入周期影响。",
+    "recentSignals": [],
+    "subSegments": [
+      "药物发现 CRO",
+      "临床前安全性评价",
+      "临床 CRO",
+      "小分子 CDMO",
+      "生物药 CDMO / ADC CDMO"
+    ],
+    "techBarrier": "中",
+    "techRoutes": [
+      {
+        "advantage": "规模效应明显",
+        "bottleneck": "价格竞争与环保约束",
+        "maturity": "成熟量产",
+        "name": "小分子 CDMO",
+        "principle": "承接中间体到原料药及制剂的工艺开发与生产"
+      },
+      {
+        "advantage": "技术壁垒较高",
+        "bottleneck": "产能建设周期长",
+        "maturity": "快速放量",
+        "name": "生物药 CDMO",
+        "principle": "细胞株构建、工艺开发与抗体等生物药生产"
+      },
+      {
+        "advantage": "新兴分子需求增长",
+        "bottleneck": "高活性物料生产与质量控制难",
+        "maturity": "快速导入",
+        "name": "ADC 等偶联药物 CDMO",
+        "principle": "抗体、连接子与毒素偶联的一体化生产"
+      }
+    ],
+    "upstreamIds": [
+      "med-reagents"
+    ],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "关注具备新技术平台（ADC、多肽、寡核苷酸）的差异化外包服务商。",
+      "keyMetrics": [
+        "在手订单与新签订单趋势",
+        "产能利用率与毛利率",
+        "海外客户收入结构"
+      ],
+      "redFlags": [
+        "产能扩张快于订单增长",
+        "客户集中度过高"
+      ]
+    }
+  },
+  "signals": [],
+  "trackId": "medtech-biotech",
+  "trackName": "高端医疗器械与生物制造"
+}

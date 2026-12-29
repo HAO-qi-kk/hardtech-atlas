@@ -1,0 +1,3597 @@
+{
+  "nodeSummaries": [
+    {
+      "domesticStatus": "深度卡脖子",
+      "enName": "ABF Packaging Substrates & Glass Core",
+      "id": "ai-abf-substrate",
+      "layer": "upstream",
+      "name": "ABF 高端封装载板与玻璃基板",
+      "oneLiner": "连接 CoWoS 硅中介层与服务器主板的超高密度封装载板，核心增层绝缘膜（ABF）长期由日本味之素垄断。",
+      "signalCount": 4,
+      "techBarrier": "极高",
+      "vcOpportunity": "黄金切入"
+    },
+    {
+      "domesticStatus": "加速替代中",
+      "enName": "High-Layer AI PCB & High-Speed CCL",
+      "id": "ai-pcb-ccl",
+      "layer": "upstream",
+      "name": "高端 AI PCB 与高频高速覆铜板（CCL）",
+      "oneLiner": "承载 GPU 模组与交换背板高速差分信号的物理底座，核心指标是极低介电损耗（Df）与高层数微孔可靠性。",
+      "signalCount": 4,
+      "techBarrier": "高",
+      "vcOpportunity": "结构性机会"
+    },
+    {
+      "domesticStatus": "加速替代中",
+      "enName": "AI Server Power Supply & VRM",
+      "id": "ai-power-vrm",
+      "layer": "upstream",
+      "name": "AI 服务器电源与板级供电（PSU / VRM）",
+      "oneLiner": "将机柜高压交流/直流电高效转换为 0.8V 以下千安级芯片核心电流，直接决定单卡功耗上限与集群 PUE。",
+      "signalCount": 10,
+      "techBarrier": "高",
+      "vcOpportunity": "结构性机会"
+    },
+    {
+      "domesticStatus": "加速替代中",
+      "enName": "High-Speed Copper Interconnect & Backplane",
+      "id": "ai-copper-interconnect",
+      "layer": "upstream",
+      "name": "高速铜缆与背板互联（DAC / AEC / 背板）",
+      "oneLiner": "机柜内 1–5 米短距算力互联的性价比最优解，通过极低损耗镀银同轴线与连接器支撑 224G 速率。",
+      "signalCount": 1,
+      "techBarrier": "高",
+      "vcOpportunity": "结构性机会"
+    },
+    {
+      "domesticStatus": "深度卡脖子",
+      "enName": "High Bandwidth Memory (HBM3E / HBM4)",
+      "id": "ai-hbm",
+      "layer": "midstream",
+      "name": "HBM 高带宽内存",
+      "oneLiner": "通过 TSV 硅通孔将多层 DRAM 裸片垂直堆叠，打破大模型「内存墙」的关键存储器件。",
+      "signalCount": 17,
+      "techBarrier": "极高",
+      "vcOpportunity": "巨头红海"
+    },
+    {
+      "domesticStatus": "加速替代中",
+      "enName": "CoWoS & 2.5D/3D Advanced Packaging",
+      "id": "ai-cowos",
+      "layer": "midstream",
+      "name": "CoWoS 与 2.5D/3D 先进封装",
+      "oneLiner": "在硅中介层或有机重布线层上将算力芯片与 HBM 紧耦合集成，是延续摩尔定律与突破光罩尺寸极限的核心枢纽。",
+      "signalCount": 12,
+      "techBarrier": "极高",
+      "vcOpportunity": "结构性机会"
+    },
+    {
+      "domesticStatus": "深度卡脖子",
+      "enName": "AI GPU & Custom ASIC",
+      "id": "ai-gpu-asic",
+      "layer": "midstream",
+      "name": "GPU / AI ASIC 算力芯片",
+      "oneLiner": "智算集群的核心计算引擎，竞争已从单卡浮点算力全面演进为「芯片架构 + 集群互联 + 软件生态」的立体战争。",
+      "signalCount": 40,
+      "techBarrier": "极高",
+      "vcOpportunity": "结构性机会"
+    },
+    {
+      "domesticStatus": "深度卡脖子",
+      "enName": "High-Speed Ethernet Switch & SmartNIC/DPU",
+      "id": "ai-switch-chip",
+      "layer": "midstream",
+      "name": "高速以太网交换芯片与网卡（Switch / NIC）",
+      "oneLiner": "决定万卡智算集群通信效率与拥塞控制的「神经中枢」，直接影响集群有效算力利用率。",
+      "signalCount": 16,
+      "techBarrier": "极高",
+      "vcOpportunity": "黄金切入"
+    },
+    {
+      "domesticStatus": "基本自主",
+      "enName": "AI Server Systems & Cluster Integration",
+      "id": "ai-server-oem",
+      "layer": "downstream",
+      "name": "AI 服务器整机与智算集群集成（OEM / ODM）",
+      "oneLiner": "将 GPU 模组、高速互联、液冷与高密电源整合为可稳定运行的 8 卡服务器乃至整机柜超节点系统。",
+      "signalCount": 16,
+      "techBarrier": "中",
+      "vcOpportunity": "巨头红海"
+    },
+    {
+      "domesticStatus": "基本自主",
+      "enName": "Memory Interface & PCIe/CXL Interconnect",
+      "id": "ai-memory-interface",
+      "layer": "upstream",
+      "name": "内存接口芯片与高速互连芯片（RCD / CXL）",
+      "oneLiner": "解决服务器高容量 DDR5 内存与 PCIe/CXL 通道高速信号衰减的关键缓冲芯片，是典型的「高毛利卖水人」环节。",
+      "signalCount": 4,
+      "techBarrier": "极高",
+      "vcOpportunity": "结构性机会"
+    }
+  ],
+  "nodes": [
+    {
+      "companies": {
+        "domesticListed": [
+          "兴森科技",
+          "深南电路",
+          "珠海越亚（领先 IC 载板）",
+          "沃格光电（玻璃基）"
+        ],
+        "domesticPrivate": [
+          "华正/国产 ABF 绝缘膜研发团队",
+          "专注 TGV 玻璃基板激光改性及镀铜工艺的新锐企业"
+        ],
+        "overseas": [
+          "揖斐电（Ibiden）",
+          "欣兴电子（Unimicron）",
+          "新光电气（Shinko）",
+          "南亚电路板",
+          "味之素（Ajinomoto，ABF 膜）"
+        ]
+      },
+      "crossLinks": [
+        {
+          "nodeId": "ssm-special-polymer",
+          "reason": "ABF 增层绝缘膜与电子级特种环氧/低介电树脂同属高纯电子材料体系",
+          "trackId": "solid-state-materials"
+        }
+      ],
+      "domesticStatus": "深度卡脖子",
+      "downstreamIds": [
+        "ai-cowos",
+        "ai-gpu-asic"
+      ],
+      "enName": "ABF Packaging Substrates & Glass Core",
+      "id": "ai-abf-substrate",
+      "lastUpdated": "2026-12-24",
+      "layer": "upstream",
+      "localizationDetail": "国内载板厂（深南、兴森等）正全力突破 16–20 层高阶 ABF 载板产能与良率爬坡；但最上游的 ABF 增层绝缘膜及顶级 20 层以上 AI GPU 载板仍高度依赖日台巨头。",
+      "name": "ABF 高端封装载板与玻璃基板",
+      "oneLiner": "连接 CoWoS 硅中介层与服务器主板的超高密度封装载板，核心增层绝缘膜（ABF）长期由日本味之素垄断。",
+      "physicsBottleneck": "AI GPU 封装面积跃升至 100×100mm 以上、层数达 20–26 层，传统有机玻纤芯板在回流焊高温下极易产生微米级翘曲，导致微凸块虚焊；同时半加成法（SAP）要在 5/5μm 线宽线距下维持高良率，且最上游 ABF 绝缘膜配方（低 CTE + 极低粗糙度激光成孔 + 高镀铜结合力）壁垒极深。",
+      "recentSignals": [
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-24",
+          "id": "sig-20261224-ai-abf-substrate-cninfo",
+          "impact": "自动关联至「ABF 高端封装载板与玻璃基板」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": false,
+          "signal_type": "funding",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740863.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-24",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740863.PDF"
+            }
+          ],
+          "summary": "深南电路（002916）于 2026-12-24 在巨潮资讯披露公告，类型：定增融资。",
+          "title": "深南电路：深南电路股份有限公司向特定对象发行股票发行情况报告书",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-23",
+          "id": "sig-20261023-ai-abf-substrate-cninfo",
+          "impact": "自动关联至「ABF 高端封装载板与玻璃基板」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225616402.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-23",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225616402.PDF"
+            }
+          ],
+          "summary": "深南电路（002916）于 2026-10-23 在巨潮资讯披露公告，类型：季报。",
+          "title": "深南电路：2026年三季度报告",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-23",
+          "id": "sig-20261023-ai-abf-substrate-cninfo-2",
+          "impact": "自动关联至「ABF 高端封装载板与玻璃基板」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": false,
+          "signal_type": "funding",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225616982.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-23",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225616982.PDF"
+            }
+          ],
+          "summary": "深南电路（002916）于 2026-10-23 在巨潮资讯披露公告，类型：定增融资。",
+          "title": "深南电路：关于调整2026年度向特定对象发行股票发行数量上限的公告",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-16",
+          "id": "sig-20261016-ai-abf-substrate-cninfo",
+          "impact": "自动关联至「ABF 高端封装载板与玻璃基板」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607636.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-16",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607636.PDF"
+            }
+          ],
+          "summary": "深南电路（002916）于 2026-10-16 在巨潮资讯披露公告，类型：业绩快报/预告。",
+          "title": "深南电路：2026年前三季度业绩预告",
+          "type": "代表公司动态"
+        }
+      ],
+      "subSegments": [
+        "20 层+ 超大尺寸 ABF 载板",
+        "味之素增层膜（ABF）绝缘介质",
+        "SAP/mSAP 半加成法微细线路",
+        "下一代玻璃核心基板（TGV）"
+      ],
+      "techBarrier": "极高",
+      "techRoutes": [
+        {
+          "advantage": "当前全球 AI GPU 与 CPU 唯一成熟大规模量产的封装载板方案",
+          "bottleneck": "超过 100mm 超大尺寸时有机芯板翘曲与信号损耗逼近物理极限",
+          "maturity": "主流规模量产",
+          "name": "传统有机芯板 + ABF 增层载板",
+          "principle": "以 BT/低膨胀树脂玻纤为芯板，双面逐层压合 ABF 膜并激光钻孔电镀微细线路"
+        },
+        {
+          "advantage": "翘曲度骤降、可支持更细线宽与更高频信号传输，适合超大尺寸多 Die 封装",
+          "bottleneck": "玻璃脆性易微裂、深孔无空洞填铜良率与整机可靠性仍在爬坡",
+          "maturity": "中试验证",
+          "name": "玻璃核心基板（Glass Core + TGV）",
+          "principle": "以极高平坦度、极低热膨胀系数的硼硅/石英玻璃替代有机芯板，激光诱导刻蚀通孔镀铜"
+        }
+      ],
+      "upstreamIds": [],
+      "vcOpportunity": "黄金切入",
+      "vcThesis": {
+        "focusAngle": "载板制造重资产门槛极高，早期 VC 应重点狙击「国产 ABF 增层膜材料、mSAP 专用电子化学品/电镀液，以及 TGV 玻璃通孔核心激光/检测专机」。",
+        "keyMetrics": [
+          "载板线宽线距（能否稳定做到 8/8μm 及以下）与大尺寸翘曲度控制",
+          "国产 ABF 替代膜的剥离强度、介电损耗及激光盲孔残留物实测",
+          "TGV 玻璃通孔深宽比及冷热冲击微裂纹通过率"
+        ],
+        "redFlags": [
+          "重资产新建常规 BT/低层载板产线（资本开支巨大且良率爬坡极烧钱）",
+          "仅停留在实验室玻璃打孔样品、缺乏整板金属化与可靠性数据"
+        ]
+      }
+    },
+    {
+      "companies": {
+        "domesticListed": [
+          "生益科技",
+          "沪电股份",
+          "胜宏科技",
+          "深南电路",
+          "南亚新材"
+        ],
+        "domesticPrivate": [
+          "上游特种电子树脂与 HVLP 铜箔新锐材料商（多处于送样验证期）"
+        ],
+        "overseas": [
+          "台光电子（EMC）",
+          "松下电工（Panasonic）",
+          "联茂（ITEQ）",
+          "TTM Technologies"
+        ]
+      },
+      "crossLinks": [
+        {
+          "nodeId": "ssm-special-polymer",
+          "reason": "高频低介电树脂与特种高分子薄膜同属电子级高分子合成体系",
+          "trackId": "solid-state-materials"
+        }
+      ],
+      "domesticStatus": "加速替代中",
+      "downstreamIds": [
+        "ai-gpu-asic",
+        "ai-server-oem"
+      ],
+      "enName": "High-Layer AI PCB & High-Speed CCL",
+      "id": "ai-pcb-ccl",
+      "lastUpdated": "2026-12-24",
+      "layer": "upstream",
+      "localizationDetail": "AI 服务器 PCB 制造环节中国大陆与台资厂已具备全球一线竞争力；但 M8 级超低损耗覆铜板及最上游电子级 PPO 树脂、低介电二代玻纤布、HVLP4 铜箔仍由台系与日系主导，国产正处于加速验证与份额提升阶段。",
+      "name": "高端 AI PCB 与高频高速覆铜板（CCL）",
+      "oneLiner": "承载 GPU 模组与交换背板高速差分信号的物理底座，核心指标是极低介电损耗（Df）与高层数微孔可靠性。",
+      "physicsBottleneck": "当单通道 SerDes 速率从 112G 迈向 224G 时，趋肤效应与介质损耗急剧放大。普通 FR-4 板材信号衰减过快无法满足眼图裕量，必须采用 M7/M8 级碳氢/PPO 树脂体系配合极低粗糙度 HVLP 铜箔与低 Dk/Df 电子玻纤布；同时 30 层以上高厚径比背钻孔的对准精度与压合翘曲直接决定良率。",
+      "recentSignals": [
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-11-16",
+          "id": "sig-20261116-ai-pcb-ccl-cninfo",
+          "impact": "自动关联至「高端 AI PCB 与高频高速覆铜板（CCL）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-11-16/1225674433.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-11-16",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-11-16/1225674433.PDF"
+            }
+          ],
+          "summary": "胜宏科技（300476）于 2026-11-16 在巨潮资讯披露公告，类型：扩产/投资。",
+          "title": "胜宏科技：关于向三级全资子公司增资的公告",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-30",
+          "id": "sig-20261030-ai-pcb-ccl-cninfo",
+          "impact": "自动关联至「高端 AI PCB 与高频高速覆铜板（CCL）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225644504.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-30",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225644504.PDF"
+            }
+          ],
+          "summary": "生益科技（600183）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+          "title": "生益科技：生益科技2026年第三季度报告",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-28",
+          "id": "sig-20261028-ai-pcb-ccl-cninfo",
+          "impact": "自动关联至「高端 AI PCB 与高频高速覆铜板（CCL）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627804.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-28",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627804.PDF"
+            }
+          ],
+          "summary": "沪电股份（002463）于 2026-10-28 在巨潮资讯披露公告，类型：季报。",
+          "title": "沪电股份：2026年三季度报告",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-15",
+          "id": "sig-20261015-ai-pcb-ccl-cninfo",
+          "impact": "自动关联至「高端 AI PCB 与高频高速覆铜板（CCL）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225604423.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-15",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225604423.PDF"
+            }
+          ],
+          "summary": "沪电股份（002463）于 2026-10-15 在巨潮资讯披露公告，类型：业绩快报/预告。",
+          "title": "沪电股份：2026年前三季度业绩预告",
+          "type": "代表公司动态"
+        }
+      ],
+      "subSegments": [
+        "M7/M8 级超低损耗 CCL",
+        "20–40 层高多层主板/UBB",
+        "高阶 HDI 与 OAM 加速卡板",
+        "HVLP 反转铜箔与低介电玻纤布"
+      ],
+      "techBarrier": "高",
+      "techRoutes": [
+        {
+          "advantage": "Df 可低至 0.002 以下，兼顾耐热性与多层压合工艺兼容性",
+          "bottleneck": "上游电子级 PPO 树脂、球形硅微粉与 HVLP4 铜箔供给紧张",
+          "maturity": "规模量产",
+          "name": "碳氢 / 改性 PPO 超低损耗 CCL（M7/M8）",
+          "principle": "以聚苯醚（PPO）或碳氢树脂替代传统环氧树脂，降低极性基团带来的高频介电损耗"
+        },
+        {
+          "advantage": "超高频射频与极速背板损耗最优",
+          "bottleneck": "热膨胀系数（CTE）大、钻孔与电镀结合力差，高多层加工成本极高",
+          "maturity": "细分成熟",
+          "name": "PTFE（聚四氟乙烯）覆铜板",
+          "principle": "利用非极性氟碳键实现极低介电常数与损耗"
+        },
+        {
+          "advantage": "适配 GPU OAM 模组高密度布线与高速信号完整性",
+          "bottleneck": "激光钻孔与多次压合累计公差大，良率爬坡周期长",
+          "maturity": "快速放量",
+          "name": "高阶 HDI（Anylayer）+ 高多层混压",
+          "principle": "通过激光盲埋孔实现 BGA 高密度扇出，减少信号过孔残桩（Stub）"
+        }
+      ],
+      "upstreamIds": [],
+      "vcOpportunity": "结构性机会",
+      "vcThesis": {
+        "focusAngle": "PCB 成品厂偏重资产且格局已定，早期 VC 应往最上游「电子级特种树脂、低介电玻纤/石英布、高频铜箔及激光钻孔耗材」切入。",
+        "keyMetrics": [
+          "终端云厂商/头部 PCB 厂 M7/M8 认证通过情况",
+          "Df/Dk 批次稳定性与耐热分层（T288）测试数据",
+          "上游树脂/填料自研比例与毛利率"
+        ],
+        "redFlags": [
+          "仅做中低层常规 PCB 却包装成 AI 算力概念",
+          "缺乏独立配方能力、纯外购预浸料代工",
+          "单一客户依赖且账期过长"
+        ]
+      }
+    },
+    {
+      "companies": {
+        "domesticListed": [
+          "麦格米特",
+          "欧陆通",
+          "中国长城",
+          "杰华特",
+          "铂科新材"
+        ],
+        "domesticPrivate": [
+          "高功率密度服务器电源模组与多相大电流 DrMOS 芯片创业公司"
+        ],
+        "overseas": [
+          "台达电子（Delta）",
+          "光宝科技（Lite-On）",
+          "MPS（芯源系统）",
+          "英飞凌（Infineon）",
+          "Vicor"
+        ]
+      },
+      "crossLinks": [
+        {
+          "nodeId": "lco-coldplate",
+          "reason": "单机柜 100kW+ 高密供电与散热强耦合，推动液冷电源架兴起",
+          "trackId": "liquid-cooling-optics"
+        }
+      ],
+      "domesticStatus": "加速替代中",
+      "downstreamIds": [
+        "ai-server-oem"
+      ],
+      "enName": "AI Server Power Supply & VRM",
+      "id": "ai-power-vrm",
+      "lastUpdated": "2026-12-29",
+      "layer": "upstream",
+      "localizationDetail": "中低功率服务器电源国产已基本自主，但北美超大规模数据中心 5.5kW+ 钛金级电源架及核心多相控制器、高端 DrMOS 芯片仍由台达、光宝与 MPS/英飞凌主导；国内头部电源厂与芯片软磁材料厂正加速切入海外与国产算力供应链。",
+      "name": "AI 服务器电源与板级供电（PSU / VRM）",
+      "oneLiner": "将机柜高压交流/直流电高效转换为 0.8V 以下千安级芯片核心电流，直接决定单卡功耗上限与集群 PUE。",
+      "physicsBottleneck": "单颗旗舰 GPU 功耗突破 1000W–1400W 且核心电压低于 0.8V，意味着瞬态电流高达上千安培（di/dt 极剧烈）。传统水平供电在 PCB 铜箔上的 I²R 路径损耗已不可接受，必须转向 48V 母线、GaN/SiC 高频拓扑以及紧贴芯片背面的垂直供电（VPD）与超高电流密度的耦合电感。",
+      "recentSignals": [
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-29",
+          "id": "sig-20261229-ai-power-vrm-369",
+          "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "EE Times",
+          "sourceType": "RSS",
+          "sourceUrl": "https://eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-29",
+              "name": "EE Times",
+              "url": "https://eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india"
+            }
+          ],
+          "summary": "MacDermid Alpha’s Bengaluru applications lab and localization plans aim to serve demand from EVs, data centers, and renewable energy.",
+          "title": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-25",
+          "id": "sig-20261225-ai-power-vrm-330",
+          "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "EE News Europe",
+          "sourceType": "RSS",
+          "sourceUrl": "https://eenewseurope.com/en/mit-lincoln-laboratory-scales-up-gan-and-2d-materials-research",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-25",
+              "name": "EE News Europe",
+              "url": "https://eenewseurope.com/en/mit-lincoln-laboratory-scales-up-gan-and-2d-materials-research"
+            }
+          ],
+          "summary": "MIT Lincoln Laboratory is expanding its semiconductor pilot-line capabilities with two advanced metal-organic chemical vapor deposition (MOCVD) systems from German equipment manufacturer AIXTRON.",
+          "title": "MIT Lincoln Laboratory scales up GaN and 2D materials research",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-22",
+          "id": "sig-20261222-ai-power-vrm-44",
+          "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "Power Electronics News (SiC/GaN)",
+          "sourceType": "RSS",
+          "sourceUrl": "https://powerelectronicsnews.com/stmicroelectronics-on-gan-and-sic-selection-for-800-v-ai-data-centers",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-22",
+              "name": "Power Electronics News (SiC/GaN)",
+              "url": "https://powerelectronicsnews.com/stmicroelectronics-on-gan-and-sic-selection-for-800-v-ai-data-centers"
+            }
+          ],
+          "summary": "Increasing GPU power consumption is making traditional 48-V power distribution difficult to sustain in high-density AI data centers.",
+          "title": "STMicroelectronics on GaN and SiC Selection for 800-V AI Data Centers",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-19",
+          "id": "sig-20261219-ai-power-vrm-56",
+          "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "Power Electronics News (SiC/GaN)",
+          "sourceType": "RSS",
+          "sourceUrl": "https://powerelectronicsnews.com/pcim-india-2026-high-voltage-modules-for-indian-railways-energy-storage-for-ai-data-centers-enphases-iq-sst-and-gan-supercluster-demos-power-electronics-week-insights",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-19",
+              "name": "Power Electronics News (SiC/GaN)",
+              "url": "https://powerelectronicsnews.com/pcim-india-2026-high-voltage-modules-for-indian-railways-energy-storage-for-ai-data-centers-enphases-iq-sst-and-gan-supercluster-demos-power-electronics-week-insights"
+            }
+          ],
+          "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers.",
+          "title": "PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN…",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-11-24",
+          "id": "sig-20261124-ai-power-vrm-sec",
+          "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000087/adi-20261124.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-11-24",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000087/adi-20261124.htm"
+            }
+          ],
+          "summary": "Analog Devices 于 2026-11-24 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "title": "Analog Devices（ADI）：Analog Devices 2026 年第四季度业绩快报 · Analog Devices Reports Record Fourth Quarter and Fiscal 2026 Financial Results（营收 152 亿美",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-11-24",
+          "id": "sig-20261124-ai-power-vrm-sec-2",
+          "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-11-24",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm"
+            }
+          ],
+          "summary": "Analog Devices 于 2026-11-24 向美国 SEC 提交 10-K 文件，类型：年报。",
+          "title": "Analog Devices（ADI）：Analog Devices 年度财报 10-K（截至 2026-10-31）",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-23",
+          "id": "sig-20261023-ai-power-vrm-sec",
+          "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-23",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm"
+            }
+          ],
+          "summary": "Texas Instruments 于 2026-10-23 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "title": "Texas Instruments（TXN）：Texas Instruments 季度财报 10-Q（截至 2026-09-30）",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-21",
+          "id": "sig-20261021-ai-power-vrm-sec",
+          "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000165/txn-20261021.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-21",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000165/txn-20261021.htm"
+            }
+          ],
+          "summary": "Texas Instruments 于 2026-10-21 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "title": "Texas Instruments（TXN）：Texas Instruments 2026 年第三季度业绩快报 · TI reports third quarter 2026 financial results and shareholder returns",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-09-17",
+          "id": "sig-20260917-ai-power-vrm-sec",
+          "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/97476/000095010326014118/dp253473_8k.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-09-17",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/97476/000095010326014118/dp253473_8k.htm"
+            }
+          ],
+          "summary": "Texas Instruments 于 2026-09-17 向美国 SEC 提交 8-K 文件，类型：监管披露。",
+          "title": "Texas Instruments（TXN）：Texas Instruments 监管披露 · TI increases dividend",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-09-09",
+          "id": "sig-20260909-ai-power-vrm-sec",
+          "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6281/000119312526385938/d924057d8k.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-09-09",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/6281/000119312526385938/d924057d8k.htm"
+            }
+          ],
+          "summary": "Analog Devices 于 2026-09-09 向美国 SEC 提交 8-K 文件，类型：并购/资产处置。",
+          "title": "Analog Devices（ADI）：Analog Devices 宣布收购 Alif",
+          "type": "代表公司动态"
+        }
+      ],
+      "subSegments": [
+        "3kW–5.5kW+ 高密 PSU/Power Shelf",
+        "48V 转 12V/0.8V 两级供电架构",
+        "多相控制器与 DrMOS / 垂直供电（VPD）",
+        "GaN / SiC 功率器件与铜排母线"
+      ],
+      "techBarrier": "高",
+      "techRoutes": [
+        {
+          "advantage": "大幅降低母线铜损，提升单电源架功率密度",
+          "bottleneck": "高温高密环境下磁性元件损耗与电磁兼容（EMI）设计难度大",
+          "maturity": "规模量产",
+          "name": "48V 母线 + GaN/SiC 高效率 PSU",
+          "principle": "机柜采用 48V 直流母线配合氮化镓/碳化硅 PFC 与 LLC 拓扑，效率达钛金级（>96%）"
+        },
+        {
+          "advantage": "显著降低 PDN 阻抗与路径压降，释放正面布线空间",
+          "bottleneck": "封装散热冲突、微型大电流电感工艺壁垒高、单卡成本上升",
+          "maturity": "前沿导入",
+          "name": "板级垂直供电（VPD / 背面供电）",
+          "principle": "将功率级与微型磁感器件直接置于 GPU 封装正下方，缩短供电距离至毫米级"
+        }
+      ],
+      "upstreamIds": [],
+      "vcOpportunity": "结构性机会",
+      "vcThesis": {
+        "focusAngle": "重点关注大电流多相电源管理芯片、芯片级金属软磁粉芯/耦合电感，以及适配 HVDC/巴拿马电源的新型机柜配电方案。",
+        "keyMetrics": [
+          "满载转换效率与功率密度（W/in³）实测",
+          "大电流瞬态响应压降（Droop）指标",
+          "头部服务器 ODM 或国产 GPU 厂商参考设计导入进度"
+        ],
+        "redFlags": [
+          "只做工业通用开关电源、未过服务器安规与长期满载老化测试",
+          "核心功率芯片与磁性材料全部外采导致毛利过薄"
+        ]
+      }
+    },
+    {
+      "companies": {
+        "domesticListed": [
+          "立讯精密",
+          "沃尔核材",
+          "兆龙互连",
+          "华丰科技",
+          "神宇股份"
+        ],
+        "domesticPrivate": [
+          "国产高速 SerDes / Retimer 芯片与精密高频连接器初创企业"
+        ],
+        "overseas": [
+          "安费诺（Amphenol）",
+          "泰科电子（TE）",
+          "莫仕（Molex）",
+          "Credo",
+          "Astera Labs"
+        ]
+      },
+      "crossLinks": [
+        {
+          "nodeId": "lco-optical-module",
+          "reason": "机柜内铜互联与机柜间光互联形成「柜内铜、柜间光」互补格局",
+          "trackId": "liquid-cooling-optics"
+        }
+      ],
+      "domesticStatus": "加速替代中",
+      "downstreamIds": [
+        "ai-server-oem"
+      ],
+      "enName": "High-Speed Copper Interconnect & Backplane",
+      "id": "ai-copper-interconnect",
+      "lastUpdated": "2026-12-24",
+      "layer": "upstream",
+      "localizationDetail": "高速铜缆线材（发泡芯线）与线束组装国内厂商已批量切入国际与国内头部供应链；但 224G 高速背板连接器专利壁垒及 AEC 核心 Retimer 芯片仍由海外巨头主导。",
+      "name": "高速铜缆与背板互联（DAC / AEC / 背板）",
+      "oneLiner": "机柜内 1–5 米短距算力互联的性价比最优解，通过极低损耗镀银同轴线与连接器支撑 224G 速率。",
+      "physicsBottleneck": "在 224G PAM4 信号下，铜缆导体衰减与串扰（FEXT/NEXT）对线材同心度、发泡均匀度、屏蔽层绕包工艺提出微米级要求；连接器端则受限于高频阻抗匹配与插针微结构精密模具加工。",
+      "recentSignals": [
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-11",
+          "id": "sig-20261211-ai-copper-interconnect-35",
+          "impact": "自动关联至「高速铜缆与背板互联（DAC / AEC / 背板）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "Chipstrat",
+          "sourceType": "RSS",
+          "sourceUrl": "https://newsletter.chipstrat.com/p/marvell-aecs",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-11",
+              "name": "Chipstrat",
+              "url": "https://newsletter.chipstrat.com/p/marvell-aecs"
+            }
+          ],
+          "summary": "Marvell now sells the whole cable. Active Link Extension, reach versus gauge, the heat and mechanical trade-offs, and what it means for Credo.",
+          "title": "Marvell AECs",
+          "type": "代表公司动态"
+        }
+      ],
+      "subSegments": [
+        "无源高速铜缆（DAC）",
+        "有源电缆（AEC，内置 Retimer）",
+        "机柜正交背板与高速连接器",
+        "物理发泡铁氟龙绝缘与镀银铜芯线"
+      ],
+      "techBarrier": "高",
+      "techRoutes": [
+        {
+          "advantage": "单通道成本与功耗仅为光模块的几分之一，延迟极低",
+          "bottleneck": "224G 下有效传输距离缩短至 1–2 米，线径粗影响风道与布线",
+          "maturity": "规模量产",
+          "name": "无源高速铜缆（DAC）与机柜铜背板",
+          "principle": "纯物理低损耗同轴/双轴铜缆直连，无光电转换与有源功耗"
+        },
+        {
+          "advantage": "将高速铜缆传输距离延伸至 3–7 米，线径更细更易理线",
+          "bottleneck": "高端 Retimer 芯片高度依赖海外少数厂商，增加功耗与成本",
+          "maturity": "快速放量",
+          "name": "有源电缆（AEC）",
+          "principle": "在铜缆两端连接器内置 Retimer（重定时器）芯片做信号均衡与再生"
+        }
+      ],
+      "upstreamIds": [],
+      "vcOpportunity": "结构性机会",
+      "vcThesis": {
+        "focusAngle": "伴随国产算力向「超节点机柜」演进，重点挖掘高速 Retimer/PCIe Switch 芯片与 224G 自主架构高速连接器。",
+        "keyMetrics": [
+          "单通道 112G/224G 实测插损（IL）与眼图报告",
+          "核心芯片/高频连接器自主专利规避能力",
+          "国产算力集群超节点机柜导入份额"
+        ],
+        "redFlags": [
+          "仅做线束压接代工、无核心芯线发泡工艺或高速连接器设计能力",
+          "过度押注单一海外客户订单波动"
+        ]
+      }
+    },
+    {
+      "companies": {
+        "domesticListed": [
+          "雅克科技（前驱体）",
+          "华海诚科（GMC 封装料）",
+          "联瑞新材（球形硅微粉）",
+          "香农芯创（分销）"
+        ],
+        "domesticPrivate": [
+          "国内头部 DRAM 存储原厂（正攻坚 HBM 量产）及特种封装测试设备商"
+        ],
+        "overseas": [
+          "SK 海力士（SK Hynix）",
+          "美光（Micron）",
+          "三星电子（Samsung）"
+        ]
+      },
+      "crossLinks": [
+        {
+          "nodeId": "semi-deposition",
+          "reason": "TSV 与混合键合拉动 ALD/PECVD 及键合设备需求",
+          "trackId": "semi-equipment-parts"
+        }
+      ],
+      "domesticStatus": "深度卡脖子",
+      "downstreamIds": [
+        "ai-cowos",
+        "ai-gpu-asic"
+      ],
+      "enName": "High Bandwidth Memory (HBM3E / HBM4)",
+      "id": "ai-hbm",
+      "lastUpdated": "2026-12-29",
+      "layer": "midstream",
+      "localizationDetail": "HBM 芯片制造是当前算力供应链最深度的卡脖子环节之一，全球量产供给高度集中于韩国与美国三大存储巨头；国内存储原厂正全力推进 HBM2E/HBM3 研发与产线突破，配套材料与测试设备迎来国产替代窗口。",
+      "name": "HBM 高带宽内存",
+      "oneLiner": "通过 TSV 硅通孔将多层 DRAM 裸片垂直堆叠，打破大模型「内存墙」的关键存储器件。",
+      "physicsBottleneck": "需要将 8 至 16 层厚度仅数十微米的 DRAM 晶圆打通数千个微米级 TSV 孔并精准对准键合，同时解决多层堆叠后的散热聚集、晶圆翘曲与已知良品裸片（KGD）测试难题——任意一层失效即导致整颗高价值 HBM 报废。",
+      "recentSignals": [
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-29",
+          "id": "sig-20261229-ai-hbm-370",
+          "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "Semiconductor Engineering",
+          "sourceType": "RSS",
+          "sourceUrl": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-29",
+              "name": "Semiconductor Engineering",
+              "url": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu"
+            }
+          ],
+          "summary": "A new technical paper titled “VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality” was published by researchers at Seoul National University.",
+          "title": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-28",
+          "id": "sig-20261228-ai-hbm-373",
+          "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": false,
+          "signal_type": "mass_production_or_design_win",
+          "sourceName": "Tom's Hardware",
+          "sourceType": "RSS",
+          "sourceUrl": "https://tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-28",
+              "name": "Tom's Hardware",
+              "url": "https://tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply"
+            }
+          ],
+          "summary": "SK hynix has started mass production of its 8-high 32GB HBM4E memory for AI chips, ahead of Samsung’s reported March target.",
+          "title": "SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target",
+          "type": "量产进展"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-27",
+          "id": "sig-20261227-ai-hbm-349",
+          "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "钛媒体",
+          "sourceType": "RSS",
+          "sourceUrl": "https://tmtpost.com/8254393.html",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-27",
+              "name": "钛媒体",
+              "url": "https://tmtpost.com/8254393.html"
+            }
+          ],
+          "summary": "存储芯片盈利的达摩克利斯之剑仍悬于头顶。",
+          "title": "繁荣的HBM市场，难救存储毛利率",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-25",
+          "id": "sig-20261225-ai-hbm-63",
+          "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "Tom's Hardware",
+          "sourceType": "RSS",
+          "sourceUrl": "https://tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-25",
+              "name": "Tom's Hardware",
+              "url": "https://tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices"
+            }
+          ],
+          "summary": "It's not completely clear that this is a problem, so far, but it's also not certain that it isn't.",
+          "title": "Brand-new Android handhelds ship with up to 60% storage wear, pointing to reused flash in new devices — FlashScope flags…",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-24",
+          "id": "sig-20261224-ai-hbm-49",
+          "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "Seeking Alpha",
+          "sourceType": "RSS",
+          "sourceUrl": "https://seekingalpha.com/article/4980101-micron-priced-for-a-memory-cycle-peak-while-earnings-remain-locked-in",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-24",
+              "name": "Seeking Alpha",
+              "url": "https://seekingalpha.com/article/4980101-micron-priced-for-a-memory-cycle-peak-while-earnings-remain-locked-in"
+            }
+          ],
+          "summary": "Micron: Priced For A Memory Cycle Peak While Earnings Remain Locked In.",
+          "title": "Micron: Priced For A Memory Cycle Peak While Earnings Remain Locked In",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-24",
+          "id": "sig-20261224-ai-hbm-18",
+          "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "CNBC Top News",
+          "sourceType": "RSS",
+          "sourceUrl": "https://cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-24",
+              "name": "CNBC Top News",
+              "url": "https://cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html"
+            }
+          ],
+          "summary": "SK Hynix will invest $10 billion through a managed fund in 2027 to pursue AI and semiconductor opportunities beyond its core chip business.",
+          "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-24",
+          "id": "sig-20261224-ai-hbm-13",
+          "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "36氪",
+          "sourceType": "RSS",
+          "sourceUrl": "https://36kr.com/newsflashes/4125812486394633",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-24",
+              "name": "36氪",
+              "url": "https://36kr.com/newsflashes/4125812486394633"
+            }
+          ],
+          "summary": "36氪获悉，根据TrendForce集邦咨询最新存储器产业研究，三大DRAM原厂持续推进HBM产能扩张、产品代际转换，然而因不同供货商的客户组成、合约定价策略各异，将牵动2027年HBM营收市占变化。Samsung（三星）凭借量价齐扬的优势，有望超越SK hynix（SK海力士），重回市占率第一。从价格面分析，在2027年HBM供给相对吃紧的情况下，Samsung产品竞争力提升，取得较佳的议价能力。",
+          "title": "机构：原厂扩大供应、加速产品迭代，三星明年有望重返HBM营收第一",
+          "type": "量产进展"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-23",
+          "id": "sig-20261223-ai-hbm-23",
+          "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "Branch Education",
+          "sourceType": "RSS",
+          "sourceUrl": "https://www.youtube.com/watch?v=4l7gFlo_YNw",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-23",
+              "name": "Branch Education",
+              "url": "https://www.youtube.com/watch?v=4l7gFlo_YNw"
+            }
+          ],
+          "summary": "To learn more about how Micron memory and storage help enable AI at every level, visit: https://tinyurl.com/Micron-AI-data-center Interested in working with Micron to make cutting-edge memory and storage solutions?",
+          "title": "How does HBM [High Bandwidth Memory] Work and How is it Made?",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-22",
+          "id": "sig-20261222-ai-hbm-53",
+          "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "The Next Platform",
+          "sourceType": "RSS",
+          "sourceUrl": "https://nextplatform.com/store/2026/12/21/as-goes-the-hbm-market-so-goes-the-ai-market/5317998",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-22",
+              "name": "The Next Platform",
+              "url": "https://nextplatform.com/store/2026/12/21/as-goes-the-hbm-market-so-goes-the-ai-market/5317998"
+            }
+          ],
+          "summary": "As Goes The HBM Market, So Goes The AI Market.",
+          "title": "As Goes The HBM Market, So Goes The AI Market",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-21",
+          "id": "sig-20261221-ai-hbm-31",
+          "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SemiAnalysis",
+          "sourceType": "RSS",
+          "sourceUrl": "https://www.youtube.com/watch?v=vHFFtRy5NPg",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-21",
+              "name": "SemiAnalysis",
+              "url": "https://www.youtube.com/watch?v=vHFFtRy5NPg"
+            }
+          ],
+          "summary": "HBM is 12 memory chips stacked on top of each other. Getting them there is the hard part. \"Each HBM4 stack talks over 2,048 data wires. So the stacks sit beside the GPU, on a slab of silicon full of wiring.",
+          "title": "How to Build AI Memory (HBM)",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-18",
+          "id": "sig-20261218-ai-hbm-46",
+          "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "Semiconductor Digest",
+          "sourceType": "RSS",
+          "sourceUrl": "https://semiconductor-digest.com/micron-announces-25-billion-advanced-hbm-packaging-facility-in-new-york",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-18",
+              "name": "Semiconductor Digest",
+              "url": "https://semiconductor-digest.com/micron-announces-25-billion-advanced-hbm-packaging-facility-in-new-york"
+            }
+          ],
+          "summary": "Micron Technology, Inc. (Nasdaq: MU) today announced plans to invest $25 billion in Marcy, New York, to build its first U.S. advanced packaging site for future high-bandwidth memory (HBM) products.",
+          "title": "Micron Announces $25 Billion Advanced HBM Packaging Facility in New York",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-18",
+          "id": "sig-20261218-ai-hbm-32",
+          "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "Asianometry",
+          "sourceType": "RSS",
+          "sourceUrl": "https://www.youtube.com/watch?v=pxkCeRGgvqM",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-18",
+              "name": "Asianometry",
+              "url": "https://www.youtube.com/watch?v=pxkCeRGgvqM"
+            }
+          ],
+          "summary": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/…",
+          "title": "The Missing Piece Between SRAM and HBM",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-18",
+          "id": "sig-20261218-ai-hbm-sec",
+          "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-18",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
+            }
+          ],
+          "summary": "Micron 于 2026-12-18 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "title": "Micron（MU）：Micron 季度财报 10-Q（截至 2026-12-03）",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-17",
+          "id": "sig-20261217-ai-hbm-61",
+          "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-17",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm"
+            }
+          ],
+          "summary": "Micron 于 2026-12-17 向美国 SEC 提交 8-K 文件。",
+          "title": "Micron 2027 年第一季度业绩快报",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源 × 副官核验",
+          "date": "2026-12-10",
+          "id": "sig-20261210-ai-rubin",
+          "impact": "直接拉动大尺寸 ABF/玻璃基板、M8 级高速覆铜板、盲插 UQD 液冷与 1.6T 光模块升级换代。",
+          "legacy": true,
+          "sourceName": "FourWeekMBA / 半导体产业观察",
+          "sourceType": "RSS",
+          "sourceUrl": "https://fourweekmba.com/ai-what-is-nvidias-vera-rubin-nvl72-72-gpus-20-7-tb-of-hbm4/",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-10",
+              "name": "FourWeekMBA / 半导体产业观察",
+              "url": "https://fourweekmba.com/ai-what-is-nvidias-vera-rubin-nvl72-72-gpus-20-7-tb-of-hbm4/"
+            }
+          ],
+          "summary": "海外算力架构分析显示，新一代整机柜级超节点（单柜 72 颗 GPU、超 20TB HBM4）进一步推高单柜功耗、CoWoS-L 大尺寸封装面积及高速背板/液冷密度。",
+          "title": "新一代 Vera Rubin NVL72 整机柜架构推进 HBM4 与 CoWoS-L 全面升级",
+          "type": "技术突破"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-09",
+          "id": "sig-20261009-ai-hbm-sec",
+          "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-09",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
+            }
+          ],
+          "summary": "Micron 于 2026-10-09 向美国 SEC 提交 10-K 文件，类型：年报。",
+          "title": "Micron（MU）：Micron 年度财报 10-K（截至 2026-09-03）",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-09-30",
+          "id": "sig-20260930-ai-hbm-sec",
+          "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/mu-20260930.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-09-30",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/mu-20260930.htm"
+            }
+          ],
+          "summary": "Micron 于 2026-09-30 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "title": "Micron（MU）：Micron 2027 年第四季度业绩快报",
+          "type": "代表公司动态"
+        }
+      ],
+      "subSegments": [
+        "HBM3 / HBM3E 8–12 层堆叠",
+        "HBM4（2048-bit 宽接口 + 定制逻辑底座）",
+        "TSV 硅通孔与微凸块键合",
+        "MR-MUF / TC-NCF 底部填充材料"
+      ],
+      "techBarrier": "极高",
+      "techRoutes": [
+        {
+          "advantage": "散热效率高、对超薄芯片机械压力小、良率领先",
+          "bottleneck": "高度依赖日系高导热环氧塑封料配方与工艺积累",
+          "maturity": "主流规模量产",
+          "name": "MR-MUF（批量回流模塑底部填充）",
+          "principle": "将多层芯片一次回流焊接后注入高导热液态环氧塑封料填充微间隙"
+        },
+        {
+          "advantage": "应对超高堆叠层数时防翘曲控制能力较强",
+          "bottleneck": "热阻相对偏高、逐层键合吞吐量受限",
+          "maturity": "规模量产",
+          "name": "TC-NCF（热压非导电薄膜键合）",
+          "principle": "在每层芯片间预先贴附非导电薄膜，逐层热压键合"
+        },
+        {
+          "advantage": "突破 16 层堆叠高度限制，进一步提升互联密度与散热",
+          "bottleneck": "对表面平坦度（亚纳米级 CMP）与洁净度要求苛刻，设备昂贵",
+          "maturity": "HBM4/4E 导入期",
+          "name": "混合键合（Hybrid Bonding，无凸块）",
+          "principle": "去除微凸块，实现铜-铜与介质-介质直接原子级键合"
+        }
+      ],
+      "upstreamIds": [
+        "ai-pcb-ccl"
+      ],
+      "vcOpportunity": "巨头红海",
+      "vcThesis": {
+        "focusAngle": "VC 绝不投 HBM 原厂本身，而是精准押注「HBM 卖水人」：GMC/LMC 环氧塑封料、低放射性球形氧化铝/硅微粉、临时键合胶、混合键合设备与高低温测试探针卡。",
+        "keyMetrics": [
+          "配套材料的纯度/粒径/导热率实测指标",
+          "国内头部存储原厂与封测厂中试认证进度",
+          "HBM 专用测试机/分选机与 KGD 测试方案精度"
+        ],
+        "redFlags": [
+          "早期创业公司宣称自研 HBM 制造原厂（百亿级资本门槛不适合 VC）",
+          "只做常规内存模组组装却蹭 HBM 概念"
+        ]
+      }
+    },
+    {
+      "companies": {
+        "domesticListed": [
+          "长电科技",
+          "通富微电",
+          "华天科技",
+          "盛合晶微（科创板冲刺/领先封测）",
+          "甬矽电子"
+        ],
+        "domesticPrivate": [
+          "TGV 玻璃通孔加工、先进封装光刻胶/临时键合胶及高精度贴片设备创业公司"
+        ],
+        "overseas": [
+          "台积电（TSMC）",
+          "日月光（ASE）",
+          "安靠（Amkor）",
+          "英特尔代工（Intel EMIB/Foveros）"
+        ]
+      },
+      "crossLinks": [
+        {
+          "nodeId": "semi-cmp-clean",
+          "reason": "硅中介层与混合键合极大拉动高精度 CMP 抛光与清洗设备需求",
+          "trackId": "semi-equipment-parts"
+        },
+        {
+          "nodeId": "lco-silicon-cpo",
+          "reason": "CPO 光电共封装与 2.5D 先进封装在硅光引擎集成上高度融合",
+          "trackId": "liquid-cooling-optics"
+        }
+      ],
+      "domesticStatus": "加速替代中",
+      "downstreamIds": [
+        "ai-gpu-asic"
+      ],
+      "enName": "CoWoS & 2.5D/3D Advanced Packaging",
+      "id": "ai-cowos",
+      "lastUpdated": "2026-12-23",
+      "layer": "midstream",
+      "localizationDetail": "全球顶级 AI 算力 CoWoS 产能高度集中于台积电；国内头部 OSAT（长电、通富、盛合晶微等）已具备 2.5D 硅中介层与 Chiplet 封装量产能力，但大尺寸多芯片良率与配套高端封装光刻胶（PSPI）、高精度键合设备仍在攻坚。",
+      "name": "CoWoS 与 2.5D/3D 先进封装",
+      "oneLiner": "在硅中介层或有机重布线层上将算力芯片与 HBM 紧耦合集成，是延续摩尔定律与突破光罩尺寸极限的核心枢纽。",
+      "physicsBottleneck": "随着封装尺寸突破 3 倍甚至 5 倍光罩面积（>3000 mm²），大尺寸硅中介层极易在回流焊热循环中因硅、铜与有机载板 CTE 失配而产生严重翘曲（Warpage）与微凸块开裂；同时微米级 RDL 重布线与硅桥对准良率决定了整颗昂贵算力模组的最终成本。",
+      "recentSignals": [
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-23",
+          "id": "sig-20261223-ai-cowos-52",
+          "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "Semiconductor Digest",
+          "sourceType": "RSS",
+          "sourceUrl": "https://semiconductor-digest.com/amkor-opens-advanced-semiconductor-test-facility-in-south-korea",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-23",
+              "name": "Semiconductor Digest",
+              "url": "https://semiconductor-digest.com/amkor-opens-advanced-semiconductor-test-facility-in-south-korea"
+            }
+          ],
+          "summary": "Amkor Technology celebrated the grand opening of its new advanced semiconductor test facility at its K5 campus in Songdo, Incheon, South Korea, on December 18, 2026.",
+          "title": "Amkor Opens Advanced Semiconductor Test Facility in South Korea",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-17",
+          "id": "sig-20261217-ai-cowos-33",
+          "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-17",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm"
+            }
+          ],
+          "summary": "TSMC 于 2026-12-17 向美国 SEC 提交 6-K 文件，原文标题：TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas。",
+          "title": "TSMC 宣布在得克萨斯州新建并运营先进晶圆厂（预计资本开支约 22.6 亿美元）",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源 × 副官核验",
+          "date": "2026-12-15",
+          "id": "sig-20261215-ai-abf-cowos",
+          "impact": "带动先进封装用 PSPI 光刻胶、临时键合胶、混合键合设备及 TGV 玻璃通孔专机需求升温。",
+          "legacy": true,
+          "sourceName": "The Benchmarque / AI 算力供应链审计",
+          "sourceType": "RSS",
+          "sourceUrl": "https://thebenchmarque.com/articles/2026-12-10-nvidia-blackwell-to-rubin-gross-margin-sovereign-ai-audit",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-15",
+              "name": "The Benchmarque / AI 算力供应链审计",
+              "url": "https://thebenchmarque.com/articles/2026-12-10-nvidia-blackwell-to-rubin-gross-margin-sovereign-ai-audit"
+            }
+          ],
+          "summary": "随着旗舰 AI 芯片封装面积突破多倍光罩极限，局部硅桥 CoWoS-L 产能持续扩张，同时全球封测与材料巨头加速推进 TGV 玻璃核心基板与低翘曲 ABF 载板中试。",
+          "title": "CoWoS-L 成为新一代多 Die 算力封装主力，大尺寸翘曲与玻璃基板研发提速",
+          "type": "技术突破"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-10",
+          "id": "sig-20261210-ai-cowos-41",
+          "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-10",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm"
+            }
+          ],
+          "summary": "TSMC 于 2026-12-10 向美国 SEC 提交 6-K 文件，报告期/事件日 2026-11-30。",
+          "title": "TSMC 2026 年 11 月营收公告：合并营收约 5619.1 亿新台币（环比降 4.3%，同比增 63.5%）",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-11-13",
+          "id": "sig-20261113-ai-cowos-sec",
+          "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/tsm-fsx20261113x6k.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-11-13",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/tsm-fsx20261113x6k.htm"
+            }
+          ],
+          "summary": "TSMC 于 2026-11-13 向美国 SEC 提交 6-K 文件，类型：季报。",
+          "title": "TSMC（TSM）：TSMC 第三季度合并财务报表（截至 2026-09-30）",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-11-12",
+          "id": "sig-20261112-ai-cowos-sec",
+          "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000800/a20261112statementregardin.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-11-12",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000800/a20261112statementregardin.htm"
+            }
+          ],
+          "summary": "TSMC 于 2026-11-12 向美国 SEC 提交 6-K 文件，类型：重要公告。",
+          "title": "TSMC（TSM）：TSMC 声明：员工个人资料遭未经授权访问",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-30",
+          "id": "sig-20261030-ai-cowos-cninfo",
+          "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225640437.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-30",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225640437.PDF"
+            }
+          ],
+          "summary": "通富微电（002156）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+          "title": "通富微电：2026年三季度报告",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-23",
+          "id": "sig-20261023-ai-cowos-cninfo",
+          "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225617213.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-23",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225617213.PDF"
+            }
+          ],
+          "summary": "长电科技（600584）于 2026-10-23 在巨潮资讯披露公告，类型：季报。",
+          "title": "长电科技：江苏长电科技股份有限公司2026年第三季度报告",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-09-12",
+          "id": "sig-20260912-ai-cowos-cninfo",
+          "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": false,
+          "signal_type": "funding",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-09-12/1225560523.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-09-12",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-09-12/1225560523.PDF"
+            }
+          ],
+          "summary": "通富微电（002156）于 2026-09-12 在巨潮资讯披露公告，类型：定增融资。",
+          "title": "通富微电：通富微电子股份有限公司向特定对象发行A股股票上市公告书",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-09-04",
+          "id": "sig-20260904-ai-cowos-cninfo",
+          "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": false,
+          "signal_type": "funding",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-09-04/1225547416.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-09-04",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-09-04/1225547416.PDF"
+            }
+          ],
+          "summary": "长电科技（600584）于 2026-09-04 在巨潮资讯披露公告，类型：定增融资。",
+          "title": "长电科技：江苏长电科技股份有限公司2026年度向特定对象发行A股股票预案",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-09-04",
+          "id": "sig-20260904-ai-cowos-cninfo-2",
+          "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": false,
+          "signal_type": "funding",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-09-04/1225547418.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-09-04",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-09-04/1225547418.PDF"
+            }
+          ],
+          "summary": "长电科技（600584）于 2026-09-04 在巨潮资讯披露公告，类型：定增融资。",
+          "title": "长电科技：江苏长电科技股份有限公司关于向特定对象发行股份涉及关联交易事项暨与特定对象签署《附生效条件的股份认购协议》的公告",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-08-21",
+          "id": "sig-20260821-ai-cowos-cninfo",
+          "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225487900.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-08-21",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225487900.PDF"
+            }
+          ],
+          "summary": "长电科技（600584）于 2026-08-21 在巨潮资讯披露公告，类型：半年报。",
+          "title": "长电科技：江苏长电科技股份有限公司2026年半年度报告",
+          "type": "代表公司动态"
+        }
+      ],
+      "subSegments": [
+        "CoWoS-S（硅中介层）",
+        "CoWoS-L（局部硅桥 + 有机 RDL）",
+        "CoWoS-R / InFO（有机中介层）",
+        "玻璃基板与混合键合 3D 封装"
+      ],
+      "techBarrier": "极高",
+      "techRoutes": [
+        {
+          "advantage": "布线密度最高、工艺最成熟稳定",
+          "bottleneck": "受光罩尺寸限制，大面积硅片成本高且易脆裂",
+          "maturity": "成熟量产",
+          "name": "CoWoS-S（整片硅中介层）",
+          "principle": "使用整片含 TSV 的硅晶圆作为中介层连接 GPU 与 HBM"
+        },
+        {
+          "advantage": "突破硅中介层面积瓶颈，支持多颗算力 Die + 多颗 HBM 超大封装",
+          "bottleneck": "多材质热膨胀匹配与硅桥微米级贴装对准难度大",
+          "maturity": "规模放量",
+          "name": "CoWoS-L（局部硅桥 LSI + 有机中介层）",
+          "principle": "仅在芯片互联处嵌入微型硅桥，其余区域用有机 RDL 重布线层替代"
+        },
+        {
+          "advantage": "极佳平坦度与高频损耗表现，适合下一代超大尺寸封装",
+          "bottleneck": "玻璃激光诱导改性与深孔镀铜易微裂，产业链尚在培育",
+          "maturity": "中试验证",
+          "name": "玻璃核心基板（Glass Core Substrate）",
+          "principle": "以高平坦度玻璃替代有机基板/部分硅中介层，通过 TGV 玻璃通孔互联"
+        }
+      ],
+      "upstreamIds": [
+        "ai-abf-substrate",
+        "ai-hbm"
+      ],
+      "vcOpportunity": "结构性机会",
+      "vcThesis": {
+        "focusAngle": "重点投资先进封装上游「关键耗材与专机」：光敏聚酰亚胺（PSPI）、临时键合/解键合材料、先进封装电镀液、TGV 激光设备及高精度固晶/混合键合机。",
+        "keyMetrics": [
+          "封装关键材料（PSPI/临时键合胶/电镀液）在头部封测厂的产线良率",
+          "TGV 玻璃通孔深宽比与无微裂良率",
+          "设备定位精度（亚微米级）与每小时产出（UPH）"
+        ],
+        "redFlags": [
+          "重资产自建传统封测厂与上市 OSAT 硬拼",
+          "仅有实验室样品、缺乏 12 寸晶圆级连续批次验证"
+        ]
+      }
+    },
+    {
+      "companies": {
+        "domesticListed": [
+          "寒武纪",
+          "海光信息",
+          "摩尔线程",
+          "壁仞科技"
+        ],
+        "domesticPrivate": [
+          "燧原科技",
+          "沐曦集成电路",
+          "昆仑芯",
+          "瀚博半导体",
+          "后摩智能"
+        ],
+        "overseas": [
+          "NVIDIA",
+          "AMD",
+          "Broadcom（ASIC 设计服务）",
+          "Google（TPU）",
+          "Marvell"
+        ]
+      },
+      "crossLinks": [
+        {
+          "nodeId": "semi-lithography",
+          "reason": "先进制程流片与良率直接受制于光刻与刻蚀设备供给",
+          "trackId": "semi-equipment-parts"
+        },
+        {
+          "nodeId": "lco-optical-module",
+          "reason": "万卡集群有效算力利用率（MFU）高度依赖高速光互联带宽",
+          "trackId": "liquid-cooling-optics"
+        }
+      ],
+      "domesticStatus": "深度卡脖子",
+      "downstreamIds": [
+        "ai-server-oem"
+      ],
+      "enName": "AI GPU & Custom ASIC",
+      "id": "ai-gpu-asic",
+      "lastUpdated": "2026-12-29",
+      "layer": "midstream",
+      "localizationDetail": "国产云端 AI 芯片在推理与部分中小规模训练场景已实现规模商用替代，但受限于先进制程代工、HBM 供给以及万卡集群软件栈稳定性，在超大规模前沿模型训练上与海外旗舰仍有代差。",
+      "name": "GPU / AI ASIC 算力芯片",
+      "oneLiner": "智算集群的核心计算引擎，竞争已从单卡浮点算力全面演进为「芯片架构 + 集群互联 + 软件生态」的立体战争。",
+      "physicsBottleneck": "大模型推理本质是访存带宽受限（Memory-Bound），单纯堆砌计算单元难以提升 Token 生成速度；更深层的壁垒在于万卡级集群通信拓扑、FP8/FP4 低精度数值稳定性，以及对标 CUDA 的编译器与算子库生态成熟度。",
+      "recentSignals": [
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-29",
+          "id": "sig-20261229-ai-gpu-asic-372",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "XDA Developers",
+          "sourceType": "RSS",
+          "sourceUrl": "https://xda-developers.com/tamed-amd-ryzen-pc-with-this-command-line-tool-no-longer-sounds-like-jet-engine",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-29",
+              "name": "XDA Developers",
+              "url": "https://xda-developers.com/tamed-amd-ryzen-pc-with-this-command-line-tool-no-longer-sounds-like-jet-engine"
+            }
+          ],
+          "summary": "AMD Ryzen AI Max chips are very powerful, but that can come at the cost of power consumption and noise.",
+          "title": "I tamed my AMD Ryzen PC with this command-line tool, and it no longer sounds like a jet engine",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-29",
+          "id": "sig-20261229-ai-gpu-asic-371",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "Tom's Hardware",
+          "sourceType": "RSS",
+          "sourceUrl": "https://tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-29",
+              "name": "Tom's Hardware",
+              "url": "https://tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo"
+            }
+          ],
+          "summary": "Nvidia's Middle Eastern supply chain may have been infiltrated by the Kinahan cartel amid claims that a senior employee has been bribed in exchange for the company's AI chips.",
+          "title": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chai…",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-28",
+          "id": "sig-20261228-ai-gpu-asic-374",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "Tom's Hardware",
+          "sourceType": "RSS",
+          "sourceUrl": "https://tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-28",
+              "name": "Tom's Hardware",
+              "url": "https://tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell"
+            }
+          ],
+          "summary": "Epoch AI estimates that HBM accounts for about 58% of the EUV exposures behind Nvidia’s 2026 AI chips.",
+          "title": "Nvidia’s AI chips now use more EUV capacity for memory than for GPU dies, by one estimate",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-28",
+          "id": "sig-20261228-ai-gpu-asic-364",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "德国之声中文",
+          "sourceType": "RSS",
+          "sourceUrl": "https://dw.com/zh/涉转运英伟达芯片：megaspeed在新加坡被起诉/a-80306471?maca=chi-rss-chi-all-1127-rdf",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-28",
+              "name": "德国之声中文",
+              "url": "https://dw.com/zh/涉转运英伟达芯片：megaspeed在新加坡被起诉/a-80306471?maca=chi-rss-chi-all-1127-rdf"
+            }
+          ],
+          "summary": "位于新加坡的Megaspeed公司受到指控，非法转运价值超过1.6亿美元的使用英伟达芯片的服务器。",
+          "title": "涉转运英伟达芯片：Megaspeed在新加坡被起诉",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-28",
+          "id": "sig-20261228-ai-gpu-asic-360",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "WSJ World News",
+          "sourceType": "RSS",
+          "sourceUrl": "https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-28",
+              "name": "WSJ World News",
+              "url": "https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews"
+            }
+          ],
+          "summary": "Authorities said the company whose executive had an affair with Jensen Huang conspired to illegally transfer nearly $162 million worth of servers.",
+          "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-28",
+          "id": "sig-20261228-ai-gpu-asic-359",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "NPR World",
+          "sourceType": "RSS",
+          "sourceUrl": "https://npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-28",
+              "name": "NPR World",
+              "url": "https://npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
+            }
+          ],
+          "summary": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips.",
+          "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-28",
+          "id": "sig-20261228-ai-gpu-asic-350",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "Gamers Nexus",
+          "sourceType": "RSS",
+          "sourceUrl": "https://www.youtube.com/watch?v=dq1M4FwWnoA",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-28",
+              "name": "Gamers Nexus",
+              "url": "https://www.youtube.com/watch?v=dq1M4FwWnoA"
+            }
+          ],
+          "summary": "Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY In hardware news this past week, NZXT is back in the headlines for its nightmarish RMA process, NVIDIA is looking at rental GPU prices as it explores reta…",
+          "title": "HW News - NZXT Rips Off RMA Customers, NVIDIA's $5/Hr GPU Rentals, Epic's AI Hypocrisy",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-27",
+          "id": "sig-20261227-ai-gpu-asic-356",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "Tom's Hardware",
+          "sourceType": "RSS",
+          "sourceUrl": "https://tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-27",
+              "name": "Tom's Hardware",
+              "url": "https://tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers"
+            }
+          ],
+          "summary": "Nvidia to become a frontier AI model company and rent out its AI chips, therefore compete with AWS, OpenAI, and others.",
+          "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-27",
+          "id": "sig-20261227-ai-gpu-asic-345",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "德国之声中文",
+          "sourceType": "RSS",
+          "sourceUrl": "https://dw.com/zh/路透独家：英伟达在华受挫之际，英特尔获得中国ai芯片大额采购承诺/a-80284611?maca=chi-rss-chi-all-1127-rdf",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-27",
+              "name": "德国之声中文",
+              "url": "https://dw.com/zh/路透独家：英伟达在华受挫之际，英特尔获得中国ai芯片大额采购承诺/a-80284611?maca=chi-rss-chi-all-1127-rdf"
+            }
+          ],
+          "summary": "美国芯片巨头英伟达在中国市场接连受挫，竞争对手英特尔迎来新商机。",
+          "title": "路透独家：英伟达在华受挫之际，英特尔获得中国AI芯片大额采购承诺",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-26",
+          "id": "sig-20261226-ai-gpu-asic-342",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "Tom's Hardware",
+          "sourceType": "RSS",
+          "sourceUrl": "https://tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-26",
+              "name": "Tom's Hardware",
+              "url": "https://tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops"
+            }
+          ],
+          "summary": "Fermion Research’s Neutrino-2 shrinks Thinking Machines Lab’s Inkling 2 Mini to 4.8GB, small enough for a 16GB MacBook Air.",
+          "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-26",
+          "id": "sig-20261226-ai-gpu-asic-323",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "Hacker News 热榜",
+          "sourceType": "RSS",
+          "sourceUrl": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-26",
+              "name": "Hacker News 热榜",
+              "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp"
+            }
+          ],
+          "summary": "HN 热榜第 25 位 · 35 分 · 1 条讨论。",
+          "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-25",
+          "id": "sig-20261225-ai-gpu-asic-338",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "arXiv cs.AR",
+          "sourceType": "RSS",
+          "sourceUrl": "https://arxiv.org/abs/2612.40521",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-25",
+              "name": "arXiv cs.AR",
+              "url": "https://arxiv.org/abs/2612.40521"
+            }
+          ],
+          "summary": "论文摘要：Draft-tree speculative decoding boosts token acceptance over linear chains, yet rarely speeds up modern hybrid-attention LLMs running inside static accelerator graphs.",
+          "title": "PlateauTree: Hardware-Tile-Aligned Draft-Tree Speculative Decoding on Ascend NPUs",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-25",
+          "id": "sig-20261225-ai-gpu-asic-337",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "arXiv cs.AR",
+          "sourceType": "RSS",
+          "sourceUrl": "https://arxiv.org/abs/2612.40881",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-25",
+              "name": "arXiv cs.AR",
+              "url": "https://arxiv.org/abs/2612.40881"
+            }
+          ],
+          "summary": "论文摘要：On-device language-model agents assume that greedy decoding is deterministic, so the same prompt on the same device should always return the same answer.",
+          "title": "NDGuard: Detecting and Fixing LLM Inference Nondeterminism on Edge NPUs",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-25",
+          "id": "sig-20261225-ai-gpu-asic-332",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "arXiv cs.AR",
+          "sourceType": "RSS",
+          "sourceUrl": "https://arxiv.org/abs/2612.40642",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-25",
+              "name": "arXiv cs.AR",
+              "url": "https://arxiv.org/abs/2612.40642"
+            }
+          ],
+          "summary": "论文摘要：Deploying large language models on smartphones and automotive NPUs is bounded by memory capacity and decoding bandwidth.",
+          "title": "eTorch-QNN: An Open and Extendable Low-Bit LLM Deployment Framework with ExecuTorch and QNN on Qualcomm NPUs",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-25",
+          "id": "sig-20261225-ai-gpu-asic-317",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "Tom's Hardware",
+          "sourceType": "RSS",
+          "sourceUrl": "https://tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-25",
+              "name": "Tom's Hardware",
+              "url": "https://tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added"
+            }
+          ],
+          "summary": "Linux 7.5 is set to benefit from a patch that makes certain memory management operations up to 8% faster on AMD Zen CPUs.",
+          "title": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted — certain memory operations up to…",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-25",
+          "id": "sig-20261225-ai-gpu-asic-316",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "Al Jazeera",
+          "sourceType": "RSS",
+          "sourceUrl": "https://aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-25",
+              "name": "Al Jazeera",
+              "url": "https://aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases"
+            }
+          ],
+          "summary": "Nvidia chips have found their way into Iran despite a US ban on semiconductor sales to Tehran, the NY Times reports.",
+          "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-25",
+          "id": "sig-20261225-ai-gpu-asic-62",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "Tom's Hardware",
+          "sourceType": "RSS",
+          "sourceUrl": "https://tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-25",
+              "name": "Tom's Hardware",
+              "url": "https://tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers"
+            }
+          ],
+          "summary": "New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia chips, disrupting operations for resellers and brokers who'd export chips to Chinese companies.",
+          "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to b…",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-24",
+          "id": "sig-20261224-ai-gpu-asic-59",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "Tom's Hardware",
+          "sourceType": "RSS",
+          "sourceUrl": "https://tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-24",
+              "name": "Tom's Hardware",
+              "url": "https://tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls"
+            }
+          ],
+          "summary": "A new smuggling method has emerged, with Nvidia servers making their way to China.",
+          "title": "Working Nvidia AI servers declared 'destroyed in a fire' smuggled to China as scrap — smugglers reportedly certify strip…",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-24",
+          "id": "sig-20261224-ai-gpu-asic-40",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "arXiv cs.AR",
+          "sourceType": "RSS",
+          "sourceUrl": "https://arxiv.org/abs/2612.38030",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-24",
+              "name": "arXiv cs.AR",
+              "url": "https://arxiv.org/abs/2612.38030"
+            }
+          ],
+          "summary": "论文摘要：GPUs dominate AI computation, and LLM workloads have become a major source of data centre load. Their power draw fluctuates at millisecond scale both during training and inference.",
+          "title": "Software-Defined Temporal Super-Resolution of GPU Power Sensing for LLM Inference",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-23",
+          "id": "sig-20261223-ai-gpu-asic-51",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "Data Center Dynamics",
+          "sourceType": "RSS",
+          "sourceUrl": "https://datacenterdynamics.com/en/news/nvidia-mulls-development-of-data-center-in-albania-countrys-prime-minister-says",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-23",
+              "name": "Data Center Dynamics",
+              "url": "https://datacenterdynamics.com/en/news/nvidia-mulls-development-of-data-center-in-albania-countrys-prime-minister-says"
+            }
+          ],
+          "summary": "Comments follow a visit by an Nvidia-led delegation earlier this month to the cities of Elbasan and Durrës.",
+          "title": "Nvidia mulls development of data center in Albania, country’s prime minister says",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-23",
+          "id": "sig-20261223-ai-gpu-asic-25",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "GSMArena",
+          "sourceType": "RSS",
+          "sourceUrl": "https://gsmarena.com/chinas_ai_giants_are_reportedly_lining_up_for_intel_chips_instead_of_nvidias-news-76024.php",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-23",
+              "name": "GSMArena",
+              "url": "https://gsmarena.com/chinas_ai_giants_are_reportedly_lining_up_for_intel_chips_instead_of_nvidias-news-76024.php"
+            }
+          ],
+          "summary": "Intel unveiled Crescent Island in October 2025, and customer sampling is underway for the data center AI chip, which it now markets as the GPU D-Series.",
+          "title": "China's AI giants are reportedly lining up for Intel chips instead of Nvidia's",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-23",
+          "id": "sig-20261223-ai-gpu-asic-24",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "Tom's Hardware",
+          "sourceType": "RSS",
+          "sourceUrl": "https://tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-23",
+              "name": "Tom's Hardware",
+              "url": "https://tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom"
+            }
+          ],
+          "summary": "How is the proliferation of custom silicon set to affect AI and HPC markets going forward? And we explore what the future holds for dedicated GPUs.",
+          "title": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are buil…",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-22",
+          "id": "sig-20261222-ai-gpu-asic-30",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "EE Times",
+          "sourceType": "RSS",
+          "sourceUrl": "https://eetimes.com/pcim-asia-new-delhi-ai-data-centers-spur-changes-in-rack-level-and-gpu-power-delivery",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-22",
+              "name": "EE Times",
+              "url": "https://eetimes.com/pcim-asia-new-delhi-ai-data-centers-spur-changes-in-rack-level-and-gpu-power-delivery"
+            }
+          ],
+          "summary": "Infineon's Gerald Deboy explains how AI data centers are shifting from 48 V to 800 V DC and pushing power delivery closer to GPUs as rack loads near 1 MW.",
+          "title": "PCIM Asia New Delhi: AI Data Centers Spur Changes in Rack-Level and GPU Power Delivery",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-11",
+          "id": "sig-20261211-ai-gpu-asic-36",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "PyTorch Blog",
+          "sourceType": "RSS",
+          "sourceUrl": "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-11",
+              "name": "PyTorch Blog",
+              "url": "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan"
+            }
+          ],
+          "summary": "Meta’s PyTorch team and NVIDIA sped up a workload modeled on Muse Spark Open pretraining by 4x on NVIDIA Vera Rubin NVL72 versus an initial NVIDIA GB300 NVL72 baseline, with...",
+          "title": "Meta and NVIDIA Accelerate a Muse Spark Open Pretraining Workload 4× on Vera Rubin NVL72 with TorchTitan",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-09",
+          "id": "sig-20261209-ai-gpu-asic-38",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-09",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+            }
+          ],
+          "summary": "NVIDIA 于 2026-12-09 向美国 SEC 提交 10-Q 文件，报告期/事件日 2026-10-25。",
+          "title": "NVIDIA 季度财报 10-Q（截至 2026-10-25）",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-11-17",
+          "id": "sig-20261117-ai-gpu-asic-sec",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-11-17",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm"
+            }
+          ],
+          "summary": "NVIDIA 于 2026-11-17 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "title": "NVIDIA（NVDA）：NVIDIA 2027 年第三季度业绩快报 · NVIDIA Announces Financial Results for Third Quarter Fiscal 2027（营收 1158 亿美元，同比增 103%）",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-11-16",
+          "id": "sig-20261116-ai-gpu-asic-sec",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2488/000119312526462340/d105780d8ka.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-11-16",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526462340/d105780d8ka.htm"
+            }
+          ],
+          "summary": "AMD 于 2026-11-16 向美国 SEC 提交 8-K/A 文件，类型：并购/资产处置。",
+          "title": "AMD（AMD）：AMD 宣布收购 World Labs（修订）（交易金额约 82 亿美元），以股票支付",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-11-04",
+          "id": "sig-20261104-ai-gpu-asic-sec",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-11-04",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
+            }
+          ],
+          "summary": "AMD 于 2026-11-04 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "title": "AMD（AMD）：AMD 季度财报 10-Q（截至 2026-09-26）",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-11-04",
+          "id": "sig-20261104-ai-gpu-asic-sec-2",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000127/qcom-20261104.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-11-04",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000127/qcom-20261104.htm"
+            }
+          ],
+          "summary": "Qualcomm 于 2026-11-04 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "title": "Qualcomm（QCOM）：Qualcomm 2026 年第四季度业绩快报 · Qualcomm Contact:",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-11-04",
+          "id": "sig-20261104-ai-gpu-asic-sec-3",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-11-04",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm"
+            }
+          ],
+          "summary": "Qualcomm 于 2026-11-04 向美国 SEC 提交 10-K 文件，类型：年报。",
+          "title": "Qualcomm（QCOM）：Qualcomm 年度财报 10-K（截至 2026-09-27）",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-11-03",
+          "id": "sig-20261103-ai-gpu-asic-sec",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amd-20261103.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-11-03",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amd-20261103.htm"
+            }
+          ],
+          "summary": "AMD 于 2026-11-03 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "title": "AMD（AMD）：AMD 2026 年第三季度业绩快报 · AMD Financial Results Third Quarter 2026（营收 134 亿美元，同比增 45%）",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-28",
+          "id": "sig-20261028-ai-gpu-asic-cninfo",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225631545.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-28",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225631545.PDF"
+            }
+          ],
+          "summary": "海光信息（688041）于 2026-10-28 在巨潮资讯披露公告，类型：扩产/投资。",
+          "title": "海光信息：海光信息技术股份有限公司关于公司对外投资暨关联交易的公告",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-24",
+          "id": "sig-20261024-ai-gpu-asic-cninfo",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620944.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-24",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620944.PDF"
+            }
+          ],
+          "summary": "寒武纪（688256）于 2026-10-24 在巨潮资讯披露公告，类型：季报。",
+          "title": "寒武纪：2026年第三季度报告",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-20",
+          "id": "sig-20261020-ai-gpu-asic-cninfo",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-20/1225611145.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-20",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-20/1225611145.PDF"
+            }
+          ],
+          "summary": "海光信息（688041）于 2026-10-20 在巨潮资讯披露公告，类型：季报。",
+          "title": "海光信息：海光信息技术股份有限公司2026年第三季度报告",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-09-28",
+          "id": "sig-20260928-ai-gpu-asic-sec",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000182/amd-20260926.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-09-28",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000182/amd-20260926.htm"
+            }
+          ],
+          "summary": "AMD 于 2026-09-28 向美国 SEC 提交 8-K 文件，类型：并购/资产处置。",
+          "title": "AMD（AMD）：AMD 宣布收购 World Labs Technologies（交易金额约 82 亿美元），以股票支付",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-09-08",
+          "id": "sig-20260908-ai-gpu-asic-sec",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": false,
+          "signal_type": "funding",
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/804328/000110465926105718/tm2623289d1_8k.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-09-08",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/804328/000110465926105718/tm2623289d1_8k.htm"
+            }
+          ],
+          "summary": "Qualcomm 于 2026-09-08 向美国 SEC 提交 8-K 文件，类型：增发融资。",
+          "title": "Qualcomm（QCOM）：Qualcomm 增发融资/非注册股份发行",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-09-03",
+          "id": "sig-20260903-ai-gpu-asic-sec",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-09-03",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm"
+            }
+          ],
+          "summary": "NVIDIA 于 2026-09-03 向美国 SEC 提交 8-K 文件，类型：并购/资产处置。",
+          "title": "NVIDIA（NVDA）：NVIDIA 宣布收购 Hugging Face（交易金额约 119 亿美元）",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-08-26",
+          "id": "sig-20260826-ai-gpu-asic-sec",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-08-26",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
+            }
+          ],
+          "summary": "NVIDIA 于 2026-08-26 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "title": "NVIDIA（NVDA）：NVIDIA 季度财报 10-Q（截至 2026-07-26）",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-08-08",
+          "id": "sig-20260808-ai-gpu-asic-cninfo",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-08/1225464969.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-08-08",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-08/1225464969.PDF"
+            }
+          ],
+          "summary": "寒武纪（688256）于 2026-08-08 在巨潮资讯披露公告，类型：半年报。",
+          "title": "寒武纪：2026年半年度报告",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-04-30",
+          "id": "sig-20260430-ai-gpu-asic-cninfo",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225264337.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-04-30",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225264337.PDF"
+            }
+          ],
+          "summary": "寒武纪（688256）于 2026-04-30 在巨潮资讯披露公告，类型：季报。",
+          "title": "寒武纪：2026年第一季度报告",
+          "type": "代表公司动态"
+        }
+      ],
+      "subSegments": [
+        "云端通用训练/推理 GPU",
+        "云厂商定制 AI ASIC（TPU/Trainium 等）",
+        "高性价比大模型推理专用芯片",
+        "端侧/边缘 NPU 芯片"
+      ],
+      "techBarrier": "极高",
+      "techRoutes": [
+        {
+          "advantage": "通用性强，能第一时间适配各类新模型架构与多模态算法",
+          "bottleneck": "芯片面积大、功耗与单卡成本高，软件生态追赶门槛极高",
+          "maturity": "绝对主流",
+          "name": "通用 GPU（GPGPU）架构",
+          "principle": "大规模并行 SIMT 计算核心配合完整编程生态（CUDA 等）"
+        },
+        {
+          "advantage": "单位功耗与单位成本下的推理/训练性价比显著优于通用 GPU",
+          "bottleneck": "仅适合超大规模单一负载，算法范式变化时灵活性不足",
+          "maturity": "规模放量",
+          "name": "云端定制 AI ASIC（脉动阵列 / DSA）",
+          "principle": "针对 Transformer 矩阵乘加定制数据流，剔除图形与冗余控制单元"
+        },
+        {
+          "advantage": "在低延迟 Token 生成与端侧低功耗推理上具备理论能效优势",
+          "bottleneck": "片上存储容量受限，大模型权重切分与编译器工具链尚待成熟",
+          "maturity": "早期商业化",
+          "name": "存算一体 / 近存计算推理芯片",
+          "principle": "将 SRAM 或新兴存储紧邻计算单元布置，大幅减少数据搬运能耗"
+        }
+      ],
+      "upstreamIds": [
+        "ai-abf-substrate",
+        "ai-hbm",
+        "ai-cowos",
+        "ai-pcb-ccl"
+      ],
+      "vcOpportunity": "结构性机会",
+      "vcThesis": {
+        "focusAngle": "通用云端大芯片已进入资本与巨头淘汰赛；早期 VC 应聚焦「特定推理架构创新（如低延迟/存算一体）、端侧 AI 芯片、以及芯片互联 IP/EDA 工具链」。",
+        "keyMetrics": [
+          "主流开源大模型开箱即用适配速度与实测 Tokens/s/W",
+          "真实付费商业客户复购率（剔除政策性一次性采购）",
+          "单颗流片成本与现金流能否撑过两代产品迭代"
+        ],
+        "redFlags": [
+          "盲目宣称「硬件算力对标海外旗舰」却拿不出真实集群 MFU 数据",
+          "团队缺编译器/软件栈核心大牛、只重硬件设计",
+          "无差异化场景定位的通用大芯片（资本黑洞）"
+        ]
+      }
+    },
+    {
+      "companies": {
+        "domesticListed": [
+          "盛科通信",
+          "中兴通讯"
+        ],
+        "domesticPrivate": [
+          "云合智网",
+          "星云智联",
+          "中科驭数",
+          "益思芯科技",
+          "芯启源"
+        ],
+        "overseas": [
+          "Broadcom（Tomahawk/Jericho）",
+          "NVIDIA（Quantum/Spectrum）",
+          "Marvell（Teralynx）",
+          "Cisco"
+        ]
+      },
+      "crossLinks": [
+        {
+          "nodeId": "lco-optical-module",
+          "reason": "51.2T 交换机单机需配套 64 个 800G 光模块，速率演进严格同步",
+          "trackId": "liquid-cooling-optics"
+        }
+      ],
+      "domesticStatus": "深度卡脖子",
+      "downstreamIds": [
+        "ai-server-oem"
+      ],
+      "enName": "High-Speed Ethernet Switch & SmartNIC/DPU",
+      "id": "ai-switch-chip",
+      "lastUpdated": "2026-12-25",
+      "layer": "midstream",
+      "localizationDetail": "中低端企业级交换芯片国内已实现突破，但面向智算中心的 25.6T/51.2T 高速交换芯片及 400G/800G 高速网卡仍高度依赖海外巨头，国产高端芯片正处于流片回片与头部云厂测试验证攻坚期。",
+      "name": "高速以太网交换芯片与网卡（Switch / NIC）",
+      "oneLiner": "决定万卡智算集群通信效率与拥塞控制的「神经中枢」，直接影响集群有效算力利用率。",
+      "physicsBottleneck": "51.2T 交换芯片集成了数百条 112G/224G 超高速 SerDes 通道，在极低纳秒级转发延迟下实现无损拥塞控制、大缓存调度与极高可靠性；单颗芯片研发投入大且必须通过大型云厂严苛的长期流量压测。",
+      "recentSignals": [
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-25",
+          "id": "sig-20261225-ai-switch-chip-331",
+          "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "arXiv cs.AR",
+          "sourceType": "RSS",
+          "sourceUrl": "https://arxiv.org/abs/2612.40572",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-25",
+              "name": "arXiv cs.AR",
+              "url": "https://arxiv.org/abs/2612.40572"
+            }
+          ],
+          "summary": "论文摘要：Neural networks for Earth observation are reported by benchmark accuracy and parameter count, and neither tells whether a model will run on the accelerator a CubeSat carries.",
+          "title": "An Onboard Earth-Observation Processing Chain on a Dual-DPU CubeSat Module",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-16",
+          "id": "sig-20261216-ai-switch-chip-34",
+          "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-16",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+            }
+          ],
+          "summary": "Broadcom 于 2026-12-16 向美国 SEC 提交 10-K 文件，报告期/事件日 2026-11-01。",
+          "title": "Broadcom 年度财报 10-K（截至 2026-11-01）",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-10",
+          "id": "sig-20261210-ai-switch-chip-sec",
+          "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026078397/mrvl-20261210.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-10",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026078397/mrvl-20261210.htm"
+            }
+          ],
+          "summary": "Marvell 于 2026-12-10 向美国 SEC 提交 8-K 文件，类型：重要公告。",
+          "title": "Marvell（MRVL）：Marvell 重要公告 · Marvell Technology, Inc. Declares Quarterly Dividend Payment",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-09",
+          "id": "sig-20261209-ai-switch-chip-39",
+          "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-09",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm"
+            }
+          ],
+          "summary": "Broadcom 于 2026-12-09 向美国 SEC 提交 8-K 文件，原文标题：Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend（营收 354 亿美元，同比增 97%）。",
+          "title": "Broadcom 2026 年第四季度及全年业绩快报（营收 354 亿美元，同比增 97%）",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-01",
+          "id": "sig-20261201-ai-switch-chip-sec",
+          "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630233d3_8k.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-01",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630233d3_8k.htm"
+            }
+          ],
+          "summary": "Marvell 于 2026-12-01 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "title": "Marvell（MRVL）：Marvell 2027 年第三季度业绩快报 · Marvell Technology, Inc. Reports Third Quarter of Fiscal Year 2027（营收 31.5 亿美元，同比增 52%）",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-01",
+          "id": "sig-20261201-ai-switch-chip-sec-2",
+          "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-01",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm"
+            }
+          ],
+          "summary": "Marvell 于 2026-12-01 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "title": "Marvell（MRVL）：Marvell 季度财报 10-Q（截至 2026-10-31）",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-11-04",
+          "id": "sig-20261104-ai-switch-chip-sec",
+          "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000254/anet-20260930.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-11-04",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000254/anet-20260930.htm"
+            }
+          ],
+          "summary": "Arista Networks 于 2026-11-04 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "title": "Arista Networks（ANET）：Arista Networks 季度财报 10-Q（截至 2026-09-30）",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-11-03",
+          "id": "sig-20261103-ai-switch-chip-sec",
+          "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/anet-20261103.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-11-03",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/anet-20261103.htm"
+            }
+          ],
+          "summary": "Arista Networks 于 2026-11-03 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "title": "Arista Networks（ANET）：Arista Networks 2026 年第三季度业绩快报 · Arista Networks, Inc. Reports Third Quarter 2026 Financial Results",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-11-02",
+          "id": "sig-20261102-ai-switch-chip-sec",
+          "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442717/d352474d8k.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-11-02",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442717/d352474d8k.htm"
+            }
+          ],
+          "summary": "Marvell 于 2026-11-02 向美国 SEC 提交 8-K 文件，类型：重大协议。",
+          "title": "Marvell（MRVL）：Marvell 签订重大协议：优先股发行承销协议",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-27",
+          "id": "sig-20261027-ai-switch-chip-cninfo",
+          "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623166.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-27",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623166.PDF"
+            }
+          ],
+          "summary": "中兴通讯（000063）于 2026-10-27 在巨潮资讯披露公告，类型：季报。",
+          "title": "中兴通讯：2026年三季度报告",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-27",
+          "id": "sig-20261027-ai-switch-chip-sec",
+          "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": false,
+          "signal_type": "funding",
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526434271/d148323d8k.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-27",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526434271/d148323d8k.htm"
+            }
+          ],
+          "summary": "Broadcom 于 2026-10-27 向美国 SEC 提交 8-K 文件，类型：重大债务。",
+          "title": "Broadcom（AVGO）：Broadcom 安排融资合作方承接部分 AI 机柜采购协议义务",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-09-10",
+          "id": "sig-20260910-ai-switch-chip-sec",
+          "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-09-10",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm"
+            }
+          ],
+          "summary": "Broadcom 于 2026-09-10 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "title": "Broadcom（AVGO）：Broadcom 季度财报 10-Q（截至 2026-08-02）",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-08-22",
+          "id": "sig-20260822-ai-switch-chip-cninfo",
+          "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225490139.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-08-22",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225490139.PDF"
+            }
+          ],
+          "summary": "中兴通讯（000063）于 2026-08-22 在巨潮资讯披露公告，类型：半年报。",
+          "title": "中兴通讯：2026年半年度报告",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-08-05",
+          "id": "sig-20260805-ai-switch-chip-sec",
+          "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000175/anet-20260630.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-08-05",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000175/anet-20260630.htm"
+            }
+          ],
+          "summary": "Arista Networks 于 2026-08-05 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "title": "Arista Networks（ANET）：Arista Networks 季度财报 10-Q（截至 2026-06-30）",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-08-04",
+          "id": "sig-20260804-ai-switch-chip-sec",
+          "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000174/anet-20260804.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-08-04",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000174/anet-20260804.htm"
+            }
+          ],
+          "summary": "Arista Networks 于 2026-08-04 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "title": "Arista Networks（ANET）：Arista Networks 2026 年第二季度业绩快报 · Arista Networks, Inc. Reports Second Quarter 2026 Financial Results",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-04-25",
+          "id": "sig-20260425-ai-switch-chip-cninfo",
+          "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225179186.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-04-25",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225179186.PDF"
+            }
+          ],
+          "summary": "中兴通讯（000063）于 2026-04-25 在巨潮资讯披露公告，类型：季报。",
+          "title": "中兴通讯：2026年一季度报告",
+          "type": "代表公司动态"
+        }
+      ],
+      "subSegments": [
+        "51.2T / 102.4T 高速交换芯片",
+        "400G / 800G 高性能网卡与 DPU",
+        "InfiniBand vs RoCEv2 / UEC 协议栈",
+        "Scale-Up 机柜内高速互联交换芯片"
+      ],
+      "techBarrier": "极高",
+      "techRoutes": [
+        {
+          "advantage": "超大规模训练集群通信效率与稳定性经过充分验证",
+          "bottleneck": "生态封闭、采购成本高昂且受出口管制制约",
+          "maturity": "成熟主流",
+          "name": "InfiniBand（专有封闭高性能网络）",
+          "principle": "基于信用机制的硬件级无损网络与极低延迟 RDMA 传输"
+        },
+        {
+          "advantage": "供应链开放、成本更优，已成为国内外云厂与国产集群主流选择",
+          "bottleneck": "大规模无损调优与长尾延迟控制复杂度高",
+          "maturity": "快速普及",
+          "name": "RoCEv2 / 超以太网联盟（UEC）开放网络",
+          "principle": "在标准以太网硬件上通过 PFC/ECN 与新型拥塞控制实现 RDMA"
+        }
+      ],
+      "upstreamIds": [
+        "ai-pcb-ccl"
+      ],
+      "vcOpportunity": "黄金切入",
+      "vcThesis": {
+        "focusAngle": "国产算力超节点爆发将直接催生 Scale-Up（柜内）与 Scale-Out（柜间）自主高速交换与 DPU/RDMA 网卡的黄金替代窗口。",
+        "keyMetrics": [
+          "112G/224G SerDes 自研率与实测误码率",
+          "头部互联网云厂或运营商实验室长时间满载丢包测试结果",
+          "SDK/SONiC 开放网络软件生态兼容度"
+        ],
+        "redFlags": [
+          "外购第三方低速 IP 拼凑、无底层交换架构与拥塞控制算法积累",
+          "DPU 定位模糊、找不到明确降本增效的真实付费场景"
+        ]
+      }
+    },
+    {
+      "companies": {
+        "domesticListed": [
+          "工业富联",
+          "浪潮信息",
+          "中科曙光",
+          "华勤技术",
+          "神州数码",
+          "紫光股份"
+        ],
+        "domesticPrivate": [
+          "超聚变",
+          "宁畅",
+          "宝德计算"
+        ],
+        "overseas": [
+          "Supermicro（超微）",
+          "Dell",
+          "HPE",
+          "广达（Quanta）",
+          "纬颖（Wiwynn）"
+        ]
+      },
+      "crossLinks": [
+        {
+          "nodeId": "lco-coldplate",
+          "reason": "整机柜超节点全面转向冷板式液冷以应对百千瓦级热流密度",
+          "trackId": "liquid-cooling-optics"
+        }
+      ],
+      "domesticStatus": "基本自主",
+      "downstreamIds": [],
+      "enName": "AI Server Systems & Cluster Integration",
+      "id": "ai-server-oem",
+      "lastUpdated": "2026-12-24",
+      "layer": "downstream",
+      "localizationDetail": "中国大陆与中国台湾厂商掌控全球绝大多数 AI 服务器代工与整机集成产能，国内整机厂在国产芯片适配与液冷整机柜交付上已具备极强工程能力。",
+      "name": "AI 服务器整机与智算集群集成（OEM / ODM）",
+      "oneLiner": "将 GPU 模组、高速互联、液冷与高密电源整合为可稳定运行的 8 卡服务器乃至整机柜超节点系统。",
+      "physicsBottleneck": "整机架构正从「单台 4U/8U 服务器」向「整机柜级（Rack-Scale）液冷超节点」演进，核心工程难点在于热-电-液-高速信号的多物理场耦合设计，以及万卡集群极高平均无故障时间（MTBF）下的快速定位与热插拔维护。",
+      "recentSignals": [
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-08",
+          "id": "sig-20261208-ai-server-oem-sec",
+          "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-08",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm"
+            }
+          ],
+          "summary": "Dell Technologies 于 2026-12-08 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "title": "Dell Technologies（DELL）：Dell Technologies 季度财报 10-Q（截至 2026-10-30）",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-11-24",
+          "id": "sig-20261124-ai-server-oem-sec",
+          "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/dell-20261124.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-11-24",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/dell-20261124.htm"
+            }
+          ],
+          "summary": "Dell Technologies 于 2026-11-24 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "title": "Dell Technologies（DELL）：Dell Technologies 2027 年第三季度业绩快报 · Dell Technologies Delivers Third Quarter Fiscal 2027 Financial Results（营收 549 亿美元",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-11-06",
+          "id": "sig-20261106-ai-server-oem-sec",
+          "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/smci-20260930.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-11-06",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/smci-20260930.htm"
+            }
+          ],
+          "summary": "Supermicro 于 2026-11-06 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "title": "Supermicro（SMCI）：Supermicro 季度财报 10-Q（截至 2026-09-30）",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-11-03",
+          "id": "sig-20261103-ai-server-oem-sec",
+          "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000026/smci-20261103.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-11-03",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000026/smci-20261103.htm"
+            }
+          ],
+          "summary": "Supermicro 于 2026-11-03 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "title": "Supermicro（SMCI）：Supermicro 2027 年第一季度业绩快报 · Supermicro Announces First Quarter of Fiscal Year 2027 Financial Results",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-30",
+          "id": "sig-20261030-ai-server-oem-cninfo",
+          "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225639532.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-30",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225639532.PDF"
+            }
+          ],
+          "summary": "工业富联（601138）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+          "title": "工业富联：富士康工业互联网股份有限公司2026年第三季度报告",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-30",
+          "id": "sig-20261030-ai-server-oem-cninfo-2",
+          "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643427.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-30",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643427.PDF"
+            }
+          ],
+          "summary": "紫光股份（000938）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+          "title": "紫光股份：2026年三季度报告",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-29",
+          "id": "sig-20261029-ai-server-oem-cninfo",
+          "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637120.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-29",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637120.PDF"
+            }
+          ],
+          "summary": "浪潮信息（000977）于 2026-10-29 在巨潮资讯披露公告，类型：季报。",
+          "title": "浪潮信息：2026年三季度报告",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-20",
+          "id": "sig-20261020-ai-server-oem-sec",
+          "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000025/smci-20261020.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-20",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000025/smci-20261020.htm"
+            }
+          ],
+          "summary": "Supermicro 于 2026-10-20 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "title": "Supermicro（SMCI）：Supermicro 2027 年第一季度业绩快报 · Supermicro Provides First Quarter of Fiscal Year 2027 Preliminary Business Update",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-15",
+          "id": "sig-20261015-ai-server-oem-cninfo",
+          "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225604445.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-15",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225604445.PDF"
+            }
+          ],
+          "summary": "紫光股份（000938）于 2026-10-15 在巨潮资讯披露公告，类型：业绩快报/预告。",
+          "title": "紫光股份：2026年前三季度业绩预告",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-14",
+          "id": "sig-20261014-ai-server-oem-cninfo",
+          "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-14/1225603446.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-14",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-14/1225603446.PDF"
+            }
+          ],
+          "summary": "浪潮信息（000977）于 2026-10-14 在巨潮资讯披露公告，类型：业绩快报/预告。",
+          "title": "浪潮信息：2026年前三季度业绩预告",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-09-12",
+          "id": "sig-20260912-ai-server-oem-cninfo",
+          "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": false,
+          "signal_type": "funding",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-09-12/1225561184.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-09-12",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-09-12/1225561184.PDF"
+            }
+          ],
+          "summary": "浪潮信息（000977）于 2026-09-12 在巨潮资讯披露公告，类型：定增融资。",
+          "title": "浪潮信息：2026年度向特定对象发行A股股票预案",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-08-31",
+          "id": "sig-20260831-ai-server-oem-sec",
+          "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-08-31",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm"
+            }
+          ],
+          "summary": "Supermicro 于 2026-08-31 向美国 SEC 提交 10-K 文件，类型：年报。",
+          "title": "Supermicro（SMCI）：Supermicro 年度财报 10-K（截至 2026-06-30）",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-08-29",
+          "id": "sig-20260829-ai-server-oem-cninfo",
+          "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225524307.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-08-29",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225524307.PDF"
+            }
+          ],
+          "summary": "紫光股份（000938）于 2026-08-29 在巨潮资讯披露公告，类型：半年报。",
+          "title": "紫光股份：2026年半年度报告",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-08-29",
+          "id": "sig-20260829-ai-server-oem-cninfo-2",
+          "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225530925.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-08-29",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225530925.PDF"
+            }
+          ],
+          "summary": "浪潮信息（000977）于 2026-08-29 在巨潮资讯披露公告，类型：半年报。",
+          "title": "浪潮信息：2026年半年度报告",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-08-18",
+          "id": "sig-20260818-ai-server-oem-cninfo",
+          "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": false,
+          "signal_type": "funding",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225478113.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-08-18",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225478113.PDF"
+            }
+          ],
+          "summary": "紫光股份（000938）于 2026-08-18 在巨潮资讯披露公告，类型：定增融资。",
+          "title": "紫光股份：2026年度向特定对象发行A股股票预案（二次修订稿）",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-08-12",
+          "id": "sig-20260812-ai-server-oem-cninfo",
+          "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-12/1225468066.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-08-12",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-12/1225468066.PDF"
+            }
+          ],
+          "summary": "工业富联（601138）于 2026-08-12 在巨潮资讯披露公告，类型：半年报。",
+          "title": "工业富联：富士康工业互联网股份有限公司2026年半年度报告",
+          "type": "代表公司动态"
+        }
+      ],
+      "subSegments": [
+        "8 卡通用 AI 训练/推理服务器",
+        "整机柜液冷超节点（SuperPOD/Rack-Scale）",
+        "国产算力全栈整机与一体机",
+        "集群运维与故障自愈软件"
+      ],
+      "techBarrier": "中",
+      "techRoutes": [
+        {
+          "advantage": "通用性强，兼容存量数据中心机房基础设施",
+          "bottleneck": "单机柜算力密度与卡间互联带宽存在物理上限",
+          "maturity": "成熟量产",
+          "name": "标准 8 卡风冷/冷板液冷服务器",
+          "principle": "基于 OAM/PCIe 标准模组，单台独立部署并通过 Top-of-Rack 交换机互联"
+        },
+        {
+          "advantage": "大幅拉升卡间 Scale-Up 带宽，专为万亿参数 MoE 模型优化",
+          "bottleneck": "对机房承重、一次侧液冷改造与整柜交付测试门槛极高",
+          "maturity": "前沿放量",
+          "name": "整机柜级液冷超节点（Rack-Scale）",
+          "principle": "单机柜集成 32–72+ 颗 GPU，柜内采用高速铜背板/光背板与集中液冷/供电"
+        }
+      ],
+      "upstreamIds": [
+        "ai-gpu-asic",
+        "ai-switch-chip",
+        "ai-power-vrm",
+        "ai-copper-interconnect",
+        "ai-pcb-ccl"
+      ],
+      "vcOpportunity": "巨头红海",
+      "vcThesis": {
+        "focusAngle": "整机组装属于巨头规模与供应链资金游戏，早期 VC 不宜投整机组装本身，而应关注「集群故障预测/调度基础设施软件」与上游核心器件。",
+        "keyMetrics": [
+          "整机柜液冷交付良率与集群平均故障间隔",
+          "毛利率结构与营运资金周转率（避免垫资黑洞）",
+          "软件调度与运维增值服务占比"
+        ],
+        "redFlags": [
+          "早期创业公司做纯硬件组装集成（毛利仅个位数且需巨额垫资）",
+          "无核心硬件/散热/互联 IP 的简单贴牌「大模型一体机」"
+        ]
+      }
+    },
+    {
+      "companies": {
+        "domesticListed": [
+          "澜起科技",
+          "聚辰股份"
+        ],
+        "domesticPrivate": [
+          "国内专注 PCIe 6.0 / CXL 交换与高速 SerDes IP 的硬科技团队"
+        ],
+        "overseas": [
+          "Rambus",
+          "瑞萨电子（Renesas）",
+          "Astera Labs",
+          "Broadcom"
+        ]
+      },
+      "crossLinks": [],
+      "domesticStatus": "基本自主",
+      "downstreamIds": [
+        "ai-server-oem",
+        "ai-gpu-asic"
+      ],
+      "enName": "Memory Interface & PCIe/CXL Interconnect",
+      "id": "ai-memory-interface",
+      "lastUpdated": "2026-12-27",
+      "layer": "upstream",
+      "localizationDetail": "DDR5 内存接口芯片是中国大陆少有的处于全球第一梯队甚至主导标准制定的高壁垒细分赛道；PCIe Retimer 与 CXL 互连芯片国产龙头也在快速追赶海外先行者。",
+      "name": "内存接口芯片与高速互连芯片（RCD / CXL）",
+      "oneLiner": "解决服务器高容量 DDR5 内存与 PCIe/CXL 通道高速信号衰减的关键缓冲芯片，是典型的「高毛利卖水人」环节。",
+      "physicsBottleneck": "随着内存速率从 DDR4 跃升至 DDR5 及 MRDIMM，以及 PCIe 演进至 5.0/6.0，信号反射、时序抖动（Jitter）与串扰急剧恶化；必须通过极低延迟、极低功耗的模拟混合信号缓冲与均衡芯片重塑信号完整性，并需深度参与 JEDEC/PCI-SIG 国际标准制定。",
+      "recentSignals": [
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-27",
+          "id": "sig-20261227-ai-memory-interface-357",
+          "impact": "自动关联至「内存接口芯片与高速互连芯片（RCD / CXL）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "Tom's Hardware",
+          "sourceType": "RSS",
+          "sourceUrl": "https://tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-27",
+              "name": "Tom's Hardware",
+              "url": "https://tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead"
+            }
+          ],
+          "summary": "Not the first in the world, but one of the first platforms from a renowned maker to feature MCIO and MXIO connectors to route 192 PCIe 6.0 lanes.",
+          "title": "Asus server motherboard ditches onboard PCIe slots entirely for copper cables",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-27",
+          "id": "sig-20261227-ai-memory-interface-341",
+          "impact": "自动关联至「内存接口芯片与高速互连芯片（RCD / CXL）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "XDA Developers",
+          "sourceType": "RSS",
+          "sourceUrl": "https://xda-developers.com/an-empty-pcie-x1-slot-can-add-25gbe-extra-usb-or-another-ssd-and-most-pcs-have-one-sitting-unused",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-27",
+              "name": "XDA Developers",
+              "url": "https://xda-developers.com/an-empty-pcie-x1-slot-can-add-25gbe-extra-usb-or-another-ssd-and-most-pcs-have-one-sitting-unused"
+            }
+          ],
+          "summary": "Your motherboard's vacant PCIe x1 slots are hiding some neat PC upgrades.",
+          "title": "An empty PCIe x1 slot can add 2.5GbE, extra USB, or another SSD, and most PCs have one sitting unused",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-18",
+          "id": "sig-20261218-ai-memory-interface-47",
+          "impact": "自动关联至「内存接口芯片与高速互连芯片（RCD / CXL）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "Power Electronics News (SiC/GaN)",
+          "sourceType": "RSS",
+          "sourceUrl": "https://powerelectronicsnews.com/renesas-to-convert-sharp-lcd-plant-into-power-semiconductor-facility",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-18",
+              "name": "Power Electronics News (SiC/GaN)",
+              "url": "https://powerelectronicsnews.com/renesas-to-convert-sharp-lcd-plant-into-power-semiconductor-facility"
+            }
+          ],
+          "summary": "Renesas will convert Sharp’s Kameyama facility into a 300 mm semiconductor manufacturing site targeting power and analog chips.",
+          "title": "Renesas to Convert Sharp LCD Plant into Power Semiconductor Facility",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-30",
+          "id": "sig-20261030-ai-memory-interface-cninfo",
+          "impact": "自动关联至「内存接口芯片与高速互连芯片（RCD / CXL）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643270.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-30",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643270.PDF"
+            }
+          ],
+          "summary": "澜起科技（688008）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+          "title": "澜起科技：澜起科技2026年第三季度报告",
+          "type": "代表公司动态"
+        }
+      ],
+      "subSegments": [
+        "DDR5 RCD/DB/MRCD 内存接口芯片",
+        "PCIe 5.0/6.0 Retimer 芯片",
+        "CXL 内存扩展控制器（MXC）",
+        "时钟发生器与电源管理配套芯片"
+      ],
+      "techBarrier": "极高",
+      "techRoutes": [
+        {
+          "advantage": "在不改变主板架构下大幅扩充 AI 推理主机内存带宽",
+          "bottleneck": "需与新一代服务器 CPU 平台严格同步验证",
+          "maturity": "规模放量",
+          "name": "DDR5 多代演进 + MRDIMM 高带宽内存模组",
+          "principle": "通过 MRCD/MDB 芯片实现内存双倍速率复用，提升 CPU 侧内存带宽"
+        },
+        {
+          "advantage": "打破单机内存容量墙，降低大模型长上下文推理内存成本",
+          "bottleneck": "跨节点访问延迟优化与云厂软件生态普及仍在推进",
+          "maturity": "早期导入",
+          "name": "CXL 内存池化与扩展（MXC）",
+          "principle": "基于 PCIe 物理层实现跨服务器/加速卡的内存一致性共享与扩容"
+        }
+      ],
+      "upstreamIds": [],
+      "vcOpportunity": "结构性机会",
+      "vcThesis": {
+        "focusAngle": "内存接口大格局已集中，早期 VC 可重点发掘下一代「PCIe 6.0/7.0 互连、CXL 内存池化交换芯片及光互连电芯片（DSP/TIA/Driver）」。",
+        "keyMetrics": [
+          "JEDEC / PCI-SIG 国际标准兼容认证与大厂平台互操作性测试",
+          "高频高速 SerDes 模拟前端自主设计能力",
+          "毛利率水平（优质互连芯片通常具备高毛利特征）"
+        ],
+        "redFlags": [
+          "错过代际窗口期、仍在做已红海化的低速接口芯片",
+          "缺乏头部服务器 CPU/GPU 厂商生态协同资源"
+        ]
+      }
+    }
+  ],
+  "track": {
+    "accent": "#2563EB",
+    "code": "T01",
+    "id": "ai-server-packaging",
+    "layers": [
+      {
+        "id": "upstream",
+        "name": "上游 · 核心材料、载板与关键元器件",
+        "shortName": "上游"
+      },
+      {
+        "id": "midstream",
+        "name": "中游 · 算力芯片、HBM 与先进封装",
+        "shortName": "中游"
+      },
+      {
+        "id": "downstream",
+        "name": "下游 · 整机集成与智算集群交付",
+        "shortName": "下游"
+      }
+    ],
+    "name": "AI 算力服务器与先进封装",
+    "overview": "大模型训练与推理推动算力架构从单芯片微缩转向「先进封装 + 高带宽内存 + 机柜级高速互联」的系统工程。单机柜功耗迈向 100kW+，带动上游封装材料、高频高速板材、供电与互联价值量成倍放大。",
+    "shortName": "AI 算力与封装",
+    "valueChainInsight": "整机代工环节毛利偏薄、高度绑定云厂商；高壁垒与高溢价集中在算力芯片、HBM、CoWoS/先进封装、ABF 载板、高频高速覆铜板及核心互联器件。"
+  }
+}

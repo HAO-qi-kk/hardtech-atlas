@@ -1,0 +1,89 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "乐普医疗",
+        "心脉医疗",
+        "惠泰医疗",
+        "微电生理",
+        "威高骨科",
+        "春立医疗",
+        "大博医疗",
+        "爱博医疗",
+        "沛嘉医疗-B",
+        "启明医疗-B"
+      ],
+      "domesticPrivate": [],
+      "overseas": [
+        "美敦力（Medtronic）",
+        "雅培（Abbott）",
+        "波士顿科学（Boston Scientific）",
+        "爱德华生命科学（Edwards Lifesciences）"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "med-clinical-hospital"
+    ],
+    "enName": "High-Value Implantable & Interventional Devices",
+    "id": "med-implantables",
+    "lastUpdated": "2026-12-25",
+    "layer": "midstream",
+    "localizationDetail": "国产冠脉支架、骨科植入物在集采后份额显著提升，心脏瓣膜、电生理与神经介入等高端领域国产产品持续获批；创新器械出海成为新增长方向。",
+    "name": "高值植入与介入医疗器械",
+    "oneLiner": "心血管介入、电生理、骨科植入、眼科与神经介入等高值医用耗材，直接植入或介入人体，技术与注册壁垒高。",
+    "physicsBottleneck": "植入器械需长期在体内保持力学强度、生物相容性与抗疲劳性能，微加工、表面处理与输送系统精度决定手术成功率；临床随访数据是注册与入院关键。",
+    "recentSignals": [],
+    "subSegments": [
+      "冠脉与外周血管介入",
+      "心脏瓣膜与结构性心脏病",
+      "电生理与神经调控",
+      "骨科植入物",
+      "眼科人工晶状体"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "微创、恢复快",
+        "bottleneck": "集采降价与再狭窄风险",
+        "maturity": "规模量产",
+        "name": "血管介入支架与球囊",
+        "principle": "经导管将支架或球囊送至病变血管扩张支撑"
+      },
+      {
+        "advantage": "避免开胸手术",
+        "bottleneck": "输送系统与瓣膜耐久性要求高",
+        "maturity": "快速放量",
+        "name": "经导管瓣膜置换",
+        "principle": "经导管将人工瓣膜送入并释放替代病变瓣膜"
+      },
+      {
+        "advantage": "临床需求稳定",
+        "bottleneck": "集采影响价格",
+        "maturity": "成熟量产",
+        "name": "骨科与运动医学植入物",
+        "principle": "金属或高分子植入物固定或替代骨关节"
+      }
+    ],
+    "upstreamIds": [
+      "med-biomaterials"
+    ],
+    "vcOpportunity": "黄金切入",
+    "vcThesis": {
+      "focusAngle": "关注结构性心脏病、电生理、神经介入等尚未充分国产替代的高值器械。",
+      "keyMetrics": [
+        "临床随访数据与注册进度",
+        "集采后份额与毛利",
+        "海外注册与商业化"
+      ],
+      "redFlags": [
+        "产品同质化且缺乏临床差异",
+        "忽视集采对价格体系的影响"
+      ]
+    }
+  },
+  "signals": [],
+  "trackId": "medtech-biotech",
+  "trackName": "高端医疗器械与生物制造"
+}

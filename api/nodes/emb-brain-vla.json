@@ -1,0 +1,404 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "地平线（端侧算力）",
+        "黑芝麻智能"
+      ],
+      "domesticPrivate": [
+        "银河通用",
+        "星海图",
+        "自变量机器人",
+        "它石智航",
+        "千寻智能",
+        "穹彻智能"
+      ],
+      "overseas": [
+        "Physical Intelligence (π)",
+        "NVIDIA（Isaac / GR00T / Jetson）",
+        "Skild AI",
+        "Google DeepMind",
+        "Covariant"
+      ]
+    },
+    "crossLinks": [
+      {
+        "nodeId": "ai-gpu-asic",
+        "reason": "具身大模型云端训练与端侧实时推理高度依赖 AI 算力芯片",
+        "trackId": "ai-server-packaging"
+      }
+    ],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "emb-humanoid"
+    ],
+    "enName": "Embodied AI Models (VLA / RL) & Compute",
+    "id": "emb-brain-vla",
+    "lastUpdated": "2026-12-24",
+    "layer": "midstream",
+    "localizationDetail": "中美在具身大模型与强化学习算法层面处于并跑态势，中国在真机数据采集成本与场景迭代速度上具备优势；但底层端侧高算力芯片（Jetson Thor 等）与物理仿真引擎生态仍由海外巨头主导。",
+    "name": "具身大小脑算力与运控模型（RL / VLA）",
+    "oneLiner": "决定机器人能否「看懂世界、听懂指令并泛化干活」的智能中枢，正从分立模块向端到端视觉-语言-动作（VLA）模型演进。",
+    "physicsBottleneck": "与纯文本大模型不同，具身智能面临「真实物理交互数据极度稀缺」的根本瓶颈——互联网上不存在海量的「力觉+关节角度+动作序列」数据；同时端侧推理必须在几十毫秒内输出高频平滑控制指令，且 Sim2Real 物理仿真与真实摩擦/柔性物体形变之间仍存在显著鸿沟。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-11",
+        "id": "sig-20261211-emb-brain-vla-sec",
+        "impact": "自动关联至「具身大小脑算力与运控模型（RL / VLA）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000066/nxpi-20261207.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-11",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000066/nxpi-20261207.htm"
+          }
+        ],
+        "summary": "NXP Semiconductors 于 2026-12-11 向美国 SEC 提交 8-K 文件，类型：重大债务。",
+        "title": "NXP Semiconductors（NXPI）：NXP Semiconductors 新增大额债务或财务义务",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-25",
+        "id": "sig-20261125-emb-brain-vla-sec",
+        "impact": "自动关联至「具身大小脑算力与运控模型（RL / VLA）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000064/nxpi-20261118.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-25",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000064/nxpi-20261118.htm"
+          }
+        ],
+        "summary": "NXP Semiconductors 于 2026-11-25 向美国 SEC 提交 8-K/A 文件，类型：重要公告。",
+        "title": "NXP Semiconductors（NXPI）：NXP Semiconductors 重要公告（修订） · NXP Semiconductors Announces Quarterly Dividend",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-19",
+        "id": "sig-20261119-emb-brain-vla-sec",
+        "impact": "自动关联至「具身大小脑算力与运控模型（RL / VLA）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000062/nxpi-20261118.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-19",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000062/nxpi-20261118.htm"
+          }
+        ],
+        "summary": "NXP Semiconductors 于 2026-11-19 向美国 SEC 提交 8-K 文件，类型：重要公告。",
+        "title": "NXP Semiconductors（NXPI）：NXP Semiconductors 重要公告 · NXP Semiconductors Announces Quarterly Dividend",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-05",
+        "id": "sig-20261105-emb-brain-vla-sec",
+        "impact": "自动关联至「具身大小脑算力与运控模型（RL / VLA）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000061/mchp-20261105.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-05",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000061/mchp-20261105.htm"
+          }
+        ],
+        "summary": "Microchip 于 2026-11-05 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "Microchip（MCHP）：Microchip 2027 年第二季度业绩快报",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-05",
+        "id": "sig-20261105-emb-brain-vla-sec-2",
+        "impact": "自动关联至「具身大小脑算力与运控模型（RL / VLA）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000062/mchp-20260930.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-05",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000062/mchp-20260930.htm"
+          }
+        ],
+        "summary": "Microchip 于 2026-11-05 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "Microchip（MCHP）：Microchip 季度财报 10-Q（截至 2026-09-30）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-06",
+        "id": "sig-20260806-emb-brain-vla-sec",
+        "impact": "自动关联至「具身大小脑算力与运控模型（RL / VLA）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000037/mchp-20260806.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-06",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000037/mchp-20260806.htm"
+          }
+        ],
+        "summary": "Microchip 于 2026-08-06 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "Microchip（MCHP）：Microchip 2027 年第一季度业绩快报",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-06",
+        "id": "sig-20260806-emb-brain-vla-sec-2",
+        "impact": "自动关联至「具身大小脑算力与运控模型（RL / VLA）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000038/mchp-20260630.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-06",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000038/mchp-20260630.htm"
+          }
+        ],
+        "summary": "Microchip 于 2026-08-06 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "Microchip（MCHP）：Microchip 季度财报 10-Q（截至 2026-06-30）",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "VLA（视觉-语言-动作）端到端大模型",
+      "强化学习（RL）全身运动控制",
+      "Sim2Real 物理仿真与合成数据引擎",
+      "车载/端侧高算力控制器（SoC）"
+    ],
+    "techBarrier": "极高",
+    "techRoutes": [
+      {
+        "advantage": "工程可控性强、安全性高，是目前工业与商业落地的主力架构",
+        "bottleneck": "大小脑接口信息损失，难以处理极精细的端到端接触力泛化",
+        "maturity": "商业化落地",
+        "name": "分层大小脑架构（VLM 规划 + RL 小脑控制）",
+        "principle": "高层视觉语言模型做任务拆解，底层强化学习/MPC 控制器负责高频全身平衡与操作"
+      },
+      {
+        "advantage": "具备跨任务、跨物体的强泛化潜力，契合 Scaling Law 演进方向",
+        "bottleneck": "数据采集成本极高、长程任务成功率与实时推理帧率仍待突破",
+        "maturity": "前沿攻坚",
+        "name": "端到端 VLA（视觉-语言-动作）大模型",
+        "principle": "单一神经网络直接将多视角图像与文本指令映射为底层连续动作 Token"
+      },
+      {
+        "advantage": "有望打破真机遥操作采数的人力瓶颈，大幅降低数据边际成本",
+        "bottleneck": "生成物理规律幻觉（如穿模、力反馈失真）仍影响真机迁移成功率",
+        "maturity": "早期探索",
+        "name": "世界模型（World Model）+ 合成数据闭环",
+        "principle": "在物理仿真器或视频生成世界模型中大规模生成带物理反馈的合成训练数据"
+      }
+    ],
+    "upstreamIds": [
+      "emb-tactile-skin"
+    ],
+    "vcOpportunity": "黄金切入",
+    "vcThesis": {
+      "focusAngle": "重点关注具备「合成数据+真机数据飞轮」且已经锚定清晰付费场景（如工业分拣、无人零售/药房、柔性线束装配）的具身模型团队。",
+      "keyMetrics": [
+        "非结构化环境下未见物体的零样本/少样本泛化成功率（真实连续千次测试，非剪辑 Demo）",
+        "数据飞轮效率（合成数据占比与单技能采集成本）",
+        "能否在单一垂直高价值场景跑通 18 个月内回本的真实 ROI"
+      ],
+      "redFlags": [
+        "演示全靠隐蔽遥操作或固定点位写死轨迹、经不起现场换物体测试",
+        "纯学术发论文团队、缺乏真实产线/商业落地工程能力"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-11",
+      "id": "sig-20261211-emb-brain-vla-sec",
+      "impact": "自动关联至「具身大小脑算力与运控模型（RL / VLA）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "emb-brain-vla",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000066/nxpi-20261207.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-11",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000066/nxpi-20261207.htm"
+        }
+      ],
+      "summary": "NXP Semiconductors 于 2026-12-11 向美国 SEC 提交 8-K 文件，类型：重大债务。",
+      "title": "NXP Semiconductors（NXPI）：NXP Semiconductors 新增大额债务或财务义务",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-25",
+      "id": "sig-20261125-emb-brain-vla-sec",
+      "impact": "自动关联至「具身大小脑算力与运控模型（RL / VLA）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "emb-brain-vla",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000064/nxpi-20261118.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-25",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000064/nxpi-20261118.htm"
+        }
+      ],
+      "summary": "NXP Semiconductors 于 2026-11-25 向美国 SEC 提交 8-K/A 文件，类型：重要公告。",
+      "title": "NXP Semiconductors（NXPI）：NXP Semiconductors 重要公告（修订） · NXP Semiconductors Announces Quarterly Dividend",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-19",
+      "id": "sig-20261119-emb-brain-vla-sec",
+      "impact": "自动关联至「具身大小脑算力与运控模型（RL / VLA）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "emb-brain-vla",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000062/nxpi-20261118.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-19",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000062/nxpi-20261118.htm"
+        }
+      ],
+      "summary": "NXP Semiconductors 于 2026-11-19 向美国 SEC 提交 8-K 文件，类型：重要公告。",
+      "title": "NXP Semiconductors（NXPI）：NXP Semiconductors 重要公告 · NXP Semiconductors Announces Quarterly Dividend",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-05",
+      "id": "sig-20261105-emb-brain-vla-sec-2",
+      "impact": "自动关联至「具身大小脑算力与运控模型（RL / VLA）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "emb-brain-vla",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000062/mchp-20260930.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-05",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000062/mchp-20260930.htm"
+        }
+      ],
+      "summary": "Microchip 于 2026-11-05 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Microchip（MCHP）：Microchip 季度财报 10-Q（截至 2026-09-30）",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-05",
+      "id": "sig-20261105-emb-brain-vla-sec",
+      "impact": "自动关联至「具身大小脑算力与运控模型（RL / VLA）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "emb-brain-vla",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000061/mchp-20261105.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-05",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000061/mchp-20261105.htm"
+        }
+      ],
+      "summary": "Microchip 于 2026-11-05 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Microchip（MCHP）：Microchip 2027 年第二季度业绩快报",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-06",
+      "id": "sig-20260806-emb-brain-vla-sec-2",
+      "impact": "自动关联至「具身大小脑算力与运控模型（RL / VLA）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "emb-brain-vla",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000038/mchp-20260630.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-06",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000038/mchp-20260630.htm"
+        }
+      ],
+      "summary": "Microchip 于 2026-08-06 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Microchip（MCHP）：Microchip 季度财报 10-Q（截至 2026-06-30）",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-06",
+      "id": "sig-20260806-emb-brain-vla-sec",
+      "impact": "自动关联至「具身大小脑算力与运控模型（RL / VLA）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "emb-brain-vla",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000037/mchp-20260806.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-06",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000037/mchp-20260806.htm"
+        }
+      ],
+      "summary": "Microchip 于 2026-08-06 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Microchip（MCHP）：Microchip 2027 年第一季度业绩快报",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "embodied-ai-robotics",
+  "trackName": "具身智能 / 人形机器人"
+}

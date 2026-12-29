@@ -1,0 +1,88 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "贝特瑞",
+        "杉杉股份",
+        "璞泰来",
+        "翔丰华",
+        "道氏技术",
+        "硅宝科技"
+      ],
+      "domesticPrivate": [
+        "天目先导",
+        "兰溪致德",
+        "碳一新能源",
+        "元力/圣泉（多孔碳配套）",
+        "锂金属蒸镀复合负极初创公司"
+      ],
+      "overseas": [
+        "Group14 Technologies",
+        "Sila Nanotechnologies",
+        "信越化学（Shin-Etsu）",
+        "大洲电子（Daejoo）"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "基本自主",
+    "downstreamIds": [
+      "ssm-cell"
+    ],
+    "enName": "Silicon-Carbon & Lithium Metal Anodes",
+    "id": "ssm-anode",
+    "lastUpdated": "2026-12-24",
+    "layer": "upstream",
+    "localizationDetail": "中国拥有全球最完整的锂电负极产业生态，在 CVD 硅碳负极与特种多孔碳骨架的产业化推进速度上已与海外独角兽（Group14/Sila）全面并跑甚至在工程降本上具备领先优势。",
+    "name": "硅碳负极与锂金属负极",
+    "oneLiner": "突破传统石墨 372mAh/g 理论容量天花板的关键负极体系，是实现 400Wh/kg+ 高能电池的必由之路。",
+    "physicsBottleneck": "硅在嵌锂过程中体积膨胀高达 300%，极易导致颗粒粉化、SEI 膜反复破裂消耗活性锂并引发电芯鼓胀跳水；CVD 硅碳路线核心壁垒在于「多孔碳微孔孔径精准调控（纳米级限域空间）」与「流化床 CVD 连续气相沉积的均匀性与单吨能耗成本」；锂金属负极则面临锂枝晶刺穿隔膜与循环库伦效率难题。",
+    "recentSignals": [],
+    "subSegments": [
+      "CVD 气相沉积纳米硅碳负极",
+      "氧化亚硅（SiOx）负极",
+      "多孔碳骨架材料（树脂基/生物质）",
+      "超薄复合锂金属负极与无负极架构"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "首次库伦效率高（>90%）、膨胀率显著低于传统硅氧、循环寿命大幅改善",
+        "bottleneck": "特种多孔碳供给紧缺、电子级硅烷气体成本及流化床设备放大良率控制难",
+        "maturity": "快速放量",
+        "name": "CVD 气相沉积多孔碳硅碳负极（新一代主流）",
+        "principle": "以高比表面积多孔碳为骨架，通入硅烷气体在纳米微孔内均匀沉积无定形纳米硅"
+      },
+      {
+        "advantage": "工艺最成熟，已在大圆柱与高端消费电池成熟应用",
+        "bottleneck": "克容量与首次效率上限低于 CVD 硅碳，预锂化增加成本与安全管控",
+        "maturity": "成熟量产",
+        "name": "氧化亚硅（SiOx）预锂化路线",
+        "principle": "通过硅氧化亚硅缓冲体积膨胀，配合预锂化弥补首效损失"
+      },
+      {
+        "advantage": "能量密度天花板最高（支撑 500Wh/kg+）",
+        "bottleneck": "极薄锂带轧制/蒸镀成本高、大电流下锂枝晶与界面空洞问题严峻",
+        "maturity": "中试验证",
+        "name": "超薄锂金属负极（全固态终极方向）",
+        "principle": "直接采用理论比容量高达 3860mAh/g 的金属锂箔或无负极原位沉积"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "黄金切入",
+    "vcThesis": {
+      "focusAngle": "消费电子高硅电池已经率先放量买单，重点关注「上游高性能低成本多孔碳骨架」与「下一代全固态复合锂金属负极/集流体」。",
+      "keyMetrics": [
+        "全电池体系下满充膨胀率与 500–1000 周容量保持率",
+        "多孔碳自研/供应链锁定能力与流化床单炉产能/能耗",
+        "在高端消费电子（手机高硅电池）或动力/半固态电芯厂的批量出货验证"
+      ],
+      "redFlags": [
+        "只给半电池（扣电）克容量数据、回避全电池膨胀与循环数据",
+        "外购多孔碳做简单气相沉积、缺乏核心微孔结构设计能力"
+      ]
+    }
+  },
+  "signals": [],
+  "trackId": "solid-state-materials",
+  "trackName": "固态电池与关键新材料"
+}

@@ -1,0 +1,80 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "航新科技",
+        "海特高新",
+        "威海广泰",
+        "莱斯信息"
+      ],
+      "domesticPrivate": [],
+      "overseas": [
+        "汉莎技术（Lufthansa Technik）",
+        "标准宇航（StandardAero）"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [],
+    "enName": "Low-Altitude Operations & Aviation MRO",
+    "id": "aero-lowalt",
+    "lastUpdated": "2026-12-25",
+    "layer": "downstream",
+    "localizationDetail": "国内低空经济处于政策试点与基础设施布局阶段，航空维修与地面保障装备已有多家上市企业；低空运营的商业模式与盈利能力仍待验证。",
+    "name": "低空经济运营与航空维修保障",
+    "oneLiner": "低空飞行的运营服务、空域管理与基础设施，以及飞机的维修、检测与地面保障装备。",
+    "physicsBottleneck": "低空运营依赖空域划设、通信监视与安全监管体系，规模化需要基础设施与运营资质配套；航空维修则受制于维修资质、零部件供应与技术资料授权。",
+    "recentSignals": [],
+    "subSegments": [
+      "低空运营与物流巡检服务",
+      "低空空管与监视系统",
+      "航空维修与检测（MRO）",
+      "机场地面保障装备"
+    ],
+    "techBarrier": "中",
+    "techRoutes": [
+      {
+        "advantage": "支撑规模化低空飞行安全",
+        "bottleneck": "跨区域数据互通与标准仍在完善",
+        "maturity": "示范试点",
+        "name": "低空监视与管理系统",
+        "principle": "融合雷达、广播式自动相关监视与通信实现对低空目标的监视调度"
+      },
+      {
+        "advantage": "存量机队带来稳定需求",
+        "bottleneck": "资质与技术资料门槛高",
+        "maturity": "成熟量产",
+        "name": "航空维修与部附件修理",
+        "principle": "对机体、发动机与部附件进行检测、修理与翻修"
+      },
+      {
+        "advantage": "需求稳定",
+        "bottleneck": "电动化与智能化升级",
+        "maturity": "成熟量产",
+        "name": "机场地面保障装备",
+        "principle": "电源、气源、牵引与除冰等地面设备"
+      }
+    ],
+    "upstreamIds": [
+      "aero-drone",
+      "aero-airframe",
+      "aero-engine"
+    ],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "关注低空监视管理、航空维修与地面保障等确定性较强的配套环节。",
+      "keyMetrics": [
+        "运营服务的真实订单",
+        "空管系统的区域落地项目",
+        "维修业务的资质与客户结构"
+      ],
+      "redFlags": [
+        "以政策概念替代真实运营收入",
+        "忽视安全责任与保险成本"
+      ]
+    }
+  },
+  "signals": [],
+  "trackId": "aerospace-commercial",
+  "trackName": "商业航天与航空装备"
+}

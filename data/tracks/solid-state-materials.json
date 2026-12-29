@@ -116,7 +116,16 @@
           "sourceUrl": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkewqsy1247451.shtml",
           "impact": "明确全固态硫化物主线时间表，上游硫化锂降本与干法成膜/等静压装备迎来 2026–2027 密集验证窗口。",
           "contributor": "通事情报源 × 副官核验",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-21",
+              "name": "新浪财经",
+              "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkewqsy1247451.shtml"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-12-15",
@@ -128,7 +137,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「固态电解质（硫化物 / 氧化物 / 聚合物）」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261215-ssm-electrolyte-cninfo"
+          "id": "sig-20261215-ssm-electrolyte-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-15",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225728287.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-12-01",
@@ -140,7 +158,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「固态电解质（硫化物 / 氧化物 / 聚合物）」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261201-ssm-electrolyte-cninfo"
+          "id": "sig-20261201-ssm-electrolyte-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-01",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-01/1225696225.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-27",
@@ -152,7 +179,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「固态电解质（硫化物 / 氧化物 / 聚合物）」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261027-ssm-electrolyte-cninfo"
+          "id": "sig-20261027-ssm-electrolyte-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-27",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225624902.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-08-26",
@@ -164,7 +200,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「固态电解质（硫化物 / 氧化物 / 聚合物）」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260826-ssm-electrolyte-cninfo"
+          "id": "sig-20260826-ssm-electrolyte-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-08-26",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225502782.PDF"
+            }
+          ],
+          "source_count": 1
         }
       ],
       "lastUpdated": "2026-12-21"
@@ -575,7 +620,17 @@
           "sourceUrl": "https://chargedevs.com/newswire/epc-begins-mass-production-of-100-v-epc2375-gan-fet-for-motor-drives-and-dc-dc-converters",
           "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "signal_type": "mass_production_or_design_win",
+          "legacy": false,
+          "sources": [
+            {
+              "date": "2026-12-26",
+              "name": "Charged EVs (Battery Tech)",
+              "url": "https://chargedevs.com/newswire/epc-begins-mass-production-of-100-v-epc2375-gan-fet-for-motor-drives-and-dc-dc-converters"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261225-ssm-sic-gan-325",
@@ -587,7 +642,16 @@
           "sourceUrl": "https://powerelectronicsnews.com/why-dc-link-capacitor-film-is-becoming-a-limit-in-sic-and-gan-converters",
           "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-25",
+              "name": "Power Electronics News (SiC/GaN)",
+              "url": "https://powerelectronicsnews.com/why-dc-link-capacitor-film-is-becoming-a-limit-in-sic-and-gan-converters"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261223-ssm-sic-gan-27",
@@ -599,7 +663,16 @@
           "sourceUrl": "https://eetimes.com/wolfspeed-at-electronica-2026-powering-the-future-of-ai-data-centers-and-grid-infrastructure",
           "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-23",
+              "name": "EE Times",
+              "url": "https://eetimes.com/wolfspeed-at-electronica-2026-powering-the-future-of-ai-data-centers-and-grid-infrastructure"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261222-ssm-sic-gan-42",
@@ -611,7 +684,16 @@
           "sourceUrl": "https://semiconductor-digest.com/infineon-and-resonac-expand-partnership-for-200mm-sic-manufacturing",
           "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-22",
+              "name": "Semiconductor Digest",
+              "url": "https://semiconductor-digest.com/infineon-and-resonac-expand-partnership-for-200mm-sic-manufacturing"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261221-ssm-sic-gan-54",
@@ -623,7 +705,16 @@
           "sourceUrl": "https://powerelectronicsnews.com/high-voltage-semi-superjunction-sic-devices-provide-a-path-to-higher-efficiency",
           "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-21",
+              "name": "Power Electronics News (SiC/GaN)",
+              "url": "https://powerelectronicsnews.com/high-voltage-semi-superjunction-sic-devices-provide-a-path-to-higher-efficiency"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-12-07",
@@ -635,7 +726,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261207-ssm-sic-gan-sec"
+          "id": "sig-20261207-ssm-sic-gan-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-07",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1097864/000114036126047209/ef20087028_8k.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-11-12",
@@ -647,7 +747,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261112-ssm-sic-gan-sec"
+          "id": "sig-20261112-ssm-sic-gan-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-12",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1097864/000114036126043431/ef20085485_8k.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-11-05",
@@ -659,7 +768,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261105-ssm-sic-gan-sec"
+          "id": "sig-20261105-ssm-sic-gan-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-05",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/895419/000089541926000081/wolf-20260927.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-11-04",
@@ -671,7 +789,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261104-ssm-sic-gan-sec"
+          "id": "sig-20261104-ssm-sic-gan-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-04",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/895419/000089541926000075/wolf-20261104.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-11-02",
@@ -683,7 +810,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261102-ssm-sic-gan-sec"
+          "id": "sig-20261102-ssm-sic-gan-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-02",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1097864/000109786426000021/on-20261002.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-11-02",
@@ -695,7 +831,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261102-ssm-sic-gan-sec-2"
+          "id": "sig-20261102-ssm-sic-gan-sec-2",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-02",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1097864/000114036126041580/ef20084671_8k.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-30",
@@ -707,7 +852,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261030-ssm-sic-gan-cninfo"
+          "id": "sig-20261030-ssm-sic-gan-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-30",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225642261.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-08-26",
@@ -719,7 +873,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260826-ssm-sic-gan-cninfo"
+          "id": "sig-20260826-ssm-sic-gan-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-08-26",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225501696.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-07-14",
@@ -731,7 +894,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260714-ssm-sic-gan-cninfo"
+          "id": "sig-20260714-ssm-sic-gan-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-07-14",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-07-14/1225421778.PDF"
+            }
+          ],
+          "source_count": 1
         }
       ],
       "lastUpdated": "2026-12-26"
@@ -927,7 +1099,16 @@
           "sourceUrl": "https://chargedevs.com/newswire/chalmers-researchers-develop-three-minute-capacity-test-for-used-battery-cells",
           "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-23",
+              "name": "Charged EVs (Battery Tech)",
+              "url": "https://chargedevs.com/newswire/chalmers-researchers-develop-three-minute-capacity-test-for-used-battery-cells"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261223-ssm-cell-39",
@@ -939,7 +1120,16 @@
           "sourceUrl": "https://chargedevs.com/newswire/spc-energy-to-produce-sodium-ion-cells-at-porsches-cellforce-battery-plant-in-germany",
           "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-23",
+              "name": "Charged EVs (Battery Tech)",
+              "url": "https://chargedevs.com/newswire/spc-energy-to-produce-sodium-ion-cells-at-porsches-cellforce-battery-plant-in-germany"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261223-ssm-standard",
@@ -951,7 +1141,16 @@
           "sourceUrl": "https://finance.sina.com.cn/stock/hyyj/2026-12-23/doc-inkfamze1572340.shtml",
           "impact": "利好已跑通低堆叠压力大电芯安全测试的电芯厂及干法/等静压中试装备供应商。",
           "contributor": "通事情报源 × 副官核验",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-23",
+              "name": "新浪财经 / 中信建投研报",
+              "url": "https://finance.sina.com.cn/stock/hyyj/2026-12-23/doc-inkfamze1572340.shtml"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261222-ssm-cell-43",
@@ -963,7 +1162,17 @@
           "sourceUrl": "https://batterypoweronline.com/news/follow-the-money-beo-raises-47-1m-for-industrial-batteries-jihou-lands-44-7m-for-sodium-ion-cells-lionvolt-closes-33-7m-series-a",
           "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "signal_type": "funding",
+          "legacy": false,
+          "sources": [
+            {
+              "date": "2026-12-22",
+              "name": "Battery Power Online",
+              "url": "https://batterypoweronline.com/news/follow-the-money-beo-raises-47-1m-for-industrial-batteries-jihou-lands-44-7m-for-sodium-ion-cells-lionvolt-closes-33-7m-series-a"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-12-17",
@@ -975,7 +1184,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261217-ssm-cell-cninfo"
+          "id": "sig-20261217-ssm-cell-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-17",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-17/1225732429.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-12-02",
@@ -987,7 +1205,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261202-ssm-cell-cninfo"
+          "id": "sig-20261202-ssm-cell-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-02",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225704377.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-11-27",
@@ -999,7 +1226,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261127-ssm-cell-cninfo"
+          "id": "sig-20261127-ssm-cell-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-27",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-11-27/1225693283.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-30",
@@ -1011,7 +1247,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261030-ssm-cell-cninfo"
+          "id": "sig-20261030-ssm-cell-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-30",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641442.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-24",
@@ -1023,7 +1268,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261024-ssm-cell-cninfo"
+          "id": "sig-20261024-ssm-cell-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-24",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620235.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-21",
@@ -1035,7 +1289,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261021-ssm-cell-cninfo"
+          "id": "sig-20261021-ssm-cell-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-21",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613175.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-15",
@@ -1047,7 +1310,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261015-ssm-cell-cninfo"
+          "id": "sig-20261015-ssm-cell-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-15",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225607397.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-08-29",
@@ -1059,7 +1331,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260829-ssm-cell-cninfo"
+          "id": "sig-20260829-ssm-cell-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-08-29",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531835.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-08-20",
@@ -1071,7 +1352,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260820-ssm-cell-cninfo"
+          "id": "sig-20260820-ssm-cell-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-08-20",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225483571.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-04-29",
@@ -1083,7 +1373,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260429-ssm-cell-cninfo"
+          "id": "sig-20260429-ssm-cell-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-04-29",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225233071.PDF"
+            }
+          ],
+          "source_count": 1
         }
       ],
       "lastUpdated": "2026-12-23"

@@ -1,0 +1,99 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "瑞华泰（PI）",
+        "中研股份（PEEK）",
+        "鼎龙股份（PSPI/CMP）",
+        "赛英电子（陶瓷管壳）",
+        "中瓷电子",
+        "时代新材"
+      ],
+      "domesticPrivate": [
+        "波米科技（PSPI）",
+        "艾森/电子封装材料新锐",
+        "高纯氮化硅/氮化铝陶瓷基板初创企业"
+      ],
+      "overseas": [
+        "杜邦（DuPont）",
+        "钟渊化学（Kaneka）",
+        "宇部兴产（UBE）",
+        "威格斯（Victrex，PEEK）",
+        "京瓷（Kyocera）",
+        "东丽（Toray）"
+      ]
+    },
+    "crossLinks": [
+      {
+        "nodeId": "ai-cowos",
+        "reason": "光敏聚酰亚胺（PSPI）是 2.5D/3D 先进封装 RDL 重布线层关键介电材料",
+        "trackId": "ai-server-packaging"
+      },
+      {
+        "nodeId": "emb-reducer",
+        "reason": "PEEK 及其碳纤维复合材料正加速切入人形机器人轻量化结构件与齿轮",
+        "trackId": "embodied-ai-robotics"
+      }
+    ],
+    "domesticStatus": "深度卡脖子",
+    "downstreamIds": [
+      "ssm-cell"
+    ],
+    "enName": "Electronic PI Films, PEEK & Ceramic Packages",
+    "id": "ssm-special-polymer",
+    "lastUpdated": "2026-12-24",
+    "layer": "midstream",
+    "localizationDetail": "中低端电工级 PI 与工业级 PEEK 国内已实现充分自主并具备全球成本优势；但半导体先进封装用 PSPI、OLED 用透明 CPI 薄膜、半导体级超高纯 PEEK 以及部分高端射频/光通信陶瓷管壳仍由日美主导，国产处于从 0 到 10% 的关键爬坡期。",
+    "name": "电子级特种高分子与封装材料（PI / PEEK / 陶瓷管壳）",
+    "oneLiner": "支撑半导体先进封装、柔性显示、高频通信与机器人轻量化的金字塔尖高分子与无机非金属材料。",
+    "physicsBottleneck": "这类材料卡脖子的本质是「超高纯度单体合成 + 严苛分子量分布控制 + 精密成型装备」的三重叠加：例如电子级 PI 薄膜需在超宽幅双向拉伸线上控制亚微米厚度均一性与极低热膨胀系数；PEEK 合成涉及高温强腐蚀介质下的聚合与金属离子 ppb 级脱除；光敏 PSPI 则要求在光刻分辨率、低温固化与低介电损耗间达成极难平衡。",
+    "recentSignals": [],
+    "subSegments": [
+      "高性能聚酰亚胺（PI）薄膜与光敏 PSPI",
+      "特种工程塑料 PEEK（聚醚醚酮）",
+      "功率半导体/光通信精密陶瓷管壳与基板（AlN/Si3N4）",
+      "半导体级高纯合成石英与电子特气"
+    ],
+    "techBarrier": "极高",
+    "techRoutes": [
+      {
+        "advantage": "耐高温、绝缘与机械强度综合表现无出其右，是芯片封装与柔性基板刚需",
+        "bottleneck": "高端电子级/CPI 透明膜及半导体封装用 PSPI 仍高度依赖日美巨头",
+        "maturity": "高端替代攻坚",
+        "name": "高性能 PI 薄膜 & 光敏聚酰亚胺（PSPI）",
+        "principle": "二酐与二胺缩聚形成耐 400℃+ 高温刚性芳香杂环骨架，引入光敏基团实现光刻图形化"
+      },
+      {
+        "advantage": "比强度极高、耐磨自润滑、耐辐射与化学腐蚀，是金属「以塑代钢」顶级材料",
+        "bottleneck": "上游核心单体氟酮纯度、医疗/半导体级超高纯度控制及下游精密注塑工艺",
+        "maturity": "国产快速起量",
+        "name": "特种工程塑料 PEEK 及其连续碳纤复合材料",
+        "principle": "通过亲核取代高温缩聚合成半结晶耐高温热塑性树脂"
+      },
+      {
+        "advantage": "高导热、低膨胀匹配芯片、气密性极佳，适配功率模块与高速光模块",
+        "bottleneck": "高纯纳米粉体配方、大面积共烧翘曲与微米级金属化结合力控制",
+        "maturity": "细分国产突破",
+        "name": "氮化铝（AlN）/ 氮化硅（Si3N4）精密陶瓷基板与管壳",
+        "principle": "通过流延成型、高温共烧（HTCC/LTCC）与金属化钎焊制成高导热绝缘封装体"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "黄金切入",
+    "vcThesis": {
+      "focusAngle": "紧盯「对标海外单一垄断牌号、单价极高、已有头部封装厂/晶圆厂送样反馈」的电子级 PSPI、高端陶瓷粉体/基板与高频特种树脂。",
+      "keyMetrics": [
+        "关键金属杂质（ppb 级）、介电常数/热膨胀系数与海外标杆牌号（如杜邦/威格斯/东丽具体牌号）实测对标",
+        "从公斤级小试放大至吨级中试的连续 3–5 批次良率稳定性",
+        "现金流能否覆盖 18–36 个月下游大厂认证周期"
+      ],
+      "redFlags": [
+        "只有高校实验室论文性能、从未跑过连续中试产线",
+        "低端工业级牌号冒充半导体/医疗级估值"
+      ]
+    }
+  },
+  "signals": [],
+  "trackId": "solid-state-materials",
+  "trackName": "固态电池与关键新材料"
+}

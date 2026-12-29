@@ -1,0 +1,970 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "华大九天",
+        "概伦电子",
+        "广立微",
+        "芯原股份",
+        "灿芯股份"
+      ],
+      "domesticPrivate": [],
+      "overseas": [
+        "新思科技（Synopsys）",
+        "铿腾电子（Cadence）",
+        "西门子 EDA（Siemens EDA）",
+        "Arm"
+      ]
+    },
+    "crossLinks": [
+      {
+        "nodeId": "semi-fab-line",
+        "reason": "EDA 与晶圆制造工艺协同，工艺设计套件（PDK）依赖产线工艺数据。",
+        "trackId": "semi-equipment-parts"
+      }
+    ],
+    "domesticStatus": "深度卡脖子",
+    "downstreamIds": [
+      "sw-cad-cae",
+      "sw-smart-factory"
+    ],
+    "enName": "EDA & Semiconductor IP",
+    "id": "sw-eda-ip",
+    "lastUpdated": "2026-12-28",
+    "layer": "upstream",
+    "localizationDetail": "国产 EDA 在部分点工具上已实现商用并进入晶圆厂与设计公司流程，全流程数字设计工具与先进制程支持仍在追赶；半导体 IP 企业已具备多工艺节点授权能力。",
+    "name": "EDA 电子设计自动化与半导体 IP",
+    "oneLiner": "用于芯片设计、仿真、验证、物理实现与制造良率分析的 EDA 工具，以及可复用的处理器、接口等半导体 IP。",
+    "physicsBottleneck": "EDA 需要将电路物理效应抽象为可计算模型，并在数十亿晶体管规模下保证求解精度与速度；工具链完整性与先进工艺 PDK 生态是核心壁垒。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-28",
+        "id": "sig-20261228-sw-eda-ip-366",
+        "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "InfoQ 中文",
+        "sourceType": "RSS",
+        "sourceUrl": "https://infoq.cn/article/E31vw6hU1RLvEwPOGBQP",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-28",
+            "name": "InfoQ 中文",
+            "url": "https://infoq.cn/article/E31vw6hU1RLvEwPOGBQP"
+          }
+        ],
+        "summary": "海量用户设备运行于 Arm 架构，你的软件做好专属优化了吗？",
+        "title": "海量用户设备运行于 Arm 架构，你的软件做好专属优化了吗？",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-25",
+        "id": "sig-20261225-sw-eda-ip-321",
+        "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "开源中国 OSChina",
+        "sourceType": "RSS",
+        "sourceUrl": "https://oschina.net/doc/866",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-25",
+            "name": "开源中国 OSChina",
+            "url": "https://oschina.net/doc/866"
+          }
+        ],
+        "summary": "温度传感器突然报出高值，可能是设备真的升温了，也可能是传感器读数偏高。",
+        "title": "开源 Python 库 Badgers 用因果图模拟数据质量问题",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-25",
+        "id": "sig-20261225-sw-eda-ip-319",
+        "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "36氪",
+        "sourceType": "RSS",
+        "sourceUrl": "https://36kr.com/newsflashes/4127564267444995",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-25",
+            "name": "36氪",
+            "url": "https://36kr.com/newsflashes/4127564267444995"
+          }
+        ],
+        "summary": "京仪装备公告，公司拟在北京经济技术开发区投资建设高端半导体设备产业化项目，项目总投资约11.55亿元(含土地出让金)，预计整体建设周期为4年，主要围绕高端半导体专用温控设备及半导体专用真空泵等产品进行产线布局。",
+        "title": "京仪装备：拟投资约11.55亿元建设高端半导体设备产业化项目",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-sw-eda-ip-320",
+        "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "arXiv cs.AR",
+        "sourceType": "RSS",
+        "sourceUrl": "https://arxiv.org/abs/2612.38515",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "arXiv cs.AR",
+            "url": "https://arxiv.org/abs/2612.38515"
+          }
+        ],
+        "summary": "论文摘要：Publishing analog circuits raises two concerns: redistribution rights and usability without the original process design kit (PDK).",
+        "title": "OpenPDK: Sharing Analog and Digital Circuit Designs in Commercial EDA Flows with an Open-Source PDK Development Kit",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-17",
+        "id": "sig-20261217-sw-eda-ip-sec",
+        "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/snps-20261031.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-17",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/snps-20261031.htm"
+          }
+        ],
+        "summary": "Synopsys 于 2026-12-17 向美国 SEC 提交 10-K 文件，类型：年报。",
+        "title": "Synopsys（SNPS）：Synopsys 年度财报 10-K（截至 2026-10-31）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-17",
+        "id": "sig-20261217-sw-eda-ip-sec-2",
+        "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/883241/000119312526500401/d14631d8k.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-17",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526500401/d14631d8k.htm"
+          }
+        ],
+        "summary": "Synopsys 于 2026-12-17 向美国 SEC 提交 8-K 文件，类型：回购。",
+        "title": "Synopsys（SNPS）：Synopsys 董事会批准股票回购授权（最高约 25 亿美元）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-08",
+        "id": "sig-20261208-sw-eda-ip-sec",
+        "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275d8k.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-08",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275d8k.htm"
+          }
+        ],
+        "summary": "Synopsys 于 2026-12-08 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "Synopsys（SNPS）：Synopsys 季度业绩快报",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-23",
+        "id": "sig-20261123-sw-eda-ip-sec",
+        "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000155/arm-20261123.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-23",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000155/arm-20261123.htm"
+          }
+        ],
+        "summary": "Arm Holdings 于 2026-11-23 向美国 SEC 提交 6-K 文件，类型：重要公告。",
+        "title": "Arm Holdings（ARM）：Arm Holdings 重要公告 · Arm CEO Rene Haas Affirms Long-Term Commitment to Lead Company’s Next Phase of Growth",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-04",
+        "id": "sig-20261104-sw-eda-ip-sec",
+        "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000141/arm-20261104.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-04",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000141/arm-20261104.htm"
+          }
+        ],
+        "summary": "Arm Holdings 于 2026-11-04 向美国 SEC 提交 6-K 文件，类型：重要公告。",
+        "title": "Arm Holdings（ARM）：Arm Holdings 重要公告 · Arm Holdings plc Reports Results for the Second Quarter of the Fiscal Year Ending 2027",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-02",
+        "id": "sig-20261102-sw-eda-ip-cninfo",
+        "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-11-02/1225650496.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-02",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-11-02/1225650496.PDF"
+          }
+        ],
+        "summary": "华大九天（301269）于 2026-11-02 在巨潮资讯披露公告，类型：扩产/投资。",
+        "title": "华大九天：关于对外投资暨收购奇捷科技（深圳）有限公司控制权的公告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-30",
+        "id": "sig-20261030-sw-eda-ip-cninfo",
+        "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641220.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-30",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641220.PDF"
+          }
+        ],
+        "summary": "华大九天（301269）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+        "title": "华大九天：2026年三季度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-28",
+        "id": "sig-20261028-sw-eda-ip-sec",
+        "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000121/cdns-20260930.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-28",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000121/cdns-20260930.htm"
+          }
+        ],
+        "summary": "Cadence 于 2026-10-28 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "Cadence（CDNS）：Cadence 季度财报 10-Q（截至 2026-09-30）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-26",
+        "id": "sig-20261026-sw-eda-ip-sec",
+        "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000116/cdns-20261023.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-26",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000116/cdns-20261023.htm"
+          }
+        ],
+        "summary": "Cadence 于 2026-10-26 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "Cadence（CDNS）：Cadence 2026 年第三季度业绩快报 · Cadence Reports Third Quarter 2026 Financial Results",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-13",
+        "id": "sig-20261013-sw-eda-ip-cninfo",
+        "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-13/1225604132.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-13",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-13/1225604132.PDF"
+          }
+        ],
+        "summary": "华大九天（301269）于 2026-10-13 在巨潮资讯披露公告，类型：扩产/投资。",
+        "title": "华大九天：关于终止投资合肥中湾聚芯创业投资基金合伙企业（有限合伙）暨关联交易的公告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-05",
+        "id": "sig-20261005-sw-eda-ip-sec",
+        "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/883241/000119312526413359/d830308d8k.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-05",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526413359/d830308d8k.htm"
+          }
+        ],
+        "summary": "Synopsys 于 2026-10-05 向美国 SEC 提交 8-K 文件，类型：回购。",
+        "title": "Synopsys（SNPS）：Synopsys 签订加速股票回购协议（约 10 亿美元）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-29",
+        "id": "sig-20260829-sw-eda-ip-cninfo",
+        "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225525615.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-29",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225525615.PDF"
+          }
+        ],
+        "summary": "华大九天（301269）于 2026-08-29 在巨潮资讯披露公告，类型：半年报。",
+        "title": "华大九天：2026年半年度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-07-29",
+        "id": "sig-20260729-sw-eda-ip-sec",
+        "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000113/arm-20260729.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-07-29",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000113/arm-20260729.htm"
+          }
+        ],
+        "summary": "Arm Holdings 于 2026-07-29 向美国 SEC 提交 6-K 文件，类型：重要公告。",
+        "title": "Arm Holdings（ARM）：Arm Holdings 重要公告 · Arm Holdings plc Reports Results for the First Quarter of the Fiscal Year Ending 2027",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-07-29",
+        "id": "sig-20260729-sw-eda-ip-sec-2",
+        "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000092/cdns-20260630.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-07-29",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000092/cdns-20260630.htm"
+          }
+        ],
+        "summary": "Cadence 于 2026-07-29 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "Cadence（CDNS）：Cadence 季度财报 10-Q（截至 2026-06-30）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-07-27",
+        "id": "sig-20260727-sw-eda-ip-sec",
+        "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000089/cdns-20260727.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-07-27",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000089/cdns-20260727.htm"
+          }
+        ],
+        "summary": "Cadence 于 2026-07-27 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "Cadence（CDNS）：Cadence 2026 年第二季度业绩快报 · Cadence Reports Second Quarter 2026 Financial Results",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-05-26",
+        "id": "sig-20260526-sw-eda-ip-sec",
+        "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-05-26",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm"
+          }
+        ],
+        "summary": "Arm Holdings 于 2026-05-26 向美国 SEC 提交 20-F 文件，类型：年报。",
+        "title": "Arm Holdings（ARM）：Arm Holdings 年度财报 20-F（截至 2026-03-31）",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "模拟 / 数字芯片设计 EDA",
+      "器件建模与晶圆级电性测试 EDA",
+      "芯片验证与签核工具",
+      "处理器与接口半导体 IP"
+    ],
+    "techBarrier": "极高",
+    "techRoutes": [
+      {
+        "advantage": "切入快、易形成差异化",
+        "bottleneck": "难以覆盖全流程",
+        "maturity": "加速替代",
+        "name": "点工具突破",
+        "principle": "聚焦仿真、版图或良率分析等单点环节做到可用"
+      },
+      {
+        "advantage": "客户粘性强",
+        "bottleneck": "研发投入大、生态建设周期长",
+        "maturity": "国产突破期",
+        "name": "全流程 EDA 平台",
+        "principle": "覆盖设计、验证、物理实现与签核的完整工具链"
+      },
+      {
+        "advantage": "缩短芯片设计周期",
+        "bottleneck": "先进工艺适配与生态认证",
+        "maturity": "加速替代",
+        "name": "半导体 IP 授权",
+        "principle": "提供经过硅验证的可复用功能模块"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "黄金切入",
+    "vcThesis": {
+      "focusAngle": "关注模拟、存储、先进封装与良率分析等国产 EDA 点工具，以及特色工艺 IP。",
+      "keyMetrics": [
+        "工具在客户设计流程中的实际使用环节",
+        "先进工艺节点支持能力",
+        "订阅收入与客户续约"
+      ],
+      "redFlags": [
+        "仅能用于教学或低端设计",
+        "缺乏与晶圆厂 PDK 的协同"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-sw-eda-ip-366",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "InfoQ 中文",
+      "sourceType": "RSS",
+      "sourceUrl": "https://infoq.cn/article/E31vw6hU1RLvEwPOGBQP",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "InfoQ 中文",
+          "url": "https://infoq.cn/article/E31vw6hU1RLvEwPOGBQP"
+        }
+      ],
+      "summary": "海量用户设备运行于 Arm 架构，你的软件做好专属优化了吗？",
+      "title": "海量用户设备运行于 Arm 架构，你的软件做好专属优化了吗？",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-25",
+      "id": "sig-20261225-sw-eda-ip-321",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "开源中国 OSChina",
+      "sourceType": "RSS",
+      "sourceUrl": "https://oschina.net/doc/866",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-25",
+          "name": "开源中国 OSChina",
+          "url": "https://oschina.net/doc/866"
+        }
+      ],
+      "summary": "温度传感器突然报出高值，可能是设备真的升温了，也可能是传感器读数偏高。",
+      "title": "开源 Python 库 Badgers 用因果图模拟数据质量问题",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-25",
+      "id": "sig-20261225-sw-eda-ip-319",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "36氪",
+      "sourceType": "RSS",
+      "sourceUrl": "https://36kr.com/newsflashes/4127564267444995",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-25",
+          "name": "36氪",
+          "url": "https://36kr.com/newsflashes/4127564267444995"
+        }
+      ],
+      "summary": "京仪装备公告，公司拟在北京经济技术开发区投资建设高端半导体设备产业化项目，项目总投资约11.55亿元(含土地出让金)，预计整体建设周期为4年，主要围绕高端半导体专用温控设备及半导体专用真空泵等产品进行产线布局。",
+      "title": "京仪装备：拟投资约11.55亿元建设高端半导体设备产业化项目",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-sw-eda-ip-320",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "arXiv cs.AR",
+      "sourceType": "RSS",
+      "sourceUrl": "https://arxiv.org/abs/2612.38515",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "arXiv cs.AR",
+          "url": "https://arxiv.org/abs/2612.38515"
+        }
+      ],
+      "summary": "论文摘要：Publishing analog circuits raises two concerns: redistribution rights and usability without the original process design kit (PDK).",
+      "title": "OpenPDK: Sharing Analog and Digital Circuit Designs in Commercial EDA Flows with an Open-Source PDK Development Kit",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-17",
+      "id": "sig-20261217-sw-eda-ip-sec-2",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/883241/000119312526500401/d14631d8k.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-17",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526500401/d14631d8k.htm"
+        }
+      ],
+      "summary": "Synopsys 于 2026-12-17 向美国 SEC 提交 8-K 文件，类型：回购。",
+      "title": "Synopsys（SNPS）：Synopsys 董事会批准股票回购授权（最高约 25 亿美元）",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-17",
+      "id": "sig-20261217-sw-eda-ip-sec",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/snps-20261031.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-17",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/snps-20261031.htm"
+        }
+      ],
+      "summary": "Synopsys 于 2026-12-17 向美国 SEC 提交 10-K 文件，类型：年报。",
+      "title": "Synopsys（SNPS）：Synopsys 年度财报 10-K（截至 2026-10-31）",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-08",
+      "id": "sig-20261208-sw-eda-ip-sec",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275d8k.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-08",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275d8k.htm"
+        }
+      ],
+      "summary": "Synopsys 于 2026-12-08 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Synopsys（SNPS）：Synopsys 季度业绩快报",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-23",
+      "id": "sig-20261123-sw-eda-ip-sec",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000155/arm-20261123.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-23",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000155/arm-20261123.htm"
+        }
+      ],
+      "summary": "Arm Holdings 于 2026-11-23 向美国 SEC 提交 6-K 文件，类型：重要公告。",
+      "title": "Arm Holdings（ARM）：Arm Holdings 重要公告 · Arm CEO Rene Haas Affirms Long-Term Commitment to Lead Company’s Next Phase of Growth",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-04",
+      "id": "sig-20261104-sw-eda-ip-sec",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000141/arm-20261104.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-04",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000141/arm-20261104.htm"
+        }
+      ],
+      "summary": "Arm Holdings 于 2026-11-04 向美国 SEC 提交 6-K 文件，类型：重要公告。",
+      "title": "Arm Holdings（ARM）：Arm Holdings 重要公告 · Arm Holdings plc Reports Results for the Second Quarter of the Fiscal Year Ending 2027",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-02",
+      "id": "sig-20261102-sw-eda-ip-cninfo",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-11-02/1225650496.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-02",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-11-02/1225650496.PDF"
+        }
+      ],
+      "summary": "华大九天（301269）于 2026-11-02 在巨潮资讯披露公告，类型：扩产/投资。",
+      "title": "华大九天：关于对外投资暨收购奇捷科技（深圳）有限公司控制权的公告",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-30",
+      "id": "sig-20261030-sw-eda-ip-cninfo",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641220.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-30",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641220.PDF"
+        }
+      ],
+      "summary": "华大九天（301269）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+      "title": "华大九天：2026年三季度报告",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-28",
+      "id": "sig-20261028-sw-eda-ip-sec",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000121/cdns-20260930.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-28",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000121/cdns-20260930.htm"
+        }
+      ],
+      "summary": "Cadence 于 2026-10-28 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Cadence（CDNS）：Cadence 季度财报 10-Q（截至 2026-09-30）",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-26",
+      "id": "sig-20261026-sw-eda-ip-sec",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000116/cdns-20261023.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-26",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000116/cdns-20261023.htm"
+        }
+      ],
+      "summary": "Cadence 于 2026-10-26 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Cadence（CDNS）：Cadence 2026 年第三季度业绩快报 · Cadence Reports Third Quarter 2026 Financial Results",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-13",
+      "id": "sig-20261013-sw-eda-ip-cninfo",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-13/1225604132.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-13",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-13/1225604132.PDF"
+        }
+      ],
+      "summary": "华大九天（301269）于 2026-10-13 在巨潮资讯披露公告，类型：扩产/投资。",
+      "title": "华大九天：关于终止投资合肥中湾聚芯创业投资基金合伙企业（有限合伙）暨关联交易的公告",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-05",
+      "id": "sig-20261005-sw-eda-ip-sec",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/883241/000119312526413359/d830308d8k.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-05",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526413359/d830308d8k.htm"
+        }
+      ],
+      "summary": "Synopsys 于 2026-10-05 向美国 SEC 提交 8-K 文件，类型：回购。",
+      "title": "Synopsys（SNPS）：Synopsys 签订加速股票回购协议（约 10 亿美元）",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-29",
+      "id": "sig-20260829-sw-eda-ip-cninfo",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225525615.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-29",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225525615.PDF"
+        }
+      ],
+      "summary": "华大九天（301269）于 2026-08-29 在巨潮资讯披露公告，类型：半年报。",
+      "title": "华大九天：2026年半年度报告",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-07-29",
+      "id": "sig-20260729-sw-eda-ip-sec-2",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000092/cdns-20260630.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-07-29",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000092/cdns-20260630.htm"
+        }
+      ],
+      "summary": "Cadence 于 2026-07-29 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Cadence（CDNS）：Cadence 季度财报 10-Q（截至 2026-06-30）",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-07-29",
+      "id": "sig-20260729-sw-eda-ip-sec",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000113/arm-20260729.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-07-29",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000113/arm-20260729.htm"
+        }
+      ],
+      "summary": "Arm Holdings 于 2026-07-29 向美国 SEC 提交 6-K 文件，类型：重要公告。",
+      "title": "Arm Holdings（ARM）：Arm Holdings 重要公告 · Arm Holdings plc Reports Results for the First Quarter of the Fiscal Year Ending 2027",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-07-27",
+      "id": "sig-20260727-sw-eda-ip-sec",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000089/cdns-20260727.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-07-27",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000089/cdns-20260727.htm"
+        }
+      ],
+      "summary": "Cadence 于 2026-07-27 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Cadence（CDNS）：Cadence 2026 年第二季度业绩快报 · Cadence Reports Second Quarter 2026 Financial Results",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-05-26",
+      "id": "sig-20260526-sw-eda-ip-sec",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-05-26",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm"
+        }
+      ],
+      "summary": "Arm Holdings 于 2026-05-26 向美国 SEC 提交 20-F 文件，类型：年报。",
+      "title": "Arm Holdings（ARM）：Arm Holdings 年度财报 20-F（截至 2026-03-31）",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "industrial-software-eda",
+  "trackName": "工业软件与 EDA / 基础软件"
+}

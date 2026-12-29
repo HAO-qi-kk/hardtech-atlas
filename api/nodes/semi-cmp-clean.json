@@ -1,0 +1,309 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "华海清科（CMP）",
+        "盛美上海（清洗）",
+        "北方华创",
+        "至纯科技",
+        "鼎龙股份（抛光垫）",
+        "安集科技（抛光液）"
+      ],
+      "domesticPrivate": [
+        "专注超临界 CO2 干燥清洗设备、金刚石修整盘（Conditioner）与特种硅/SiC 抛光液的新锐公司"
+      ],
+      "overseas": [
+        "应用材料（AMAT，CMP）",
+        "荏原（Ebara，CMP）",
+        "迪恩士（SCREEN，清洗龙头）",
+        "东京电子（TEL）",
+        "杜邦（抛光垫）"
+      ]
+    },
+    "crossLinks": [
+      {
+        "nodeId": "ai-cowos",
+        "reason": "3D 混合键合要求晶圆表面亚纳米级超平坦度，直接拉动高端 CMP 设备与抛光耗材需求",
+        "trackId": "ai-server-packaging"
+      }
+    ],
+    "domesticStatus": "基本自主",
+    "downstreamIds": [
+      "semi-fab-line"
+    ],
+    "enName": "CMP & Wafer Cleaning Equipment",
+    "id": "semi-cmp-clean",
+    "lastUpdated": "2026-12-24",
+    "layer": "midstream",
+    "localizationDetail": "CMP 整机、单片清洗设备以及抛光垫/抛光液已成为国产替代程度最高、商业化闭环最完善的前道赛道之一；当前高壁垒空白点主要集中在超临界干燥清洗、第三代半导体（SiC）高效 CMP 及高端金刚石修整盘。",
+    "name": "CMP 化学机械抛光与清洗设备",
+    "oneLiner": "CMP 实现晶圆多层布线后的全局原子级平坦化，清洗设备则占晶圆厂工序步数约三分之一、保障零纳米颗粒污染。",
+    "physicsBottleneck": "CMP 是化学腐蚀与机械研磨的精妙平衡，核心难点在于多区气压抛光头（Polishing Head）的毫秒级闭环压力控制与在线终点检测（EPD），确保整片 300mm 晶圆从中心到边缘厚度偏差在纳米级；先进制程高深宽比微结构清洗则面临液体表面张力拉断硅柱（Pattern Collapse）的物理极限，必须采用超临界 CO2 流体干燥。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-31",
+        "id": "sig-20261031-semi-cmp-clean-cninfo",
+        "impact": "自动关联至「CMP 化学机械抛光与清洗设备」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225646767.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-31",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225646767.PDF"
+          }
+        ],
+        "summary": "安集科技（688019）于 2026-10-31 在巨潮资讯披露公告，类型：季报。",
+        "title": "安集科技：2026年第三季度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-31",
+        "id": "sig-20261031-semi-cmp-clean-cninfo-2",
+        "impact": "自动关联至「CMP 化学机械抛光与清洗设备」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225648256.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-31",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225648256.PDF"
+          }
+        ],
+        "summary": "华海清科（688120）于 2026-10-31 在巨潮资讯披露公告，类型：季报。",
+        "title": "华海清科：2026年第三季度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-17",
+        "id": "sig-20261017-semi-cmp-clean-cninfo",
+        "impact": "自动关联至「CMP 化学机械抛光与清洗设备」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": false,
+        "signal_type": "funding",
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-17/1225609137.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-17",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-17/1225609137.PDF"
+          }
+        ],
+        "summary": "华海清科（688120）于 2026-10-17 在巨潮资讯披露公告，类型：定增融资。",
+        "title": "华海清科：华海清科股份有限公司向特定对象发行股票上市公告书",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-27",
+        "id": "sig-20260827-semi-cmp-clean-cninfo",
+        "impact": "自动关联至「CMP 化学机械抛光与清洗设备」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225513853.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-27",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225513853.PDF"
+          }
+        ],
+        "summary": "安集科技（688019）于 2026-08-27 在巨潮资讯披露公告，类型：半年报。",
+        "title": "安集科技：2026年半年度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-04-29",
+        "id": "sig-20260429-semi-cmp-clean-cninfo",
+        "impact": "自动关联至「CMP 化学机械抛光与清洗设备」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225224914.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-04-29",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225224914.PDF"
+          }
+        ],
+        "summary": "安集科技（688019）于 2026-04-29 在巨潮资讯披露公告，类型：季报。",
+        "title": "安集科技：2026年第一季度报告",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "12 寸铜/钨/介质/硅 CMP 抛光机",
+      "单片旋转喷淋清洗机与兆声波清洗",
+      "超临界 CO2 干燥清洗设备（防倒塌）",
+      "CMP 抛光垫与特种研磨液（Slurry）耗材"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "整机与抛光垫/抛光液国产化进展迅速，已深度进入主流晶圆厂",
+        "bottleneck": "先进节点阻挡层/铜互连与 3D 混合键合超平坦工艺对耗材配方与终点检测精度要求更高",
+        "maturity": "国产成熟放量",
+        "name": "多区闭环 CMP 抛光设备 + 配套耗材",
+        "principle": "通过精密抛光头施压配合聚氨酯抛光垫与纳米研磨液实现全局平坦化"
+      },
+      {
+        "advantage": "有效防止高深宽比 DRAM/3D NAND 微结构在干燥过程中粘连倒塌",
+        "bottleneck": "高压超临界腔体密封安全与极低颗粒控制",
+        "maturity": "前沿导入",
+        "name": "单片兆声波清洗 & 超临界 CO2 干燥",
+        "principle": "利用兆声波空化温和剥离纳米颗粒，用零表面张力的超临界 CO2 替换异丙醇干燥"
+      }
+    ],
+    "upstreamIds": [
+      "semi-efem-robot"
+    ],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "整机格局已稳，早期 VC 应切入「超临界 CO2 清洗等前沿工艺专机」以及「金刚石修整盘、过滤滤芯、面向混合键合与 SiC 的特种抛光耗材」。",
+      "keyMetrics": [
+        "抛光后片内非均匀性（WIWNU）与缺陷划伤数",
+        "耗材（研磨液/修整盘）在先进制程或 SiC 衬底上的去除率与良率提升",
+        "是否具备跨多家主流晶圆厂的量产复购记录"
+      ],
+      "redFlags": [
+        "在已有强势上市龙头的常规清洗/CMP 整机赛道做同质化跟随"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-31",
+      "id": "sig-20261031-semi-cmp-clean-cninfo-2",
+      "impact": "自动关联至「CMP 化学机械抛光与清洗设备」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "semi-cmp-clean",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225648256.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-31",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225648256.PDF"
+        }
+      ],
+      "summary": "华海清科（688120）于 2026-10-31 在巨潮资讯披露公告，类型：季报。",
+      "title": "华海清科：2026年第三季度报告",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-31",
+      "id": "sig-20261031-semi-cmp-clean-cninfo",
+      "impact": "自动关联至「CMP 化学机械抛光与清洗设备」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "semi-cmp-clean",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225646767.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-31",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225646767.PDF"
+        }
+      ],
+      "summary": "安集科技（688019）于 2026-10-31 在巨潮资讯披露公告，类型：季报。",
+      "title": "安集科技：2026年第三季度报告",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-17",
+      "id": "sig-20261017-semi-cmp-clean-cninfo",
+      "impact": "自动关联至「CMP 化学机械抛光与清洗设备」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": false,
+      "nodeId": "semi-cmp-clean",
+      "signal_type": "funding",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-17/1225609137.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-17",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-17/1225609137.PDF"
+        }
+      ],
+      "summary": "华海清科（688120）于 2026-10-17 在巨潮资讯披露公告，类型：定增融资。",
+      "title": "华海清科：华海清科股份有限公司向特定对象发行股票上市公告书",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-27",
+      "id": "sig-20260827-semi-cmp-clean-cninfo",
+      "impact": "自动关联至「CMP 化学机械抛光与清洗设备」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "semi-cmp-clean",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225513853.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-27",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225513853.PDF"
+        }
+      ],
+      "summary": "安集科技（688019）于 2026-08-27 在巨潮资讯披露公告，类型：半年报。",
+      "title": "安集科技：2026年半年度报告",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-04-29",
+      "id": "sig-20260429-semi-cmp-clean-cninfo",
+      "impact": "自动关联至「CMP 化学机械抛光与清洗设备」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "semi-cmp-clean",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225224914.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-04-29",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225224914.PDF"
+        }
+      ],
+      "summary": "安集科技（688019）于 2026-04-29 在巨潮资讯披露公告，类型：季报。",
+      "title": "安集科技：2026年第一季度报告",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "semi-equipment-parts",
+  "trackName": "半导体关键设备与核心零部件"
+}

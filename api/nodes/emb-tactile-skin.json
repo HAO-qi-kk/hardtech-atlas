@@ -1,0 +1,81 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "汉威科技（能斯达）",
+        "柯力传感（生态布局）",
+        "福莱新材（柔性传感）"
+      ],
+      "domesticPrivate": [
+        "帕西尼感知科技",
+        "墨现科技",
+        "千觉机器人",
+        "他山科技",
+        "戴盟机器人（视触觉）",
+        "纬钛机器人"
+      ],
+      "overseas": [
+        "GelSight",
+        "Syntouch",
+        "Contactile",
+        "XELA Robotics",
+        "Tekscan"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "emb-dexterous-hand",
+      "emb-brain-vla"
+    ],
+    "enName": "Visuotactile Sensors & Flexible Electronic Skin",
+    "id": "emb-tactile-skin",
+    "lastUpdated": "2026-12-24",
+    "layer": "upstream",
+    "localizationDetail": "视触觉与柔性电子皮肤处于全球同一起跑线的早期爆发期，中国创业团队在工程小型化、耐磨涂层改进以及与本土灵巧手厂的快速联合迭代上非常活跃。",
+    "name": "视触觉传感器与柔性电子皮肤",
+    "oneLiner": "赋予灵巧手指尖感知物体纹理、滑移、软硬与三维接触力分布的「神经末梢」，是精细操作走向泛化的关键感知补丁。",
+    "physicsBottleneck": "视触觉通过微型摄像头拍摄弹性凝胶层受压形变获取超高分辨率三维力分布，但弹性凝胶在反复摩擦抓握中极易磨损撕裂且难以做进纤细指尖；柔性电子皮肤虽薄且贴合曲面，但存在迟滞漂移、长期弯折断线以及阵列布线走线复杂等工程瓶颈。",
+    "recentSignals": [],
+    "subSegments": [
+      "视触觉传感器（GelSight 路线）",
+      "压阻/电容柔性阵列电子皮肤",
+      "磁电/霍尔三维触觉传感芯片",
+      "多模态触觉与 VLA 模型融合算法"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "空间分辨率极高，能直接输出类图像特征供 VLA 多模态大模型学习",
+        "bottleneck": "弹性胶层耐磨寿命有限、镜头焦距限制导致指尖体积偏厚",
+        "maturity": "快速导入",
+        "name": "视触觉（光学弹性体 + 微型相机）",
+        "principle": "利用 LED 照明与微型 CMOS 捕捉硅胶表层微形变，反演三维接触力与纹理"
+      },
+      {
+        "advantage": "超薄可贴合任意曲面指腹与手掌、功耗低、响应快、易量产降本",
+        "bottleneck": "温漂与迟滞补偿难、切向摩擦力解耦精度不如视触觉",
+        "maturity": "小批商用",
+        "name": "压阻 / 电容 / 霍尔柔性阵列电子皮肤",
+        "principle": "在柔性薄膜基底上印刷或封装微米级力敏阵列，实时读出多点法向/切向力"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "黄金切入",
+    "vcThesis": {
+      "focusAngle": "单只灵巧手需 5–15 个触觉单元，是极具想象力的高增速早期赛道，重点看「耐磨耗材化/长寿命视触觉」与「高一致性霍尔/电容柔性阵列」。",
+      "keyMetrics": [
+        "连续摩擦抓握耐磨寿命（万次级循环后信号漂移率）",
+        "能否同时精准解耦法向力与切向滑移力",
+        "单指尖模组量产 BOM 成本与在头部灵巧手/本体厂的实测装机量"
+      ],
+      "redFlags": [
+        "只测静态按压灵敏度、拿不出切向力解耦与动态耐磨测试数据",
+        "脱离控制算法孤立做传感器、无法输出低延迟标准接口供 VLA 调用"
+      ]
+    }
+  },
+  "signals": [],
+  "trackId": "embodied-ai-robotics",
+  "trackName": "具身智能 / 人形机器人"
+}

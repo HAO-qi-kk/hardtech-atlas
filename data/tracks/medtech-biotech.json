@@ -112,7 +112,16 @@
           "sourceUrl": "https://36kr.com/newsflashes/4128842112280071",
           "impact": "自动关联至「生物医用材料与药用包装材料」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-26",
+              "name": "36氪",
+              "url": "https://36kr.com/newsflashes/4128842112280071"
+            }
+          ],
+          "source_count": 1
         }
       ],
       "lastUpdated": "2026-12-26"
@@ -363,7 +372,16 @@
           "sourceUrl": "https://tmtpost.com/8252739.html",
           "impact": "自动关联至「AI 制药与计算驱动药物研发」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-25",
+              "name": "钛媒体",
+              "url": "https://tmtpost.com/8252739.html"
+            }
+          ],
+          "source_count": 1
         }
       ],
       "lastUpdated": "2026-12-25"
@@ -454,7 +472,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「医学影像设备与核心部件」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261030-med-imaging-cninfo"
+          "id": "sig-20261030-med-imaging-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-30",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641895.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-29",
@@ -466,7 +493,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「医学影像设备与核心部件」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261029-med-imaging-cninfo"
+          "id": "sig-20261029-med-imaging-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-29",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634248.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-08-29",
@@ -478,7 +514,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「医学影像设备与核心部件」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260829-med-imaging-cninfo"
+          "id": "sig-20260829-med-imaging-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-08-29",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225529856.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-08-20",
@@ -490,7 +535,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「医学影像设备与核心部件」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260820-med-imaging-cninfo"
+          "id": "sig-20260820-med-imaging-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-08-20",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225481984.PDF"
+            }
+          ],
+          "source_count": 1
         }
       ],
       "lastUpdated": "2026-12-25"
@@ -833,7 +887,16 @@
           "sourceUrl": "https://36kr.com/newsflashes/4131092461364993",
           "impact": "自动关联至「创新药与生物制品」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-28",
+              "name": "36氪",
+              "url": "https://36kr.com/newsflashes/4131092461364993"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261228-med-biopharma-351",
@@ -845,7 +908,16 @@
           "sourceUrl": "https://36kr.com/newsflashes/4131115188053769",
           "impact": "自动关联至「创新药与生物制品」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-28",
+              "name": "36氪",
+              "url": "https://36kr.com/newsflashes/4131115188053769"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261225-med-biopharma-320",
@@ -857,7 +929,16 @@
           "sourceUrl": "https://tmtpost.com/8252931.html",
           "impact": "自动关联至「创新药与生物制品」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-25",
+              "name": "钛媒体",
+              "url": "https://tmtpost.com/8252931.html"
+            }
+          ],
+          "source_count": 1
         }
       ],
       "lastUpdated": "2026-12-28"

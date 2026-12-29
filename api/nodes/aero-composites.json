@@ -1,0 +1,85 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "光威复材",
+        "中简科技",
+        "中复神鹰",
+        "中航高科",
+        "佳力奇",
+        "光启技术",
+        "广联航空"
+      ],
+      "domesticPrivate": [],
+      "overseas": [
+        "东丽（Toray）",
+        "赫氏（Hexcel）",
+        "帝人（Teijin）"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "aero-satellite",
+      "aero-airframe",
+      "aero-drone",
+      "aero-rocket"
+    ],
+    "enName": "Carbon Fiber Composites & Aerospace Structural Materials",
+    "id": "aero-composites",
+    "lastUpdated": "2026-12-25",
+    "layer": "upstream",
+    "localizationDetail": "国产高性能碳纤维已在航空航天领域实现规模化应用，复合材料结构件供应商逐步进入主机厂供应链；高端预浸料体系、大尺寸整体构件与自动化铺放工艺仍在持续提升。",
+    "name": "碳纤维复合材料与航空结构材料",
+    "oneLiner": "用于飞机机体、卫星结构、火箭整流罩与无人机的碳纤维及其复合材料构件，以及隐身与热防护等特种功能材料。",
+    "physicsBottleneck": "高性能碳纤维要求原丝缺陷极少且碳化过程张力与温度精确可控；复合材料构件的铺层、固化与无损检测决定孔隙率与层间强度，大尺寸整体成形的一致性是批产难点。",
+    "recentSignals": [],
+    "subSegments": [
+      "高性能碳纤维原丝与织物",
+      "航空复合材料预浸料",
+      "复合材料结构件与蜂窝夹层",
+      "隐身与热防护功能材料"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "质量稳定、适合大型主承力件",
+        "bottleneck": "设备投资大、固化周期长",
+        "maturity": "成熟量产",
+        "name": "热压罐固化",
+        "principle": "预浸料铺层后在热压罐中加压加温固化"
+      },
+      {
+        "advantage": "成本较低、适合批量中小构件",
+        "bottleneck": "树脂流动与浸润控制难度高",
+        "maturity": "加速替代",
+        "name": "液体成形（RTM / VARI）",
+        "principle": "干纤维铺放后注入树脂固化"
+      },
+      {
+        "advantage": "效率高、适合批产",
+        "bottleneck": "设备与工艺软件依赖度高",
+        "maturity": "快速导入",
+        "name": "自动铺放（ATL / AFP）",
+        "principle": "自动铺带或铺丝提高铺层效率与精度"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "黄金切入",
+    "vcThesis": {
+      "focusAngle": "关注商业航天与低空飞行器带来的低成本复材批产需求，以及隐身、热防护等功能复合材料。",
+      "keyMetrics": [
+        "纤维批次强度与模量离散度",
+        "复合材料构件孔隙率与无损检测合格率",
+        "主机厂批产订单与单件成本"
+      ],
+      "redFlags": [
+        "只做低端工业级纤维却包装为航空级",
+        "低估主机厂认证周期的资金占用"
+      ]
+    }
+  },
+  "signals": [],
+  "trackId": "aerospace-commercial",
+  "trackName": "商业航天与航空装备"
+}

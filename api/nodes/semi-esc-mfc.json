@@ -1,0 +1,86 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "中瓷电子（精密陶瓷）",
+        "富创精密（精密结构件）",
+        "新莱应材（超高纯管阀）",
+        "北方华创（自研 MFC）"
+      ],
+      "domesticPrivate": [
+        "海德半导体 / 华卓 / 精瓷（ESC 新锐）",
+        "七星流量计（北方华创体系）",
+        "微源/国产半导体级 MFC 与高频 ALD 阀初创公司"
+      ],
+      "overseas": [
+        "SHINKO（新光电气，ESC）",
+        "TOTO（东陶，ESC）",
+        "京瓷（Kyocera）",
+        "堀场（HORIBA，MFC 霸主）",
+        "富士金（Fujikin）",
+        "世伟洛克（Swagelok）"
+      ]
+    },
+    "crossLinks": [
+      {
+        "nodeId": "ssm-special-polymer",
+        "reason": "陶瓷静电吸盘核心依托高纯氮化铝（AlN）/氧化铝精密陶瓷共烧与金属化技术",
+        "trackId": "solid-state-materials"
+      }
+    ],
+    "domesticStatus": "深度卡脖子",
+    "downstreamIds": [
+      "semi-etch",
+      "semi-deposition"
+    ],
+    "enName": "Electrostatic Chucks (ESC) & Ultra-High Purity MFC",
+    "id": "semi-esc-mfc",
+    "lastUpdated": "2026-12-24",
+    "layer": "upstream",
+    "localizationDetail": "先进制程陶瓷 ESC 几乎由日美巨头垄断，国产正处于从老旧机台翻新维修向新机台原厂标配（OEM）跨越的关键拐点；超高纯 MFC 与管阀方面，国产厂商在成熟制程与国内设备整机厂的导入比例正稳步提升。",
+    "name": "静电吸盘（ESC）与超高纯质量流量计（MFC）",
+    "oneLiner": "ESC 负责在真空腔内以静电力牢牢吸附晶圆并精准控温，MFC 负责以毫克级精度配比剧毒工艺气体，二者均具高壁垒与强耗材复购属性。",
+    "physicsBottleneck": "陶瓷 ESC 必须在强氟等离子体轰击下既保持精准体积电阻率（太低会击穿晶圆、太高则断电后残余电荷吸死晶圆导致碎片），又要在内部埋设复杂多区加热电极与氦气背冷微流道实现全场 ±0.5℃ 温控；MFC 则卡在超高洁净 316L VIM+VAR 特种不锈钢内壁镜面电解抛光（零析出）与微秒级响应压电陶瓷/热式质量流量传感芯体。",
+    "recentSignals": [],
+    "subSegments": [
+      "库伦型 / 约翰逊-拉别克（J-R）型陶瓷静电吸盘",
+      "多区独立控温与低温（-60℃）ESC",
+      "金属密封超高纯质量流量控制器（MFC）",
+      "高频耐高温 ALD 脉冲气动阀门与接头"
+    ],
+    "techBarrier": "极高",
+    "techRoutes": [
+      {
+        "advantage": "耐高温、高导热、寿命长，是先进刻蚀与薄膜沉积腔体标配耗材（1–2 年需翻新/更换）",
+        "bottleneck": "AlN 纳米粉体掺杂调控电阻率、多层共烧零翘曲与金属底座弹性键合胶工艺极难",
+        "maturity": "深度卡脖子",
+        "name": "氮化铝（AlN）/ 氧化铝高温共烧陶瓷 ESC",
+        "principle": "多层陶瓷流延印制内埋电极后高温共烧，再经精密研磨与特种耐腐蚀涂层加工"
+      },
+      {
+        "advantage": "单台薄膜/刻蚀设备需配备 10–30 只 MFC，属于典型「量大面广」高毛利精密件",
+        "bottleneck": "耐强腐蚀特种气体的零泄漏金属密封、超低颗粒脱落与标定数据库积累",
+        "maturity": "加速替代",
+        "name": "超高纯压电/热式 MFC 与高频 ALD 阀门",
+        "principle": "基于热式质量流量传感器或压差原理配合高速压电执行器闭环控制气体微流量"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "黄金切入",
+    "vcThesis": {
+      "focusAngle": "ESC 和 MFC/ALD 阀兼具「极高技术壁垒 + 晶圆厂耗材复购」双重优质属性，是早期硬科技 VC 布局半导体设备上游最耐打的细分金矿。",
+      "keyMetrics": [
+        "ESC 残余吸附力退夹时间、全场温控均一性及等离子体耐受小时数",
+        "MFC 零点漂移、响应时间（<500ms）及对强腐蚀性气体（Cl2/HBr/WF6）的长期耐受实测",
+        "同时具备「晶圆厂耗材翻新复购现金流 + 整机厂 OEM 认证」双轮驱动能力"
+      ],
+      "redFlags": [
+        "仅做普通工业电磁阀/流量计、无半导体 Class 1 洁净组装与镜面抛光产线",
+        "ESC 陶瓷基体完全依赖外购日系毛坯、缺乏底层粉体配方与共烧能力"
+      ]
+    }
+  },
+  "signals": [],
+  "trackId": "semi-equipment-parts",
+  "trackName": "半导体关键设备与核心零部件"
+}

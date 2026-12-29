@@ -1,0 +1,265 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "中国软件",
+        "麒麟信安",
+        "太极股份",
+        "中科创达",
+        "诚迈科技",
+        "卓易信息",
+        "宝兰德",
+        "普元信息"
+      ],
+      "domesticPrivate": [
+        "华为（鸿蒙 / 欧拉）"
+      ],
+      "overseas": [
+        "微软（Microsoft）",
+        "红帽（Red Hat）",
+        "风河（Wind River）"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "sw-industrial-control",
+      "sw-cybersecurity",
+      "sw-enterprise-apps"
+    ],
+    "enName": "Operating Systems & Middleware",
+    "id": "sw-os",
+    "lastUpdated": "2026-12-27",
+    "layer": "upstream",
+    "localizationDetail": "国产操作系统在党政与关键行业信创替换中持续推进，嵌入式与工业操作系统也在智能终端和工业控制中扩展；通用生态与开发者规模仍需长期建设。",
+    "name": "操作系统与基础中间件",
+    "oneLiner": "服务器、桌面、工业与嵌入式操作系统，以及连接应用与系统的基础中间件，是信创与工业控制系统的软件底座。",
+    "physicsBottleneck": "操作系统的难点在于硬件生态适配、驱动兼容、长期稳定性与安全，工业场景还要求实时性与确定性；生态迁移成本决定客户替换速度。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-27",
+        "id": "sig-20261227-sw-os-346",
+        "impact": "自动关联至「操作系统与基础中间件」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "爱范儿",
+        "sourceType": "RSS",
+        "sourceUrl": "https://ifanr.com/1704626",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-27",
+            "name": "爱范儿",
+            "url": "https://ifanr.com/1704626"
+          }
+        ],
+        "summary": "一个操作系统的生长，千千万万人的接力。",
+        "title": "鸿蒙的第一个 1 亿，属于谁？",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-03",
+        "id": "sig-20261103-sw-os-sec",
+        "impact": "自动关联至「操作系统与基础中间件」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-03",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+          }
+        ],
+        "summary": "Apple 于 2026-11-03 向美国 SEC 提交 10-K 文件，类型：年报。",
+        "title": "Apple（AAPL）：Apple 年度财报 10-K（截至 2026-09-26）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-02",
+        "id": "sig-20261102-sw-os-sec",
+        "impact": "自动关联至「操作系统与基础中间件」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/aapl-20261102.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-02",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/aapl-20261102.htm"
+          }
+        ],
+        "summary": "Apple 于 2026-11-02 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "Apple（AAPL）：Apple 2026 年第四季度业绩快报 · Apple reports fourth quarter results（营收 1145 亿美元，同比增 12%）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-07-31",
+        "id": "sig-20260731-sw-os-sec",
+        "impact": "自动关联至「操作系统与基础中间件」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-07-31",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm"
+          }
+        ],
+        "summary": "Apple 于 2026-07-31 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "Apple（AAPL）：Apple 季度财报 10-Q（截至 2026-06-27）",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "服务器与桌面操作系统",
+      "工业与嵌入式实时操作系统",
+      "中间件",
+      "虚拟化与云基础软件"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "生态逐步完善",
+        "bottleneck": "应用与外设兼容性",
+        "maturity": "加速替代",
+        "name": "通用服务器 / 桌面操作系统",
+        "principle": "基于 Linux 等内核构建面向政企的操作系统"
+      },
+      {
+        "advantage": "实时性强、资源占用小",
+        "bottleneck": "工业生态与认证",
+        "maturity": "加速替代",
+        "name": "实时操作系统（RTOS）",
+        "principle": "以确定性调度满足工业控制实时要求"
+      },
+      {
+        "advantage": "资源利用率高",
+        "bottleneck": "大规模稳定性与运维复杂度",
+        "maturity": "快速放量",
+        "name": "云原生与虚拟化平台",
+        "principle": "通过虚拟化与容器编排管理计算资源"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "关注工业实时操作系统、嵌入式操作系统与基础中间件。",
+      "keyMetrics": [
+        "生态适配的软硬件数量",
+        "行业客户替换进度",
+        "订阅与服务收入"
+      ],
+      "redFlags": [
+        "缺乏生态、只做界面包装",
+        "过度依赖单一信创采购周期"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-27",
+      "id": "sig-20261227-sw-os-346",
+      "impact": "自动关联至「操作系统与基础中间件」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-os",
+      "sourceName": "爱范儿",
+      "sourceType": "RSS",
+      "sourceUrl": "https://ifanr.com/1704626",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-27",
+          "name": "爱范儿",
+          "url": "https://ifanr.com/1704626"
+        }
+      ],
+      "summary": "一个操作系统的生长，千千万万人的接力。",
+      "title": "鸿蒙的第一个 1 亿，属于谁？",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-03",
+      "id": "sig-20261103-sw-os-sec",
+      "impact": "自动关联至「操作系统与基础中间件」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-os",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-03",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+        }
+      ],
+      "summary": "Apple 于 2026-11-03 向美国 SEC 提交 10-K 文件，类型：年报。",
+      "title": "Apple（AAPL）：Apple 年度财报 10-K（截至 2026-09-26）",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-02",
+      "id": "sig-20261102-sw-os-sec",
+      "impact": "自动关联至「操作系统与基础中间件」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-os",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/aapl-20261102.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-02",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/aapl-20261102.htm"
+        }
+      ],
+      "summary": "Apple 于 2026-11-02 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Apple（AAPL）：Apple 2026 年第四季度业绩快报 · Apple reports fourth quarter results（营收 1145 亿美元，同比增 12%）",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-07-31",
+      "id": "sig-20260731-sw-os-sec",
+      "impact": "自动关联至「操作系统与基础中间件」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-os",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-07-31",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm"
+        }
+      ],
+      "summary": "Apple 于 2026-07-31 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Apple（AAPL）：Apple 季度财报 10-Q（截至 2026-06-27）",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "industrial-software-eda",
+  "trackName": "工业软件与 EDA / 基础软件"
+}

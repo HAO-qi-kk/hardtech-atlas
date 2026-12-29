@@ -1,0 +1,168 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "天孚通信",
+        "太辰光",
+        "仕佳光子",
+        "腾景科技",
+        "光库科技",
+        "福晶科技"
+      ],
+      "domesticPrivate": [
+        "专注 CPO 用高密保偏 FAU、磁光法拉第旋光片与晶圆级微透镜阵列的新锐光学团队"
+      ],
+      "overseas": [
+        "US Conec（MT 插芯霸主）",
+        "扇港（Senko）",
+        "古河电工",
+        "Coherent（晶体）",
+        "三菱瓦斯化学"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "lco-optical-module",
+      "lco-silicon-cpo"
+    ],
+    "enName": "Passive Optical Components (FAU / MT Ferrules / Isolators)",
+    "id": "lco-passive-optics",
+    "lastUpdated": "2026-12-24",
+    "layer": "upstream",
+    "localizationDetail": "国内企业在 FAU 封装、无源光器件组装与精密光学冷加工上已具备全球一线交付能力；但最上游的高端 MT 插芯模具与磁光法拉第旋光片单晶材料仍存在明显国产替代空间。",
+    "name": "无源光器件（FAU 光纤阵列 / MT 插芯 / 光隔离器）",
+    "oneLiner": "高速光模块与 CPO 光引擎内部的「精密光路立交桥」，随通道数从 4 通道迈向 16/32 通道用量与精度要求倍增。",
+    "physicsBottleneck": "CPO 与 1.6T 硅光模块需将数十根保偏光纤嵌入微米级 V 型槽玻璃基板（FAU），单根光纤偏振轴角度误差与芯间距误差需控制在亚微米与 1 度以内；而多芯 MT 插芯与法拉第旋光片则卡在超精密微模具注塑与磁光单晶生长工艺。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-23",
+        "id": "sig-20261123-lco-passive-optics-cninfo",
+        "impact": "自动关联至「无源光器件（FAU 光纤阵列 / MT 插芯 / 光隔离器）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-11-23/1225682889.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-23",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-11-23/1225682889.PDF"
+          }
+        ],
+        "summary": "天孚通信（300394）于 2026-11-23 在巨潮资讯披露公告，类型：重大合同。",
+        "title": "天孚通信：关于公司签订产业项目投资发展合作协议的公告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-29",
+        "id": "sig-20261029-lco-passive-optics-cninfo",
+        "impact": "自动关联至「无源光器件（FAU 光纤阵列 / MT 插芯 / 光隔离器）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225645208.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-29",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225645208.PDF"
+          }
+        ],
+        "summary": "天孚通信（300394）于 2026-10-29 在巨潮资讯披露公告，类型：重大合同。",
+        "title": "天孚通信：关于泰国子公司签订《土地买卖协议》的公告",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "保偏/单模光纤阵列（FAU，CPO 刚需）",
+      "高密度 MT / MPO 多芯插芯",
+      "法拉第旋光片与微型光隔离器",
+      "非球面微透镜阵列（MLA）与薄膜滤波片"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "硅光模块与 CPO 芯片表面/端面光耦合的核心标配无源件",
+        "bottleneck": "保偏光纤定轴自动化对准效率低、耐高温回流焊光学胶稳定性要求严苛",
+        "maturity": "快速放量",
+        "name": "高精度玻璃 V 槽光纤阵列（FAU）",
+        "principle": "在石英/硅基板上精密切割微米级 V 型槽固定多芯光纤并 45° 抛光耦合"
+      },
+      {
+        "advantage": "智算中心高密度光布线与模块内短距互连刚需",
+        "bottleneck": "高端低损耗 MT 插芯精密模具与日本产磁光法拉第旋光片供给紧俏",
+        "maturity": "成熟紧缺",
+        "name": "高密度 MT/MPO 插芯与微型光学元件",
+        "principle": "通过超精密多腔模具注塑 PPS 复合材料制成 12/24/32 芯微米级插芯"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "伴随 1.6T 与 CPO 落地，重点挖掘「晶圆级微透镜阵列（MLA）、国产磁光法拉第旋光片、以及 CPO 用超高密保偏 FAU 自动化制造」。",
+      "keyMetrics": [
+        "多芯插入损耗（IL）与回波损耗（RL）一致性分布",
+        "保偏 FAU 自动化定轴耦合效率与耐 260℃ 回流焊可靠性",
+        "是否切入北美或国内头部硅光/CPO 光引擎供应链"
+      ],
+      "redFlags": [
+        "纯劳动密集型光纤跳线加工、无精密微光学设计或上游晶体/模具能力"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-23",
+      "id": "sig-20261123-lco-passive-optics-cninfo",
+      "impact": "自动关联至「无源光器件（FAU 光纤阵列 / MT 插芯 / 光隔离器）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "lco-passive-optics",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-11-23/1225682889.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-23",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-11-23/1225682889.PDF"
+        }
+      ],
+      "summary": "天孚通信（300394）于 2026-11-23 在巨潮资讯披露公告，类型：重大合同。",
+      "title": "天孚通信：关于公司签订产业项目投资发展合作协议的公告",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-29",
+      "id": "sig-20261029-lco-passive-optics-cninfo",
+      "impact": "自动关联至「无源光器件（FAU 光纤阵列 / MT 插芯 / 光隔离器）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "lco-passive-optics",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225645208.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-29",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225645208.PDF"
+        }
+      ],
+      "summary": "天孚通信（300394）于 2026-10-29 在巨潮资讯披露公告，类型：重大合同。",
+      "title": "天孚通信：关于泰国子公司签订《土地买卖协议》的公告",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "liquid-cooling-optics",
+  "trackName": "数据中心液冷与高速光互联"
+}

@@ -191,7 +191,16 @@
           "sourceUrl": "https://arxiv.org/abs/2612.39938",
           "impact": "自动关联至「UQD 液冷快接头与机柜分液歧管（Manifold）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-25",
+              "name": "arXiv cs.AI",
+              "url": "https://arxiv.org/abs/2612.39938"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-27",
@@ -203,7 +212,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「UQD 液冷快接头与机柜分液歧管（Manifold）」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261027-lco-uqd-manifold-cninfo"
+          "id": "sig-20261027-lco-uqd-manifold-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-27",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225622456.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-08-25",
@@ -215,7 +233,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「UQD 液冷快接头与机柜分液歧管（Manifold）」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260825-lco-uqd-manifold-cninfo"
+          "id": "sig-20260825-lco-uqd-manifold-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-08-25",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225495981.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-04-21",
@@ -227,7 +254,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「UQD 液冷快接头与机柜分液歧管（Manifold）」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260421-lco-uqd-manifold-cninfo"
+          "id": "sig-20260421-lco-uqd-manifold-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-04-21",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-04-21/1225131821.PDF"
+            }
+          ],
+          "source_count": 1
         }
       ],
       "lastUpdated": "2026-12-25"
@@ -313,7 +349,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「无源光器件（FAU 光纤阵列 / MT 插芯 / 光隔离器）」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261123-lco-passive-optics-cninfo"
+          "id": "sig-20261123-lco-passive-optics-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-23",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-11-23/1225682889.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-29",
@@ -325,7 +370,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「无源光器件（FAU 光纤阵列 / MT 插芯 / 光隔离器）」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261029-lco-passive-optics-cninfo"
+          "id": "sig-20261029-lco-passive-optics-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-29",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225645208.PDF"
+            }
+          ],
+          "source_count": 1
         }
       ],
       "lastUpdated": "2026-12-24"
@@ -427,7 +481,16 @@
           "sourceUrl": "https://semiconductor-digest.com/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics",
           "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-24",
+              "name": "Semiconductor Digest",
+              "url": "https://semiconductor-digest.com/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261220-lco-16t",
@@ -439,7 +502,16 @@
           "sourceUrl": "https://www.chinatimes.com/realtimenews/20261220000020-260410",
           "impact": "高功率 CW DFB 激光器、硅光 PIC 芯片及保偏 FAU 阵列成为光互联确定性最高的紧缺环节。",
           "contributor": "通事情报源 × 副官核验",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-20",
+              "name": "中时新闻网 / 产业链追踪",
+              "url": "https://www.chinatimes.com/realtimenews/20261220000020-260410"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-11-19",
@@ -451,7 +523,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261119-lco-optical-chip-sec"
+          "id": "sig-20261119-lco-optical-chip-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-19",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526467737/d867801d8k.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-11-04",
@@ -463,7 +544,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261104-lco-optical-chip-sec"
+          "id": "sig-20261104-lco-optical-chip-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-04",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000023/iivi-20260930.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-11-04",
@@ -475,7 +565,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261104-lco-optical-chip-sec-2"
+          "id": "sig-20261104-lco-optical-chip-sec-2",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-04",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526447200/d176836d8k.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-11-03",
@@ -487,7 +586,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261103-lco-optical-chip-sec"
+          "id": "sig-20261103-lco-optical-chip-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-03",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026069615/lite-20260926.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-11-02",
@@ -499,7 +607,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261102-lco-optical-chip-sec"
+          "id": "sig-20261102-lco-optical-chip-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-02",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1633978/000119312526442758/d163169d8k.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-11-02",
@@ -511,7 +628,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261102-lco-optical-chip-sec-2"
+          "id": "sig-20261102-lco-optical-chip-sec-2",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-02",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026068655/lite-20261102.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-08-17",
@@ -523,7 +649,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260817-lco-optical-chip-sec"
+          "id": "sig-20260817-lco-optical-chip-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-08-17",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026057358/lite-20260627.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-08-14",
@@ -535,7 +670,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260814-lco-optical-chip-sec"
+          "id": "sig-20260814-lco-optical-chip-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-08-14",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm"
+            }
+          ],
+          "source_count": 1
         }
       ],
       "lastUpdated": "2026-12-24"
@@ -630,7 +774,16 @@
           "sourceUrl": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
           "impact": "自动关联至「冷板式液冷模组（Cold Plate）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-23",
+              "name": "IEEE Spectrum",
+              "url": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling"
+            }
+          ],
+          "source_count": 1
         }
       ],
       "lastUpdated": "2026-12-24"
@@ -719,7 +872,16 @@
           "sourceUrl": "https://www.ieisystem.com/about/news/23977.html",
           "impact": "兆瓦级 CDU 放量同步拉高对上游大流量无泄漏屏蔽泵、板式换热器与高密盲插 UQD 快接头的可靠性门槛。",
           "contributor": "通事情报源 × 副官核验",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-20",
+              "name": "浪潮信息官网新闻",
+              "url": "https://www.ieisystem.com/about/news/23977.html"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-11-13",
@@ -731,7 +893,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261113-lco-cdu-sec"
+          "id": "sig-20261113-lco-cdu-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-13",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026073564/vrt-20261113.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-28",
@@ -743,7 +914,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261028-lco-cdu-sec"
+          "id": "sig-20261028-lco-cdu-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-28",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067707/vrt-20261028.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-28",
@@ -755,7 +935,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261028-lco-cdu-sec-2"
+          "id": "sig-20261028-lco-cdu-sec-2",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-28",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/vrt-20260930.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-27",
@@ -767,7 +956,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261027-lco-cdu-cninfo"
+          "id": "sig-20261027-lco-cdu-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-27",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225631920.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-27",
@@ -779,7 +977,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261027-lco-cdu-sec"
+          "id": "sig-20261027-lco-cdu-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-27",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067393/vrt-20261027.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-15",
@@ -791,7 +998,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261015-lco-cdu-cninfo"
+          "id": "sig-20261015-lco-cdu-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-15",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225607315.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-08-25",
@@ -803,7 +1019,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260825-lco-cdu-cninfo"
+          "id": "sig-20260825-lco-cdu-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-08-25",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225507628.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-04-24",
@@ -815,7 +1040,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260424-lco-cdu-cninfo"
+          "id": "sig-20260424-lco-cdu-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-04-24",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225197148.PDF"
+            }
+          ],
+          "source_count": 1
         }
       ],
       "lastUpdated": "2026-11-20"
@@ -990,7 +1224,16 @@
           "sourceUrl": "https://tmtpost.com/8251652.html",
           "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-24",
+              "name": "钛媒体",
+              "url": "https://tmtpost.com/8251652.html"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261214-lco-optical-module-48",
@@ -1002,7 +1245,16 @@
           "sourceUrl": "https://fibre-systems.com/article/maximising-gpu-use-requires-scalable-reliable-power-efficient-optical-backbone",
           "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-14",
+              "name": "Fibre Systems (Optical Networking)",
+              "url": "https://fibre-systems.com/article/maximising-gpu-use-requires-scalable-reliable-power-efficient-optical-backbone"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-30",
@@ -1014,7 +1266,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261030-lco-optical-module-cninfo"
+          "id": "sig-20261030-lco-optical-module-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-30",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225642947.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-30",
@@ -1026,7 +1287,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261030-lco-optical-module-cninfo-2"
+          "id": "sig-20261030-lco-optical-module-cninfo-2",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-30",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643953.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-08-25",
@@ -1038,7 +1308,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260825-lco-optical-module-cninfo"
+          "id": "sig-20260825-lco-optical-module-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-08-25",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225499406.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-08-22",
@@ -1050,7 +1329,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260822-lco-optical-module-cninfo"
+          "id": "sig-20260822-lco-optical-module-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-08-22",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225491753.PDF"
+            }
+          ],
+          "source_count": 1
         }
       ],
       "lastUpdated": "2026-12-24"
@@ -1148,7 +1436,16 @@
           "sourceUrl": "https://pandaily.com/suzhou-taihu-photonics-valley-8-inch-silicon-photonics-mass-production-line",
           "impact": "自动关联至「硅光集成与 CPO（光电共封装）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-26",
+              "name": "Pandaily",
+              "url": "https://pandaily.com/suzhou-taihu-photonics-valley-8-inch-silicon-photonics-mass-production-line"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261204-lco-cpo",
@@ -1160,7 +1457,17 @@
           "sourceUrl": "http://finance.eastmoney.com/a/202612043947639338.html",
           "impact": "提前卡位硅光 PIC 设计、纳米级自动耦合装备与保偏 FAU 的上游厂商估值弹性凸显。",
           "contributor": "通事情报源 × 副官核验",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "signal_type": "mass_production_or_design_win",
+          "legacy": false,
+          "sources": [
+            {
+              "date": "2026-12-04",
+              "name": "东方财富网",
+              "url": "http://finance.eastmoney.com/a/202612043947639338.html"
+            }
+          ],
+          "source_count": 1
         }
       ],
       "lastUpdated": "2026-12-26"
@@ -1251,7 +1558,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「智算中心液冷系统与光网络集成」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261030-lco-dc-system-sec"
+          "id": "sig-20261030-lco-dc-system-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-30",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-29",
@@ -1263,7 +1579,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「智算中心液冷系统与光网络集成」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261029-lco-dc-system-sec"
+          "id": "sig-20261029-lco-dc-system-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-29",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20261029.htm"
+            }
+          ],
+          "source_count": 1
         }
       ],
       "lastUpdated": "2026-12-24"

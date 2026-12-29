@@ -1,0 +1,800 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "工业富联",
+        "浪潮信息",
+        "中科曙光",
+        "华勤技术",
+        "神州数码",
+        "紫光股份"
+      ],
+      "domesticPrivate": [
+        "超聚变",
+        "宁畅",
+        "宝德计算"
+      ],
+      "overseas": [
+        "Supermicro（超微）",
+        "Dell",
+        "HPE",
+        "广达（Quanta）",
+        "纬颖（Wiwynn）"
+      ]
+    },
+    "crossLinks": [
+      {
+        "nodeId": "lco-coldplate",
+        "reason": "整机柜超节点全面转向冷板式液冷以应对百千瓦级热流密度",
+        "trackId": "liquid-cooling-optics"
+      }
+    ],
+    "domesticStatus": "基本自主",
+    "downstreamIds": [],
+    "enName": "AI Server Systems & Cluster Integration",
+    "id": "ai-server-oem",
+    "lastUpdated": "2026-12-24",
+    "layer": "downstream",
+    "localizationDetail": "中国大陆与中国台湾厂商掌控全球绝大多数 AI 服务器代工与整机集成产能，国内整机厂在国产芯片适配与液冷整机柜交付上已具备极强工程能力。",
+    "name": "AI 服务器整机与智算集群集成（OEM / ODM）",
+    "oneLiner": "将 GPU 模组、高速互联、液冷与高密电源整合为可稳定运行的 8 卡服务器乃至整机柜超节点系统。",
+    "physicsBottleneck": "整机架构正从「单台 4U/8U 服务器」向「整机柜级（Rack-Scale）液冷超节点」演进，核心工程难点在于热-电-液-高速信号的多物理场耦合设计，以及万卡集群极高平均无故障时间（MTBF）下的快速定位与热插拔维护。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-08",
+        "id": "sig-20261208-ai-server-oem-sec",
+        "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-08",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm"
+          }
+        ],
+        "summary": "Dell Technologies 于 2026-12-08 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "Dell Technologies（DELL）：Dell Technologies 季度财报 10-Q（截至 2026-10-30）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-24",
+        "id": "sig-20261124-ai-server-oem-sec",
+        "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/dell-20261124.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-24",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/dell-20261124.htm"
+          }
+        ],
+        "summary": "Dell Technologies 于 2026-11-24 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "Dell Technologies（DELL）：Dell Technologies 2027 年第三季度业绩快报 · Dell Technologies Delivers Third Quarter Fiscal 2027 Financial Results（营收 549 亿美元",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-06",
+        "id": "sig-20261106-ai-server-oem-sec",
+        "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/smci-20260930.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-06",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/smci-20260930.htm"
+          }
+        ],
+        "summary": "Supermicro 于 2026-11-06 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "Supermicro（SMCI）：Supermicro 季度财报 10-Q（截至 2026-09-30）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-03",
+        "id": "sig-20261103-ai-server-oem-sec",
+        "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000026/smci-20261103.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-03",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000026/smci-20261103.htm"
+          }
+        ],
+        "summary": "Supermicro 于 2026-11-03 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "Supermicro（SMCI）：Supermicro 2027 年第一季度业绩快报 · Supermicro Announces First Quarter of Fiscal Year 2027 Financial Results",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-30",
+        "id": "sig-20261030-ai-server-oem-cninfo",
+        "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225639532.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-30",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225639532.PDF"
+          }
+        ],
+        "summary": "工业富联（601138）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+        "title": "工业富联：富士康工业互联网股份有限公司2026年第三季度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-30",
+        "id": "sig-20261030-ai-server-oem-cninfo-2",
+        "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643427.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-30",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643427.PDF"
+          }
+        ],
+        "summary": "紫光股份（000938）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+        "title": "紫光股份：2026年三季度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-29",
+        "id": "sig-20261029-ai-server-oem-cninfo",
+        "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637120.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-29",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637120.PDF"
+          }
+        ],
+        "summary": "浪潮信息（000977）于 2026-10-29 在巨潮资讯披露公告，类型：季报。",
+        "title": "浪潮信息：2026年三季度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-20",
+        "id": "sig-20261020-ai-server-oem-sec",
+        "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000025/smci-20261020.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-20",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000025/smci-20261020.htm"
+          }
+        ],
+        "summary": "Supermicro 于 2026-10-20 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "Supermicro（SMCI）：Supermicro 2027 年第一季度业绩快报 · Supermicro Provides First Quarter of Fiscal Year 2027 Preliminary Business Update",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-15",
+        "id": "sig-20261015-ai-server-oem-cninfo",
+        "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225604445.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-15",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225604445.PDF"
+          }
+        ],
+        "summary": "紫光股份（000938）于 2026-10-15 在巨潮资讯披露公告，类型：业绩快报/预告。",
+        "title": "紫光股份：2026年前三季度业绩预告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-14",
+        "id": "sig-20261014-ai-server-oem-cninfo",
+        "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-14/1225603446.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-14",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-14/1225603446.PDF"
+          }
+        ],
+        "summary": "浪潮信息（000977）于 2026-10-14 在巨潮资讯披露公告，类型：业绩快报/预告。",
+        "title": "浪潮信息：2026年前三季度业绩预告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-09-12",
+        "id": "sig-20260912-ai-server-oem-cninfo",
+        "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": false,
+        "signal_type": "funding",
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-09-12/1225561184.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-09-12",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-09-12/1225561184.PDF"
+          }
+        ],
+        "summary": "浪潮信息（000977）于 2026-09-12 在巨潮资讯披露公告，类型：定增融资。",
+        "title": "浪潮信息：2026年度向特定对象发行A股股票预案",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-31",
+        "id": "sig-20260831-ai-server-oem-sec",
+        "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-31",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm"
+          }
+        ],
+        "summary": "Supermicro 于 2026-08-31 向美国 SEC 提交 10-K 文件，类型：年报。",
+        "title": "Supermicro（SMCI）：Supermicro 年度财报 10-K（截至 2026-06-30）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-29",
+        "id": "sig-20260829-ai-server-oem-cninfo",
+        "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225524307.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-29",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225524307.PDF"
+          }
+        ],
+        "summary": "紫光股份（000938）于 2026-08-29 在巨潮资讯披露公告，类型：半年报。",
+        "title": "紫光股份：2026年半年度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-29",
+        "id": "sig-20260829-ai-server-oem-cninfo-2",
+        "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225530925.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-29",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225530925.PDF"
+          }
+        ],
+        "summary": "浪潮信息（000977）于 2026-08-29 在巨潮资讯披露公告，类型：半年报。",
+        "title": "浪潮信息：2026年半年度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-18",
+        "id": "sig-20260818-ai-server-oem-cninfo",
+        "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": false,
+        "signal_type": "funding",
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225478113.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-18",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225478113.PDF"
+          }
+        ],
+        "summary": "紫光股份（000938）于 2026-08-18 在巨潮资讯披露公告，类型：定增融资。",
+        "title": "紫光股份：2026年度向特定对象发行A股股票预案（二次修订稿）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-12",
+        "id": "sig-20260812-ai-server-oem-cninfo",
+        "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-12/1225468066.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-12",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-12/1225468066.PDF"
+          }
+        ],
+        "summary": "工业富联（601138）于 2026-08-12 在巨潮资讯披露公告，类型：半年报。",
+        "title": "工业富联：富士康工业互联网股份有限公司2026年半年度报告",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "8 卡通用 AI 训练/推理服务器",
+      "整机柜液冷超节点（SuperPOD/Rack-Scale）",
+      "国产算力全栈整机与一体机",
+      "集群运维与故障自愈软件"
+    ],
+    "techBarrier": "中",
+    "techRoutes": [
+      {
+        "advantage": "通用性强，兼容存量数据中心机房基础设施",
+        "bottleneck": "单机柜算力密度与卡间互联带宽存在物理上限",
+        "maturity": "成熟量产",
+        "name": "标准 8 卡风冷/冷板液冷服务器",
+        "principle": "基于 OAM/PCIe 标准模组，单台独立部署并通过 Top-of-Rack 交换机互联"
+      },
+      {
+        "advantage": "大幅拉升卡间 Scale-Up 带宽，专为万亿参数 MoE 模型优化",
+        "bottleneck": "对机房承重、一次侧液冷改造与整柜交付测试门槛极高",
+        "maturity": "前沿放量",
+        "name": "整机柜级液冷超节点（Rack-Scale）",
+        "principle": "单机柜集成 32–72+ 颗 GPU，柜内采用高速铜背板/光背板与集中液冷/供电"
+      }
+    ],
+    "upstreamIds": [
+      "ai-gpu-asic",
+      "ai-switch-chip",
+      "ai-power-vrm",
+      "ai-copper-interconnect",
+      "ai-pcb-ccl"
+    ],
+    "vcOpportunity": "巨头红海",
+    "vcThesis": {
+      "focusAngle": "整机组装属于巨头规模与供应链资金游戏，早期 VC 不宜投整机组装本身，而应关注「集群故障预测/调度基础设施软件」与上游核心器件。",
+      "keyMetrics": [
+        "整机柜液冷交付良率与集群平均故障间隔",
+        "毛利率结构与营运资金周转率（避免垫资黑洞）",
+        "软件调度与运维增值服务占比"
+      ],
+      "redFlags": [
+        "早期创业公司做纯硬件组装集成（毛利仅个位数且需巨额垫资）",
+        "无核心硬件/散热/互联 IP 的简单贴牌「大模型一体机」"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-08",
+      "id": "sig-20261208-ai-server-oem-sec",
+      "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-server-oem",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-08",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm"
+        }
+      ],
+      "summary": "Dell Technologies 于 2026-12-08 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Dell Technologies（DELL）：Dell Technologies 季度财报 10-Q（截至 2026-10-30）",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-24",
+      "id": "sig-20261124-ai-server-oem-sec",
+      "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-server-oem",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/dell-20261124.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-24",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/dell-20261124.htm"
+        }
+      ],
+      "summary": "Dell Technologies 于 2026-11-24 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Dell Technologies（DELL）：Dell Technologies 2027 年第三季度业绩快报 · Dell Technologies Delivers Third Quarter Fiscal 2027 Financial Results（营收 549 亿美元",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-06",
+      "id": "sig-20261106-ai-server-oem-sec",
+      "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-server-oem",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/smci-20260930.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-06",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/smci-20260930.htm"
+        }
+      ],
+      "summary": "Supermicro 于 2026-11-06 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Supermicro（SMCI）：Supermicro 季度财报 10-Q（截至 2026-09-30）",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-03",
+      "id": "sig-20261103-ai-server-oem-sec",
+      "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-server-oem",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000026/smci-20261103.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-03",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000026/smci-20261103.htm"
+        }
+      ],
+      "summary": "Supermicro 于 2026-11-03 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Supermicro（SMCI）：Supermicro 2027 年第一季度业绩快报 · Supermicro Announces First Quarter of Fiscal Year 2027 Financial Results",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-30",
+      "id": "sig-20261030-ai-server-oem-cninfo-2",
+      "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-server-oem",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643427.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-30",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643427.PDF"
+        }
+      ],
+      "summary": "紫光股份（000938）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+      "title": "紫光股份：2026年三季度报告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-30",
+      "id": "sig-20261030-ai-server-oem-cninfo",
+      "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-server-oem",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225639532.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-30",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225639532.PDF"
+        }
+      ],
+      "summary": "工业富联（601138）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+      "title": "工业富联：富士康工业互联网股份有限公司2026年第三季度报告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-29",
+      "id": "sig-20261029-ai-server-oem-cninfo",
+      "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-server-oem",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637120.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-29",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637120.PDF"
+        }
+      ],
+      "summary": "浪潮信息（000977）于 2026-10-29 在巨潮资讯披露公告，类型：季报。",
+      "title": "浪潮信息：2026年三季度报告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-20",
+      "id": "sig-20261020-ai-server-oem-sec",
+      "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-server-oem",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000025/smci-20261020.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-20",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000025/smci-20261020.htm"
+        }
+      ],
+      "summary": "Supermicro 于 2026-10-20 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Supermicro（SMCI）：Supermicro 2027 年第一季度业绩快报 · Supermicro Provides First Quarter of Fiscal Year 2027 Preliminary Business Update",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-15",
+      "id": "sig-20261015-ai-server-oem-cninfo",
+      "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-server-oem",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225604445.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-15",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225604445.PDF"
+        }
+      ],
+      "summary": "紫光股份（000938）于 2026-10-15 在巨潮资讯披露公告，类型：业绩快报/预告。",
+      "title": "紫光股份：2026年前三季度业绩预告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-14",
+      "id": "sig-20261014-ai-server-oem-cninfo",
+      "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-server-oem",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-14/1225603446.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-14",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-14/1225603446.PDF"
+        }
+      ],
+      "summary": "浪潮信息（000977）于 2026-10-14 在巨潮资讯披露公告，类型：业绩快报/预告。",
+      "title": "浪潮信息：2026年前三季度业绩预告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-09-12",
+      "id": "sig-20260912-ai-server-oem-cninfo",
+      "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": false,
+      "nodeId": "ai-server-oem",
+      "signal_type": "funding",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-09-12/1225561184.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-09-12",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-09-12/1225561184.PDF"
+        }
+      ],
+      "summary": "浪潮信息（000977）于 2026-09-12 在巨潮资讯披露公告，类型：定增融资。",
+      "title": "浪潮信息：2026年度向特定对象发行A股股票预案",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-31",
+      "id": "sig-20260831-ai-server-oem-sec",
+      "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-server-oem",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-31",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm"
+        }
+      ],
+      "summary": "Supermicro 于 2026-08-31 向美国 SEC 提交 10-K 文件，类型：年报。",
+      "title": "Supermicro（SMCI）：Supermicro 年度财报 10-K（截至 2026-06-30）",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-29",
+      "id": "sig-20260829-ai-server-oem-cninfo-2",
+      "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-server-oem",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225530925.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-29",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225530925.PDF"
+        }
+      ],
+      "summary": "浪潮信息（000977）于 2026-08-29 在巨潮资讯披露公告，类型：半年报。",
+      "title": "浪潮信息：2026年半年度报告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-29",
+      "id": "sig-20260829-ai-server-oem-cninfo",
+      "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-server-oem",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225524307.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-29",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225524307.PDF"
+        }
+      ],
+      "summary": "紫光股份（000938）于 2026-08-29 在巨潮资讯披露公告，类型：半年报。",
+      "title": "紫光股份：2026年半年度报告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-18",
+      "id": "sig-20260818-ai-server-oem-cninfo",
+      "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": false,
+      "nodeId": "ai-server-oem",
+      "signal_type": "funding",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225478113.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-18",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225478113.PDF"
+        }
+      ],
+      "summary": "紫光股份（000938）于 2026-08-18 在巨潮资讯披露公告，类型：定增融资。",
+      "title": "紫光股份：2026年度向特定对象发行A股股票预案（二次修订稿）",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-12",
+      "id": "sig-20260812-ai-server-oem-cninfo",
+      "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-server-oem",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-12/1225468066.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-12",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-12/1225468066.PDF"
+        }
+      ],
+      "summary": "工业富联（601138）于 2026-08-12 在巨潮资讯披露公告，类型：半年报。",
+      "title": "工业富联：富士康工业互联网股份有限公司2026年半年度报告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "ai-server-packaging",
+  "trackName": "AI 算力服务器与先进封装"
+}

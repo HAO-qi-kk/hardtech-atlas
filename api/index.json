@@ -1,0 +1,47 @@
+{
+  "counts": {
+    "curated_companies": 929,
+    "ecosystem_companies": 516,
+    "nodes": 81,
+    "signal_types": {
+      "funding": 17,
+      "legacy": 351,
+      "mass_production_or_design_win": 6,
+      "policy": 3,
+      "tech_breakthrough": 2
+    },
+    "signals": 379,
+    "tracks": 8
+  },
+  "endpoints": [
+    "api/index.json",
+    "api/tracks.json",
+    "api/tracks/<track_id>.json",
+    "api/nodes/<node_id>.json",
+    "api/companies.json",
+    "api/signals/latest.json",
+    "api/signals/by-month/<YYYY-MM>.json",
+    "api/signals/by-type/<signal_type>.json"
+  ],
+  "generated_at": "2026-12-29",
+  "latest_n": 50,
+  "months": [
+    "2026-02",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+  ],
+  "schema_version": "1.0.0",
+  "signal_types": [
+    "funding",
+    "mass_production_or_design_win",
+    "tech_breakthrough",
+    "policy"
+  ]
+}

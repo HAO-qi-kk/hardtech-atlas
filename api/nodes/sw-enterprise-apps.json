@@ -1,0 +1,305 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "金山办公",
+        "用友网络",
+        "金蝶国际",
+        "福昕软件",
+        "致远互联",
+        "泛微网络"
+      ],
+      "domesticPrivate": [],
+      "overseas": [
+        "微软（Microsoft）",
+        "Salesforce",
+        "SAP"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [],
+    "enName": "Enterprise Applications & Office Software",
+    "id": "sw-enterprise-apps",
+    "lastUpdated": "2026-12-26",
+    "layer": "downstream",
+    "localizationDetail": "国产办公软件在政企市场持续替代并拓展个人订阅与海外市场，企业管理软件向云订阅转型；AI 功能成为产品升级重点。",
+    "name": "企业级应用与办公软件",
+    "oneLiner": "办公软件、协同办公、财务与企业管理应用，以及面向行业的应用软件，是企业数字化的直接使用层。",
+    "physicsBottleneck": "企业应用的壁垒在于用户习惯、文档格式兼容与业务流程沉淀，AI 助手正在改变交互方式并重塑产品价值。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-26",
+        "id": "sig-20261226-sw-enterprise-apps-324",
+        "impact": "自动关联至「企业级应用与办公软件」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Seeking Alpha",
+        "sourceType": "RSS",
+        "sourceUrl": "https://seekingalpha.com/article/4980282-xpeng-overseas-ev-boom-rich-saas-opportunities-and-technical-bottoming-reiterate-buy",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-26",
+            "name": "Seeking Alpha",
+            "url": "https://seekingalpha.com/article/4980282-xpeng-overseas-ev-boom-rich-saas-opportunities-and-technical-bottoming-reiterate-buy"
+          }
+        ],
+        "summary": "XPeng: Overseas EV Boom, Rich SaaS Opportunities, And Technical Bottoming - Reiterate Buy.",
+        "title": "XPeng: Overseas EV Boom, Rich SaaS Opportunities, And Technical Bottoming - Reiterate Buy",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-26",
+        "id": "sig-20261226-sw-enterprise-apps-313",
+        "impact": "自动关联至「企业级应用与办公软件」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "InfoQ 中文",
+        "sourceType": "RSS",
+        "sourceUrl": "https://infoq.cn/article/uErhTgt26mbueQtsplB9",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-26",
+            "name": "InfoQ 中文",
+            "url": "https://infoq.cn/article/uErhTgt26mbueQtsplB9"
+          }
+        ],
+        "summary": "效率为什么没变成利润：一家美业SaaS从60分到95分的AI原生实践。",
+        "title": "效率为什么没变成利润：一家美业SaaS从60分到95分的AI原生实践",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-28",
+        "id": "sig-20261028-sw-enterprise-apps-cninfo",
+        "impact": "自动关联至「企业级应用与办公软件」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630176.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-28",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630176.PDF"
+          }
+        ],
+        "summary": "金山办公（688111）于 2026-10-28 在巨潮资讯披露公告，类型：季报。",
+        "title": "金山办公：金山办公2026年第三季度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-20",
+        "id": "sig-20260820-sw-enterprise-apps-cninfo",
+        "impact": "自动关联至「企业级应用与办公软件」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225482678.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-20",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225482678.PDF"
+          }
+        ],
+        "summary": "金山办公（688111）于 2026-08-20 在巨潮资讯披露公告，类型：半年报。",
+        "title": "金山办公：金山办公2026年半年度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-07-29",
+        "id": "sig-20260729-sw-enterprise-apps-cninfo",
+        "impact": "自动关联至「企业级应用与办公软件」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-07-29/1225444795.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-07-29",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-07-29/1225444795.PDF"
+          }
+        ],
+        "summary": "金山办公（688111）于 2026-07-29 在巨潮资讯披露公告，类型：业绩快报/预告。",
+        "title": "金山办公：金山办公关于2026年半年度业绩预告的自愿性披露公告",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "办公软件与文档协作",
+      "协同办公平台",
+      "财务与企业管理应用",
+      "行业应用软件"
+    ],
+    "techBarrier": "中",
+    "techRoutes": [
+      {
+        "advantage": "用户基数大",
+        "bottleneck": "格式兼容与生态",
+        "maturity": "加速替代",
+        "name": "桌面与云办公软件",
+        "principle": "提供文档、表格与演示等办公能力并支持云协作"
+      },
+      {
+        "advantage": "部署快、持续迭代",
+        "bottleneck": "客户付费意愿与获客成本",
+        "maturity": "快速放量",
+        "name": "SaaS 协同与管理应用",
+        "principle": "通过云端订阅提供协同与管理功能"
+      },
+      {
+        "advantage": "提升知识工作效率",
+        "bottleneck": "效果稳定性与数据安全",
+        "maturity": "快速导入",
+        "name": "AI 原生企业应用",
+        "principle": "将大模型能力嵌入办公与业务流程"
+      }
+    ],
+    "upstreamIds": [
+      "sw-os",
+      "sw-database",
+      "sw-ai-foundation"
+    ],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "关注 AI 原生办公与垂直行业企业应用。",
+      "keyMetrics": [
+        "订阅用户与付费转化",
+        "AI 功能使用与留存",
+        "海外收入"
+      ],
+      "redFlags": [
+        "获客成本过高",
+        "功能同质化"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-26",
+      "id": "sig-20261226-sw-enterprise-apps-324",
+      "impact": "自动关联至「企业级应用与办公软件」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-enterprise-apps",
+      "sourceName": "Seeking Alpha",
+      "sourceType": "RSS",
+      "sourceUrl": "https://seekingalpha.com/article/4980282-xpeng-overseas-ev-boom-rich-saas-opportunities-and-technical-bottoming-reiterate-buy",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-26",
+          "name": "Seeking Alpha",
+          "url": "https://seekingalpha.com/article/4980282-xpeng-overseas-ev-boom-rich-saas-opportunities-and-technical-bottoming-reiterate-buy"
+        }
+      ],
+      "summary": "XPeng: Overseas EV Boom, Rich SaaS Opportunities, And Technical Bottoming - Reiterate Buy.",
+      "title": "XPeng: Overseas EV Boom, Rich SaaS Opportunities, And Technical Bottoming - Reiterate Buy",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-26",
+      "id": "sig-20261226-sw-enterprise-apps-313",
+      "impact": "自动关联至「企业级应用与办公软件」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-enterprise-apps",
+      "sourceName": "InfoQ 中文",
+      "sourceType": "RSS",
+      "sourceUrl": "https://infoq.cn/article/uErhTgt26mbueQtsplB9",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-26",
+          "name": "InfoQ 中文",
+          "url": "https://infoq.cn/article/uErhTgt26mbueQtsplB9"
+        }
+      ],
+      "summary": "效率为什么没变成利润：一家美业SaaS从60分到95分的AI原生实践。",
+      "title": "效率为什么没变成利润：一家美业SaaS从60分到95分的AI原生实践",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-28",
+      "id": "sig-20261028-sw-enterprise-apps-cninfo",
+      "impact": "自动关联至「企业级应用与办公软件」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "sw-enterprise-apps",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630176.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-28",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630176.PDF"
+        }
+      ],
+      "summary": "金山办公（688111）于 2026-10-28 在巨潮资讯披露公告，类型：季报。",
+      "title": "金山办公：金山办公2026年第三季度报告",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-20",
+      "id": "sig-20260820-sw-enterprise-apps-cninfo",
+      "impact": "自动关联至「企业级应用与办公软件」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "sw-enterprise-apps",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225482678.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-20",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225482678.PDF"
+        }
+      ],
+      "summary": "金山办公（688111）于 2026-08-20 在巨潮资讯披露公告，类型：半年报。",
+      "title": "金山办公：金山办公2026年半年度报告",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-07-29",
+      "id": "sig-20260729-sw-enterprise-apps-cninfo",
+      "impact": "自动关联至「企业级应用与办公软件」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "sw-enterprise-apps",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-07-29/1225444795.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-07-29",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-07-29/1225444795.PDF"
+        }
+      ],
+      "summary": "金山办公（688111）于 2026-07-29 在巨潮资讯披露公告，类型：业绩快报/预告。",
+      "title": "金山办公：金山办公关于2026年半年度业绩预告的自愿性披露公告",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "industrial-software-eda",
+  "trackName": "工业软件与 EDA / 基础软件"
+}

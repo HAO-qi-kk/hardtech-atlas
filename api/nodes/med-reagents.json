@@ -1,0 +1,87 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "诺唯赞",
+        "义翘神州",
+        "百普赛斯",
+        "近岸蛋白",
+        "奥浦迈",
+        "药康生物",
+        "百奥赛图",
+        "洁特生物"
+      ],
+      "domesticPrivate": [],
+      "overseas": [
+        "赛默飞世尔（Thermo Fisher）",
+        "丹纳赫（Danaher）",
+        "默克生命科学（Merck KGaA）"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "med-cxo",
+      "med-biopharma",
+      "med-ivd",
+      "med-genomics"
+    ],
+    "enName": "Life-Science Reagents, Lab Consumables & Model Animals",
+    "id": "med-reagents",
+    "lastUpdated": "2026-12-25",
+    "layer": "upstream",
+    "localizationDetail": "国内生命科学试剂与耗材企业在疫情后加速国产替代，部分重组蛋白与分子酶已进入海外供应链；高端培养基与核心科研工具仍以海外品牌为主。",
+    "name": "生命科学试剂、科研耗材与模式动物",
+    "oneLiner": "支撑药物发现与生命科学研究的重组蛋白、酶、抗体、细胞培养、实验耗材与模式动物等科研工具。",
+    "physicsBottleneck": "科研试剂的核心在于蛋白活性、批间一致性与纯度，培养基成分复杂且对细胞生长影响敏感；模式动物需要稳定的遗传背景与标准化评价体系。",
+    "recentSignals": [],
+    "subSegments": [
+      "重组蛋白与抗体试剂",
+      "分子酶与诊断原料酶",
+      "细胞培养基",
+      "实验耗材",
+      "模式动物与临床前模型"
+    ],
+    "techBarrier": "中",
+    "techRoutes": [
+      {
+        "advantage": "可规模化、批次可控",
+        "bottleneck": "复杂蛋白活性与糖基化控制难",
+        "maturity": "加速替代",
+        "name": "重组蛋白表达",
+        "principle": "在工程细胞中表达并纯化目标蛋白"
+      },
+      {
+        "advantage": "批次稳定、利于生物药生产",
+        "bottleneck": "配方开发与原料质量控制难",
+        "maturity": "加速替代",
+        "name": "无血清 / 化学限定培养基",
+        "principle": "以明确化学成分替代血清支持细胞培养"
+      },
+      {
+        "advantage": "更贴近人类疾病机制",
+        "bottleneck": "模型验证周期长",
+        "maturity": "快速导入",
+        "name": "基因编辑模式动物",
+        "principle": "通过基因编辑构建疾病模型动物"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "黄金切入",
+    "vcThesis": {
+      "focusAngle": "关注培养基、重组蛋白与模式动物等具备平台属性的科研工具。",
+      "keyMetrics": [
+        "产品批间一致性与客户验证",
+        "SKU 数量与海外收入占比",
+        "生物药客户的工艺锁定"
+      ],
+      "redFlags": [
+        "产品同质化、陷入价格战",
+        "依赖单一大客户或阶段性需求"
+      ]
+    }
+  },
+  "signals": [],
+  "trackId": "medtech-biotech",
+  "trackName": "高端医疗器械与生物制造"
+}

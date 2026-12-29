@@ -41,6 +41,13 @@ jobs:
             python3 scripts/sync_from_tongshi.py
           fi
 
+      - name: Backfill signal types and build static API
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        run: |
+          python3 scripts/backfill_signal_types.py
+          python3 scripts/sync_bundle.py
+          python3 scripts/build_api.py
+
       - name: Validate data files
         run: |
           python3 - <<'PY'
@@ -49,6 +56,10 @@ jobs:
               json.loads(pathlib.Path(p).read_text(encoding="utf-8"))
           txt = pathlib.Path("data/bundle.js").read_text(encoding="utf-8")
           json.loads(txt.split("=", 1)[1].strip().rstrip(";").strip())
+          api = pathlib.Path("api")
+          if api.exists():
+              for p in api.rglob("*.json"):
+                  json.loads(p.read_text(encoding="utf-8"))
           print("data files valid")
           PY
 
@@ -58,13 +69,13 @@ jobs:
       - name: Commit and push if changed
         if: ${{ github.event.inputs.dry_run != 'true' }}
         run: |
-          if [ -z "$(git status --porcelain data/ inbox/)" ]; then
+          if [ -z "$(git status --porcelain data/ inbox/ api/)" ]; then
             echo "No data changes; nothing to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/ inbox/
+          git add data/ inbox/ api/
           git commit -m "chore(data): auto-sync hard-tech updates from tongshi-tube"
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"

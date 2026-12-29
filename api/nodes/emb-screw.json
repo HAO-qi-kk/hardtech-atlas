@@ -1,0 +1,130 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "恒立液压",
+        "贝斯特",
+        "五洲新春",
+        "北特科技",
+        "秦川机床",
+        "日发精机（磨床）"
+      ],
+      "domesticPrivate": [
+        "南京工艺",
+        "博特精工",
+        "优仕特",
+        "专注反向式/微型滚柱丝杠与国产内螺纹磨床的新锐企业"
+      ],
+      "overseas": [
+        "Rollvis",
+        "GSA",
+        "Ewellix（舍弗勒旗下）",
+        "Rexroth（博世力士乐）",
+        "THK"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "深度卡脖子",
+    "downstreamIds": [
+      "emb-actuator",
+      "emb-dexterous-hand"
+    ],
+    "enName": "Planetary Roller Screws & Linear Actuators",
+    "id": "emb-screw",
+    "lastUpdated": "2026-11-12",
+    "layer": "upstream",
+    "localizationDetail": "全球高精度行星滚柱丝杠长期由欧洲少数老牌厂商主导，主要用于航空航天与高端机床；受人形机器人需求拉动，国内汽车精密件与液压龙头及一批创业公司正加速送样与产线爬坡，但批量良率与寿命验证仍处早期。",
+    "name": "行星滚柱丝杠与精密线性传动",
+    "oneLiner": "人形机器人线性关节将电机旋转转化为大推力直线运动的关键件，也是当前单机价值量最高、国产化率最低的硬件瓶颈之一。",
+    "physicsBottleneck": "行星滚柱丝杠通过多根带螺纹的滚柱围绕螺杆公转自转实现线接触传力，承载力远超滚珠丝杠。其制造壁垒在于极小内径深孔的微米级内螺纹磨削（反向式螺母内螺纹极难加工），同时面临超精密螺纹磨床受海外限制与单件加工节拍慢的量产降本矛盾。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源 × 副官核验",
+        "date": "2026-11-12",
+        "id": "sig-20261112-emb-screw-orders",
+        "impact": "纯粹概念炒作标的分流，真正掌握自研磨床/旋风铣降本工艺与头部客户复购的零部件厂商胜出。",
+        "legacy": false,
+        "signal_type": "mass_production_or_design_win",
+        "sourceName": "新浪新闻 / 机器人产业链梳理",
+        "sourceType": "RSS",
+        "sourceUrl": "https://k.sina.cn/article_5953466437_162dab0450670bisph.html",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-12",
+            "name": "新浪新闻 / 机器人产业链梳理",
+            "url": "https://k.sina.cn/article_5953466437_162dab0450670bisph.html"
+          }
+        ],
+        "summary": "产业链深度梳理显示，具备内螺纹高效磨削/旋风铣工艺储备的精密制造企业正从送样转向小批量产线搭建，丝杠加工节拍与寿命一致性成为淘汰赛分水岭。",
+        "title": "行星滚柱丝杠与灵巧手核心零部件迈向产能爬坡与订单兑现分化期",
+        "type": "量产进展"
+      }
+    ],
+    "subSegments": [
+      "反向式行星滚柱丝杠（主流人形方案）",
+      "标准式行星滚柱丝杠",
+      "微型丝杠（灵巧手用）",
+      "高精度内螺纹磨床与旋风铣设备"
+    ],
+    "techBarrier": "极高",
+    "techRoutes": [
+      {
+        "advantage": "精度与表面粗糙度最高，寿命与噪音表现最优",
+        "bottleneck": "高端磨床单台昂贵、加工节拍慢，难以满足百万台级低成本需求",
+        "maturity": "小批量产",
+        "name": "精密螺纹磨削（传统高精度路线）",
+        "principle": "热处理后使用高精度内外螺纹磨床逐件精磨至 C3/C5 级导程精度"
+      },
+      {
+        "advantage": "加工效率提升数倍，是丝杠走向千元级量产的核心降本路径",
+        "bottleneck": "滚压应力变形控制与多头螺纹一致性难度极大",
+        "maturity": "工艺攻坚",
+        "name": "以车代磨 / 旋风铣 + 冷轧/滚压复合工艺",
+        "principle": "通过硬态旋风铣或精密冷轧成型大幅减少精磨余量甚至替代部分磨削"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "黄金切入",
+    "vcThesis": {
+      "focusAngle": "线性关节是人形机器人最确定的高壁垒「卖水人」环节，重点看「工艺创新实现高效降本的丝杠团队」以及「灵巧手用微型丝杠」与「高精度内螺纹磨床」。",
+      "keyMetrics": [
+        "反向式螺母内螺纹加工良率与单件节拍（分钟级）",
+        "额定动载荷下的寿命循环次数与温升/噪音实测",
+        "核心磨床/旋风铣工艺装备的自研或可控程度"
+      ],
+      "redFlags": [
+        "拿普通滚珠丝杠或梯形丝杠混淆行星滚柱丝杠",
+        "仅靠高价进口磨床做手工样品、毫无规模降本工艺路径"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源 × 副官核验",
+      "date": "2026-11-12",
+      "id": "sig-20261112-emb-screw-orders",
+      "impact": "纯粹概念炒作标的分流，真正掌握自研磨床/旋风铣降本工艺与头部客户复购的零部件厂商胜出。",
+      "legacy": false,
+      "nodeId": "emb-screw",
+      "signal_type": "mass_production_or_design_win",
+      "sourceName": "新浪新闻 / 机器人产业链梳理",
+      "sourceType": "RSS",
+      "sourceUrl": "https://k.sina.cn/article_5953466437_162dab0450670bisph.html",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-12",
+          "name": "新浪新闻 / 机器人产业链梳理",
+          "url": "https://k.sina.cn/article_5953466437_162dab0450670bisph.html"
+        }
+      ],
+      "summary": "产业链深度梳理显示，具备内螺纹高效磨削/旋风铣工艺储备的精密制造企业正从送样转向小批量产线搭建，丝杠加工节拍与寿命一致性成为淘汰赛分水岭。",
+      "title": "行星滚柱丝杠与灵巧手核心零部件迈向产能爬坡与订单兑现分化期",
+      "trackId": "embodied-ai-robotics",
+      "type": "量产进展"
+    }
+  ],
+  "trackId": "embodied-ai-robotics",
+  "trackName": "具身智能 / 人形机器人"
+}

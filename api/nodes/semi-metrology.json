@@ -1,0 +1,270 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "中科飞测",
+        "精测电子（上海精测）",
+        "赛腾股份（后道/量测）",
+        "天准科技（参股/布局）"
+      ],
+      "domesticPrivate": [
+        "睿励科学仪器",
+        "东方晶源（电子束）",
+        "御微半导体",
+        "昂坤视觉",
+        "微崇半导体",
+        "长光集智"
+      ],
+      "overseas": [
+        "科磊（KLA，全球绝对霸主）",
+        "应用材料（AMAT，电子束）",
+        "日立高新（Hitachi High-Tech，CD-SEM）",
+        "Onto Innovation",
+        "Camtek"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "深度卡脖子",
+    "downstreamIds": [
+      "semi-fab-line"
+    ],
+    "enName": "Semiconductor Metrology & Inspection",
+    "id": "semi-metrology",
+    "lastUpdated": "2026-11-30",
+    "layer": "midstream",
+    "localizationDetail": "前道量检测是仅次于光刻机的核心卡脖子设备环节，海外巨头 KLA 一家独大占据全球过半份额；国产设备在无图形检测、膜厚量测、部分套刻与先进封装量测上已实现批量出货，但 28nm 及以下有图形明场光学检测与高速电子束仍处于重点攻关期。",
+    "name": "前道量检测设备（明暗场光学 / 电子束 / 套刻）",
+    "oneLiner": "晶圆厂良率爬坡的「CT 机与显微镜」，贯穿光刻、刻蚀、薄膜每道工序后第一时间揪出纳米级缺陷与套刻偏差。",
+    "physicsBottleneck": "量检测设备被称为「小光刻机」：明场缺陷检测需使用极高亮度宽光谱等离子体光源（LDLS）或深紫外激光，在每小时检测数十片晶圆的高速扫描中，从海量背景图形噪声里识别出仅十几纳米的微小缺陷——这要求「顶级深紫外光学系统 + 超精密纳米级运动台 + 高速高信噪比 TDI 图像传感器 + 实时光学仿真与 AI 缺陷分类算法」四重硬壁垒。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源 × 副官核验",
+        "date": "2026-11-30",
+        "id": "sig-20261130-semi-metrology",
+        "impact": "指明早期 VC 在半导体设备整机领域的最高赔率方向：高端明暗场光学/电子束及先进封装 3D 量测。",
+        "legacy": false,
+        "signal_type": "tech_breakthrough",
+        "sourceName": "半导体产业观察 / 今日头条",
+        "sourceType": "RSS",
+        "sourceUrl": "https://www.toutiao.com/article/7713904314313458217/",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-30",
+            "name": "半导体产业观察 / 今日头条",
+            "url": "https://www.toutiao.com/article/7713904314313458217/"
+          }
+        ],
+        "summary": "行业分层盘点显示，国产膜厚量测与无图形检测已率先跨越规模替代门槛，但有图形明暗场光学缺陷检测与电子束 CD-SEM 国产化率仍处个位数深水区。",
+        "title": "国产半导体量检测迈入深水区：膜厚与无图形先行突破，明暗场图形检测仍处低位攻坚",
+        "type": "国产替代"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-29",
+        "id": "sig-20261029-semi-metrology-sec",
+        "impact": "自动关联至「前道量检测设备（明暗场光学 / 电子束 / 套刻）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/klac-20260930.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-29",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/klac-20260930.htm"
+          }
+        ],
+        "summary": "KLA 于 2026-10-29 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "KLA（KLAC）：KLA 季度财报 10-Q（截至 2026-09-30）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-28",
+        "id": "sig-20261028-semi-metrology-sec",
+        "impact": "自动关联至「前道量检测设备（明暗场光学 / 电子束 / 套刻）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000032/klac-20261028.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-28",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000032/klac-20261028.htm"
+          }
+        ],
+        "summary": "KLA 于 2026-10-28 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "KLA（KLAC）：KLA 2027 年第一季度业绩快报",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-06",
+        "id": "sig-20260806-semi-metrology-sec",
+        "impact": "自动关联至「前道量检测设备（明暗场光学 / 电子束 / 套刻）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-06",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm"
+          }
+        ],
+        "summary": "KLA 于 2026-08-06 向美国 SEC 提交 10-K 文件，类型：年报。",
+        "title": "KLA（KLAC）：KLA 年度财报 10-K（截至 2026-06-30）",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "无图形/有图形明场与暗场光学缺陷检测",
+      "光学关键尺寸（OCD）与膜厚量测",
+      "套刻精度量测（Overlay）",
+      "电子束（E-Beam）高分辨复检与量测"
+    ],
+    "techBarrier": "极高",
+    "techRoutes": [
+      {
+        "advantage": "检测速度极快（高吞吐量），覆盖晶圆厂 70% 以上在线监控点",
+        "bottleneck": "受衍射极限限制，28nm 及以下节点对深紫外光源、物镜与算法要求极苛刻",
+        "maturity": "深度卡脖子",
+        "name": "宽光谱明场 / 激光暗场光学缺陷检测",
+        "principle": "利用深紫外光反射/散射干涉图像与相邻 Die 比对，高速筛查晶圆表面微小缺陷"
+      },
+      {
+        "advantage": "分辨率远超光学，可检出隐藏电学缺陷（Voltage Contrast）",
+        "bottleneck": "扫描吞吐量慢，多束电子束（Multi-Beam）与稳定高亮度电子枪壁垒极高",
+        "maturity": "加速替代",
+        "name": "电子束（E-Beam / CD-SEM）检测与复检",
+        "principle": "利用极短波长电子束扫描晶圆，实现亚纳米级分辨率缺陷复检与关键尺寸测量"
+      },
+      {
+        "advantage": "随 2.5D/3D 封装爆发成为高增速新蓝海，海外先发垄断度相对前道较低",
+        "bottleneck": "高分辨微焦点 X 射线源与高速三维重建算法",
+        "maturity": "快速放量",
+        "name": "X 射线 / 声学与 3D 先进封装量测",
+        "principle": "针对 HBM/CoWoS 的 TSV 深孔空洞、微凸块共面性与混合键合内部空隙无损检测"
+      }
+    ],
+    "upstreamIds": [
+      "semi-efem-robot"
+    ],
+    "vcOpportunity": "黄金切入",
+    "vcThesis": {
+      "focusAngle": "前道量检测品类多达二十余种、长尾细分机会丰富，早期 VC 重点布局「明暗场核心子系统、先进封装（HBM/CoWoS）专用 3D/X-Ray 量测、以及掩膜版（Reticle）检测设备」。",
+      "keyMetrics": [
+        "在 12 寸主流晶圆厂产线的实测检出率（Capture Rate）、误报率（Nuisance Rate）与吞吐量（WPH）",
+        "核心光学镜头/光源/电子枪等底层子系统的自主可控度",
+        "拿到晶圆厂正片验证（Golden Tool 对标）后的复购订单数"
+      ],
+      "redFlags": [
+        "用普通工业机器视觉相机拼凑却宣称前道纳米级晶圆检测",
+        "实验室静态单点测得准但产线吞吐量慢十倍、无法上线"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源 × 副官核验",
+      "date": "2026-11-30",
+      "id": "sig-20261130-semi-metrology",
+      "impact": "指明早期 VC 在半导体设备整机领域的最高赔率方向：高端明暗场光学/电子束及先进封装 3D 量测。",
+      "legacy": false,
+      "nodeId": "semi-metrology",
+      "signal_type": "tech_breakthrough",
+      "sourceName": "半导体产业观察 / 今日头条",
+      "sourceType": "RSS",
+      "sourceUrl": "https://www.toutiao.com/article/7713904314313458217/",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-30",
+          "name": "半导体产业观察 / 今日头条",
+          "url": "https://www.toutiao.com/article/7713904314313458217/"
+        }
+      ],
+      "summary": "行业分层盘点显示，国产膜厚量测与无图形检测已率先跨越规模替代门槛，但有图形明暗场光学缺陷检测与电子束 CD-SEM 国产化率仍处个位数深水区。",
+      "title": "国产半导体量检测迈入深水区：膜厚与无图形先行突破，明暗场图形检测仍处低位攻坚",
+      "trackId": "semi-equipment-parts",
+      "type": "国产替代"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-29",
+      "id": "sig-20261029-semi-metrology-sec",
+      "impact": "自动关联至「前道量检测设备（明暗场光学 / 电子束 / 套刻）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-metrology",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/klac-20260930.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-29",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/klac-20260930.htm"
+        }
+      ],
+      "summary": "KLA 于 2026-10-29 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "KLA（KLAC）：KLA 季度财报 10-Q（截至 2026-09-30）",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-28",
+      "id": "sig-20261028-semi-metrology-sec",
+      "impact": "自动关联至「前道量检测设备（明暗场光学 / 电子束 / 套刻）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-metrology",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000032/klac-20261028.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-28",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000032/klac-20261028.htm"
+        }
+      ],
+      "summary": "KLA 于 2026-10-28 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "KLA（KLAC）：KLA 2027 年第一季度业绩快报",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-06",
+      "id": "sig-20260806-semi-metrology-sec",
+      "impact": "自动关联至「前道量检测设备（明暗场光学 / 电子束 / 套刻）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-metrology",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-06",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm"
+        }
+      ],
+      "summary": "KLA 于 2026-08-06 向美国 SEC 提交 10-K 文件，类型：年报。",
+      "title": "KLA（KLAC）：KLA 年度财报 10-K（截至 2026-06-30）",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "semi-equipment-parts",
+  "trackName": "半导体关键设备与核心零部件"
+}

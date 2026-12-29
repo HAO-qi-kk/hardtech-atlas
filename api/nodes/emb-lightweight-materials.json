@@ -1,0 +1,84 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "中研股份（PEEK）",
+        "沃特股份",
+        "金发科技",
+        "宝武镁业",
+        "星源卓镁",
+        "同益中（UHMWPE 腱绳）"
+      ],
+      "domesticPrivate": [
+        "专注连续碳纤热塑性复材自动化成型与机器人特种高分子改性件的新锐企业"
+      ],
+      "overseas": [
+        "威格斯（Victrex）",
+        "索尔维（Syensqo）",
+        "赢创（Evonik）",
+        "东丽（Toray）"
+      ]
+    },
+    "crossLinks": [
+      {
+        "nodeId": "ssm-special-polymer",
+        "reason": "特种工程塑料 PEEK 与高性能复合材料同属高端高分子新材料上游",
+        "trackId": "solid-state-materials"
+      }
+    ],
+    "domesticStatus": "基本自主",
+    "downstreamIds": [
+      "emb-actuator",
+      "emb-humanoid"
+    ],
+    "enName": "Lightweight Robotics Materials (PEEK / CFRP / Mg)",
+    "id": "emb-lightweight-materials",
+    "lastUpdated": "2026-12-24",
+    "layer": "upstream",
+    "localizationDetail": "中国在 PEEK 树脂合成、镁合金压铸与 UHMWPE 高强纤维领域已具备完整的国产供应链，当前竞争焦点在于面向机器人高频冲击工况的改性配方与精密成型工艺。",
+    "name": "具身轻量化特种材料（PEEK / 碳纤 / 镁合金）",
+    "oneLiner": "人形机器人每减重 1 公斤即可显著降低关节扭矩需求并延长续航，推动特种工程塑料与轻质合金加速「以塑代钢、以镁代铝」。",
+    "physicsBottleneck": "机器人轻量化不能牺牲结构刚度与耐磨性——过柔会导致末端定位抖动失准。CF/PEEK 熔点高达 343℃，注塑与模压成型极易出现纤维取向不均和内应力翘曲；半固态镁合金大型一体化压铸则需精准控温防氧化燃烧与气孔缺陷。",
+    "recentSignals": [],
+    "subSegments": [
+      "PEEK 及碳纤维增强 CF/PEEK 结构件与齿轮",
+      "连续碳纤维热塑性复合材料肢体骨架",
+      "半固态压铸镁合金壳体与躯干框架",
+      "超高分子量聚乙烯（UHMWPE）灵巧手腱绳"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "大幅减重、自润滑降噪、耐疲劳与耐高温性能卓越",
+        "bottleneck": "纯树脂单价高昂，高温精密注塑与尺寸公差控制壁垒高",
+        "maturity": "快速导入",
+        "name": "PEEK / CF-PEEK 以塑代钢方案",
+        "principle": "以碳纤增强 PEEK 替代关节齿轮、轴承保持架与轻载连杆金属件"
+      },
+      {
+        "advantage": "比刚度高、减震吸能与电磁屏蔽极佳、适合大批量低成本降本",
+        "bottleneck": "镁合金耐腐蚀表面处理与大型复杂薄壁件良率控制",
+        "maturity": "规模放量",
+        "name": "半固态压铸镁合金框架",
+        "principle": "采用触变成型工艺压铸密度仅铝合金三分之二的镁合金外壳与骨架"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "跨「人形机器人 + 低空 eVTOL + 汽车电驱」三大轻量化赛道的通用材料工艺平台更具投资价值。",
+      "keyMetrics": [
+        "改性复合件的抗冲击韧性、耐磨疲劳寿命与精密尺寸公差",
+        "能否从材料卖粉升级为高附加值精密结构件/特种齿轮交付",
+        "在汽车/机器人/低空 eVTOL 跨行业的通用放量能力"
+      ],
+      "redFlags": [
+        "单纯贸易倒卖通用 PEEK 粒料蹭人形机器人热点",
+        "忽视高昂单价导致的本体厂 BOM 接受度"
+      ]
+    }
+  },
+  "signals": [],
+  "trackId": "embodied-ai-robotics",
+  "trackName": "具身智能 / 人形机器人"
+}

@@ -1,0 +1,349 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "中望软件",
+        "浩辰软件",
+        "索辰科技",
+        "品茗科技",
+        "盈建科"
+      ],
+      "domesticPrivate": [],
+      "overseas": [
+        "达索系统（Dassault Systèmes）",
+        "西门子数字化工业软件（Siemens DISW）",
+        "欧特克（Autodesk）",
+        "Ansys"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "深度卡脖子",
+    "downstreamIds": [
+      "sw-smart-factory"
+    ],
+    "enName": "CAD / CAE Design & Simulation Software",
+    "id": "sw-cad-cae",
+    "lastUpdated": "2026-12-28",
+    "layer": "midstream",
+    "localizationDetail": "国产二维 CAD 已具备较强竞争力并拓展海外市场，三维 CAD 与高端 CAE 仍以海外软件为主，国产厂商在重点行业仿真领域持续突破。",
+    "name": "CAD / CAE 研发设计与仿真软件",
+    "oneLiner": "用于产品二维三维设计的 CAD 软件与用于结构、流体、电磁等物理仿真的 CAE 软件，是工业研发设计的核心工具。",
+    "physicsBottleneck": "三维 CAD 依赖几何内核与约束求解器的稳定性，CAE 依赖物理模型、数值算法与大规模并行求解能力；工业客户的历史数据与使用习惯形成高迁移成本。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-28",
+        "id": "sig-20261228-sw-cad-cae-355",
+        "impact": "自动关联至「CAD / CAE 研发设计与仿真软件」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "XDA Developers",
+        "sourceType": "RSS",
+        "sourceUrl": "https://xda-developers.com/cant-use-cad-so-gave-claude-caliper-measurements-printed-what-it-designed",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-28",
+            "name": "XDA Developers",
+            "url": "https://xda-developers.com/cant-use-cad-so-gave-claude-caliper-measurements-printed-what-it-designed"
+          }
+        ],
+        "summary": "Good enough beats perfect for my mother's plants.",
+        "title": "I can't use CAD, so I gave Claude my caliper measurements and printed what it designed",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-27",
+        "id": "sig-20261227-sw-cad-cae-348",
+        "impact": "自动关联至「CAD / CAE 研发设计与仿真软件」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "钛媒体",
+        "sourceType": "RSS",
+        "sourceUrl": "https://tmtpost.com/8254397.html",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-27",
+            "name": "钛媒体",
+            "url": "https://tmtpost.com/8254397.html"
+          }
+        ],
+        "summary": "北理智车：世界首创车载电磁弹射系统。",
+        "title": "北理智车：世界首创车载电磁弹射系统的技术和应用 | 钛资本航空航天组",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-sw-cad-cae-339",
+        "impact": "自动关联至「CAD / CAE 研发设计与仿真软件」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Hugging Face Daily Papers",
+        "sourceType": "RSS",
+        "sourceUrl": "https://huggingface.co/papers/2612.41332",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "Hugging Face Daily Papers",
+            "url": "https://huggingface.co/papers/2612.41332"
+          }
+        ],
+        "summary": "论文摘要：Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows.",
+        "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-22",
+        "id": "sig-20261222-sw-cad-cae-76",
+        "impact": "自动关联至「CAD / CAE 研发设计与仿真软件」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Semiconductor Engineering",
+        "sourceType": "RSS",
+        "sourceUrl": "https://semiengineering.com/designing-quieter-ships-with-acoustic-simulation-software",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-22",
+            "name": "Semiconductor Engineering",
+            "url": "https://semiengineering.com/designing-quieter-ships-with-acoustic-simulation-software"
+          }
+        ],
+        "summary": "No single computational method can resolve the full frequency spectrum of marine acoustics, so a hybrid of deterministic and statistical methods is essential.",
+        "title": "Designing Quieter Ships With Acoustic Simulation Software",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-27",
+        "id": "sig-20261027-sw-cad-cae-cninfo",
+        "impact": "自动关联至「CAD / CAE 研发设计与仿真软件」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623368.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-27",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623368.PDF"
+          }
+        ],
+        "summary": "中望软件（688083）于 2026-10-27 在巨潮资讯披露公告，类型：季报。",
+        "title": "中望软件：2026年第三季度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-15",
+        "id": "sig-20260815-sw-cad-cae-cninfo",
+        "impact": "自动关联至「CAD / CAE 研发设计与仿真软件」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-15/1225475393.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-15",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-15/1225475393.PDF"
+          }
+        ],
+        "summary": "中望软件（688083）于 2026-08-15 在巨潮资讯披露公告，类型：半年报。",
+        "title": "中望软件：2026年半年度报告",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "二维 CAD",
+      "三维 CAD 与几何内核",
+      "CAE 仿真（结构 / 流体 / 电磁）",
+      "建筑与工程设计软件"
+    ],
+    "techBarrier": "极高",
+    "techRoutes": [
+      {
+        "advantage": "普及度高、替换难度较低",
+        "bottleneck": "功能同质化",
+        "maturity": "加速替代",
+        "name": "二维 CAD",
+        "principle": "以二维图纸完成工程设计"
+      },
+      {
+        "advantage": "支持复杂产品设计",
+        "bottleneck": "内核稳定性与大型装配性能",
+        "maturity": "国产突破期",
+        "name": "三维 CAD 与几何建模内核",
+        "principle": "基于几何内核进行参数化三维建模"
+      },
+      {
+        "advantage": "减少物理试验成本",
+        "bottleneck": "求解器精度与行业验证",
+        "maturity": "国产突破期",
+        "name": "多物理场 CAE 仿真",
+        "principle": "用数值方法求解结构、流体、电磁等物理方程"
+      }
+    ],
+    "upstreamIds": [
+      "sw-eda-ip"
+    ],
+    "vcOpportunity": "黄金切入",
+    "vcThesis": {
+      "focusAngle": "关注三维几何内核、CAE 求解器与行业专用仿真软件。",
+      "keyMetrics": [
+        "几何内核自主程度",
+        "大型装配与复杂仿真案例",
+        "工业客户付费与续约"
+      ],
+      "redFlags": [
+        "基于开源内核却宣称完全自主",
+        "缺乏行业验证案例"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-sw-cad-cae-355",
+      "impact": "自动关联至「CAD / CAE 研发设计与仿真软件」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-cad-cae",
+      "sourceName": "XDA Developers",
+      "sourceType": "RSS",
+      "sourceUrl": "https://xda-developers.com/cant-use-cad-so-gave-claude-caliper-measurements-printed-what-it-designed",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "XDA Developers",
+          "url": "https://xda-developers.com/cant-use-cad-so-gave-claude-caliper-measurements-printed-what-it-designed"
+        }
+      ],
+      "summary": "Good enough beats perfect for my mother's plants.",
+      "title": "I can't use CAD, so I gave Claude my caliper measurements and printed what it designed",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-27",
+      "id": "sig-20261227-sw-cad-cae-348",
+      "impact": "自动关联至「CAD / CAE 研发设计与仿真软件」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-cad-cae",
+      "sourceName": "钛媒体",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tmtpost.com/8254397.html",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-27",
+          "name": "钛媒体",
+          "url": "https://tmtpost.com/8254397.html"
+        }
+      ],
+      "summary": "北理智车：世界首创车载电磁弹射系统。",
+      "title": "北理智车：世界首创车载电磁弹射系统的技术和应用 | 钛资本航空航天组",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-sw-cad-cae-339",
+      "impact": "自动关联至「CAD / CAE 研发设计与仿真软件」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-cad-cae",
+      "sourceName": "Hugging Face Daily Papers",
+      "sourceType": "RSS",
+      "sourceUrl": "https://huggingface.co/papers/2612.41332",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.41332"
+        }
+      ],
+      "summary": "论文摘要：Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows.",
+      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-22",
+      "id": "sig-20261222-sw-cad-cae-76",
+      "impact": "自动关联至「CAD / CAE 研发设计与仿真软件」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-cad-cae",
+      "sourceName": "Semiconductor Engineering",
+      "sourceType": "RSS",
+      "sourceUrl": "https://semiengineering.com/designing-quieter-ships-with-acoustic-simulation-software",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-22",
+          "name": "Semiconductor Engineering",
+          "url": "https://semiengineering.com/designing-quieter-ships-with-acoustic-simulation-software"
+        }
+      ],
+      "summary": "No single computational method can resolve the full frequency spectrum of marine acoustics, so a hybrid of deterministic and statistical methods is essential.",
+      "title": "Designing Quieter Ships With Acoustic Simulation Software",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-27",
+      "id": "sig-20261027-sw-cad-cae-cninfo",
+      "impact": "自动关联至「CAD / CAE 研发设计与仿真软件」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "sw-cad-cae",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623368.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-27",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623368.PDF"
+        }
+      ],
+      "summary": "中望软件（688083）于 2026-10-27 在巨潮资讯披露公告，类型：季报。",
+      "title": "中望软件：2026年第三季度报告",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-15",
+      "id": "sig-20260815-sw-cad-cae-cninfo",
+      "impact": "自动关联至「CAD / CAE 研发设计与仿真软件」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "sw-cad-cae",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-15/1225475393.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-15",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-15/1225475393.PDF"
+        }
+      ],
+      "summary": "中望软件（688083）于 2026-08-15 在巨潮资讯披露公告，类型：半年报。",
+      "title": "中望软件：2026年半年度报告",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "industrial-software-eda",
+  "trackName": "工业软件与 EDA / 基础软件"
+}

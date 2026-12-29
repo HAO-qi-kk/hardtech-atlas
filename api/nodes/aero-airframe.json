@@ -1,0 +1,90 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "中航西飞",
+        "中航沈飞",
+        "中航成飞",
+        "洪都航空",
+        "中直股份",
+        "爱乐达",
+        "迈信林",
+        "北摩高科",
+        "炼石航空",
+        "江航装备"
+      ],
+      "domesticPrivate": [],
+      "overseas": [
+        "波音（Boeing）",
+        "空客（Airbus）",
+        "势必锐航空系统（Spirit AeroSystems）"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "aero-lowalt"
+    ],
+    "enName": "Airframes & Aerostructures",
+    "id": "aero-airframe",
+    "lastUpdated": "2026-12-25",
+    "layer": "midstream",
+    "localizationDetail": "国产干线与支线客机已投入商业运营，机体大部件与精密结构件形成较完整的国内配套体系；民用飞机批产爬坡与供应链效率仍是关注重点。",
+    "name": "飞机机体与航空结构件",
+    "oneLiner": "民用与军用飞机、直升机的整机总装，以及机身、机翼、起落架等大部件与精密结构件制造。",
+    "physicsBottleneck": "机体结构需在轻量化前提下满足疲劳、损伤容限与鸟撞等安全要求，大型整体结构件的加工变形控制与装配精度决定批产质量。",
+    "recentSignals": [],
+    "subSegments": [
+      "干线 / 支线飞机与直升机总装",
+      "机身机翼大部件",
+      "航空精密机加结构件",
+      "起落架与刹车系统"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "工艺成熟、维修性好",
+        "bottleneck": "减重空间有限",
+        "maturity": "成熟量产",
+        "name": "金属机体结构",
+        "principle": "铝合金与钛合金零件铆接或焊接装配"
+      },
+      {
+        "advantage": "减重明显、耐疲劳",
+        "bottleneck": "制造成本与损伤检测要求高",
+        "maturity": "快速放量",
+        "name": "复合材料机体结构",
+        "principle": "碳纤维复材整体成形制造机身机翼"
+      },
+      {
+        "advantage": "零件数量少、结构效率高",
+        "bottleneck": "材料利用率低、加工变形控制难",
+        "maturity": "成熟量产",
+        "name": "大型整体机加结构件",
+        "principle": "从整体毛坯数控加工出整体框梁"
+      }
+    ],
+    "upstreamIds": [
+      "aero-superalloy",
+      "aero-composites",
+      "aero-avionics",
+      "aero-engine"
+    ],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "关注民机批产带来的结构件、起落架与刹车系统等配套机会。",
+      "keyMetrics": [
+        "主机厂批产交付节奏",
+        "结构件加工合格率与交付准时率",
+        "单一客户依赖度"
+      ],
+      "redFlags": [
+        "过度依赖单一型号订单",
+        "缺乏航空质量体系与特种工艺认证"
+      ]
+    }
+  },
+  "signals": [],
+  "trackId": "aerospace-commercial",
+  "trackName": "商业航天与航空装备"
+}

@@ -1,0 +1,479 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "英维克",
+        "申菱环境",
+        "曙光数创",
+        "高澜股份",
+        "同飞股份"
+      ],
+      "domesticPrivate": [
+        "兰洋科技",
+        "专注高可靠磁力屏蔽泵与精密板式换热器的上游核心部件厂"
+      ],
+      "overseas": [
+        "Vertiv（维谛）",
+        "Schneider（施耐德）",
+        "Motivair",
+        "CoolIT",
+        "nVent"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "lco-dc-system"
+    ],
+    "enName": "Coolant Distribution Unit (CDU)",
+    "id": "lco-cdu",
+    "lastUpdated": "2026-11-20",
+    "layer": "midstream",
+    "localizationDetail": "国内精密温控厂商在 CDU 整机集成与控制算法上已具备较强竞争力并在国内智算中心广泛落地；但在海外超大规模数据中心认证壁垒及上游高可靠屏蔽泵、精密传感器方面仍存在国产替代空间。",
+    "name": "CDU（冷却液分配单元）与二次侧循环系统",
+    "oneLiner": "液冷系统的「心脏」，隔离机房一次侧与服务器二次侧水质，精准控制流量、压差、温度与露点防凝露。",
+    "physicsBottleneck": "CDU 必须在连续多年 7×24 小时不间断运行中实现零泄漏、无颗粒污染（微米级过滤防止堵塞冷板微通道），同时在 AI 负载瞬间从空载跃升至满载时通过精准泵速与阀门控制避免压力冲击与管路凝露。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源 × 副官核验",
+        "date": "2026-11-20",
+        "id": "sig-20261120-lco-cdu-4mw",
+        "impact": "兆瓦级 CDU 放量同步拉高对上游大流量无泄漏屏蔽泵、板式换热器与高密盲插 UQD 快接头的可靠性门槛。",
+        "legacy": true,
+        "sourceName": "浪潮信息官网新闻",
+        "sourceType": "RSS",
+        "sourceUrl": "https://www.ieisystem.com/about/news/23977.html",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-20",
+            "name": "浪潮信息官网新闻",
+            "url": "https://www.ieisystem.com/about/news/23977.html"
+          }
+        ],
+        "summary": "浪潮信息公开推出 4MW 级列间液冷 CDU，单台可同时支撑 18 个高密超节点整机柜散热，标志国内智算中心液冷基础设施全面迈向兆瓦级集群化。",
+        "title": "国内主流服务器厂发布 4MW 级超大功率液冷 CDU，支撑 18 柜超节点集群",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-13",
+        "id": "sig-20261113-lco-cdu-sec",
+        "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026073564/vrt-20261113.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-13",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026073564/vrt-20261113.htm"
+          }
+        ],
+        "summary": "Vertiv 于 2026-11-13 向美国 SEC 提交 8-K 文件，类型：监管披露。",
+        "title": "Vertiv（VRT）：Vertiv 监管披露 · Vertiv Declares Quarterly Dividend",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-28",
+        "id": "sig-20261028-lco-cdu-sec",
+        "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067707/vrt-20261028.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-28",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067707/vrt-20261028.htm"
+          }
+        ],
+        "summary": "Vertiv 于 2026-10-28 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "Vertiv（VRT）：Vertiv 2026 年第三季度业绩快报 · Vertiv Reports Strong Third Quarter 2026 with Net Sales Growth of 61%, Organic Orders Growth over 100% a",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-28",
+        "id": "sig-20261028-lco-cdu-sec-2",
+        "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/vrt-20260930.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-28",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/vrt-20260930.htm"
+          }
+        ],
+        "summary": "Vertiv 于 2026-10-28 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "Vertiv（VRT）：Vertiv 季度财报 10-Q（截至 2026-09-30）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-27",
+        "id": "sig-20261027-lco-cdu-cninfo",
+        "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225631920.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-27",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225631920.PDF"
+          }
+        ],
+        "summary": "曙光数创（920808）于 2026-10-27 在巨潮资讯披露公告，类型：季报。",
+        "title": "曙光数创：2026年三季度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-27",
+        "id": "sig-20261027-lco-cdu-sec",
+        "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067393/vrt-20261027.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-27",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067393/vrt-20261027.htm"
+          }
+        ],
+        "summary": "Vertiv 于 2026-10-27 向美国 SEC 提交 8-K 文件，类型：并购/资产处置。",
+        "title": "Vertiv（VRT）：Vertiv 并购/资产交易公告 · Vertiv Completes Acquisition of UtilityInnovation Group",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-15",
+        "id": "sig-20261015-lco-cdu-cninfo",
+        "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225607315.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-15",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225607315.PDF"
+          }
+        ],
+        "summary": "曙光数创（920808）于 2026-10-15 在巨潮资讯披露公告，类型：扩产/投资。",
+        "title": "曙光数创：对外投资暨关联交易的公告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-25",
+        "id": "sig-20260825-lco-cdu-cninfo",
+        "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225507628.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-25",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225507628.PDF"
+          }
+        ],
+        "summary": "曙光数创（920808）于 2026-08-25 在巨潮资讯披露公告，类型：半年报。",
+        "title": "曙光数创：2026年半年度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-04-24",
+        "id": "sig-20260424-lco-cdu-cninfo",
+        "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225197148.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-04-24",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225197148.PDF"
+          }
+        ],
+        "summary": "曙光数创（920808）于 2026-04-24 在巨潮资讯披露公告，类型：季报。",
+        "title": "曙光数创：2026年一季度报告",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "机柜式 In-Rack CDU（100kW–300kW）",
+      "列间式 In-Row CDU（600kW–2MW+）",
+      "高效板式换热器与磁力/屏蔽循环泵",
+      "智能群控与漏液检测系统"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "散热能力最强（单台可达 MW 级），PUE 表现最优",
+        "bottleneck": "需要数据中心机房具备完善的冷冻水管网基础设施",
+        "maturity": "主流规模量产",
+        "name": "液-液式 CDU（L2L）",
+        "principle": "二次侧冷却液通过板式换热器将热量传递给机房冷冻水一次侧"
+      },
+      {
+        "advantage": "无需改造机房水路，适合老旧风冷机房快速部署小规模液冷算力",
+        "bottleneck": "单机柜散热上限受机房空调制约，整体能效不及 L2L",
+        "maturity": "成熟过渡",
+        "name": "液-风式 CDU（L2A）",
+        "principle": "二次侧冷却液经机柜自带散热排与风机将热量排至机房空气中"
+      }
+    ],
+    "upstreamIds": [
+      "lco-coolant",
+      "lco-uqd-manifold"
+    ],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "CDU 整机已被精密空调上市公司卡位，早期 VC 更适合切入上游「高可靠无泄漏磁力/屏蔽泵、高精度流量/压差/露点传感器及精密过滤模块」。",
+      "keyMetrics": [
+        "换热效率、冗余切换无扰动能力与 MTBF 可靠性记录",
+        "过滤精度（能否稳定拦截 25–50 微米颗粒）",
+        "头部云厂商或液冷整机柜厂的批量交付案例"
+      ],
+      "redFlags": [
+        "拼装外购工业水泵与普通换热器，缺乏洁净度与可靠性验证",
+        "只做低毛利机房工程安装、无标准化产品"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源 × 副官核验",
+      "date": "2026-11-20",
+      "id": "sig-20261120-lco-cdu-4mw",
+      "impact": "兆瓦级 CDU 放量同步拉高对上游大流量无泄漏屏蔽泵、板式换热器与高密盲插 UQD 快接头的可靠性门槛。",
+      "legacy": true,
+      "nodeId": "lco-cdu",
+      "sourceName": "浪潮信息官网新闻",
+      "sourceType": "RSS",
+      "sourceUrl": "https://www.ieisystem.com/about/news/23977.html",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-20",
+          "name": "浪潮信息官网新闻",
+          "url": "https://www.ieisystem.com/about/news/23977.html"
+        }
+      ],
+      "summary": "浪潮信息公开推出 4MW 级列间液冷 CDU，单台可同时支撑 18 个高密超节点整机柜散热，标志国内智算中心液冷基础设施全面迈向兆瓦级集群化。",
+      "title": "国内主流服务器厂发布 4MW 级超大功率液冷 CDU，支撑 18 柜超节点集群",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-13",
+      "id": "sig-20261113-lco-cdu-sec",
+      "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "lco-cdu",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026073564/vrt-20261113.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-13",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026073564/vrt-20261113.htm"
+        }
+      ],
+      "summary": "Vertiv 于 2026-11-13 向美国 SEC 提交 8-K 文件，类型：监管披露。",
+      "title": "Vertiv（VRT）：Vertiv 监管披露 · Vertiv Declares Quarterly Dividend",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-28",
+      "id": "sig-20261028-lco-cdu-sec-2",
+      "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "lco-cdu",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/vrt-20260930.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-28",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/vrt-20260930.htm"
+        }
+      ],
+      "summary": "Vertiv 于 2026-10-28 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Vertiv（VRT）：Vertiv 季度财报 10-Q（截至 2026-09-30）",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-28",
+      "id": "sig-20261028-lco-cdu-sec",
+      "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "lco-cdu",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067707/vrt-20261028.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-28",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067707/vrt-20261028.htm"
+        }
+      ],
+      "summary": "Vertiv 于 2026-10-28 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Vertiv（VRT）：Vertiv 2026 年第三季度业绩快报 · Vertiv Reports Strong Third Quarter 2026 with Net Sales Growth of 61%, Organic Orders Growth over 100% a",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-27",
+      "id": "sig-20261027-lco-cdu-sec",
+      "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "lco-cdu",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067393/vrt-20261027.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-27",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067393/vrt-20261027.htm"
+        }
+      ],
+      "summary": "Vertiv 于 2026-10-27 向美国 SEC 提交 8-K 文件，类型：并购/资产处置。",
+      "title": "Vertiv（VRT）：Vertiv 并购/资产交易公告 · Vertiv Completes Acquisition of UtilityInnovation Group",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-27",
+      "id": "sig-20261027-lco-cdu-cninfo",
+      "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "lco-cdu",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225631920.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-27",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225631920.PDF"
+        }
+      ],
+      "summary": "曙光数创（920808）于 2026-10-27 在巨潮资讯披露公告，类型：季报。",
+      "title": "曙光数创：2026年三季度报告",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-15",
+      "id": "sig-20261015-lco-cdu-cninfo",
+      "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "lco-cdu",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225607315.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-15",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225607315.PDF"
+        }
+      ],
+      "summary": "曙光数创（920808）于 2026-10-15 在巨潮资讯披露公告，类型：扩产/投资。",
+      "title": "曙光数创：对外投资暨关联交易的公告",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-25",
+      "id": "sig-20260825-lco-cdu-cninfo",
+      "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "lco-cdu",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225507628.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-25",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225507628.PDF"
+        }
+      ],
+      "summary": "曙光数创（920808）于 2026-08-25 在巨潮资讯披露公告，类型：半年报。",
+      "title": "曙光数创：2026年半年度报告",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-04-24",
+      "id": "sig-20260424-lco-cdu-cninfo",
+      "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "lco-cdu",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225197148.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-04-24",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225197148.PDF"
+        }
+      ],
+      "summary": "曙光数创（920808）于 2026-04-24 在巨潮资讯披露公告，类型：季报。",
+      "title": "曙光数创：2026年一季度报告",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "liquid-cooling-optics",
+  "trackName": "数据中心液冷与高速光互联"
+}

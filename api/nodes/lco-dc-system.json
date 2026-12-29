@@ -1,0 +1,173 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "英维克",
+        "润泽科技",
+        "万国数据",
+        "世纪互联",
+        "曙光数创",
+        "浪潮信息"
+      ],
+      "domesticPrivate": [
+        "秦淮数据",
+        "合盈数据",
+        "各类区域算力中心集成服务商"
+      ],
+      "overseas": [
+        "Equinix",
+        "Digital Realty",
+        "Vertiv",
+        "Schneider Electric"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "基本自主",
+    "downstreamIds": [],
+    "enName": "AI Data Center Liquid Cooling & Optical Network",
+    "id": "lco-dc-system",
+    "lastUpdated": "2026-12-24",
+    "layer": "downstream",
+    "localizationDetail": "中国在大型智算中心工程建设、预制模块化交付与液冷大规模部署经验上处于全球第一梯队。",
+    "name": "智算中心液冷系统与光网络集成",
+    "oneLiner": "面向万卡级智算集群的机电液一体化底座交付，核心考核指标是极限 PUE、零漏液可靠运行与高网络有效利用率。",
+    "physicsBottleneck": "智算中心单机柜功耗从传统 5–10kW 跳升至 40–120kW+，且 AI 训练负载存在秒级剧烈波动，对整座机房的冷源响应速度、配电变压器冲击耐受以及大规模光链路故障自动切换提出系统级挑战。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-30",
+        "id": "sig-20261030-lco-dc-system-sec",
+        "impact": "自动关联至「智算中心液冷系统与光网络集成」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-30",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+          }
+        ],
+        "summary": "Amazon 于 2026-10-30 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "Amazon（AMZN）：Amazon 季度财报 10-Q（截至 2026-09-30）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-29",
+        "id": "sig-20261029-lco-dc-system-sec",
+        "impact": "自动关联至「智算中心液冷系统与光网络集成」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20261029.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-29",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20261029.htm"
+          }
+        ],
+        "summary": "Amazon 于 2026-10-29 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "Amazon（AMZN）：Amazon 2026 年第三季度业绩快报 · AMAZON.COM ANNOUNCES THIRD QUARTER RESULTS",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "一次侧冷塔/干冷器与二次侧管网",
+      "模块化预制液冷智算方舱",
+      "无阻塞 Clos 光网络与 OCS 光交换部署",
+      "DCIM 智能热管理与能效调度"
+    ],
+    "techBarrier": "中",
+    "techRoutes": [
+      {
+        "advantage": "改造成本与技术风险最可控，适配当前绝大多数新建智算中心",
+        "bottleneck": "需同时维护风冷与液冷两套冷源系统",
+        "maturity": "绝对主流",
+        "name": "风液混合智算中心架构",
+        "principle": "核心计算节点采用冷板液冷，存储/交换与残余热量由精密空调风冷承担"
+      },
+      {
+        "advantage": "交付周期缩短一半，PUE 可压降至 1.15 以下",
+        "bottleneck": "前期定制化程度高，需与云厂/算力租赁商深度绑定",
+        "maturity": "快速推广",
+        "name": "全液冷预制模块化数据中心",
+        "principle": "在工厂完成供电、液冷 CDU、管路与机柜预集成，现场快速拼装"
+      }
+    ],
+    "upstreamIds": [
+      "lco-coldplate",
+      "lco-cdu",
+      "lco-immersion",
+      "lco-optical-module",
+      "lco-silicon-cpo"
+    ],
+    "vcOpportunity": "巨头红海",
+    "vcThesis": {
+      "focusAngle": "下游机房建设偏重资产基础设施投资，早期硬科技 VC 应聚焦「OCS 全光交换机、AI 机房实时能效/热场优化软件及漏液智能监测传感」。",
+      "keyMetrics": [
+        "实测运行 PUE/WUE 与满载稳定性记录",
+        "标准化预制模块占比（而非纯非标工程施工）",
+        "下游大客户长期算力托管锁定率"
+      ],
+      "redFlags": [
+        "重资产借债建机房却无锁定大客户（易沦为低上架率资产包袱）",
+        "纯工程总包属性、应收账款极高"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-30",
+      "id": "sig-20261030-lco-dc-system-sec",
+      "impact": "自动关联至「智算中心液冷系统与光网络集成」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "lco-dc-system",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-30",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+        }
+      ],
+      "summary": "Amazon 于 2026-10-30 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Amazon（AMZN）：Amazon 季度财报 10-Q（截至 2026-09-30）",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-29",
+      "id": "sig-20261029-lco-dc-system-sec",
+      "impact": "自动关联至「智算中心液冷系统与光网络集成」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "lco-dc-system",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20261029.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-29",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20261029.htm"
+        }
+      ],
+      "summary": "Amazon 于 2026-10-29 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Amazon（AMZN）：Amazon 2026 年第三季度业绩快报 · AMAZON.COM ANNOUNCES THIRD QUARTER RESULTS",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "liquid-cooling-optics",
+  "trackName": "数据中心液冷与高速光互联"
+}

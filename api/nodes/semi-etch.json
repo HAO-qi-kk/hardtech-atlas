@@ -1,0 +1,395 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "中微公司",
+        "北方华创",
+        "屹唐股份（干法去胶/刻蚀）"
+      ],
+      "domesticPrivate": [
+        "聚焦先进封装深硅刻蚀（TSV）、原子层刻蚀（ALE）及腔室核心耗材（硅电极/碳化硅环）的企业"
+      ],
+      "overseas": [
+        "泛林半导体（Lam Research）",
+        "东京电子（TEL）",
+        "应用材料（AMAT）"
+      ]
+    },
+    "crossLinks": [
+      {
+        "nodeId": "ai-hbm",
+        "reason": "HBM 的 TSV 硅通孔与 3D NAND 超高层堆叠极度依赖高深宽比刻蚀机",
+        "trackId": "ai-server-packaging"
+      }
+    ],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "semi-fab-line"
+    ],
+    "enName": "Etch Equipment (CCP / ICP / ALE)",
+    "id": "semi-etch",
+    "lastUpdated": "2026-12-14",
+    "layer": "midstream",
+    "localizationDetail": "刻蚀设备是国产前道半导体设备中突破最显著、竞争力最强的品类之一，国内双雄（中微、北方华创）已全面覆盖从成熟制程到先进制程的绝大多数 CCP/ICP 工艺，但在极高深宽比低温刻蚀等尖端环节仍在持续爬坡。",
+    "name": "刻蚀设备（CCP 介质 / ICP 硅与金属刻蚀）",
+    "oneLiner": "利用等离子体在晶圆表面按光刻图形雕琢出纳米级三维微结构，是前道晶圆厂价值量占比最高的核心工艺设备之一。",
+    "physicsBottleneck": "3D NAND 堆叠迈向 300 层以上、逻辑制程迈向 GAA 环绕栅极，要求刻蚀出深宽比超过 60:1 甚至 100:1 的极深微孔且孔壁垂直不弯曲、底部不偏移；这依赖超高功率双频/多频脉冲射频电源控制离子能量、极低温（-60℃ 以下）静电吸盘控温，以及全腔室零颗粒耐氟等离子体腐蚀材料。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源 × 副官核验",
+        "date": "2026-12-14",
+        "id": "sig-20261214-semi-tsv",
+        "impact": "强化国产刻蚀、薄膜混合键合及上游射频电源/ESC/干泵的本土晶圆厂刚性替代逻辑。",
+        "legacy": false,
+        "signal_type": "policy",
+        "sourceName": "电子创新网",
+        "sourceType": "RSS",
+        "sourceUrl": "https://www.eetrend.com/content/2026-12/1c60fa28-dc14-4761-b289-bacf2132f4a2-100606619.html",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-14",
+            "name": "电子创新网",
+            "url": "https://www.eetrend.com/content/2026-12/1c60fa28-dc14-4761-b289-bacf2132f4a2-100606619.html"
+          }
+        ],
+        "summary": "产业报道指出，围绕 HBM 与 3D 封装的 TSV 深孔刻蚀、混合键合及热压键合设备国产化进程提速，国内龙头高深宽比刻蚀机与 CMP 设备在头部存储产线持续斩获复购。",
+        "title": "先进封装 TSV 刻蚀与混合键合设备面临新管制预期，国产设备加速获重复订单",
+        "type": "国产替代"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-05",
+        "id": "sig-20261105-semi-etch-sec",
+        "impact": "自动关联至「刻蚀设备（CCP 介质 / ICP 硅与金属刻蚀）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000057/lrcx-20261103.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-05",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000057/lrcx-20261103.htm"
+          }
+        ],
+        "summary": "Lam Research 于 2026-11-05 向美国 SEC 提交 8-K 文件，类型：回购。",
+        "title": "Lam Research（LRCX）：Lam Research 年度股东大会投票结果；董事会批准股票回购与季度股息",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-31",
+        "id": "sig-20261031-semi-etch-cninfo",
+        "impact": "自动关联至「刻蚀设备（CCP 介质 / ICP 硅与金属刻蚀）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225742273.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-31",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225742273.PDF"
+          }
+        ],
+        "summary": "中微公司（688012）于 2026-10-31 在巨潮资讯披露公告，类型：季报。",
+        "title": "中微公司：2026年第三季度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-22",
+        "id": "sig-20261022-semi-etch-sec",
+        "impact": "自动关联至「刻蚀设备（CCP 介质 / ICP 硅与金属刻蚀）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-22",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm"
+          }
+        ],
+        "summary": "Lam Research 于 2026-10-22 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "Lam Research（LRCX）：Lam Research 季度财报 10-Q（截至 2026-09-27）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-21",
+        "id": "sig-20261021-semi-etch-sec",
+        "impact": "自动关联至「刻蚀设备（CCP 介质 / ICP 硅与金属刻蚀）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000052/lrcx-20261021.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-21",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000052/lrcx-20261021.htm"
+          }
+        ],
+        "summary": "Lam Research 于 2026-10-21 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "Lam Research（LRCX）：Lam Research 季度业绩快报 · Lam Research Corporation Reports Financial Results for the Quarter Ended",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-13",
+        "id": "sig-20261013-semi-etch-cninfo",
+        "impact": "自动关联至「刻蚀设备（CCP 介质 / ICP 硅与金属刻蚀）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-13/1225601964.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-13",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-13/1225601964.PDF"
+          }
+        ],
+        "summary": "中微公司（688012）于 2026-10-13 在巨潮资讯披露公告，类型：扩产/投资。",
+        "title": "中微公司：关于公司对外投资暨关联交易的公告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-07",
+        "id": "sig-20260807-semi-etch-sec",
+        "impact": "自动关联至「刻蚀设备（CCP 介质 / ICP 硅与金属刻蚀）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-07",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm"
+          }
+        ],
+        "summary": "Lam Research 于 2026-08-07 向美国 SEC 提交 10-K 文件，类型：年报。",
+        "title": "Lam Research（LRCX）：Lam Research 年度财报 10-K（截至 2026-06-28）",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "电容耦合等离子体（CCP，介质/高深宽比刻蚀）",
+      "电感耦合等离子体（ICP，硅/金属/多晶硅刻蚀）",
+      "原子层刻蚀（ALE）",
+      "TSV 硅通孔深硅刻蚀（先进封装）"
+    ],
+    "techBarrier": "极高",
+    "techRoutes": [
+      {
+        "advantage": "各向异性极强，是 3D NAND 通道孔与 DRAM 电容孔核心装备",
+        "bottleneck": "极高射频功率下的腔体电弧抑制与边缘晶圆良率均一性",
+        "maturity": "国产强势追赶",
+        "name": "CCP 介质刻蚀（极高深宽比 HARC）",
+        "principle": "上下电极形成高能离子轰击，专攻氧化硅/氮化硅等硬质介质层深孔刻蚀"
+      },
+      {
+        "advantage": "对衬底损伤极小、选择比极高，适配先进逻辑 GAA 与精密栅极刻蚀",
+        "bottleneck": "多气体快速脉冲切换控制与极高吞吐量平衡",
+        "maturity": "加速替代",
+        "name": "ICP 硅/金属刻蚀与原子层刻蚀（ALE）",
+        "principle": "顶部线圈感应产生高密度低能等离子体，ALE 则通过自限制化学反应实现单原子层去除"
+      }
+    ],
+    "upstreamIds": [
+      "semi-efem-robot",
+      "semi-vacuum-pump",
+      "semi-rf-power",
+      "semi-esc-mfc"
+    ],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "整机格局已由双雄锁定，早期 VC 的黄金机会全在「刻蚀机上游耗材与关键部件」：高功率脉冲射频电源、低温 ESC 静电吸盘、CVD 碳化硅环及耐等离子体喷涂（Y2O3 等）。",
+      "keyMetrics": [
+        "关键工艺（如 60:1+ 深宽比或 GAA 选择比）的晶圆厂重复订单（Repeat Order）",
+        "上游刻蚀腔室耗材（高纯单晶硅环、CVD 碳化硅聚焦环、耐腐蚀涂层）的产线寿命验证"
+      ],
+      "redFlags": [
+        "早期创业公司再从零做常规 CCP/ICP 整机与千亿龙头硬拼",
+        "仅做低端 LED/光伏刻蚀冒充先进集成电路刻蚀"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源 × 副官核验",
+      "date": "2026-12-14",
+      "id": "sig-20261214-semi-tsv",
+      "impact": "强化国产刻蚀、薄膜混合键合及上游射频电源/ESC/干泵的本土晶圆厂刚性替代逻辑。",
+      "legacy": false,
+      "nodeId": "semi-etch",
+      "signal_type": "policy",
+      "sourceName": "电子创新网",
+      "sourceType": "RSS",
+      "sourceUrl": "https://www.eetrend.com/content/2026-12/1c60fa28-dc14-4761-b289-bacf2132f4a2-100606619.html",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-14",
+          "name": "电子创新网",
+          "url": "https://www.eetrend.com/content/2026-12/1c60fa28-dc14-4761-b289-bacf2132f4a2-100606619.html"
+        }
+      ],
+      "summary": "产业报道指出，围绕 HBM 与 3D 封装的 TSV 深孔刻蚀、混合键合及热压键合设备国产化进程提速，国内龙头高深宽比刻蚀机与 CMP 设备在头部存储产线持续斩获复购。",
+      "title": "先进封装 TSV 刻蚀与混合键合设备面临新管制预期，国产设备加速获重复订单",
+      "trackId": "semi-equipment-parts",
+      "type": "国产替代"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-05",
+      "id": "sig-20261105-semi-etch-sec",
+      "impact": "自动关联至「刻蚀设备（CCP 介质 / ICP 硅与金属刻蚀）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-etch",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000057/lrcx-20261103.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-05",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000057/lrcx-20261103.htm"
+        }
+      ],
+      "summary": "Lam Research 于 2026-11-05 向美国 SEC 提交 8-K 文件，类型：回购。",
+      "title": "Lam Research（LRCX）：Lam Research 年度股东大会投票结果；董事会批准股票回购与季度股息",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-31",
+      "id": "sig-20261031-semi-etch-cninfo",
+      "impact": "自动关联至「刻蚀设备（CCP 介质 / ICP 硅与金属刻蚀）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "semi-etch",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225742273.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-31",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225742273.PDF"
+        }
+      ],
+      "summary": "中微公司（688012）于 2026-10-31 在巨潮资讯披露公告，类型：季报。",
+      "title": "中微公司：2026年第三季度报告",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-22",
+      "id": "sig-20261022-semi-etch-sec",
+      "impact": "自动关联至「刻蚀设备（CCP 介质 / ICP 硅与金属刻蚀）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-etch",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-22",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm"
+        }
+      ],
+      "summary": "Lam Research 于 2026-10-22 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Lam Research（LRCX）：Lam Research 季度财报 10-Q（截至 2026-09-27）",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-21",
+      "id": "sig-20261021-semi-etch-sec",
+      "impact": "自动关联至「刻蚀设备（CCP 介质 / ICP 硅与金属刻蚀）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-etch",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000052/lrcx-20261021.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-21",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000052/lrcx-20261021.htm"
+        }
+      ],
+      "summary": "Lam Research 于 2026-10-21 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Lam Research（LRCX）：Lam Research 季度业绩快报 · Lam Research Corporation Reports Financial Results for the Quarter Ended",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-13",
+      "id": "sig-20261013-semi-etch-cninfo",
+      "impact": "自动关联至「刻蚀设备（CCP 介质 / ICP 硅与金属刻蚀）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "semi-etch",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-13/1225601964.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-13",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-13/1225601964.PDF"
+        }
+      ],
+      "summary": "中微公司（688012）于 2026-10-13 在巨潮资讯披露公告，类型：扩产/投资。",
+      "title": "中微公司：关于公司对外投资暨关联交易的公告",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-07",
+      "id": "sig-20260807-semi-etch-sec",
+      "impact": "自动关联至「刻蚀设备（CCP 介质 / ICP 硅与金属刻蚀）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-etch",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-07",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm"
+        }
+      ],
+      "summary": "Lam Research 于 2026-08-07 向美国 SEC 提交 10-K 文件，类型：年报。",
+      "title": "Lam Research（LRCX）：Lam Research 年度财报 10-K（截至 2026-06-28）",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "semi-equipment-parts",
+  "trackName": "半导体关键设备与核心零部件"
+}

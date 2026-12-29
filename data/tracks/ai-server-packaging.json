@@ -111,7 +111,17 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「ABF 高端封装载板与玻璃基板」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261224-ai-abf-substrate-cninfo"
+          "id": "sig-20261224-ai-abf-substrate-cninfo",
+          "signal_type": "funding",
+          "legacy": false,
+          "sources": [
+            {
+              "date": "2026-12-24",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740863.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-23",
@@ -123,7 +133,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「ABF 高端封装载板与玻璃基板」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261023-ai-abf-substrate-cninfo"
+          "id": "sig-20261023-ai-abf-substrate-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-23",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225616402.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-23",
@@ -135,7 +154,17 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「ABF 高端封装载板与玻璃基板」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261023-ai-abf-substrate-cninfo-2"
+          "id": "sig-20261023-ai-abf-substrate-cninfo-2",
+          "signal_type": "funding",
+          "legacy": false,
+          "sources": [
+            {
+              "date": "2026-10-23",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225616982.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-16",
@@ -147,7 +176,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「ABF 高端封装载板与玻璃基板」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261016-ai-abf-substrate-cninfo"
+          "id": "sig-20261016-ai-abf-substrate-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-16",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607636.PDF"
+            }
+          ],
+          "source_count": 1
         }
       ],
       "lastUpdated": "2026-12-24"
@@ -246,7 +284,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「高端 AI PCB 与高频高速覆铜板（CCL）」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261116-ai-pcb-ccl-cninfo"
+          "id": "sig-20261116-ai-pcb-ccl-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-16",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-11-16/1225674433.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-30",
@@ -258,7 +305,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「高端 AI PCB 与高频高速覆铜板（CCL）」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261030-ai-pcb-ccl-cninfo"
+          "id": "sig-20261030-ai-pcb-ccl-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-30",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225644504.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-28",
@@ -270,7 +326,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「高端 AI PCB 与高频高速覆铜板（CCL）」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261028-ai-pcb-ccl-cninfo"
+          "id": "sig-20261028-ai-pcb-ccl-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-28",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627804.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-15",
@@ -282,7 +347,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「高端 AI PCB 与高频高速覆铜板（CCL）」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261015-ai-pcb-ccl-cninfo"
+          "id": "sig-20261015-ai-pcb-ccl-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-15",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225604423.PDF"
+            }
+          ],
+          "source_count": 1
         }
       ],
       "lastUpdated": "2026-12-24"
@@ -373,7 +447,16 @@
           "sourceUrl": "https://eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india",
           "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-29",
+              "name": "EE Times",
+              "url": "https://eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261225-ai-power-vrm-330",
@@ -385,7 +468,16 @@
           "sourceUrl": "https://eenewseurope.com/en/mit-lincoln-laboratory-scales-up-gan-and-2d-materials-research",
           "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-25",
+              "name": "EE News Europe",
+              "url": "https://eenewseurope.com/en/mit-lincoln-laboratory-scales-up-gan-and-2d-materials-research"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261222-ai-power-vrm-44",
@@ -397,7 +489,16 @@
           "sourceUrl": "https://powerelectronicsnews.com/stmicroelectronics-on-gan-and-sic-selection-for-800-v-ai-data-centers",
           "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-22",
+              "name": "Power Electronics News (SiC/GaN)",
+              "url": "https://powerelectronicsnews.com/stmicroelectronics-on-gan-and-sic-selection-for-800-v-ai-data-centers"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261219-ai-power-vrm-56",
@@ -409,7 +510,16 @@
           "sourceUrl": "https://powerelectronicsnews.com/pcim-india-2026-high-voltage-modules-for-indian-railways-energy-storage-for-ai-data-centers-enphases-iq-sst-and-gan-supercluster-demos-power-electronics-week-insights",
           "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-19",
+              "name": "Power Electronics News (SiC/GaN)",
+              "url": "https://powerelectronicsnews.com/pcim-india-2026-high-voltage-modules-for-indian-railways-energy-storage-for-ai-data-centers-enphases-iq-sst-and-gan-supercluster-demos-power-electronics-week-insights"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-11-24",
@@ -421,7 +531,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261124-ai-power-vrm-sec"
+          "id": "sig-20261124-ai-power-vrm-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-24",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000087/adi-20261124.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-11-24",
@@ -433,7 +552,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261124-ai-power-vrm-sec-2"
+          "id": "sig-20261124-ai-power-vrm-sec-2",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-24",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-23",
@@ -445,7 +573,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261023-ai-power-vrm-sec"
+          "id": "sig-20261023-ai-power-vrm-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-23",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-21",
@@ -457,7 +594,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261021-ai-power-vrm-sec"
+          "id": "sig-20261021-ai-power-vrm-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-21",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000165/txn-20261021.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-09-17",
@@ -469,7 +615,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260917-ai-power-vrm-sec"
+          "id": "sig-20260917-ai-power-vrm-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-09-17",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/97476/000095010326014118/dp253473_8k.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-09-09",
@@ -481,7 +636,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260909-ai-power-vrm-sec"
+          "id": "sig-20260909-ai-power-vrm-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-09-09",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/6281/000119312526385938/d924057d8k.htm"
+            }
+          ],
+          "source_count": 1
         }
       ],
       "lastUpdated": "2026-12-29"
@@ -572,7 +736,16 @@
           "sourceUrl": "https://newsletter.chipstrat.com/p/marvell-aecs",
           "impact": "自动关联至「高速铜缆与背板互联（DAC / AEC / 背板）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-11",
+              "name": "Chipstrat",
+              "url": "https://newsletter.chipstrat.com/p/marvell-aecs"
+            }
+          ],
+          "source_count": 1
         }
       ],
       "lastUpdated": "2026-12-24"
@@ -670,7 +843,16 @@
           "sourceUrl": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu",
           "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-29",
+              "name": "Semiconductor Engineering",
+              "url": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261228-ai-hbm-373",
@@ -682,7 +864,17 @@
           "sourceUrl": "https://tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply",
           "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "signal_type": "mass_production_or_design_win",
+          "legacy": false,
+          "sources": [
+            {
+              "date": "2026-12-28",
+              "name": "Tom's Hardware",
+              "url": "https://tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261227-ai-hbm-349",
@@ -694,7 +886,16 @@
           "sourceUrl": "https://tmtpost.com/8254393.html",
           "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-27",
+              "name": "钛媒体",
+              "url": "https://tmtpost.com/8254393.html"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261225-ai-hbm-63",
@@ -706,7 +907,16 @@
           "sourceUrl": "https://tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices",
           "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-25",
+              "name": "Tom's Hardware",
+              "url": "https://tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261224-ai-hbm-49",
@@ -718,7 +928,16 @@
           "sourceUrl": "https://seekingalpha.com/article/4980101-micron-priced-for-a-memory-cycle-peak-while-earnings-remain-locked-in",
           "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-24",
+              "name": "Seeking Alpha",
+              "url": "https://seekingalpha.com/article/4980101-micron-priced-for-a-memory-cycle-peak-while-earnings-remain-locked-in"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261224-ai-hbm-18",
@@ -730,7 +949,16 @@
           "sourceUrl": "https://cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html",
           "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-24",
+              "name": "CNBC Top News",
+              "url": "https://cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261224-ai-hbm-13",
@@ -742,7 +970,16 @@
           "sourceUrl": "https://36kr.com/newsflashes/4125812486394633",
           "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-24",
+              "name": "36氪",
+              "url": "https://36kr.com/newsflashes/4125812486394633"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261223-ai-hbm-23",
@@ -754,7 +991,16 @@
           "sourceUrl": "https://www.youtube.com/watch?v=4l7gFlo_YNw",
           "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-23",
+              "name": "Branch Education",
+              "url": "https://www.youtube.com/watch?v=4l7gFlo_YNw"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261222-ai-hbm-53",
@@ -766,7 +1012,16 @@
           "sourceUrl": "https://nextplatform.com/store/2026/12/21/as-goes-the-hbm-market-so-goes-the-ai-market/5317998",
           "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-22",
+              "name": "The Next Platform",
+              "url": "https://nextplatform.com/store/2026/12/21/as-goes-the-hbm-market-so-goes-the-ai-market/5317998"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261221-ai-hbm-31",
@@ -778,7 +1033,16 @@
           "sourceUrl": "https://www.youtube.com/watch?v=vHFFtRy5NPg",
           "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-21",
+              "name": "SemiAnalysis",
+              "url": "https://www.youtube.com/watch?v=vHFFtRy5NPg"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261218-ai-hbm-46",
@@ -790,7 +1054,16 @@
           "sourceUrl": "https://semiconductor-digest.com/micron-announces-25-billion-advanced-hbm-packaging-facility-in-new-york",
           "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-18",
+              "name": "Semiconductor Digest",
+              "url": "https://semiconductor-digest.com/micron-announces-25-billion-advanced-hbm-packaging-facility-in-new-york"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261218-ai-hbm-32",
@@ -802,7 +1075,16 @@
           "sourceUrl": "https://www.youtube.com/watch?v=pxkCeRGgvqM",
           "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-18",
+              "name": "Asianometry",
+              "url": "https://www.youtube.com/watch?v=pxkCeRGgvqM"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-12-18",
@@ -814,7 +1096,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261218-ai-hbm-sec"
+          "id": "sig-20261218-ai-hbm-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-18",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261217-ai-hbm-61",
@@ -826,7 +1117,16 @@
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm",
           "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "SEC"
+          "sourceType": "SEC",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-17",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261210-ai-rubin",
@@ -838,7 +1138,16 @@
           "sourceUrl": "https://fourweekmba.com/ai-what-is-nvidias-vera-rubin-nvl72-72-gpus-20-7-tb-of-hbm4/",
           "impact": "直接拉动大尺寸 ABF/玻璃基板、M8 级高速覆铜板、盲插 UQD 液冷与 1.6T 光模块升级换代。",
           "contributor": "通事情报源 × 副官核验",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-10",
+              "name": "FourWeekMBA / 半导体产业观察",
+              "url": "https://fourweekmba.com/ai-what-is-nvidias-vera-rubin-nvl72-72-gpus-20-7-tb-of-hbm4/"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-09",
@@ -850,7 +1159,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261009-ai-hbm-sec"
+          "id": "sig-20261009-ai-hbm-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-09",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-09-30",
@@ -862,7 +1180,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260930-ai-hbm-sec"
+          "id": "sig-20260930-ai-hbm-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-09-30",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/mu-20260930.htm"
+            }
+          ],
+          "source_count": 1
         }
       ],
       "lastUpdated": "2026-12-29"
@@ -967,7 +1294,16 @@
           "sourceUrl": "https://semiconductor-digest.com/amkor-opens-advanced-semiconductor-test-facility-in-south-korea",
           "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-23",
+              "name": "Semiconductor Digest",
+              "url": "https://semiconductor-digest.com/amkor-opens-advanced-semiconductor-test-facility-in-south-korea"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261217-ai-cowos-33",
@@ -979,7 +1315,16 @@
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm",
           "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "SEC"
+          "sourceType": "SEC",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-17",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261215-ai-abf-cowos",
@@ -991,7 +1336,16 @@
           "sourceUrl": "https://thebenchmarque.com/articles/2026-12-10-nvidia-blackwell-to-rubin-gross-margin-sovereign-ai-audit",
           "impact": "带动先进封装用 PSPI 光刻胶、临时键合胶、混合键合设备及 TGV 玻璃通孔专机需求升温。",
           "contributor": "通事情报源 × 副官核验",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-15",
+              "name": "The Benchmarque / AI 算力供应链审计",
+              "url": "https://thebenchmarque.com/articles/2026-12-10-nvidia-blackwell-to-rubin-gross-margin-sovereign-ai-audit"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261210-ai-cowos-41",
@@ -1003,7 +1357,16 @@
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm",
           "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "SEC"
+          "sourceType": "SEC",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-10",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-11-13",
@@ -1015,7 +1378,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261113-ai-cowos-sec"
+          "id": "sig-20261113-ai-cowos-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-13",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/tsm-fsx20261113x6k.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-11-12",
@@ -1027,7 +1399,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261112-ai-cowos-sec"
+          "id": "sig-20261112-ai-cowos-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-12",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000800/a20261112statementregardin.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-30",
@@ -1039,7 +1420,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261030-ai-cowos-cninfo"
+          "id": "sig-20261030-ai-cowos-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-30",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225640437.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-23",
@@ -1051,7 +1441,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261023-ai-cowos-cninfo"
+          "id": "sig-20261023-ai-cowos-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-23",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225617213.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-09-12",
@@ -1063,7 +1462,17 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260912-ai-cowos-cninfo"
+          "id": "sig-20260912-ai-cowos-cninfo",
+          "signal_type": "funding",
+          "legacy": false,
+          "sources": [
+            {
+              "date": "2026-09-12",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-09-12/1225560523.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-09-04",
@@ -1075,7 +1484,17 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260904-ai-cowos-cninfo"
+          "id": "sig-20260904-ai-cowos-cninfo",
+          "signal_type": "funding",
+          "legacy": false,
+          "sources": [
+            {
+              "date": "2026-09-04",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-09-04/1225547416.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-09-04",
@@ -1087,7 +1506,17 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260904-ai-cowos-cninfo-2"
+          "id": "sig-20260904-ai-cowos-cninfo-2",
+          "signal_type": "funding",
+          "legacy": false,
+          "sources": [
+            {
+              "date": "2026-09-04",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-09-04/1225547418.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-08-21",
@@ -1099,7 +1528,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260821-ai-cowos-cninfo"
+          "id": "sig-20260821-ai-cowos-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-08-21",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225487900.PDF"
+            }
+          ],
+          "source_count": 1
         }
       ],
       "lastUpdated": "2026-12-23"
@@ -1211,7 +1649,16 @@
           "sourceUrl": "https://xda-developers.com/tamed-amd-ryzen-pc-with-this-command-line-tool-no-longer-sounds-like-jet-engine",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-29",
+              "name": "XDA Developers",
+              "url": "https://xda-developers.com/tamed-amd-ryzen-pc-with-this-command-line-tool-no-longer-sounds-like-jet-engine"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261229-ai-gpu-asic-371",
@@ -1223,7 +1670,16 @@
           "sourceUrl": "https://tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-29",
+              "name": "Tom's Hardware",
+              "url": "https://tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261228-ai-gpu-asic-374",
@@ -1235,7 +1691,16 @@
           "sourceUrl": "https://tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-28",
+              "name": "Tom's Hardware",
+              "url": "https://tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261228-ai-gpu-asic-364",
@@ -1247,7 +1712,16 @@
           "sourceUrl": "https://dw.com/zh/涉转运英伟达芯片：megaspeed在新加坡被起诉/a-80306471?maca=chi-rss-chi-all-1127-rdf",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-28",
+              "name": "德国之声中文",
+              "url": "https://dw.com/zh/涉转运英伟达芯片：megaspeed在新加坡被起诉/a-80306471?maca=chi-rss-chi-all-1127-rdf"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261228-ai-gpu-asic-360",
@@ -1259,7 +1733,16 @@
           "sourceUrl": "https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-28",
+              "name": "WSJ World News",
+              "url": "https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261228-ai-gpu-asic-359",
@@ -1271,7 +1754,16 @@
           "sourceUrl": "https://npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-28",
+              "name": "NPR World",
+              "url": "https://npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261228-ai-gpu-asic-350",
@@ -1283,7 +1775,16 @@
           "sourceUrl": "https://www.youtube.com/watch?v=dq1M4FwWnoA",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-28",
+              "name": "Gamers Nexus",
+              "url": "https://www.youtube.com/watch?v=dq1M4FwWnoA"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261227-ai-gpu-asic-356",
@@ -1295,7 +1796,16 @@
           "sourceUrl": "https://tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-27",
+              "name": "Tom's Hardware",
+              "url": "https://tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261227-ai-gpu-asic-345",
@@ -1307,7 +1817,16 @@
           "sourceUrl": "https://dw.com/zh/路透独家：英伟达在华受挫之际，英特尔获得中国ai芯片大额采购承诺/a-80284611?maca=chi-rss-chi-all-1127-rdf",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-27",
+              "name": "德国之声中文",
+              "url": "https://dw.com/zh/路透独家：英伟达在华受挫之际，英特尔获得中国ai芯片大额采购承诺/a-80284611?maca=chi-rss-chi-all-1127-rdf"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261226-ai-gpu-asic-342",
@@ -1319,7 +1838,16 @@
           "sourceUrl": "https://tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-26",
+              "name": "Tom's Hardware",
+              "url": "https://tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261226-ai-gpu-asic-323",
@@ -1331,7 +1859,16 @@
           "sourceUrl": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-26",
+              "name": "Hacker News 热榜",
+              "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261225-ai-gpu-asic-338",
@@ -1343,7 +1880,16 @@
           "sourceUrl": "https://arxiv.org/abs/2612.40521",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-25",
+              "name": "arXiv cs.AR",
+              "url": "https://arxiv.org/abs/2612.40521"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261225-ai-gpu-asic-337",
@@ -1355,7 +1901,16 @@
           "sourceUrl": "https://arxiv.org/abs/2612.40881",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-25",
+              "name": "arXiv cs.AR",
+              "url": "https://arxiv.org/abs/2612.40881"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261225-ai-gpu-asic-332",
@@ -1367,7 +1922,16 @@
           "sourceUrl": "https://arxiv.org/abs/2612.40642",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-25",
+              "name": "arXiv cs.AR",
+              "url": "https://arxiv.org/abs/2612.40642"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261225-ai-gpu-asic-317",
@@ -1379,7 +1943,16 @@
           "sourceUrl": "https://tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-25",
+              "name": "Tom's Hardware",
+              "url": "https://tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261225-ai-gpu-asic-316",
@@ -1391,7 +1964,16 @@
           "sourceUrl": "https://aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-25",
+              "name": "Al Jazeera",
+              "url": "https://aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261225-ai-gpu-asic-62",
@@ -1403,7 +1985,16 @@
           "sourceUrl": "https://tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-25",
+              "name": "Tom's Hardware",
+              "url": "https://tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261224-ai-gpu-asic-59",
@@ -1415,7 +2006,16 @@
           "sourceUrl": "https://tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-24",
+              "name": "Tom's Hardware",
+              "url": "https://tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261224-ai-gpu-asic-40",
@@ -1427,7 +2027,16 @@
           "sourceUrl": "https://arxiv.org/abs/2612.38030",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-24",
+              "name": "arXiv cs.AR",
+              "url": "https://arxiv.org/abs/2612.38030"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261223-ai-gpu-asic-51",
@@ -1439,7 +2048,16 @@
           "sourceUrl": "https://datacenterdynamics.com/en/news/nvidia-mulls-development-of-data-center-in-albania-countrys-prime-minister-says",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-23",
+              "name": "Data Center Dynamics",
+              "url": "https://datacenterdynamics.com/en/news/nvidia-mulls-development-of-data-center-in-albania-countrys-prime-minister-says"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261223-ai-gpu-asic-25",
@@ -1451,7 +2069,16 @@
           "sourceUrl": "https://gsmarena.com/chinas_ai_giants_are_reportedly_lining_up_for_intel_chips_instead_of_nvidias-news-76024.php",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-23",
+              "name": "GSMArena",
+              "url": "https://gsmarena.com/chinas_ai_giants_are_reportedly_lining_up_for_intel_chips_instead_of_nvidias-news-76024.php"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261223-ai-gpu-asic-24",
@@ -1463,7 +2090,16 @@
           "sourceUrl": "https://tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-23",
+              "name": "Tom's Hardware",
+              "url": "https://tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261222-ai-gpu-asic-30",
@@ -1475,7 +2111,16 @@
           "sourceUrl": "https://eetimes.com/pcim-asia-new-delhi-ai-data-centers-spur-changes-in-rack-level-and-gpu-power-delivery",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-22",
+              "name": "EE Times",
+              "url": "https://eetimes.com/pcim-asia-new-delhi-ai-data-centers-spur-changes-in-rack-level-and-gpu-power-delivery"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261211-ai-gpu-asic-36",
@@ -1487,7 +2132,16 @@
           "sourceUrl": "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-11",
+              "name": "PyTorch Blog",
+              "url": "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261209-ai-gpu-asic-38",
@@ -1499,7 +2153,16 @@
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "SEC"
+          "sourceType": "SEC",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-09",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-11-17",
@@ -1511,7 +2174,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261117-ai-gpu-asic-sec"
+          "id": "sig-20261117-ai-gpu-asic-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-17",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-11-16",
@@ -1523,7 +2195,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261116-ai-gpu-asic-sec"
+          "id": "sig-20261116-ai-gpu-asic-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-16",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526462340/d105780d8ka.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-11-04",
@@ -1535,7 +2216,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261104-ai-gpu-asic-sec"
+          "id": "sig-20261104-ai-gpu-asic-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-04",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-11-04",
@@ -1547,7 +2237,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261104-ai-gpu-asic-sec-2"
+          "id": "sig-20261104-ai-gpu-asic-sec-2",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-04",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000127/qcom-20261104.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-11-04",
@@ -1559,7 +2258,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261104-ai-gpu-asic-sec-3"
+          "id": "sig-20261104-ai-gpu-asic-sec-3",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-04",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-11-03",
@@ -1571,7 +2279,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261103-ai-gpu-asic-sec"
+          "id": "sig-20261103-ai-gpu-asic-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-03",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amd-20261103.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-28",
@@ -1583,7 +2300,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261028-ai-gpu-asic-cninfo"
+          "id": "sig-20261028-ai-gpu-asic-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-28",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225631545.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-24",
@@ -1595,7 +2321,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261024-ai-gpu-asic-cninfo"
+          "id": "sig-20261024-ai-gpu-asic-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-24",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620944.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-20",
@@ -1607,7 +2342,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261020-ai-gpu-asic-cninfo"
+          "id": "sig-20261020-ai-gpu-asic-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-20",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-20/1225611145.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-09-28",
@@ -1619,7 +2363,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260928-ai-gpu-asic-sec"
+          "id": "sig-20260928-ai-gpu-asic-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-09-28",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000182/amd-20260926.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-09-08",
@@ -1631,7 +2384,17 @@
           "sourceType": "SEC",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260908-ai-gpu-asic-sec"
+          "id": "sig-20260908-ai-gpu-asic-sec",
+          "signal_type": "funding",
+          "legacy": false,
+          "sources": [
+            {
+              "date": "2026-09-08",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/804328/000110465926105718/tm2623289d1_8k.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-09-03",
@@ -1643,7 +2406,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260903-ai-gpu-asic-sec"
+          "id": "sig-20260903-ai-gpu-asic-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-09-03",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-08-26",
@@ -1655,7 +2427,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260826-ai-gpu-asic-sec"
+          "id": "sig-20260826-ai-gpu-asic-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-08-26",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-08-08",
@@ -1667,7 +2448,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260808-ai-gpu-asic-cninfo"
+          "id": "sig-20260808-ai-gpu-asic-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-08-08",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-08/1225464969.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-04-30",
@@ -1679,7 +2469,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260430-ai-gpu-asic-cninfo"
+          "id": "sig-20260430-ai-gpu-asic-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-04-30",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225264337.PDF"
+            }
+          ],
+          "source_count": 1
         }
       ],
       "lastUpdated": "2026-12-29"
@@ -1772,7 +2571,16 @@
           "sourceUrl": "https://arxiv.org/abs/2612.40572",
           "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-25",
+              "name": "arXiv cs.AR",
+              "url": "https://arxiv.org/abs/2612.40572"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261216-ai-switch-chip-34",
@@ -1784,7 +2592,16 @@
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
           "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "SEC"
+          "sourceType": "SEC",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-16",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-12-10",
@@ -1796,7 +2613,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261210-ai-switch-chip-sec"
+          "id": "sig-20261210-ai-switch-chip-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-10",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026078397/mrvl-20261210.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261209-ai-switch-chip-39",
@@ -1808,7 +2634,16 @@
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
           "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "SEC"
+          "sourceType": "SEC",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-09",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-12-01",
@@ -1820,7 +2655,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261201-ai-switch-chip-sec"
+          "id": "sig-20261201-ai-switch-chip-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-01",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630233d3_8k.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-12-01",
@@ -1832,7 +2676,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261201-ai-switch-chip-sec-2"
+          "id": "sig-20261201-ai-switch-chip-sec-2",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-01",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-11-04",
@@ -1844,7 +2697,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261104-ai-switch-chip-sec"
+          "id": "sig-20261104-ai-switch-chip-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-04",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000254/anet-20260930.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-11-03",
@@ -1856,7 +2718,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261103-ai-switch-chip-sec"
+          "id": "sig-20261103-ai-switch-chip-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-03",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/anet-20261103.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-11-02",
@@ -1868,7 +2739,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261102-ai-switch-chip-sec"
+          "id": "sig-20261102-ai-switch-chip-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-02",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442717/d352474d8k.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-27",
@@ -1880,7 +2760,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261027-ai-switch-chip-cninfo"
+          "id": "sig-20261027-ai-switch-chip-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-27",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623166.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-27",
@@ -1892,7 +2781,17 @@
           "sourceType": "SEC",
           "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261027-ai-switch-chip-sec"
+          "id": "sig-20261027-ai-switch-chip-sec",
+          "signal_type": "funding",
+          "legacy": false,
+          "sources": [
+            {
+              "date": "2026-10-27",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526434271/d148323d8k.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-09-10",
@@ -1904,7 +2803,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260910-ai-switch-chip-sec"
+          "id": "sig-20260910-ai-switch-chip-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-09-10",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-08-22",
@@ -1916,7 +2824,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260822-ai-switch-chip-cninfo"
+          "id": "sig-20260822-ai-switch-chip-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-08-22",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225490139.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-08-05",
@@ -1928,7 +2845,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260805-ai-switch-chip-sec"
+          "id": "sig-20260805-ai-switch-chip-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-08-05",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000175/anet-20260630.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-08-04",
@@ -1940,7 +2866,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260804-ai-switch-chip-sec"
+          "id": "sig-20260804-ai-switch-chip-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-08-04",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000174/anet-20260804.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-04-25",
@@ -1952,7 +2887,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260425-ai-switch-chip-cninfo"
+          "id": "sig-20260425-ai-switch-chip-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-04-25",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225179186.PDF"
+            }
+          ],
+          "source_count": 1
         }
       ],
       "lastUpdated": "2026-12-25"
@@ -2050,7 +2994,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261208-ai-server-oem-sec"
+          "id": "sig-20261208-ai-server-oem-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-08",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-11-24",
@@ -2062,7 +3015,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261124-ai-server-oem-sec"
+          "id": "sig-20261124-ai-server-oem-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-24",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/dell-20261124.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-11-06",
@@ -2074,7 +3036,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261106-ai-server-oem-sec"
+          "id": "sig-20261106-ai-server-oem-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-06",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/smci-20260930.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-11-03",
@@ -2086,7 +3057,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261103-ai-server-oem-sec"
+          "id": "sig-20261103-ai-server-oem-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-11-03",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000026/smci-20261103.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-30",
@@ -2098,7 +3078,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261030-ai-server-oem-cninfo"
+          "id": "sig-20261030-ai-server-oem-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-30",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225639532.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-30",
@@ -2110,7 +3099,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261030-ai-server-oem-cninfo-2"
+          "id": "sig-20261030-ai-server-oem-cninfo-2",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-30",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643427.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-29",
@@ -2122,7 +3120,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261029-ai-server-oem-cninfo"
+          "id": "sig-20261029-ai-server-oem-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-29",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637120.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-20",
@@ -2134,7 +3141,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261020-ai-server-oem-sec"
+          "id": "sig-20261020-ai-server-oem-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-20",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000025/smci-20261020.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-15",
@@ -2146,7 +3162,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261015-ai-server-oem-cninfo"
+          "id": "sig-20261015-ai-server-oem-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-15",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225604445.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-14",
@@ -2158,7 +3183,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261014-ai-server-oem-cninfo"
+          "id": "sig-20261014-ai-server-oem-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-14",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-14/1225603446.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-09-12",
@@ -2170,7 +3204,17 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260912-ai-server-oem-cninfo"
+          "id": "sig-20260912-ai-server-oem-cninfo",
+          "signal_type": "funding",
+          "legacy": false,
+          "sources": [
+            {
+              "date": "2026-09-12",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-09-12/1225561184.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-08-31",
@@ -2182,7 +3226,16 @@
           "sourceType": "SEC",
           "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260831-ai-server-oem-sec"
+          "id": "sig-20260831-ai-server-oem-sec",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-08-31",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-08-29",
@@ -2194,7 +3247,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260829-ai-server-oem-cninfo"
+          "id": "sig-20260829-ai-server-oem-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-08-29",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225524307.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-08-29",
@@ -2206,7 +3268,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260829-ai-server-oem-cninfo-2"
+          "id": "sig-20260829-ai-server-oem-cninfo-2",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-08-29",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225530925.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-08-18",
@@ -2218,7 +3289,17 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260818-ai-server-oem-cninfo"
+          "id": "sig-20260818-ai-server-oem-cninfo",
+          "signal_type": "funding",
+          "legacy": false,
+          "sources": [
+            {
+              "date": "2026-08-18",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225478113.PDF"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-08-12",
@@ -2230,7 +3311,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20260812-ai-server-oem-cninfo"
+          "id": "sig-20260812-ai-server-oem-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-08-12",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-12/1225468066.PDF"
+            }
+          ],
+          "source_count": 1
         }
       ],
       "lastUpdated": "2026-12-24"
@@ -2312,7 +3402,16 @@
           "sourceUrl": "https://tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead",
           "impact": "自动关联至「内存接口芯片与高速互连芯片（RCD / CXL）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-27",
+              "name": "Tom's Hardware",
+              "url": "https://tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261227-ai-memory-interface-341",
@@ -2324,7 +3423,16 @@
           "sourceUrl": "https://xda-developers.com/an-empty-pcie-x1-slot-can-add-25gbe-extra-usb-or-another-ssd-and-most-pcs-have-one-sitting-unused",
           "impact": "自动关联至「内存接口芯片与高速互连芯片（RCD / CXL）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-27",
+              "name": "XDA Developers",
+              "url": "https://xda-developers.com/an-empty-pcie-x1-slot-can-add-25gbe-extra-usb-or-another-ssd-and-most-pcs-have-one-sitting-unused"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261218-ai-memory-interface-47",
@@ -2336,7 +3444,16 @@
           "sourceUrl": "https://powerelectronicsnews.com/renesas-to-convert-sharp-lcd-plant-into-power-semiconductor-facility",
           "impact": "自动关联至「内存接口芯片与高速互连芯片（RCD / CXL）」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-18",
+              "name": "Power Electronics News (SiC/GaN)",
+              "url": "https://powerelectronicsnews.com/renesas-to-convert-sharp-lcd-plant-into-power-semiconductor-facility"
+            }
+          ],
+          "source_count": 1
         },
         {
           "date": "2026-10-30",
@@ -2348,7 +3465,16 @@
           "sourceType": "巨潮PDF",
           "impact": "自动关联至「内存接口芯片与高速互连芯片（RCD / CXL）」节点，供产业链跟踪参考；事实以公告原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "id": "sig-20261030-ai-memory-interface-cninfo"
+          "id": "sig-20261030-ai-memory-interface-cninfo",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-10-30",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643270.PDF"
+            }
+          ],
+          "source_count": 1
         }
       ],
       "lastUpdated": "2026-12-27"

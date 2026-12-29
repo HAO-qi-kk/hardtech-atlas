@@ -1,0 +1,96 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "中石科技",
+        "飞荣达",
+        "联瑞新材（球形填料）",
+        "力量钻石 / 沃尔德（培育/功能金刚石）",
+        "博迁新材"
+      ],
+      "domesticPrivate": [
+        "化合积电（金刚石散热）",
+        "专注 AI 芯片级 TIM1 金属/碳基导热界面材料的新锐公司"
+      ],
+      "overseas": [
+        "霍尼韦尔（Honeywell，PTM 相变）",
+        "信越化学（Shin-Etsu）",
+        "道康宁（Dow）",
+        "Element Six（金刚石）",
+        "Indium Corp"
+      ]
+    },
+    "crossLinks": [
+      {
+        "nodeId": "lco-coldplate",
+        "reason": "芯片与冷板之间导热界面材料（TIM）的热阻往往占整条散热链路 30%–50%",
+        "trackId": "liquid-cooling-optics"
+      },
+      {
+        "nodeId": "ai-cowos",
+        "reason": "千瓦级 AI 芯片封装内部 TIM1/TIM2 面临严重泵出失效与热阻瓶颈",
+        "trackId": "ai-server-packaging"
+      }
+    ],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "ssm-cell"
+    ],
+    "enName": "High-Thermal-Conductivity TIM & Diamond Materials",
+    "id": "ssm-thermal-interface",
+    "lastUpdated": "2026-12-24",
+    "layer": "midstream",
+    "localizationDetail": "中低端消费与车规导热垫片国内已高度自主；但顶级 AI 服务器 GPU 芯片级 TIM1 相变片/铟片仍由霍尼韦尔、信越等海外巨头主导，国产在球形高端填料与 CVD 功能金刚石热沉领域正快速切入。",
+    "name": "高导热界面材料与先进散热新材料（TIM / 金刚石）",
+    "oneLiner": "打通高功耗芯片/电芯到散热器之间「最后几十微米」热阻瓶颈的关键材料，决定系统真实散热上限。",
+    "physicsBottleneck": "千瓦级 AI 芯片在频繁冷热循环下，传统有机导热硅脂极易发生「泵出效应（Pump-out）」与干裂导致热阻飙升；高端铟片与液态金属则面临金属间化合物腐蚀与防泄漏封装难题；CVD 金刚石虽拥有高达 2000W/m·K 的极致导热率，但大尺寸晶圆级低应力生长、抛光与芯片键合工艺仍处攻关期。",
+    "recentSignals": [],
+    "subSegments": [
+      "高性能硅脂/凝胶与相变导热垫片",
+      "液态金属（镓基合金）导热界面材料",
+      "高导热球形氧化铝/氮化铝填料",
+      "CVD 金刚石热沉基板（前沿芯片级散热）"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "防泵出性能好、绝缘安全、适配大规模自动化点胶工艺",
+        "bottleneck": "极限导热系数受限于有机基体（通常 <10–15 W/m·K）",
+        "maturity": "成熟放量",
+        "name": "相变材料（PCM）+ 高填充球形填料导热凝胶",
+        "principle": "以超高填充率球形氮化铝/氧化铝粉体配合相变树脂实现极薄界面厚度（BLT）"
+      },
+      {
+        "advantage": "热导率跃升至 50–100+ W/m·K，直击千瓦级 AI 芯片 TIM1 痛点",
+        "bottleneck": "需解决导电短路风险、金属界面扩散腐蚀与严苛回流焊工艺",
+        "maturity": "高端导入",
+        "name": "铟金属片 / 液态金属 / 垂直取向碳纳米管 TIM",
+        "principle": "采用金属或碳基超高导热介质替代有机硅脂"
+      },
+      {
+        "advantage": "自然界最高热导率，匹配下一代 AI 芯片与第三代半导体极端热流",
+        "bottleneck": "MPCVD 沉积速率慢、激光切割与超精密抛光成本极高",
+        "maturity": "前沿验证",
+        "name": "CVD 金刚石热沉片与金刚石铜复合材料",
+        "principle": "通过 MPCVD 微波等离子体沉积多晶/单晶金刚石作为芯片级热扩散底座"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "黄金切入",
+    "vcThesis": {
+      "focusAngle": "AI 算力单卡功耗翻倍让 TIM 成为极佳的「高毛利小耗材」赛道，重点看防泵出 TIM1 金属/碳基界面材料与半导体级金刚石热沉。",
+      "keyMetrics": [
+        "同等压力下的实测界面热阻（℃·cm²/W）与 1000 次冷热冲击后热阻衰减率",
+        "在头部 GPU/光模块/封装厂的可靠性验证进度",
+        "MPCVD 金刚石大尺寸良率与单位面积降本曲线"
+      ],
+      "redFlags": [
+        "只报材料本体导热系数、回避真实装机后的界面接触热阻与老化数据",
+        "拿珠宝级培育钻石设备直接宣称半导体级金刚石热沉"
+      ]
+    }
+  },
+  "signals": [],
+  "trackId": "solid-state-materials",
+  "trackName": "固态电池与关键新材料"
+}

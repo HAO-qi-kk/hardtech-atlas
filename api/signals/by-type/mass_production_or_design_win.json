@@ -1,0 +1,151 @@
+{
+  "count": 6,
+  "generated_at": "2026-12-29",
+  "signal_type": "mass_production_or_design_win",
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-29",
+      "id": "sig-20261229-emb-humanoid-379",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "emb-humanoid",
+      "signal_type": "mass_production_or_design_win",
+      "sourceName": "钛媒体",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tmtpost.com/8256328.html",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-29",
+          "name": "钛媒体",
+          "url": "https://tmtpost.com/8256328.html"
+        }
+      ],
+      "summary": "人形机器人这场竞争，哪家整机企业能笑到最后还不好说，做关节的倒是先成了赢家。",
+      "title": "人形机器人量产前夜，关节模组正在迎来一场变化",
+      "trackId": "embodied-ai-robotics",
+      "type": "量产进展"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-ai-hbm-373",
+      "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "ai-hbm",
+      "signal_type": "mass_production_or_design_win",
+      "sourceName": "Tom's Hardware",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "Tom's Hardware",
+          "url": "https://tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply"
+        }
+      ],
+      "summary": "SK hynix has started mass production of its 8-high 32GB HBM4E memory for AI chips, ahead of Samsung’s reported March target.",
+      "title": "SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target",
+      "trackId": "ai-server-packaging",
+      "type": "量产进展"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-26",
+      "id": "sig-20261226-ssm-sic-gan-343",
+      "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "ssm-sic-gan",
+      "signal_type": "mass_production_or_design_win",
+      "sourceName": "Charged EVs (Battery Tech)",
+      "sourceType": "RSS",
+      "sourceUrl": "https://chargedevs.com/newswire/epc-begins-mass-production-of-100-v-epc2375-gan-fet-for-motor-drives-and-dc-dc-converters",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-26",
+          "name": "Charged EVs (Battery Tech)",
+          "url": "https://chargedevs.com/newswire/epc-begins-mass-production-of-100-v-epc2375-gan-fet-for-motor-drives-and-dc-dc-converters"
+        }
+      ],
+      "summary": "Efficient Power Conversion (EPC) has begun mass production of the EPC2375, a 100 V gallium nitride (GaN) FET for high-current power conversion applications, including motor drives, industrial power supplies.",
+      "title": "EPC begins mass production of 100 V EPC2375 GaN FET for motor drives and DC-DC converters",
+      "trackId": "solid-state-materials",
+      "type": "量产进展"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-26",
+      "id": "sig-20261226-emb-humanoid-336",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "emb-humanoid",
+      "signal_type": "mass_production_or_design_win",
+      "sourceName": "36氪",
+      "sourceType": "RSS",
+      "sourceUrl": "https://36kr.com/newsflashes/4128752051955461",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-26",
+          "name": "36氪",
+          "url": "https://36kr.com/newsflashes/4128752051955461"
+        }
+      ],
+      "summary": "从中国电子信息产业发展研究院了解到，2026年我国人形机器人产量再创新高，出货量占到全球九成以上。",
+      "title": "2026年我国人形机器人出货量占全球九成以上",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源 × 副官核验",
+      "date": "2026-12-04",
+      "id": "sig-20261204-lco-cpo",
+      "impact": "提前卡位硅光 PIC 设计、纳米级自动耦合装备与保偏 FAU 的上游厂商估值弹性凸显。",
+      "legacy": false,
+      "nodeId": "lco-silicon-cpo",
+      "signal_type": "mass_production_or_design_win",
+      "sourceName": "东方财富网",
+      "sourceType": "RSS",
+      "sourceUrl": "http://finance.eastmoney.com/a/202612043947639338.html",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-04",
+          "name": "东方财富网",
+          "url": "http://finance.eastmoney.com/a/202612043947639338.html"
+        }
+      ],
+      "summary": "东方财富与产业链深度梳理显示，硅光正成为 1.6T 可插拔光模块默认高性价比路径，同时面向 102.4T+ 交换机的 CPO 光电共封装正加速推进产线级耦合设备与外置光源验证。",
+      "title": "光通信代际换挡：1.6T 规模出货与硅光渗透跃升，CPO 从概念走向产线工程验证",
+      "trackId": "liquid-cooling-optics",
+      "type": "技术突破"
+    },
+    {
+      "contributor": "通事情报源 × 副官核验",
+      "date": "2026-11-12",
+      "id": "sig-20261112-emb-screw-orders",
+      "impact": "纯粹概念炒作标的分流，真正掌握自研磨床/旋风铣降本工艺与头部客户复购的零部件厂商胜出。",
+      "legacy": false,
+      "nodeId": "emb-screw",
+      "signal_type": "mass_production_or_design_win",
+      "sourceName": "新浪新闻 / 机器人产业链梳理",
+      "sourceType": "RSS",
+      "sourceUrl": "https://k.sina.cn/article_5953466437_162dab0450670bisph.html",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-12",
+          "name": "新浪新闻 / 机器人产业链梳理",
+          "url": "https://k.sina.cn/article_5953466437_162dab0450670bisph.html"
+        }
+      ],
+      "summary": "产业链深度梳理显示，具备内螺纹高效磨削/旋风铣工艺储备的精密制造企业正从送样转向小批量产线搭建，丝杠加工节拍与寿命一致性成为淘汰赛分水岭。",
+      "title": "行星滚柱丝杠与灵巧手核心零部件迈向产能爬坡与订单兑现分化期",
+      "trackId": "embodied-ai-robotics",
+      "type": "量产进展"
+    }
+  ]
+}

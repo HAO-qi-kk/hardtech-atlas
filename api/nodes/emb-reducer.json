@@ -1,0 +1,265 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "绿的谐波",
+        "双环传动",
+        "中大力德",
+        "丰立智能",
+        "国茂股份"
+      ],
+      "domesticPrivate": [
+        "来福谐波",
+        "同川科技",
+        "大族谐波",
+        "智同科技",
+        "环动科技"
+      ],
+      "overseas": [
+        "哈默纳科（Harmonic Drive）",
+        "纳博特斯克（Nabtesco）",
+        "新宝（Nidec-Shimpo）"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "emb-actuator",
+      "emb-humanoid"
+    ],
+    "enName": "Precision Reducers (Harmonic / RV / Planetary)",
+    "id": "emb-reducer",
+    "lastUpdated": "2026-12-24",
+    "layer": "upstream",
+    "localizationDetail": "国内谐波与精密行星减速器在协作机器人与人形机器人赛道已实现大规模国产替代，份额持续逼近海外龙头；但在超长寿命高精度一致性及高端特种轴承/柔轮材料上仍有追赶空间。",
+    "name": "精密减速器（谐波 / RV / 行星）",
+    "oneLiner": "旋转关节放大扭矩、降低转速的核心传动部件，决定机器人运动精度、背隙寿命与动态响应。",
+    "physicsBottleneck": "谐波减速器的核心壁垒在于柔轮特种合金钢材的疲劳寿命与齿形正向设计——薄壁柔轮在高频交变应力下极易疲劳开裂，且热处理变形控制与微米级精密滚齿加工直接决定精度保持性（数千小时后背隙是否劣化）。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-23",
+        "id": "sig-20261223-emb-reducer-28",
+        "impact": "自动关联至「精密减速器（谐波 / RV / 行星）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "雷峰网",
+        "sourceType": "RSS",
+        "sourceUrl": "https://leiphone.com/category/weiwu/xNSAblDJf0Jcle1g.html",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-23",
+            "name": "雷峰网",
+            "url": "https://leiphone.com/category/weiwu/xNSAblDJf0Jcle1g.html"
+          }
+        ],
+        "summary": "“本末科技未来的客户可能不止是人，也会包含一个一个跑在各家平台上的Agent。” 12月17日，本末科技创始人兼CEO张笛提出了一个颇为大胆的设想。 一家研发机器人核心零部件的企业，为什么开始考虑如何向智能体销售产品？ 在张笛看来，随着通用大模型能力不断增强，一个新的产业变化正在酝酿：机器人产业原有的分工体系可能被打破，通用大模型厂商与核心部件厂商之间的距离正在缩短。 过去几年，资本与市场的目光更多聚焦于机器人的“大脑”。",
+        "title": "从拆掉减速器到争夺大模型供应链，本末科技在押注什么？",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-03",
+        "id": "sig-20261103-emb-reducer-cninfo",
+        "impact": "自动关联至「精密减速器（谐波 / RV / 行星）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-11-03/1225653402.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-03",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-11-03/1225653402.PDF"
+          }
+        ],
+        "summary": "绿的谐波（688017）于 2026-11-03 在巨潮资讯披露公告，类型：季报。",
+        "title": "绿的谐波：2026年第三季度报告（更正后）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-27",
+        "id": "sig-20260827-emb-reducer-cninfo",
+        "impact": "自动关联至「精密减速器（谐波 / RV / 行星）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225513912.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-27",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225513912.PDF"
+          }
+        ],
+        "summary": "绿的谐波（688017）于 2026-08-27 在巨潮资讯披露公告，类型：半年报。",
+        "title": "绿的谐波：2026年半年度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-07-10",
+        "id": "sig-20260710-emb-reducer-cninfo",
+        "impact": "自动关联至「精密减速器（谐波 / RV / 行星）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-07-10/1225418036.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-07-10",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-07-10/1225418036.PDF"
+          }
+        ],
+        "summary": "绿的谐波（688017）于 2026-07-10 在巨潮资讯披露公告，类型：年报。",
+        "title": "绿的谐波：2025年年度报告(更正后)",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "谐波减速器（上肢/轻载旋转关节）",
+      "精密行星减速器（腿部准直驱关节）",
+      "RV 减速器（重载工业臂/腰胯）",
+      "摆线针轮新型减速器"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "体积小、重量轻、单级减速比大、近零背隙",
+        "bottleneck": "抗冲击载荷能力较弱，柔轮易疲劳，高速高载场景受限",
+        "maturity": "成熟量产",
+        "name": "谐波减速器",
+        "principle": "依靠波发生器使薄壁柔轮产生可控弹性变形，与刚轮错齿啮合实现大减速比"
+      },
+      {
+        "advantage": "传动效率高、抗冲击强、反向可驱动（力控透明性好）、成本低",
+        "bottleneck": "减速比相对较小，背隙精度不如谐波，需搭配大扭矩电机",
+        "maturity": "成熟放量",
+        "name": "精密行星减速器（配准直驱 QDD）",
+        "principle": "太阳轮、行星轮与内齿圈多齿同时啮合分担载荷"
+      },
+      {
+        "advantage": "相比谐波抗过载冲击能力更强，适配人形下肢高动态落地冲击",
+        "bottleneck": "偏心轴与针齿精密磨削工艺复杂，规模降本仍在推进",
+        "maturity": "早期导入",
+        "name": "微型摆线 / 新型复合减速器",
+        "principle": "采用摆线齿廓多齿接触传力，兼顾紧凑体积与高抗冲击性"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "传统工业谐波格局已明朗，早期 VC 关注「耐冲击新型摆线/微型减速器（面向灵巧手与下肢动态关节）」以及「核心精密磨齿机/交叉滚子轴承」。",
+      "keyMetrics": [
+        "满载交变寿命测试（6000–10000 小时后背隙变化曲线）",
+        "单台良率与规模化降本路径（能否打入千元级以下）",
+        "头部人形与协作机器人客户批量复购订单"
+      ],
+      "redFlags": [
+        "单纯仿制常规工业谐波型号、陷入价格战泥潭",
+        "缺乏齿形正向设计与热处理自控能力"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-23",
+      "id": "sig-20261223-emb-reducer-28",
+      "impact": "自动关联至「精密减速器（谐波 / RV / 行星）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "emb-reducer",
+      "sourceName": "雷峰网",
+      "sourceType": "RSS",
+      "sourceUrl": "https://leiphone.com/category/weiwu/xNSAblDJf0Jcle1g.html",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-23",
+          "name": "雷峰网",
+          "url": "https://leiphone.com/category/weiwu/xNSAblDJf0Jcle1g.html"
+        }
+      ],
+      "summary": "“本末科技未来的客户可能不止是人，也会包含一个一个跑在各家平台上的Agent。” 12月17日，本末科技创始人兼CEO张笛提出了一个颇为大胆的设想。 一家研发机器人核心零部件的企业，为什么开始考虑如何向智能体销售产品？ 在张笛看来，随着通用大模型能力不断增强，一个新的产业变化正在酝酿：机器人产业原有的分工体系可能被打破，通用大模型厂商与核心部件厂商之间的距离正在缩短。 过去几年，资本与市场的目光更多聚焦于机器人的“大脑”。",
+      "title": "从拆掉减速器到争夺大模型供应链，本末科技在押注什么？",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-03",
+      "id": "sig-20261103-emb-reducer-cninfo",
+      "impact": "自动关联至「精密减速器（谐波 / RV / 行星）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "emb-reducer",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-11-03/1225653402.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-03",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-11-03/1225653402.PDF"
+        }
+      ],
+      "summary": "绿的谐波（688017）于 2026-11-03 在巨潮资讯披露公告，类型：季报。",
+      "title": "绿的谐波：2026年第三季度报告（更正后）",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-27",
+      "id": "sig-20260827-emb-reducer-cninfo",
+      "impact": "自动关联至「精密减速器（谐波 / RV / 行星）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "emb-reducer",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225513912.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-27",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225513912.PDF"
+        }
+      ],
+      "summary": "绿的谐波（688017）于 2026-08-27 在巨潮资讯披露公告，类型：半年报。",
+      "title": "绿的谐波：2026年半年度报告",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-07-10",
+      "id": "sig-20260710-emb-reducer-cninfo",
+      "impact": "自动关联至「精密减速器（谐波 / RV / 行星）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "emb-reducer",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-07-10/1225418036.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-07-10",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-07-10/1225418036.PDF"
+        }
+      ],
+      "summary": "绿的谐波（688017）于 2026-07-10 在巨潮资讯披露公告，类型：年报。",
+      "title": "绿的谐波：2025年年度报告(更正后)",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "embodied-ai-robotics",
+  "trackName": "具身智能 / 人形机器人"
+}

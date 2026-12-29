@@ -1,0 +1,252 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "澜起科技",
+        "聚辰股份"
+      ],
+      "domesticPrivate": [
+        "国内专注 PCIe 6.0 / CXL 交换与高速 SerDes IP 的硬科技团队"
+      ],
+      "overseas": [
+        "Rambus",
+        "瑞萨电子（Renesas）",
+        "Astera Labs",
+        "Broadcom"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "基本自主",
+    "downstreamIds": [
+      "ai-server-oem",
+      "ai-gpu-asic"
+    ],
+    "enName": "Memory Interface & PCIe/CXL Interconnect",
+    "id": "ai-memory-interface",
+    "lastUpdated": "2026-12-27",
+    "layer": "upstream",
+    "localizationDetail": "DDR5 内存接口芯片是中国大陆少有的处于全球第一梯队甚至主导标准制定的高壁垒细分赛道；PCIe Retimer 与 CXL 互连芯片国产龙头也在快速追赶海外先行者。",
+    "name": "内存接口芯片与高速互连芯片（RCD / CXL）",
+    "oneLiner": "解决服务器高容量 DDR5 内存与 PCIe/CXL 通道高速信号衰减的关键缓冲芯片，是典型的「高毛利卖水人」环节。",
+    "physicsBottleneck": "随着内存速率从 DDR4 跃升至 DDR5 及 MRDIMM，以及 PCIe 演进至 5.0/6.0，信号反射、时序抖动（Jitter）与串扰急剧恶化；必须通过极低延迟、极低功耗的模拟混合信号缓冲与均衡芯片重塑信号完整性，并需深度参与 JEDEC/PCI-SIG 国际标准制定。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-27",
+        "id": "sig-20261227-ai-memory-interface-357",
+        "impact": "自动关联至「内存接口芯片与高速互连芯片（RCD / CXL）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Tom's Hardware",
+        "sourceType": "RSS",
+        "sourceUrl": "https://tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-27",
+            "name": "Tom's Hardware",
+            "url": "https://tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead"
+          }
+        ],
+        "summary": "Not the first in the world, but one of the first platforms from a renowned maker to feature MCIO and MXIO connectors to route 192 PCIe 6.0 lanes.",
+        "title": "Asus server motherboard ditches onboard PCIe slots entirely for copper cables",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-27",
+        "id": "sig-20261227-ai-memory-interface-341",
+        "impact": "自动关联至「内存接口芯片与高速互连芯片（RCD / CXL）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "XDA Developers",
+        "sourceType": "RSS",
+        "sourceUrl": "https://xda-developers.com/an-empty-pcie-x1-slot-can-add-25gbe-extra-usb-or-another-ssd-and-most-pcs-have-one-sitting-unused",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-27",
+            "name": "XDA Developers",
+            "url": "https://xda-developers.com/an-empty-pcie-x1-slot-can-add-25gbe-extra-usb-or-another-ssd-and-most-pcs-have-one-sitting-unused"
+          }
+        ],
+        "summary": "Your motherboard's vacant PCIe x1 slots are hiding some neat PC upgrades.",
+        "title": "An empty PCIe x1 slot can add 2.5GbE, extra USB, or another SSD, and most PCs have one sitting unused",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-18",
+        "id": "sig-20261218-ai-memory-interface-47",
+        "impact": "自动关联至「内存接口芯片与高速互连芯片（RCD / CXL）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Power Electronics News (SiC/GaN)",
+        "sourceType": "RSS",
+        "sourceUrl": "https://powerelectronicsnews.com/renesas-to-convert-sharp-lcd-plant-into-power-semiconductor-facility",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-18",
+            "name": "Power Electronics News (SiC/GaN)",
+            "url": "https://powerelectronicsnews.com/renesas-to-convert-sharp-lcd-plant-into-power-semiconductor-facility"
+          }
+        ],
+        "summary": "Renesas will convert Sharp’s Kameyama facility into a 300 mm semiconductor manufacturing site targeting power and analog chips.",
+        "title": "Renesas to Convert Sharp LCD Plant into Power Semiconductor Facility",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-30",
+        "id": "sig-20261030-ai-memory-interface-cninfo",
+        "impact": "自动关联至「内存接口芯片与高速互连芯片（RCD / CXL）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643270.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-30",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643270.PDF"
+          }
+        ],
+        "summary": "澜起科技（688008）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+        "title": "澜起科技：澜起科技2026年第三季度报告",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "DDR5 RCD/DB/MRCD 内存接口芯片",
+      "PCIe 5.0/6.0 Retimer 芯片",
+      "CXL 内存扩展控制器（MXC）",
+      "时钟发生器与电源管理配套芯片"
+    ],
+    "techBarrier": "极高",
+    "techRoutes": [
+      {
+        "advantage": "在不改变主板架构下大幅扩充 AI 推理主机内存带宽",
+        "bottleneck": "需与新一代服务器 CPU 平台严格同步验证",
+        "maturity": "规模放量",
+        "name": "DDR5 多代演进 + MRDIMM 高带宽内存模组",
+        "principle": "通过 MRCD/MDB 芯片实现内存双倍速率复用，提升 CPU 侧内存带宽"
+      },
+      {
+        "advantage": "打破单机内存容量墙，降低大模型长上下文推理内存成本",
+        "bottleneck": "跨节点访问延迟优化与云厂软件生态普及仍在推进",
+        "maturity": "早期导入",
+        "name": "CXL 内存池化与扩展（MXC）",
+        "principle": "基于 PCIe 物理层实现跨服务器/加速卡的内存一致性共享与扩容"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "内存接口大格局已集中，早期 VC 可重点发掘下一代「PCIe 6.0/7.0 互连、CXL 内存池化交换芯片及光互连电芯片（DSP/TIA/Driver）」。",
+      "keyMetrics": [
+        "JEDEC / PCI-SIG 国际标准兼容认证与大厂平台互操作性测试",
+        "高频高速 SerDes 模拟前端自主设计能力",
+        "毛利率水平（优质互连芯片通常具备高毛利特征）"
+      ],
+      "redFlags": [
+        "错过代际窗口期、仍在做已红海化的低速接口芯片",
+        "缺乏头部服务器 CPU/GPU 厂商生态协同资源"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-27",
+      "id": "sig-20261227-ai-memory-interface-357",
+      "impact": "自动关联至「内存接口芯片与高速互连芯片（RCD / CXL）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-memory-interface",
+      "sourceName": "Tom's Hardware",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-27",
+          "name": "Tom's Hardware",
+          "url": "https://tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead"
+        }
+      ],
+      "summary": "Not the first in the world, but one of the first platforms from a renowned maker to feature MCIO and MXIO connectors to route 192 PCIe 6.0 lanes.",
+      "title": "Asus server motherboard ditches onboard PCIe slots entirely for copper cables",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-27",
+      "id": "sig-20261227-ai-memory-interface-341",
+      "impact": "自动关联至「内存接口芯片与高速互连芯片（RCD / CXL）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-memory-interface",
+      "sourceName": "XDA Developers",
+      "sourceType": "RSS",
+      "sourceUrl": "https://xda-developers.com/an-empty-pcie-x1-slot-can-add-25gbe-extra-usb-or-another-ssd-and-most-pcs-have-one-sitting-unused",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-27",
+          "name": "XDA Developers",
+          "url": "https://xda-developers.com/an-empty-pcie-x1-slot-can-add-25gbe-extra-usb-or-another-ssd-and-most-pcs-have-one-sitting-unused"
+        }
+      ],
+      "summary": "Your motherboard's vacant PCIe x1 slots are hiding some neat PC upgrades.",
+      "title": "An empty PCIe x1 slot can add 2.5GbE, extra USB, or another SSD, and most PCs have one sitting unused",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-18",
+      "id": "sig-20261218-ai-memory-interface-47",
+      "impact": "自动关联至「内存接口芯片与高速互连芯片（RCD / CXL）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-memory-interface",
+      "sourceName": "Power Electronics News (SiC/GaN)",
+      "sourceType": "RSS",
+      "sourceUrl": "https://powerelectronicsnews.com/renesas-to-convert-sharp-lcd-plant-into-power-semiconductor-facility",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-18",
+          "name": "Power Electronics News (SiC/GaN)",
+          "url": "https://powerelectronicsnews.com/renesas-to-convert-sharp-lcd-plant-into-power-semiconductor-facility"
+        }
+      ],
+      "summary": "Renesas will convert Sharp’s Kameyama facility into a 300 mm semiconductor manufacturing site targeting power and analog chips.",
+      "title": "Renesas to Convert Sharp LCD Plant into Power Semiconductor Facility",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-30",
+      "id": "sig-20261030-ai-memory-interface-cninfo",
+      "impact": "自动关联至「内存接口芯片与高速互连芯片（RCD / CXL）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-memory-interface",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643270.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-30",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643270.PDF"
+        }
+      ],
+      "summary": "澜起科技（688008）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+      "title": "澜起科技：澜起科技2026年第三季度报告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "ai-server-packaging",
+  "trackName": "AI 算力服务器与先进封装"
+}

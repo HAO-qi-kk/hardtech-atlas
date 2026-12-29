@@ -1,0 +1,132 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "航发动力",
+        "航发控制",
+        "航发科技",
+        "航宇科技",
+        "航亚科技",
+        "应流股份"
+      ],
+      "domesticPrivate": [],
+      "overseas": [
+        "通用电气航空航天（GE Aerospace）",
+        "罗尔斯·罗伊斯（Rolls-Royce）",
+        "普惠（Pratt & Whitney）",
+        "赛峰（Safran）"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "深度卡脖子",
+    "downstreamIds": [
+      "aero-airframe",
+      "aero-lowalt"
+    ],
+    "enName": "Aero Engines & Gas Turbines",
+    "id": "aero-engine",
+    "lastUpdated": "2026-12-28",
+    "layer": "midstream",
+    "localizationDetail": "国内航空发动机整机以主机厂体系为主，零部件与控制系统环节已有多家上市公司配套；民用大涵道比发动机的自主研制与适航仍是长期攻坚方向。",
+    "name": "航空发动机与燃气轮机",
+    "oneLiner": "军民用飞机与直升机的动力装置及其控制系统、叶片等核心部件，是航空产业链技术壁垒最高的环节之一。",
+    "physicsBottleneck": "发动机热端在高温、高压与高转速下工作，涡轮前温度提升依赖高温材料、冷却结构与涂层；整机可靠性需要长时间试车与适航验证，研制周期长。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-28",
+        "id": "sig-20261228-aero-engine-363",
+        "impact": "自动关联至「航空发动机与燃气轮机」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Data Center Dynamics",
+        "sourceType": "RSS",
+        "sourceUrl": "https://datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-28",
+            "name": "Data Center Dynamics",
+            "url": "https://datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility"
+          }
+        ],
+        "summary": "Many hyperscale campuses plan to run on on-site gas turbines for years, presenting a new engineering problem.",
+        "title": "Gas turbines as prime power: what changes when the on-site plant is the utility",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "涡扇 / 涡轴 / 涡桨发动机整机",
+      "发动机控制系统",
+      "涡轮叶片与热端部件",
+      "发动机零部件制造"
+    ],
+    "techBarrier": "极高",
+    "techRoutes": [
+      {
+        "advantage": "适合干线与支线客机",
+        "bottleneck": "高温材料、制造与适航门槛极高",
+        "maturity": "国产突破期",
+        "name": "大涵道比涡扇发动机",
+        "principle": "风扇提供大部分推力，兼顾推力与燃油经济性"
+      },
+      {
+        "advantage": "适合直升机与部分低空飞行器",
+        "bottleneck": "功重比与可靠性要求高",
+        "maturity": "加速替代",
+        "name": "涡轴 / 涡桨发动机",
+        "principle": "通过动力涡轮输出轴功率驱动旋翼或螺旋桨"
+      },
+      {
+        "advantage": "噪声与排放更低，适配低空飞行器",
+        "bottleneck": "能量密度与适航标准仍在完善",
+        "maturity": "前沿研发",
+        "name": "混合电推进",
+        "principle": "燃气轮机发电或电池与电机组合驱动"
+      }
+    ],
+    "upstreamIds": [
+      "aero-superalloy",
+      "aero-composites"
+    ],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "关注发动机热端零部件、控制系统以及低空飞行器动力等配套环节。",
+      "keyMetrics": [
+        "热端部件寿命与批次一致性",
+        "主机厂定型配套与批产交付",
+        "零部件业务的客户结构"
+      ],
+      "redFlags": [
+        "缺乏航空质量体系认证",
+        "以概念性新型动力替代工程验证"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-aero-engine-363",
+      "impact": "自动关联至「航空发动机与燃气轮机」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "aero-engine",
+      "sourceName": "Data Center Dynamics",
+      "sourceType": "RSS",
+      "sourceUrl": "https://datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "Data Center Dynamics",
+          "url": "https://datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility"
+        }
+      ],
+      "summary": "Many hyperscale campuses plan to run on on-site gas turbines for years, presenting a new engineering problem.",
+      "title": "Gas turbines as prime power: what changes when the on-site plant is the utility",
+      "trackId": "aerospace-commercial",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "aerospace-commercial",
+  "trackName": "商业航天与航空装备"
+}

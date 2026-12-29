@@ -1,0 +1,503 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "北方华创",
+        "拓荆科技",
+        "微导纳米",
+        "中微公司（MOCVD/LPCVD）",
+        "盛美上海"
+      ],
+      "domesticPrivate": [
+        "佑伦真空（特种高真空镀膜）",
+        "青禾晶元（键合）",
+        "百傲/先进封装键合与细分 ALD 装备新锐"
+      ],
+      "overseas": [
+        "应用材料（AMAT）",
+        "泛林（Lam）",
+        "ASM International（ALD 龙头）",
+        "东京电子（TEL）",
+        "EVG（混合键合）"
+      ]
+    },
+    "crossLinks": [
+      {
+        "nodeId": "ai-cowos",
+        "reason": "3D 先进封装与 HBM 直接催生晶圆级混合键合机与特种 PECVD 增量需求",
+        "trackId": "ai-server-packaging"
+      },
+      {
+        "nodeId": "lco-optical-chip",
+        "reason": "化合物高速光芯片依赖高精度 MOCVD 与磁控溅射镀膜设备",
+        "trackId": "liquid-cooling-optics"
+      }
+    ],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "semi-fab-line"
+    ],
+    "enName": "Thin Film Deposition (PECVD / ALD / PVD / Bonding)",
+    "id": "semi-deposition",
+    "lastUpdated": "2026-12-24",
+    "layer": "midstream",
+    "localizationDetail": "国内在 PECVD、PVD、炉管与部分 ALD 设备上已形成强势国产梯队并率先打开 3D 混合键合机商业化；但在先进制程高 K 金属栅极 ALD、部分高端外延（EPI）及化合物专用高真空镀膜领域仍有可观替代空间。",
+    "name": "薄膜沉积设备（PECVD / ALD / PVD / 键合）",
+    "oneLiner": "在晶圆表面生长纳米级导电金属层与绝缘介质薄膜，是构建芯片多层立体电路与 3D 混合键合的基础装备。",
+    "physicsBottleneck": "先进制程沟槽越来越深窄，传统 PVD/CVD 容易在孔口堆积封口形成空洞，必须依靠 ALD 通过两种前驱体气体交替自限制反应实现原子级保形生长；同时对加热盘（Heater）全场亚摄氏度温控均一性、微秒级高频脉冲阀门（ALD 阀）寿命及真空腔室零颗粒控制要求极高。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-12",
+        "id": "sig-20261212-semi-deposition-cninfo",
+        "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": false,
+        "signal_type": "funding",
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722195.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-12",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722195.PDF"
+          }
+        ],
+        "summary": "拓荆科技（688072）于 2026-12-12 在巨潮资讯披露公告，类型：并购重组。",
+        "title": "拓荆科技：关于发行股份及支付现金购买资产并募集配套资金之标的资产过户完成的公告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-11",
+        "id": "sig-20261211-semi-deposition-sec",
+        "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-11",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm"
+          }
+        ],
+        "summary": "Applied Materials 于 2026-12-11 向美国 SEC 提交 10-K 文件，类型：年报。",
+        "title": "Applied Materials（AMAT）：Applied Materials 年度财报 10-K（截至 2026-10-25）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-21",
+        "id": "sig-20261121-semi-deposition-cninfo",
+        "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": false,
+        "signal_type": "funding",
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-11-21/1225682661.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-21",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-11-21/1225682661.PDF"
+          }
+        ],
+        "summary": "拓荆科技（688072）于 2026-11-21 在巨潮资讯披露公告，类型：并购重组。",
+        "title": "拓荆科技：拓荆科技股份有限公司发行股份及支付现金购买资产并募集配套资金报告书",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-12",
+        "id": "sig-20261112-semi-deposition-sec",
+        "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/amat-20261112.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-12",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/amat-20261112.htm"
+          }
+        ],
+        "summary": "Applied Materials 于 2026-11-12 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "Applied Materials（AMAT）：Applied Materials 2026 年第四季度业绩快报",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-29",
+        "id": "sig-20261029-semi-deposition-cninfo",
+        "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225635956.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-29",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225635956.PDF"
+          }
+        ],
+        "summary": "盛美上海（688082）于 2026-10-29 在巨潮资讯披露公告，类型：季报。",
+        "title": "盛美上海：2026年第三季度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-26",
+        "id": "sig-20261026-semi-deposition-sec",
+        "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6951/000162828026067303/amat-20261026.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-26",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026067303/amat-20261026.htm"
+          }
+        ],
+        "summary": "Applied Materials 于 2026-10-26 向美国 SEC 提交 8-K 文件，类型：重要公告。",
+        "title": "Applied Materials（AMAT）：Applied Materials 重要公告 · Applied Materials to Increase its Strategic Investment in BE Semiconductor Industries",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-20",
+        "id": "sig-20260820-semi-deposition-sec",
+        "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-20",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm"
+          }
+        ],
+        "summary": "Applied Materials 于 2026-08-20 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "Applied Materials（AMAT）：Applied Materials 季度财报 10-Q（截至 2026-07-26）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-08",
+        "id": "sig-20260808-semi-deposition-cninfo",
+        "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-08/1225464428.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-08",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-08/1225464428.PDF"
+          }
+        ],
+        "summary": "盛美上海（688082）于 2026-08-08 在巨潮资讯披露公告，类型：半年报。",
+        "title": "盛美上海：2026年半年度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-04-28",
+        "id": "sig-20260428-semi-deposition-cninfo",
+        "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225214466.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-04-28",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225214466.PDF"
+          }
+        ],
+        "summary": "盛美上海（688082）于 2026-04-28 在巨潮资讯披露公告，类型：季报。",
+        "title": "盛美上海：2026年第一季度报告",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "等离子体增强化学气相沉积（PECVD）",
+      "原子层沉积（ALD，极佳台阶覆盖率）",
+      "物理气相沉积（PVD 磁控溅射）",
+      "外延（EPI / MOCVD）与晶圆混合键合机"
+    ],
+    "techBarrier": "极高",
+    "techRoutes": [
+      {
+        "advantage": "沉积速率快、产能高、覆盖晶圆厂最大比例介质膜工艺",
+        "bottleneck": "极高深宽比沟槽填充易产生缝隙，薄膜应力与颗粒控制难",
+        "maturity": "国产快速放量",
+        "name": "PECVD / SACVD（化学气相沉积主力）",
+        "principle": "借助等离子体活化反应气体，在较低温度下高速沉积介质薄膜"
+      },
+      {
+        "advantage": "近 100% 三维台阶覆盖率与埃米级厚度精度，先进逻辑与存储刚需",
+        "bottleneck": "沉积效率慢、对高速耐高温 ALD 脉冲阀与前驱体源瓶控制要求苛刻",
+        "maturity": "高速成长期",
+        "name": "ALD（热法 / 等离子体增强 PE-ALD）",
+        "principle": "前驱体气体脉冲式交替通入，每次循环精确生长单原子层"
+      },
+      {
+        "advantage": "切入化合物半导体（光芯片/功率/滤波器）镀膜与 3D 封装蓝海",
+        "bottleneck": "极高真空度（10⁻⁸ Torr）、超大尺寸晶圆亚微米键合对准",
+        "maturity": "高壁垒突破",
+        "name": "特种真空溅射（PVD）与混合键合设备",
+        "principle": "高真空等离子体轰击靶材成膜；或实现晶圆级无凸块 Cu-Cu 直接键合"
+      }
+    ],
+    "upstreamIds": [
+      "semi-efem-robot",
+      "semi-vacuum-pump",
+      "semi-rf-power",
+      "semi-esc-mfc"
+    ],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "通用 PECVD 整机已有上市龙头，早期 VC 重点挖掘「3D 混合键合/临时键合设备、面向光芯片/第三代半导体的特种高真空镀膜专机，以及核心陶瓷加热盘（Ceramic Heater）与高频 ALD 阀」。",
+      "keyMetrics": [
+        "薄膜厚度片内/片间均一性（NU% <1%）与颗粒度控制",
+        "在头部晶圆厂、存储厂或特色工艺线（光芯片/SiC/滤波器）的量产复购订单",
+        "前驱体输送系统、陶瓷加热盘与高速 ALD 阀门的国产配套度"
+      ],
+      "redFlags": [
+        "拿光伏 ALD 设备直接宣称无缝切入 12 寸先进集成电路产线（洁净度与颗粒标准差两个数量级）"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-12",
+      "id": "sig-20261212-semi-deposition-cninfo",
+      "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": false,
+      "nodeId": "semi-deposition",
+      "signal_type": "funding",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722195.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-12",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722195.PDF"
+        }
+      ],
+      "summary": "拓荆科技（688072）于 2026-12-12 在巨潮资讯披露公告，类型：并购重组。",
+      "title": "拓荆科技：关于发行股份及支付现金购买资产并募集配套资金之标的资产过户完成的公告",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-11",
+      "id": "sig-20261211-semi-deposition-sec",
+      "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-deposition",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-11",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm"
+        }
+      ],
+      "summary": "Applied Materials 于 2026-12-11 向美国 SEC 提交 10-K 文件，类型：年报。",
+      "title": "Applied Materials（AMAT）：Applied Materials 年度财报 10-K（截至 2026-10-25）",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-21",
+      "id": "sig-20261121-semi-deposition-cninfo",
+      "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": false,
+      "nodeId": "semi-deposition",
+      "signal_type": "funding",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-11-21/1225682661.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-21",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-11-21/1225682661.PDF"
+        }
+      ],
+      "summary": "拓荆科技（688072）于 2026-11-21 在巨潮资讯披露公告，类型：并购重组。",
+      "title": "拓荆科技：拓荆科技股份有限公司发行股份及支付现金购买资产并募集配套资金报告书",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-12",
+      "id": "sig-20261112-semi-deposition-sec",
+      "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-deposition",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/amat-20261112.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-12",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/amat-20261112.htm"
+        }
+      ],
+      "summary": "Applied Materials 于 2026-11-12 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Applied Materials（AMAT）：Applied Materials 2026 年第四季度业绩快报",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-29",
+      "id": "sig-20261029-semi-deposition-cninfo",
+      "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "semi-deposition",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225635956.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-29",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225635956.PDF"
+        }
+      ],
+      "summary": "盛美上海（688082）于 2026-10-29 在巨潮资讯披露公告，类型：季报。",
+      "title": "盛美上海：2026年第三季度报告",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-26",
+      "id": "sig-20261026-semi-deposition-sec",
+      "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-deposition",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6951/000162828026067303/amat-20261026.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-26",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026067303/amat-20261026.htm"
+        }
+      ],
+      "summary": "Applied Materials 于 2026-10-26 向美国 SEC 提交 8-K 文件，类型：重要公告。",
+      "title": "Applied Materials（AMAT）：Applied Materials 重要公告 · Applied Materials to Increase its Strategic Investment in BE Semiconductor Industries",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-20",
+      "id": "sig-20260820-semi-deposition-sec",
+      "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-deposition",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-20",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm"
+        }
+      ],
+      "summary": "Applied Materials 于 2026-08-20 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Applied Materials（AMAT）：Applied Materials 季度财报 10-Q（截至 2026-07-26）",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-08",
+      "id": "sig-20260808-semi-deposition-cninfo",
+      "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "semi-deposition",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-08/1225464428.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-08",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-08/1225464428.PDF"
+        }
+      ],
+      "summary": "盛美上海（688082）于 2026-08-08 在巨潮资讯披露公告，类型：半年报。",
+      "title": "盛美上海：2026年半年度报告",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-04-28",
+      "id": "sig-20260428-semi-deposition-cninfo",
+      "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "semi-deposition",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225214466.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-04-28",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225214466.PDF"
+        }
+      ],
+      "summary": "盛美上海（688082）于 2026-04-28 在巨潮资讯披露公告，类型：季报。",
+      "title": "盛美上海：2026年第一季度报告",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "semi-equipment-parts",
+  "trackName": "半导体关键设备与核心零部件"
+}

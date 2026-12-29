@@ -1,0 +1,86 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "宝信软件",
+        "能科科技",
+        "中控技术",
+        "赛意信息",
+        "航天软件"
+      ],
+      "domesticPrivate": [
+        "树根互联",
+        "卡奥斯"
+      ],
+      "overseas": [
+        "西门子（Siemens）",
+        "罗克韦尔自动化（Rockwell Automation）",
+        "施耐德电气（Schneider Electric）"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [],
+    "enName": "Smart Factories & Industrial Internet Platforms",
+    "id": "sw-smart-factory",
+    "lastUpdated": "2026-12-25",
+    "layer": "downstream",
+    "localizationDetail": "国内智能制造与工业互联网平台在重点行业持续落地，本土厂商依托行业客户与集成能力发展；平台标准化与规模化复制仍是挑战。",
+    "name": "智能工厂与工业互联网平台",
+    "oneLiner": "面向工厂的工业互联网平台、数字孪生、设备联网与生产智能化解决方案，整合设计、控制与管理系统实现柔性制造。",
+    "physicsBottleneck": "工厂设备品牌与协议多样，数据采集与互联互通难度大；智能化改造需要与工艺流程深度结合，投资回报周期影响客户决策。",
+    "recentSignals": [],
+    "subSegments": [
+      "工业互联网平台",
+      "数字孪生工厂",
+      "设备联网与数据采集",
+      "智能制造系统集成"
+    ],
+    "techBarrier": "中",
+    "techRoutes": [
+      {
+        "advantage": "促进数据共享",
+        "bottleneck": "平台标准化与行业适配",
+        "maturity": "快速放量",
+        "name": "工业互联网平台",
+        "principle": "连接设备、系统与数据并提供工业应用"
+      },
+      {
+        "advantage": "支持虚拟调试与优化",
+        "bottleneck": "建模成本与实时数据同步",
+        "maturity": "快速导入",
+        "name": "数字孪生",
+        "principle": "构建物理工厂的虚拟映射进行仿真优化"
+      },
+      {
+        "advantage": "贴近客户需求",
+        "bottleneck": "项目制交付、复制性有限",
+        "maturity": "成熟量产",
+        "name": "智能制造系统集成",
+        "principle": "集成自动化设备与软件交付整体产线"
+      }
+    ],
+    "upstreamIds": [
+      "sw-industrial-control",
+      "sw-cad-cae",
+      "sw-ai-foundation",
+      "sw-eda-ip"
+    ],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "关注行业数字孪生、设备数据采集与工业 AI 应用。",
+      "keyMetrics": [
+        "标杆工厂案例与复制能力",
+        "设备连接规模与数据价值",
+        "软件收入占比"
+      ],
+      "redFlags": [
+        "以集成项目包装为平台",
+        "投资回报不清晰"
+      ]
+    }
+  },
+  "signals": [],
+  "trackId": "industrial-software-eda",
+  "trackName": "工业软件与 EDA / 基础软件"
+}

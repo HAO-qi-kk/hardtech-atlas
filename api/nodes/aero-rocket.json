@@ -1,0 +1,533 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "中天火箭",
+        "航天动力",
+        "航天科技"
+      ],
+      "domesticPrivate": [
+        "蓝箭航天",
+        "星际荣耀",
+        "天兵科技",
+        "星河动力",
+        "中科宇航"
+      ],
+      "overseas": [
+        "SpaceX",
+        "Rocket Lab",
+        "蓝色起源（Blue Origin）"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "aero-satcom",
+      "aero-remote-sensing"
+    ],
+    "enName": "Commercial Launch Vehicles & Propulsion",
+    "id": "aero-rocket",
+    "lastUpdated": "2026-12-27",
+    "layer": "midstream",
+    "localizationDetail": "国内商业火箭企业以未上市创业公司为主，液体发动机与可重复使用技术处于密集试验阶段；上市体系内的固体火箭、动力与航天配套企业提供产业链支撑。",
+    "name": "商业运载火箭与动力",
+    "oneLiner": "面向低轨星座组网的商业运载火箭整箭、液体与固体动力系统，以及可重复使用技术，核心是降低单位入轨成本并提高发射频次。",
+    "physicsBottleneck": "火箭发动机在极端温度与压力下工作，推力室冷却、涡轮泵可靠性与多次起动复用能力决定可重复使用的经济性；箭体结构轻量化与批产质量控制决定发射成功率。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-27",
+        "id": "sig-20261227-aero-rocket-340",
+        "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Engadget",
+        "sourceType": "RSS",
+        "sourceUrl": "https://engadget.com/2352646/why-spacex-starship-no-landing-legs",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-27",
+            "name": "Engadget",
+            "url": "https://engadget.com/2352646/why-spacex-starship-no-landing-legs"
+          }
+        ],
+        "summary": "How do you 'catch' a spaceship? And how do you do it consistently?",
+        "title": "Why doesn't SpaceX's Starship rocket have landing legs?",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-aero-rocket-318",
+        "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "The Information",
+        "sourceType": "RSS",
+        "sourceUrl": "https://theinformation.com/briefings/spacex-catches-ship-booster-first",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "The Information",
+            "url": "https://theinformation.com/briefings/spacex-catches-ship-booster-first"
+          }
+        ],
+        "summary": "SpaceX on Tuesday caught the upper stage of its Starship rocket, a day after catching the booster, the first time Elon Musk’s company has recovered both.",
+        "title": "SpaceX Catches Ship and Booster in A First",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-aero-rocket-310",
+        "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Ars Technica",
+        "sourceType": "RSS",
+        "sourceUrl": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "Ars Technica",
+            "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine"
+          }
+        ],
+        "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+        "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-aero-rocket-309",
+        "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "CNBC Top News",
+        "sourceType": "RSS",
+        "sourceUrl": "https://cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "CNBC Top News",
+            "url": "https://cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html"
+          }
+        ],
+        "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+        "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-aero-rocket-308",
+        "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "The Information",
+        "sourceType": "RSS",
+        "sourceUrl": "https://theinformation.com/briefings/spacex-says-throttled-starlink-internet-ukraine",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "The Information",
+            "url": "https://theinformation.com/briefings/spacex-says-throttled-starlink-internet-ukraine"
+          }
+        ],
+        "summary": "SpaceX on Wednesday acknowledged it had curbed its Starlink internet service in Ukraine earlier this year, saying it did so after learning that it was being used for drone warfare.",
+        "title": "SpaceX Says It Throttled Starlink Internet in Ukraine",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-aero-rocket-73",
+        "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Engadget",
+        "sourceType": "RSS",
+        "sourceUrl": "https://engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "Engadget",
+            "url": "https://engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use"
+          }
+        ],
+        "summary": "SpaceX has issued a lengthy explanation on why it slowed down Ukraine's Starlink internet connection.",
+        "title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-aero-rocket-72",
+        "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "France 24",
+        "sourceType": "RSS",
+        "sourceUrl": "https://france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "France 24",
+            "url": "https://france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use"
+          }
+        ],
+        "summary": "Elon Musk's SpaceX acknowledged for the first time on Wednesday that it had imposed speed limits on Ukraine's use of its Starlink satellite internet service in October, saying it suspected unauthorised drone use.",
+        "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-23",
+        "id": "sig-20261223-aero-rocket-312",
+        "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "TechCrunch",
+        "sourceType": "RSS",
+        "sourceUrl": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-23",
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time"
+          }
+        ],
+        "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+        "title": "SpaceX recovered Starship and its booster together for the first time",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-23",
+        "id": "sig-20261223-aero-rocket-322",
+        "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Ars Technica",
+        "sourceType": "RSS",
+        "sourceUrl": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-23",
+            "name": "Ars Technica",
+            "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas"
+          }
+        ],
+        "summary": "It turns out the holy grail of rocketry is not jeweled and golden.",
+        "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-23",
+        "id": "sig-20261223-aero-rocket-321",
+        "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": false,
+        "signal_type": "tech_breakthrough",
+        "sourceName": "Solidot",
+        "sourceType": "RSS",
+        "sourceUrl": "https://solidot.org/story?sid=86235",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-23",
+            "name": "Solidot",
+            "url": "https://solidot.org/story?sid=86235"
+          }
+        ],
+        "summary": "SpaceX 首次在单次任务中成功回收了 Starship 火箭的助推器和上面级。",
+        "title": "SpaceX 首次成功回收 Starship 的两级",
+        "type": "技术突破"
+      }
+    ],
+    "subSegments": [
+      "液体运载火箭",
+      "固体运载火箭",
+      "火箭发动机与动力组件",
+      "可重复使用与回收技术"
+    ],
+    "techBarrier": "极高",
+    "techRoutes": [
+      {
+        "advantage": "推进剂易储存、成本较低",
+        "bottleneck": "积碳与多次复用维护",
+        "maturity": "加速替代",
+        "name": "液氧煤油发动机",
+        "principle": "液氧与煤油燃烧产生推力"
+      },
+      {
+        "advantage": "利于重复使用、便于维护",
+        "bottleneck": "甲烷发动机工程经验仍在积累",
+        "maturity": "中试验证",
+        "name": "液氧甲烷发动机",
+        "principle": "液氧与甲烷燃烧，燃烧产物较清洁"
+      },
+      {
+        "advantage": "结构简单、响应快",
+        "bottleneck": "推力调节与复用能力有限",
+        "maturity": "成熟量产",
+        "name": "固体火箭",
+        "principle": "固体推进剂在壳体内燃烧"
+      }
+    ],
+    "upstreamIds": [
+      "aero-superalloy",
+      "aero-composites",
+      "aero-avionics"
+    ],
+    "vcOpportunity": "黄金切入",
+    "vcThesis": {
+      "focusAngle": "关注液体发动机、箭体低成本制造与可重复使用相关的核心部件供应商。",
+      "keyMetrics": [
+        "发动机试车记录与可靠性",
+        "入轨成功率与发射频次",
+        "单位入轨成本与复用次数"
+      ],
+      "redFlags": [
+        "只有方案宣讲、缺乏发动机试车数据",
+        "低估发射场、测控与保险等配套约束"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-27",
+      "id": "sig-20261227-aero-rocket-340",
+      "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "aero-rocket",
+      "sourceName": "Engadget",
+      "sourceType": "RSS",
+      "sourceUrl": "https://engadget.com/2352646/why-spacex-starship-no-landing-legs",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-27",
+          "name": "Engadget",
+          "url": "https://engadget.com/2352646/why-spacex-starship-no-landing-legs"
+        }
+      ],
+      "summary": "How do you 'catch' a spaceship? And how do you do it consistently?",
+      "title": "Why doesn't SpaceX's Starship rocket have landing legs?",
+      "trackId": "aerospace-commercial",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-aero-rocket-73",
+      "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "aero-rocket",
+      "sourceName": "Engadget",
+      "sourceType": "RSS",
+      "sourceUrl": "https://engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "Engadget",
+          "url": "https://engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use"
+        }
+      ],
+      "summary": "SpaceX has issued a lengthy explanation on why it slowed down Ukraine's Starlink internet connection.",
+      "title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
+      "trackId": "aerospace-commercial",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-aero-rocket-72",
+      "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "aero-rocket",
+      "sourceName": "France 24",
+      "sourceType": "RSS",
+      "sourceUrl": "https://france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "France 24",
+          "url": "https://france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use"
+        }
+      ],
+      "summary": "Elon Musk's SpaceX acknowledged for the first time on Wednesday that it had imposed speed limits on Ukraine's use of its Starlink satellite internet service in October, saying it suspected unauthorised drone use.",
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+      "trackId": "aerospace-commercial",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-aero-rocket-318",
+      "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "aero-rocket",
+      "sourceName": "The Information",
+      "sourceType": "RSS",
+      "sourceUrl": "https://theinformation.com/briefings/spacex-catches-ship-booster-first",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "The Information",
+          "url": "https://theinformation.com/briefings/spacex-catches-ship-booster-first"
+        }
+      ],
+      "summary": "SpaceX on Tuesday caught the upper stage of its Starship rocket, a day after catching the booster, the first time Elon Musk’s company has recovered both.",
+      "title": "SpaceX Catches Ship and Booster in A First",
+      "trackId": "aerospace-commercial",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-aero-rocket-310",
+      "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "aero-rocket",
+      "sourceName": "Ars Technica",
+      "sourceType": "RSS",
+      "sourceUrl": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine"
+        }
+      ],
+      "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+      "trackId": "aerospace-commercial",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-aero-rocket-309",
+      "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "aero-rocket",
+      "sourceName": "CNBC Top News",
+      "sourceType": "RSS",
+      "sourceUrl": "https://cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "CNBC Top News",
+          "url": "https://cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html"
+        }
+      ],
+      "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+      "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+      "trackId": "aerospace-commercial",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-aero-rocket-308",
+      "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "aero-rocket",
+      "sourceName": "The Information",
+      "sourceType": "RSS",
+      "sourceUrl": "https://theinformation.com/briefings/spacex-says-throttled-starlink-internet-ukraine",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "The Information",
+          "url": "https://theinformation.com/briefings/spacex-says-throttled-starlink-internet-ukraine"
+        }
+      ],
+      "summary": "SpaceX on Wednesday acknowledged it had curbed its Starlink internet service in Ukraine earlier this year, saying it did so after learning that it was being used for drone warfare.",
+      "title": "SpaceX Says It Throttled Starlink Internet in Ukraine",
+      "trackId": "aerospace-commercial",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-23",
+      "id": "sig-20261223-aero-rocket-322",
+      "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "aero-rocket",
+      "sourceName": "Ars Technica",
+      "sourceType": "RSS",
+      "sourceUrl": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-23",
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas"
+        }
+      ],
+      "summary": "It turns out the holy grail of rocketry is not jeweled and golden.",
+      "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+      "trackId": "aerospace-commercial",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-23",
+      "id": "sig-20261223-aero-rocket-321",
+      "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "aero-rocket",
+      "signal_type": "tech_breakthrough",
+      "sourceName": "Solidot",
+      "sourceType": "RSS",
+      "sourceUrl": "https://solidot.org/story?sid=86235",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-23",
+          "name": "Solidot",
+          "url": "https://solidot.org/story?sid=86235"
+        }
+      ],
+      "summary": "SpaceX 首次在单次任务中成功回收了 Starship 火箭的助推器和上面级。",
+      "title": "SpaceX 首次成功回收 Starship 的两级",
+      "trackId": "aerospace-commercial",
+      "type": "技术突破"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-23",
+      "id": "sig-20261223-aero-rocket-312",
+      "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "aero-rocket",
+      "sourceName": "TechCrunch",
+      "sourceType": "RSS",
+      "sourceUrl": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-23",
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time"
+        }
+      ],
+      "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+      "title": "SpaceX recovered Starship and its booster together for the first time",
+      "trackId": "aerospace-commercial",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "aerospace-commercial",
+  "trackName": "商业航天与航空装备"
+}

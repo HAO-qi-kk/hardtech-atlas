@@ -1,0 +1,1711 @@
+{
+  "nodeSummaries": [
+    {
+      "domesticStatus": "加速替代中",
+      "enName": "Dielectric Coolants & Fluorinated Liquids",
+      "id": "lco-coolant",
+      "layer": "upstream",
+      "name": "冷却工质与电子氟化液",
+      "oneLiner": "浸没式与冷板式液冷循环的「血液」，核心要求是高导热、极佳绝缘性、低粘度及环保合规（低 GWP / 非 PFAS）。",
+      "signalCount": 0,
+      "techBarrier": "高",
+      "vcOpportunity": "黄金切入"
+    },
+    {
+      "domesticStatus": "加速替代中",
+      "enName": "Universal Quick Disconnects (UQD) & Manifolds",
+      "id": "lco-uqd-manifold",
+      "layer": "upstream",
+      "name": "UQD 液冷快接头与机柜分液歧管（Manifold）",
+      "oneLiner": "决定液冷服务器能否带液热插拔且「十年零滴漏」的关键流体精密连接件，是当前液冷供应链产能最紧缺、毛利最丰厚的细分环节之一。",
+      "signalCount": 4,
+      "techBarrier": "高",
+      "vcOpportunity": "黄金切入"
+    },
+    {
+      "domesticStatus": "加速替代中",
+      "enName": "Passive Optical Components (FAU / MT Ferrules / Isolators)",
+      "id": "lco-passive-optics",
+      "layer": "upstream",
+      "name": "无源光器件（FAU 光纤阵列 / MT 插芯 / 光隔离器）",
+      "oneLiner": "高速光模块与 CPO 光引擎内部的「精密光路立交桥」，随通道数从 4 通道迈向 16/32 通道用量与精度要求倍增。",
+      "signalCount": 2,
+      "techBarrier": "高",
+      "vcOpportunity": "结构性机会"
+    },
+    {
+      "domesticStatus": "深度卡脖子",
+      "enName": "High-Speed Optical Chips (EML / CW / DFB)",
+      "id": "lco-optical-chip",
+      "layer": "upstream",
+      "name": "高速光芯片（EML / CW / DFB / 硅光调制器）",
+      "oneLiner": "光模块中最核心的电光转换器件，占高端光模块 BOM 成本比重最高，也是国产光通信最深度的卡脖子环节。",
+      "signalCount": 10,
+      "techBarrier": "极高",
+      "vcOpportunity": "黄金切入"
+    },
+    {
+      "domesticStatus": "基本自主",
+      "enName": "Direct-to-Chip Cold Plate Cooling",
+      "id": "lco-coldplate",
+      "layer": "midstream",
+      "name": "冷板式液冷模组（Cold Plate）",
+      "oneLiner": "当前 AI 服务器液冷绝对主流路线，通过紧贴芯片表面的微通道金属冷板带走 70%–85% 核心热量。",
+      "signalCount": 1,
+      "techBarrier": "中",
+      "vcOpportunity": "结构性机会"
+    },
+    {
+      "domesticStatus": "加速替代中",
+      "enName": "Coolant Distribution Unit (CDU)",
+      "id": "lco-cdu",
+      "layer": "midstream",
+      "name": "CDU（冷却液分配单元）与二次侧循环系统",
+      "oneLiner": "液冷系统的「心脏」，隔离机房一次侧与服务器二次侧水质，精准控制流量、压差、温度与露点防凝露。",
+      "signalCount": 9,
+      "techBarrier": "高",
+      "vcOpportunity": "结构性机会"
+    },
+    {
+      "domesticStatus": "加速替代中",
+      "enName": "Immersion Cooling Systems",
+      "id": "lco-immersion",
+      "layer": "midstream",
+      "name": "浸没式液冷系统（单相 / 两相）",
+      "oneLiner": "将服务器主板直接浸入绝缘冷却液中实现 100% 器件均匀散热，是面向极高功耗密度与极致 PUE 的终极方案之一。",
+      "signalCount": 0,
+      "techBarrier": "高",
+      "vcOpportunity": "结构性机会"
+    },
+    {
+      "domesticStatus": "基本自主",
+      "enName": "800G / 1.6T Optical Transceivers",
+      "id": "lco-optical-module",
+      "layer": "midstream",
+      "name": "800G / 1.6T 高速光模块",
+      "oneLiner": "连接 GPU 服务器与高速交换机的光电转换核心部件，是 AI 算力基础设施中业绩兑现最快、弹性最大的「卖水人」环节。",
+      "signalCount": 6,
+      "techBarrier": "高",
+      "vcOpportunity": "巨头红海"
+    },
+    {
+      "domesticStatus": "深度卡脖子",
+      "enName": "Silicon Photonics & Co-Packaged Optics (CPO)",
+      "id": "lco-silicon-cpo",
+      "layer": "midstream",
+      "name": "硅光集成与 CPO（光电共封装）",
+      "oneLiner": "将硅光引擎与交换芯片/GPU 封装在同一基板上，把电信号传输距离缩至厘米级，是突破 3.2T+ 互联功耗墙的终极路径。",
+      "signalCount": 2,
+      "techBarrier": "极高",
+      "vcOpportunity": "黄金切入"
+    },
+    {
+      "domesticStatus": "基本自主",
+      "enName": "AI Data Center Liquid Cooling & Optical Network",
+      "id": "lco-dc-system",
+      "layer": "downstream",
+      "name": "智算中心液冷系统与光网络集成",
+      "oneLiner": "面向万卡级智算集群的机电液一体化底座交付，核心考核指标是极限 PUE、零漏液可靠运行与高网络有效利用率。",
+      "signalCount": 2,
+      "techBarrier": "中",
+      "vcOpportunity": "巨头红海"
+    }
+  ],
+  "nodes": [
+    {
+      "companies": {
+        "domesticListed": [
+          "新宙邦",
+          "巨化股份",
+          "永和股份",
+          "东阳光",
+          "润禾材料"
+        ],
+        "domesticPrivate": [
+          "诺亚氟化工",
+          "国产低 GWP 环保氟化液与合成绝缘冷却液新锐企业"
+        ],
+        "overseas": [
+          "3M（退出中）",
+          "索尔维（Syensqo）",
+          "科慕（Chemours）",
+          "AGC",
+          "嘉实多（Castrol）"
+        ]
+      },
+      "crossLinks": [
+        {
+          "nodeId": "ssm-special-polymer",
+          "reason": "均依托含氟精细化工合成与超纯精馏提纯工艺",
+          "trackId": "solid-state-materials"
+        }
+      ],
+      "domesticStatus": "加速替代中",
+      "downstreamIds": [
+        "lco-immersion",
+        "lco-coldplate"
+      ],
+      "enName": "Dielectric Coolants & Fluorinated Liquids",
+      "id": "lco-coolant",
+      "lastUpdated": "2026-12-24",
+      "layer": "upstream",
+      "localizationDetail": "随着 3M 逐步退出 PFAS 业务，国内含氟化工龙头与新锐企业迎来历史性替代窗口；冷板工质已基本自主，但两相浸没用高端低 GWP 氟化液仍处于加速验证与放量期。",
+      "name": "冷却工质与电子氟化液",
+      "oneLiner": "浸没式与冷板式液冷循环的「血液」，核心要求是高导热、极佳绝缘性、低粘度及环保合规（低 GWP / 非 PFAS）。",
+      "physicsBottleneck": "电子级氟化液需在沸点精准控制（相变浸没通常要求 45–60℃）、极低介电常数、高击穿电压、与 PCB/光模块材料长期化学相容性之间取得平衡；叠加 3M 宣布退出 PFAS 氟化液业务，全球面临巨大的环保低 GWP 替代缺口。",
+      "recentSignals": [],
+      "subSegments": [
+        "氢氟醚（HFE）与全氟聚醚（PFPE）",
+        "全氟烯烃环保型氟化液",
+        "合成碳氢/硅油绝缘冷却液",
+        "冷板用去离子水/丙二醇防腐蚀配方"
+      ],
+      "techBarrier": "高",
+      "techRoutes": [
+        {
+          "advantage": "成本远低于氟化液，无 PFAS 环保风险，适合大规模单相浸没",
+          "bottleneck": "粘度较高导致泵送功耗增加，存在一定闪点/消防认证要求",
+          "maturity": "商业化推广",
+          "name": "单相合成碳氢 / 酯类冷却液",
+          "principle": "通过精制合成烃类液体循环带走热量，不发生相变"
+        },
+        {
+          "advantage": "不可燃、极低粘度、支持高换热效率的两相浸没液冷",
+          "bottleneck": "合成路线长、副产物提纯难，单价仍高昂",
+          "maturity": "加速替代",
+          "name": "环保型低 GWP 电子氟化液",
+          "principle": "通过分子结构改性引入不饱和键或醚键，在保持不可燃与低沸点同时大幅缩短大气寿命"
+        }
+      ],
+      "upstreamIds": [],
+      "vcOpportunity": "黄金切入",
+      "vcThesis": {
+        "focusAngle": "3M 退出留下的真空是典型的材料替代大机会，重点看有原创低 GWP 分子设计且已通过头部服务器/数据中心材料相容性测试的团队。",
+        "keyMetrics": [
+          "沸点分布纯度、介电强度与长期高温老化酸值变化",
+          "与服务器 PCB、光模块及密封件的 1000 小时材料相容性测试",
+          "环保法规合规性（GWP 值与 PFAS 规避路径）"
+        ],
+        "redFlags": [
+          "直接复刻即将被欧美禁用的高 GWP 传统全氟化合物",
+          "缺乏精馏提纯能力、杂质导致设备腐蚀风险"
+        ]
+      }
+    },
+    {
+      "companies": {
+        "domesticListed": [
+          "英维克",
+          "川环科技（液冷管路）",
+          "中航光电",
+          "立讯精密",
+          "永贵电器"
+        ],
+        "domesticPrivate": [
+          "国内专注 OCP 标准 UQD/UQDB 精密快接头与高性能全氟醚密封件的新锐部件厂"
+        ],
+        "overseas": [
+          "史陶比尔（Stäubli）",
+          "派克汉尼汾（Parker）",
+          "丹佛斯（Danfoss）",
+          "安费诺（Amphenol）",
+          "CPC"
+        ]
+      },
+      "crossLinks": [
+        {
+          "nodeId": "ai-server-oem",
+          "reason": "单台液冷超节点整机柜需配置上百对高精度盲插快接头",
+          "trackId": "ai-server-packaging"
+        }
+      ],
+      "domesticStatus": "加速替代中",
+      "downstreamIds": [
+        "lco-coldplate",
+        "lco-cdu"
+      ],
+      "enName": "Universal Quick Disconnects (UQD) & Manifolds",
+      "id": "lco-uqd-manifold",
+      "lastUpdated": "2026-12-25",
+      "layer": "upstream",
+      "localizationDetail": "北美超大规模数据中心液冷快接头长期由史陶比尔、派克、丹佛斯等欧美流体巨头主导且交期极长；国内连接器与温控龙头正加速通过 OCP/大厂认证，在国产算力机柜与出海供应链中快速补位。",
+      "name": "UQD 液冷快接头与机柜分液歧管（Manifold）",
+      "oneLiner": "决定液冷服务器能否带液热插拔且「十年零滴漏」的关键流体精密连接件，是当前液冷供应链产能最紧缺、毛利最丰厚的细分环节之一。",
+      "physicsBottleneck": "AI 机柜内服务器节点支持带压热插拔，快接头必须在盲插存在毫米级轴向/径向偏差时依然顺滑锁紧，插拔瞬间残液滴漏量需控制在微升级（几乎干断），同时内部流道既要极低流阻（低 Cv 压降）又要在 7×24 小时高温冷却液冲刷下十年不老化漏液。",
+      "recentSignals": [
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-25",
+          "id": "sig-20261225-lco-uqd-manifold-318",
+          "impact": "自动关联至「UQD 液冷快接头与机柜分液歧管（Manifold）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "arXiv cs.AI",
+          "sourceType": "RSS",
+          "sourceUrl": "https://arxiv.org/abs/2612.39938",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-25",
+              "name": "arXiv cs.AI",
+              "url": "https://arxiv.org/abs/2612.39938"
+            }
+          ],
+          "summary": "论文摘要：We reframe controllable text revision as Objective-Oriented Content Optimization, a constrained stochastic optimization problem over a discrete sequence space.",
+          "title": "OOCO: Objective-Oriented Content Optimization on Discrete Symbolic Manifolds",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-27",
+          "id": "sig-20261027-lco-uqd-manifold-cninfo",
+          "impact": "自动关联至「UQD 液冷快接头与机柜分液歧管（Manifold）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225622456.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-27",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225622456.PDF"
+            }
+          ],
+          "summary": "英维克（002837）于 2026-10-27 在巨潮资讯披露公告，类型：季报。",
+          "title": "英维克：2026年三季度报告",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-08-25",
+          "id": "sig-20260825-lco-uqd-manifold-cninfo",
+          "impact": "自动关联至「UQD 液冷快接头与机柜分液歧管（Manifold）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225495981.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-08-25",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225495981.PDF"
+            }
+          ],
+          "summary": "英维克（002837）于 2026-08-25 在巨潮资讯披露公告，类型：半年报。",
+          "title": "英维克：2026年半年度报告",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-04-21",
+          "id": "sig-20260421-lco-uqd-manifold-cninfo",
+          "impact": "自动关联至「UQD 液冷快接头与机柜分液歧管（Manifold）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-21/1225131821.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-04-21",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-04-21/1225131821.PDF"
+            }
+          ],
+          "summary": "英维克（002837）于 2026-04-21 在巨潮资讯披露公告，类型：季报。",
+          "title": "英维克：2026年一季度报告",
+          "type": "代表公司动态"
+        }
+      ],
+      "subSegments": [
+        "盲插式 UQD / UQDB 通用快接头",
+        "机柜级不锈钢分液歧管（Manifold）",
+        "耐腐蚀 EPDM / 全氟醚密封圈",
+        "三元乙丙/铁氟龙防析出软管"
+      ],
+      "techBarrier": "高",
+      "techRoutes": [
+        {
+          "advantage": "标准成熟、结构可靠、单对成本相对可控",
+          "bottleneck": "占用机柜前面板运维空间，高密整机柜理管复杂",
+          "maturity": "成熟量产",
+          "name": "OCP 标准手动 UQD 快接头",
+          "principle": "平面无溢流阀芯结构，运维人员手动插拔锁紧"
+        },
+        {
+          "advantage": "适配新一代 Rack-Scale 液冷超节点，单柜用量大、单价高",
+          "bottleneck": "浮动容差机构精密加工、超低插拔力与防漏密封圈一致性要求极高",
+          "maturity": "紧缺放量",
+          "name": "盲插式 UQDB（Blind-Mate）背板快接头",
+          "principle": "服务器推入机柜时背部自动浮动对准并完成水路连通，支持高密整机柜"
+        }
+      ],
+      "upstreamIds": [],
+      "vcOpportunity": "黄金切入",
+      "vcThesis": {
+        "focusAngle": "「小零件、高毛利、高安全门槛」的典型卖水人，重点看具备精密流体仿真、自有密封材料配方和盲插 UQDB 自动化检测产线的团队。",
+        "keyMetrics": [
+          "单次插拔滴漏量（微升级）、流通系数（Cv 值）与 5000 次插拔寿命测试",
+          "100% 气密性自动化检漏良率与洁净度控制（无金属碎屑析出）",
+          "是否进入头部服务器 ODM 或 GPU 原厂 AVL 认证清单"
+        ],
+        "redFlags": [
+          "拿普通工业气动/液压快接头直接改款、压降过大或插拔漏液",
+          "外购低端橡胶密封圈导致长期浸泡溶胀析出杂质堵塞冷板"
+        ]
+      }
+    },
+    {
+      "companies": {
+        "domesticListed": [
+          "天孚通信",
+          "太辰光",
+          "仕佳光子",
+          "腾景科技",
+          "光库科技",
+          "福晶科技"
+        ],
+        "domesticPrivate": [
+          "专注 CPO 用高密保偏 FAU、磁光法拉第旋光片与晶圆级微透镜阵列的新锐光学团队"
+        ],
+        "overseas": [
+          "US Conec（MT 插芯霸主）",
+          "扇港（Senko）",
+          "古河电工",
+          "Coherent（晶体）",
+          "三菱瓦斯化学"
+        ]
+      },
+      "crossLinks": [],
+      "domesticStatus": "加速替代中",
+      "downstreamIds": [
+        "lco-optical-module",
+        "lco-silicon-cpo"
+      ],
+      "enName": "Passive Optical Components (FAU / MT Ferrules / Isolators)",
+      "id": "lco-passive-optics",
+      "lastUpdated": "2026-12-24",
+      "layer": "upstream",
+      "localizationDetail": "国内企业在 FAU 封装、无源光器件组装与精密光学冷加工上已具备全球一线交付能力；但最上游的高端 MT 插芯模具与磁光法拉第旋光片单晶材料仍存在明显国产替代空间。",
+      "name": "无源光器件（FAU 光纤阵列 / MT 插芯 / 光隔离器）",
+      "oneLiner": "高速光模块与 CPO 光引擎内部的「精密光路立交桥」，随通道数从 4 通道迈向 16/32 通道用量与精度要求倍增。",
+      "physicsBottleneck": "CPO 与 1.6T 硅光模块需将数十根保偏光纤嵌入微米级 V 型槽玻璃基板（FAU），单根光纤偏振轴角度误差与芯间距误差需控制在亚微米与 1 度以内；而多芯 MT 插芯与法拉第旋光片则卡在超精密微模具注塑与磁光单晶生长工艺。",
+      "recentSignals": [
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-11-23",
+          "id": "sig-20261123-lco-passive-optics-cninfo",
+          "impact": "自动关联至「无源光器件（FAU 光纤阵列 / MT 插芯 / 光隔离器）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-11-23/1225682889.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-11-23",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-11-23/1225682889.PDF"
+            }
+          ],
+          "summary": "天孚通信（300394）于 2026-11-23 在巨潮资讯披露公告，类型：重大合同。",
+          "title": "天孚通信：关于公司签订产业项目投资发展合作协议的公告",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-29",
+          "id": "sig-20261029-lco-passive-optics-cninfo",
+          "impact": "自动关联至「无源光器件（FAU 光纤阵列 / MT 插芯 / 光隔离器）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225645208.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-29",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225645208.PDF"
+            }
+          ],
+          "summary": "天孚通信（300394）于 2026-10-29 在巨潮资讯披露公告，类型：重大合同。",
+          "title": "天孚通信：关于泰国子公司签订《土地买卖协议》的公告",
+          "type": "代表公司动态"
+        }
+      ],
+      "subSegments": [
+        "保偏/单模光纤阵列（FAU，CPO 刚需）",
+        "高密度 MT / MPO 多芯插芯",
+        "法拉第旋光片与微型光隔离器",
+        "非球面微透镜阵列（MLA）与薄膜滤波片"
+      ],
+      "techBarrier": "高",
+      "techRoutes": [
+        {
+          "advantage": "硅光模块与 CPO 芯片表面/端面光耦合的核心标配无源件",
+          "bottleneck": "保偏光纤定轴自动化对准效率低、耐高温回流焊光学胶稳定性要求严苛",
+          "maturity": "快速放量",
+          "name": "高精度玻璃 V 槽光纤阵列（FAU）",
+          "principle": "在石英/硅基板上精密切割微米级 V 型槽固定多芯光纤并 45° 抛光耦合"
+        },
+        {
+          "advantage": "智算中心高密度光布线与模块内短距互连刚需",
+          "bottleneck": "高端低损耗 MT 插芯精密模具与日本产磁光法拉第旋光片供给紧俏",
+          "maturity": "成熟紧缺",
+          "name": "高密度 MT/MPO 插芯与微型光学元件",
+          "principle": "通过超精密多腔模具注塑 PPS 复合材料制成 12/24/32 芯微米级插芯"
+        }
+      ],
+      "upstreamIds": [],
+      "vcOpportunity": "结构性机会",
+      "vcThesis": {
+        "focusAngle": "伴随 1.6T 与 CPO 落地，重点挖掘「晶圆级微透镜阵列（MLA）、国产磁光法拉第旋光片、以及 CPO 用超高密保偏 FAU 自动化制造」。",
+        "keyMetrics": [
+          "多芯插入损耗（IL）与回波损耗（RL）一致性分布",
+          "保偏 FAU 自动化定轴耦合效率与耐 260℃ 回流焊可靠性",
+          "是否切入北美或国内头部硅光/CPO 光引擎供应链"
+        ],
+        "redFlags": [
+          "纯劳动密集型光纤跳线加工、无精密微光学设计或上游晶体/模具能力"
+        ]
+      }
+    },
+    {
+      "companies": {
+        "domesticListed": [
+          "源杰科技",
+          "仕佳光子",
+          "长光华芯",
+          "光迅科技",
+          "永鼎股份"
+        ],
+        "domesticPrivate": [
+          "云岭光电",
+          "敏芯半导体（光芯片）",
+          "优迅股份（电芯片）",
+          "薄膜铌酸锂调制器新锐企业"
+        ],
+        "overseas": [
+          "Lumentum",
+          "Coherent（原 II-VI）",
+          "博通（Broadcom）",
+          "住友电工（Sumitomo）",
+          "三菱电机"
+        ]
+      },
+      "crossLinks": [
+        {
+          "nodeId": "semi-deposition",
+          "reason": "磷化铟/砷化镓化合物外延高度依赖高精度 MOCVD 薄膜沉积设备",
+          "trackId": "semi-equipment-parts"
+        }
+      ],
+      "domesticStatus": "深度卡脖子",
+      "downstreamIds": [
+        "lco-optical-module",
+        "lco-silicon-cpo"
+      ],
+      "enName": "High-Speed Optical Chips (EML / CW / DFB)",
+      "id": "lco-optical-chip",
+      "lastUpdated": "2026-12-24",
+      "layer": "upstream",
+      "localizationDetail": "10G/25G 中低速光芯片国产化已较为充分；但 AI 算力急需的 100G/200G EML 激光器、大功率 CW 光源及配套高速电芯片（DSP/TIA/Driver）仍主要由美日巨头主导，国内领先厂商正处于送样认证与小批量起量阶段。",
+      "name": "高速光芯片（EML / CW / DFB / 硅光调制器）",
+      "oneLiner": "光模块中最核心的电光转换器件，占高端光模块 BOM 成本比重最高，也是国产光通信最深度的卡脖子环节。",
+      "physicsBottleneck": "高速光芯片属于磷化铟（InP）/砷化镓（GaAs）化合物半导体 IDM 工艺，核心壁垒在于量子阱外延层原子级厚度控制、高调制带宽下的消光比与色散平衡，以及高温非制冷环境下的万小时级可靠性良率。",
+      "recentSignals": [
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-24",
+          "id": "sig-20261224-lco-optical-chip-50",
+          "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "Semiconductor Digest",
+          "sourceType": "RSS",
+          "sourceUrl": "https://semiconductor-digest.com/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-24",
+              "name": "Semiconductor Digest",
+              "url": "https://semiconductor-digest.com/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics"
+            }
+          ],
+          "summary": "Sivers' 100 mW lasers are available in both bare die and chip-on-submount (CoS) formats, providing flexibility to support different customer integration requirements.",
+          "title": "Sivers Semiconductors Announces $5.8M Initial InP Laser Purchase Order from WT Microelectronics",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源 × 副官核验",
+          "date": "2026-12-20",
+          "id": "sig-20261220-lco-16t",
+          "impact": "高功率 CW DFB 激光器、硅光 PIC 芯片及保偏 FAU 阵列成为光互联确定性最高的紧缺环节。",
+          "legacy": true,
+          "sourceName": "中时新闻网 / 产业链追踪",
+          "sourceType": "RSS",
+          "sourceUrl": "https://www.chinatimes.com/realtimenews/20261220000020-260410",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-20",
+              "name": "中时新闻网 / 产业链追踪",
+              "url": "https://www.chinatimes.com/realtimenews/20261220000020-260410"
+            }
+          ],
+          "summary": "供应链追踪指出，1.6T 光模块步入规模放量前夜，上游 InP EML 激光器芯片预计至 2027 年仍存在 15%–20% 供需缺口，倒逼云厂商加速采用「大功率 CW 光源 + 硅光调制器」路径。",
+          "title": "1.6T 光模块需求爆发叠加 EML 缺口 15%–20%，加速「CW + 硅光」渗透",
+          "type": "技术突破"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-11-19",
+          "id": "sig-20261119-lco-optical-chip-sec",
+          "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/820318/000119312526467737/d867801d8k.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-11-19",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526467737/d867801d8k.htm"
+            }
+          ],
+          "summary": "Coherent 于 2026-11-19 向美国 SEC 提交 8-K 文件，类型：回购。",
+          "title": "Coherent（COHR）：Coherent 董事会批准股票回购授权（最高约 20 亿美元）",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-11-04",
+          "id": "sig-20261104-lco-optical-chip-sec",
+          "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000023/iivi-20260930.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-11-04",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000023/iivi-20260930.htm"
+            }
+          ],
+          "summary": "Coherent 于 2026-11-04 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "title": "Coherent（COHR）：Coherent 季度财报 10-Q（截至 2026-09-30）",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-11-04",
+          "id": "sig-20261104-lco-optical-chip-sec-2",
+          "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/820318/000119312526447200/d176836d8k.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-11-04",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526447200/d176836d8k.htm"
+            }
+          ],
+          "summary": "Coherent 于 2026-11-04 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "title": "Coherent（COHR）：Coherent 2027 年第一季度业绩快报 · Coherent Corp.",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-11-03",
+          "id": "sig-20261103-lco-optical-chip-sec",
+          "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026069615/lite-20260926.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-11-03",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026069615/lite-20260926.htm"
+            }
+          ],
+          "summary": "Lumentum 于 2026-11-03 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "title": "Lumentum（LITE）：Lumentum 季度财报 10-Q（截至 2026-09-26）",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-11-02",
+          "id": "sig-20261102-lco-optical-chip-sec",
+          "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1633978/000119312526442758/d163169d8k.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-11-02",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1633978/000119312526442758/d163169d8k.htm"
+            }
+          ],
+          "summary": "Lumentum 于 2026-11-02 向美国 SEC 提交 8-K 文件，类型：重大协议。",
+          "title": "Lumentum（LITE）：Lumentum 签订重大协议：优先股发行承销协议",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-11-02",
+          "id": "sig-20261102-lco-optical-chip-sec-2",
+          "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026068655/lite-20261102.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-11-02",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026068655/lite-20261102.htm"
+            }
+          ],
+          "summary": "Lumentum 于 2026-11-02 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "title": "Lumentum（LITE）：Lumentum 2027 年第一季度业绩快报 · LUMENTUM ANNOUNCES FIRST QUARTER OF FISCAL YEAR 2027 FINANCIAL RESULTS",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-08-17",
+          "id": "sig-20260817-lco-optical-chip-sec",
+          "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026057358/lite-20260627.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-08-17",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026057358/lite-20260627.htm"
+            }
+          ],
+          "summary": "Lumentum 于 2026-08-17 向美国 SEC 提交 10-K 文件，类型：年报。",
+          "title": "Lumentum（LITE）：Lumentum 年度财报 10-K（截至 2026-06-27）",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-08-14",
+          "id": "sig-20260814-lco-optical-chip-sec",
+          "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-08-14",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm"
+            }
+          ],
+          "summary": "Coherent 于 2026-08-14 向美国 SEC 提交 10-K 文件，类型：年报。",
+          "title": "Coherent（COHR）：Coherent 年度财报 10-K（截至 2026-06-30）",
+          "type": "代表公司动态"
+        }
+      ],
+      "subSegments": [
+        "100G/200G 单波 EML 激光器芯片",
+        "大功率连续波 CW DFB 光源（配硅光）",
+        "VCSEL 短距多模激光器",
+        "高速 PD/APD 光电探测器芯片"
+      ],
+      "techBarrier": "极高",
+      "techRoutes": [
+        {
+          "advantage": "传输距离远、色散小，是 800G/1.6T 传统分立方案主力",
+          "bottleneck": "外延与光栅工艺极复杂，全球产能高度紧张，单颗成本高",
+          "maturity": "成熟紧缺",
+          "name": "EML（电吸收调制激光器）",
+          "principle": "在 InP 衬底上单片集成激光器与电吸收调制器"
+        },
+        {
+          "advantage": "大幅降低激光器芯片难度，便于大规模晶圆级降本与向 CPO 演进",
+          "bottleneck": "硅光耦合损耗较大，要求 CW 激光器具备极高输出功率与高墙插效率",
+          "maturity": "快速放量",
+          "name": "CW 连续波激光器 + 硅光调制器",
+          "principle": "InP 芯片只负责发稳定连续光，由 CMOS 硅光芯片完成高速电光调制"
+        },
+        {
+          "advantage": "轻松突破单波 200G/400G 带宽极限，插损与半波电压低",
+          "bottleneck": "晶圆尺寸小、刻蚀工艺成熟度与封装成本尚在爬坡",
+          "maturity": "前沿导入",
+          "name": "薄膜铌酸锂（TFLN）调制器",
+          "principle": "利用铌酸锂晶体极佳的线性泡克耳斯电光效应实现超高带宽调制"
+        }
+      ],
+      "upstreamIds": [],
+      "vcOpportunity": "黄金切入",
+      "vcThesis": {
+        "focusAngle": "AI 算力光芯片供需缺口长期存在，早期 VC 重点关注「大功率 CW 光源、200G EML、薄膜铌酸锂调制器以及光模块配套高速模拟电芯片（TIA/Driver）」。",
+        "keyMetrics": [
+          "单波 100G/200G 实测眼图、带宽与高温老化失效率",
+          "是否具备自有化合物外延/流片 IDM 产线或锁定稳定代工产能",
+          "头部光模块大厂的验证批次与实际出货量"
+        ],
+        "redFlags": [
+          "仅做中低速电信光芯片却按 AI 高速光芯片估值",
+          "外延片全部外购导致良率与交期不可控"
+        ]
+      }
+    },
+    {
+      "companies": {
+        "domesticListed": [
+          "英维克",
+          "飞荣达",
+          "银轮股份",
+          "中石科技",
+          "精研科技",
+          "申菱环境"
+        ],
+        "domesticPrivate": [
+          "专注两相冷板、微流道 3D 打印/蚀刻冷板与芯片级嵌入式微流道散热创业公司"
+        ],
+        "overseas": [
+          "Cooler Master（酷冷至尊）",
+          "AVC（奇鋐）",
+          "Auras（双鸿）",
+          "Boyd",
+          "Vertiv"
+        ]
+      },
+      "crossLinks": [
+        {
+          "nodeId": "ai-server-oem",
+          "reason": "新一代百千瓦级液冷超节点整机柜标配全覆盖冷板方案",
+          "trackId": "ai-server-packaging"
+        }
+      ],
+      "domesticStatus": "基本自主",
+      "downstreamIds": [
+        "lco-dc-system"
+      ],
+      "enName": "Direct-to-Chip Cold Plate Cooling",
+      "id": "lco-coldplate",
+      "lastUpdated": "2026-12-24",
+      "layer": "midstream",
+      "localizationDetail": "单相冷板加工与模组制造国内供应链已高度成熟，正快速切入海内外算力大厂；但前沿的两相冷板及芯片级微流道直接散热仍处于中美同步探索期。",
+      "name": "冷板式液冷模组（Cold Plate）",
+      "oneLiner": "当前 AI 服务器液冷绝对主流路线，通过紧贴芯片表面的微通道金属冷板带走 70%–85% 核心热量。",
+      "physicsBottleneck": "随着单芯片热流密度突破 100W/cm² 且 Chiplet 多 Die 呈现局部热点，单相冷板在微流道加工精度（0.1mm 级铲齿）、流阻压降与均温性之间面临权衡；此外，海量焊接接口的零泄漏气密性品控是大规模部署的生命线。",
+      "recentSignals": [
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-23",
+          "id": "sig-20261223-lco-coldplate-40",
+          "impact": "自动关联至「冷板式液冷模组（Cold Plate）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "IEEE Spectrum",
+          "sourceType": "RSS",
+          "sourceUrl": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-23",
+              "name": "IEEE Spectrum",
+              "url": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling"
+            }
+          ],
+          "summary": "This article is brought to you by The Lee Company.",
+          "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
+          "type": "代表公司动态"
+        }
+      ],
+      "subSegments": [
+        "微通道铲齿/钎焊铜冷板",
+        "双相冷板（沸腾相变散热）",
+        "机柜级冷板液冷环路（Loop）",
+        "GPU + Switch + 光模块全覆盖冷板"
+      ],
+      "techBarrier": "中",
+      "techRoutes": [
+        {
+          "advantage": "改造现有风冷机房成本最低、运维习惯平滑、产业链最成熟",
+          "bottleneck": "面对 1500W–2000W+ 未来芯片，局部热点温差与水泵压降逼近极限",
+          "maturity": "主流规模量产",
+          "name": "单相微通道铜冷板（铲齿 + 真空钎焊）",
+          "principle": "去离子水/丙二醇溶液流经高密度微通道铜冷板强制对流换热带走热量"
+        },
+        {
+          "advantage": "利用汽化潜热，换热系数成倍提升，芯片表面均温性极佳",
+          "bottleneck": "气液两相流稳定性控制复杂、防干烧（CHF）与系统承压要求高",
+          "maturity": "中试导入",
+          "name": "两相冷板（Direct-to-Chip 沸腾相变）",
+          "principle": "低沸点工质在芯片表面微腔内汽化吸热，经冷凝器回流循环"
+        }
+      ],
+      "upstreamIds": [
+        "lco-coolant",
+        "lco-uqd-manifold"
+      ],
+      "vcOpportunity": "结构性机会",
+      "vcThesis": {
+        "focusAngle": "传统单相冷板已趋于制造竞争，早期 VC 应瞄准下一代「两相冷板、芯片封装集成微流道（Microfluidics）以及高导热界面材料（液态金属/碳纳米管 TIM）」。",
+        "keyMetrics": [
+          "同等流阻下的热阻（℃/W）与满载热点温差",
+          "100% 氦质谱检漏良率与长期防腐蚀能力",
+          "是否已进入主流 GPU 厂商参考设计清单（AVL）"
+        ],
+        "redFlags": [
+          "单纯做传统五金/散热片机加工转型，毛利薄且同质化严重",
+          "无热仿真与流体动力学正向设计能力"
+        ]
+      }
+    },
+    {
+      "companies": {
+        "domesticListed": [
+          "英维克",
+          "申菱环境",
+          "曙光数创",
+          "高澜股份",
+          "同飞股份"
+        ],
+        "domesticPrivate": [
+          "兰洋科技",
+          "专注高可靠磁力屏蔽泵与精密板式换热器的上游核心部件厂"
+        ],
+        "overseas": [
+          "Vertiv（维谛）",
+          "Schneider（施耐德）",
+          "Motivair",
+          "CoolIT",
+          "nVent"
+        ]
+      },
+      "crossLinks": [],
+      "domesticStatus": "加速替代中",
+      "downstreamIds": [
+        "lco-dc-system"
+      ],
+      "enName": "Coolant Distribution Unit (CDU)",
+      "id": "lco-cdu",
+      "lastUpdated": "2026-11-20",
+      "layer": "midstream",
+      "localizationDetail": "国内精密温控厂商在 CDU 整机集成与控制算法上已具备较强竞争力并在国内智算中心广泛落地；但在海外超大规模数据中心认证壁垒及上游高可靠屏蔽泵、精密传感器方面仍存在国产替代空间。",
+      "name": "CDU（冷却液分配单元）与二次侧循环系统",
+      "oneLiner": "液冷系统的「心脏」，隔离机房一次侧与服务器二次侧水质，精准控制流量、压差、温度与露点防凝露。",
+      "physicsBottleneck": "CDU 必须在连续多年 7×24 小时不间断运行中实现零泄漏、无颗粒污染（微米级过滤防止堵塞冷板微通道），同时在 AI 负载瞬间从空载跃升至满载时通过精准泵速与阀门控制避免压力冲击与管路凝露。",
+      "recentSignals": [
+        {
+          "contributor": "通事情报源 × 副官核验",
+          "date": "2026-11-20",
+          "id": "sig-20261120-lco-cdu-4mw",
+          "impact": "兆瓦级 CDU 放量同步拉高对上游大流量无泄漏屏蔽泵、板式换热器与高密盲插 UQD 快接头的可靠性门槛。",
+          "legacy": true,
+          "sourceName": "浪潮信息官网新闻",
+          "sourceType": "RSS",
+          "sourceUrl": "https://www.ieisystem.com/about/news/23977.html",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-11-20",
+              "name": "浪潮信息官网新闻",
+              "url": "https://www.ieisystem.com/about/news/23977.html"
+            }
+          ],
+          "summary": "浪潮信息公开推出 4MW 级列间液冷 CDU，单台可同时支撑 18 个高密超节点整机柜散热，标志国内智算中心液冷基础设施全面迈向兆瓦级集群化。",
+          "title": "国内主流服务器厂发布 4MW 级超大功率液冷 CDU，支撑 18 柜超节点集群",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-11-13",
+          "id": "sig-20261113-lco-cdu-sec",
+          "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026073564/vrt-20261113.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-11-13",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026073564/vrt-20261113.htm"
+            }
+          ],
+          "summary": "Vertiv 于 2026-11-13 向美国 SEC 提交 8-K 文件，类型：监管披露。",
+          "title": "Vertiv（VRT）：Vertiv 监管披露 · Vertiv Declares Quarterly Dividend",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-28",
+          "id": "sig-20261028-lco-cdu-sec",
+          "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067707/vrt-20261028.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-28",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067707/vrt-20261028.htm"
+            }
+          ],
+          "summary": "Vertiv 于 2026-10-28 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "title": "Vertiv（VRT）：Vertiv 2026 年第三季度业绩快报 · Vertiv Reports Strong Third Quarter 2026 with Net Sales Growth of 61%, Organic Orders Growth over 100% a",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-28",
+          "id": "sig-20261028-lco-cdu-sec-2",
+          "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/vrt-20260930.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-28",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/vrt-20260930.htm"
+            }
+          ],
+          "summary": "Vertiv 于 2026-10-28 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "title": "Vertiv（VRT）：Vertiv 季度财报 10-Q（截至 2026-09-30）",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-27",
+          "id": "sig-20261027-lco-cdu-cninfo",
+          "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225631920.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-27",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225631920.PDF"
+            }
+          ],
+          "summary": "曙光数创（920808）于 2026-10-27 在巨潮资讯披露公告，类型：季报。",
+          "title": "曙光数创：2026年三季度报告",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-27",
+          "id": "sig-20261027-lco-cdu-sec",
+          "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067393/vrt-20261027.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-27",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067393/vrt-20261027.htm"
+            }
+          ],
+          "summary": "Vertiv 于 2026-10-27 向美国 SEC 提交 8-K 文件，类型：并购/资产处置。",
+          "title": "Vertiv（VRT）：Vertiv 并购/资产交易公告 · Vertiv Completes Acquisition of UtilityInnovation Group",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-15",
+          "id": "sig-20261015-lco-cdu-cninfo",
+          "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225607315.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-15",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225607315.PDF"
+            }
+          ],
+          "summary": "曙光数创（920808）于 2026-10-15 在巨潮资讯披露公告，类型：扩产/投资。",
+          "title": "曙光数创：对外投资暨关联交易的公告",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-08-25",
+          "id": "sig-20260825-lco-cdu-cninfo",
+          "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225507628.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-08-25",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225507628.PDF"
+            }
+          ],
+          "summary": "曙光数创（920808）于 2026-08-25 在巨潮资讯披露公告，类型：半年报。",
+          "title": "曙光数创：2026年半年度报告",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-04-24",
+          "id": "sig-20260424-lco-cdu-cninfo",
+          "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225197148.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-04-24",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225197148.PDF"
+            }
+          ],
+          "summary": "曙光数创（920808）于 2026-04-24 在巨潮资讯披露公告，类型：季报。",
+          "title": "曙光数创：2026年一季度报告",
+          "type": "代表公司动态"
+        }
+      ],
+      "subSegments": [
+        "机柜式 In-Rack CDU（100kW–300kW）",
+        "列间式 In-Row CDU（600kW–2MW+）",
+        "高效板式换热器与磁力/屏蔽循环泵",
+        "智能群控与漏液检测系统"
+      ],
+      "techBarrier": "高",
+      "techRoutes": [
+        {
+          "advantage": "散热能力最强（单台可达 MW 级），PUE 表现最优",
+          "bottleneck": "需要数据中心机房具备完善的冷冻水管网基础设施",
+          "maturity": "主流规模量产",
+          "name": "液-液式 CDU（L2L）",
+          "principle": "二次侧冷却液通过板式换热器将热量传递给机房冷冻水一次侧"
+        },
+        {
+          "advantage": "无需改造机房水路，适合老旧风冷机房快速部署小规模液冷算力",
+          "bottleneck": "单机柜散热上限受机房空调制约，整体能效不及 L2L",
+          "maturity": "成熟过渡",
+          "name": "液-风式 CDU（L2A）",
+          "principle": "二次侧冷却液经机柜自带散热排与风机将热量排至机房空气中"
+        }
+      ],
+      "upstreamIds": [
+        "lco-coolant",
+        "lco-uqd-manifold"
+      ],
+      "vcOpportunity": "结构性机会",
+      "vcThesis": {
+        "focusAngle": "CDU 整机已被精密空调上市公司卡位，早期 VC 更适合切入上游「高可靠无泄漏磁力/屏蔽泵、高精度流量/压差/露点传感器及精密过滤模块」。",
+        "keyMetrics": [
+          "换热效率、冗余切换无扰动能力与 MTBF 可靠性记录",
+          "过滤精度（能否稳定拦截 25–50 微米颗粒）",
+          "头部云厂商或液冷整机柜厂的批量交付案例"
+        ],
+        "redFlags": [
+          "拼装外购工业水泵与普通换热器，缺乏洁净度与可靠性验证",
+          "只做低毛利机房工程安装、无标准化产品"
+        ]
+      }
+    },
+    {
+      "companies": {
+        "domesticListed": [
+          "曙光数创",
+          "英维克",
+          "网宿科技（绿色云图）",
+          "高澜股份"
+        ],
+        "domesticPrivate": [
+          "兰洋科技",
+          "云酷智能",
+          "浸没专用密封光模块与防溶胀材料创业公司"
+        ],
+        "overseas": [
+          "GRC（Green Revolution Cooling）",
+          "Submer",
+          "LiquidStack",
+          " Asperitas"
+        ]
+      },
+      "crossLinks": [],
+      "domesticStatus": "加速替代中",
+      "downstreamIds": [
+        "lco-dc-system"
+      ],
+      "enName": "Immersion Cooling Systems",
+      "id": "lco-immersion",
+      "lastUpdated": "2026-12-24",
+      "layer": "midstream",
+      "localizationDetail": "中国在浸没式液冷示范项目（尤其是超算与部分互联网数据中心）落地规模位居全球前列；但在通用 AI 服务器生态标准统一与低成本环保工质配套上仍在持续演进。",
+      "name": "浸没式液冷系统（单相 / 两相）",
+      "oneLiner": "将服务器主板直接浸入绝缘冷却液中实现 100% 器件均匀散热，是面向极高功耗密度与极致 PUE 的终极方案之一。",
+      "physicsBottleneck": "浸没式液冷面临的是「全产业链生态改造」瓶颈：标准光模块进液易折射率失配、主板元器件胶水/线缆易被冷却液溶胀析出、机房楼板承重翻倍以及服务器检修需吊装滴液，运维复杂度显著高于冷板式。",
+      "recentSignals": [],
+      "subSegments": [
+        "单相浸没 Tank 与循环系统",
+        "两相相变浸没密闭腔体",
+        "适配浸没的防腐蚀服务器与光模块",
+        "自动化吊装运维机械臂"
+      ],
+      "techBarrier": "高",
+      "techRoutes": [
+        {
+          "advantage": "系统常压运行无挥发损耗，冷却液成本可控，PUE 可低至 1.05–1.10",
+          "bottleneck": "油类液体粘稠导致运维繁琐、消防审批严格",
+          "maturity": "小规模商用",
+          "name": "单相浸没式液冷",
+          "principle": "服务器浸没于合成烃/硅油/氟化液中，靠液体强制循环带走热量"
+        },
+        {
+          "advantage": "散热能力极强且无循环泵能耗，适合超高热流密度集群",
+          "bottleneck": "氟化液极贵且开盖运维存在挥发损失与环保政策风险",
+          "maturity": "示范试点",
+          "name": "两相浸没式液冷",
+          "principle": "芯片发热使低沸点氟化液直接沸腾汽化，在顶部冷凝盘管液化滴落"
+        }
+      ],
+      "upstreamIds": [
+        "lco-coolant"
+      ],
+      "vcOpportunity": "结构性机会",
+      "vcThesis": {
+        "focusAngle": "短期 AI 算力仍以冷板为主，浸没式 VC 机会偏向「浸没专用抗溶胀器件/密封光模块」或特定极端高密场景（如边缘模块化液冷舱）。",
+        "keyMetrics": [
+          "单槽实际承载功耗密度与年化冷却液挥发损耗率",
+          "全生命周期 TCO（含冷却液采购、楼板加固与运维）对比冷板的真实经济账",
+          "兼容浸没的光模块/连接器生态闭环度"
+        ],
+        "redFlags": [
+          "只算 PUE 节电账、故意忽略昂贵氟化液首充与运维损耗成本",
+          "拿普通机箱改个油缸就号称全栈浸没技术"
+        ]
+      }
+    },
+    {
+      "companies": {
+        "domesticListed": [
+          "中际旭创",
+          "新易盛",
+          "光迅科技",
+          "华工科技",
+          "天孚通信（光引擎）",
+          "剑桥科技"
+        ],
+        "domesticPrivate": [
+          "海信宽带",
+          "索尔思光电（被并购/产业整合中）",
+          "硅光/薄膜铌酸锂光模块新锐团队"
+        ],
+        "overseas": [
+          "Coherent",
+          "Cisco（Acacia）",
+          "Fabrinet（核心代工）",
+          "Applied Optoelectronics"
+        ]
+      },
+      "crossLinks": [
+        {
+          "nodeId": "ai-switch-chip",
+          "reason": "51.2T/102.4T 交换机放量直接驱动 800G/1.6T 光模块配比跃升",
+          "trackId": "ai-server-packaging"
+        },
+        {
+          "nodeId": "ai-copper-interconnect",
+          "reason": "短距柜内铜互联与柜间高速光模块构成完整互联体系",
+          "trackId": "ai-server-packaging"
+        }
+      ],
+      "domesticStatus": "基本自主",
+      "downstreamIds": [
+        "lco-dc-system"
+      ],
+      "enName": "800G / 1.6T Optical Transceivers",
+      "id": "lco-optical-module",
+      "lastUpdated": "2026-12-24",
+      "layer": "midstream",
+      "localizationDetail": "高速光模块整机封装制造是中国大陆具备全球绝对主导地位的优势产业，多家国内龙头位居全球出货前列；核心短板集中在上游高端光芯片与 DSP 电芯片。",
+      "name": "800G / 1.6T 高速光模块",
+      "oneLiner": "连接 GPU 服务器与高速交换机的光电转换核心部件，是 AI 算力基础设施中业绩兑现最快、弹性最大的「卖水人」环节。",
+      "physicsBottleneck": "从 800G 迈向 1.6T，单通道速率跃升至 200G，对光引擎亚微米级无源/有源耦合对准精度、高速高频封装散热（单模块功耗达 15–30W）以及海量出货下的一致性测试吞吐量提出极高制造管理门槛。",
+      "recentSignals": [
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-24",
+          "id": "sig-20261224-lco-optical-module-60",
+          "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "钛媒体",
+          "sourceType": "RSS",
+          "sourceUrl": "https://tmtpost.com/8251652.html",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-24",
+              "name": "钛媒体",
+              "url": "https://tmtpost.com/8251652.html"
+            }
+          ],
+          "summary": "两大光模块巨头参与战配。",
+          "title": "北交所最贵新股来了，中际旭创供应商IPO，业绩狂飙现金流却承压",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-14",
+          "id": "sig-20261214-lco-optical-module-48",
+          "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "Fibre Systems (Optical Networking)",
+          "sourceType": "RSS",
+          "sourceUrl": "https://fibre-systems.com/article/maximising-gpu-use-requires-scalable-reliable-power-efficient-optical-backbone",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-14",
+              "name": "Fibre Systems (Optical Networking)",
+              "url": "https://fibre-systems.com/article/maximising-gpu-use-requires-scalable-reliable-power-efficient-optical-backbone"
+            }
+          ],
+          "summary": "Maximising GPU use requires a scalable, reliable and power efficient optical backbone Keely Portway Dec 14th 2026 14:41.",
+          "title": "Maximising GPU use requires a scalable, reliable and power efficient optical backbone",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-30",
+          "id": "sig-20261030-lco-optical-module-cninfo",
+          "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225642947.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-30",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225642947.PDF"
+            }
+          ],
+          "summary": "新易盛（300502）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+          "title": "新易盛：2026年三季度报告",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-30",
+          "id": "sig-20261030-lco-optical-module-cninfo-2",
+          "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643953.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-30",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643953.PDF"
+            }
+          ],
+          "summary": "中际旭创（300308）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+          "title": "中际旭创：2026年三季度报告",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-08-25",
+          "id": "sig-20260825-lco-optical-module-cninfo",
+          "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225499406.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-08-25",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225499406.PDF"
+            }
+          ],
+          "summary": "新易盛（300502）于 2026-08-25 在巨潮资讯披露公告，类型：半年报。",
+          "title": "新易盛：2026年半年度报告",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-08-22",
+          "id": "sig-20260822-lco-optical-module-cninfo",
+          "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "legacy": true,
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceType": "巨潮PDF",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225491753.PDF",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-08-22",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225491753.PDF"
+            }
+          ],
+          "summary": "中际旭创（300308）于 2026-08-22 在巨潮资讯披露公告，类型：半年报。",
+          "title": "中际旭创：2026年半年度报告",
+          "type": "代表公司动态"
+        }
+      ],
+      "subSegments": [
+        "800G OSFP / QSFP-DD（EML / 硅光）",
+        "1.6T OSFP（单波 200G）",
+        "LPO（线性驱动可插拔光学）",
+        "LRO（线性接收光学）"
+      ],
+      "techBarrier": "高",
+      "techRoutes": [
+        {
+          "advantage": "互操作性强、链路鲁棒性最高，是北美与国内云厂主力方案",
+          "bottleneck": "DSP 芯片占功耗与成本比重大，高速下散热压力显著",
+          "maturity": "绝对主流",
+          "name": "传统 DSP 可插拔光模块（800G/1.6T）",
+          "principle": "内置高性能数字信号处理（DSP）芯片做时钟恢复与色散补偿"
+        },
+        {
+          "advantage": "功耗与延迟大幅降低、BOM 成本下降，特别适合短距智算集群",
+          "bottleneck": "系统联调要求高，跨厂商互操作性与长距误码容忍度受限",
+          "maturity": "批量导入",
+          "name": "LPO（线性驱动可插拔光学）",
+          "principle": "去除模块内 DSP 芯片，依赖交换机侧 SerDes 直接线性驱动光引擎"
+        }
+      ],
+      "upstreamIds": [
+        "lco-optical-chip",
+        "lco-passive-optics"
+      ],
+      "vcOpportunity": "巨头红海",
+      "vcThesis": {
+        "focusAngle": "光模块整机已是上市巨头天下；早期 VC 应坚决避开常规模块组装，转向「硅光/CPO 光学引擎、薄膜铌酸锂芯片、高速自动化耦合设备及 OCS 全光交换机」。",
+        "keyMetrics": [
+          "单波 200G 耦合良率与高速自动化测试产能",
+          "是否掌握自研硅光芯片或差异化 LPO/NPO 方案",
+          "北美或国内头部云厂商直接认证资格"
+        ],
+        "redFlags": [
+          "早期创业公司做常规可插拔光模块组装（完全拼不过上市龙头规模与供应链）",
+          "缺乏上游芯片自研能力、沦为纯贴片代工"
+        ]
+      }
+    },
+    {
+      "companies": {
+        "domesticListed": [
+          "中际旭创",
+          "天孚通信",
+          "罗博特科（ficonTEC 耦合设备）",
+          "仕佳光子",
+          "太辰光"
+        ],
+        "domesticPrivate": [
+          "曦智科技",
+          "光子算数",
+          "奇异摩尔（互联）",
+          "国内硅光 PIC 芯片与微纳光学耦合新锐企业"
+        ],
+        "overseas": [
+          "NVIDIA",
+          "Broadcom",
+          "Intel（硅光）",
+          "台积电（COUPE 平台）",
+          "Ayar Labs",
+          "Lightmatter"
+        ]
+      },
+      "crossLinks": [
+        {
+          "nodeId": "ai-cowos",
+          "reason": "CPO 需将硅光引擎与电芯片在 2.5D 先进封装基板上紧耦合集成",
+          "trackId": "ai-server-packaging"
+        }
+      ],
+      "domesticStatus": "深度卡脖子",
+      "downstreamIds": [
+        "lco-dc-system"
+      ],
+      "enName": "Silicon Photonics & Co-Packaged Optics (CPO)",
+      "id": "lco-silicon-cpo",
+      "lastUpdated": "2026-12-26",
+      "layer": "midstream",
+      "localizationDetail": "北美芯片与代工巨头正加速推进 CPO 交换机与 Scale-Up 光互联商业化；国内头部模块厂与硅光芯片创业团队在硅光可插拔上进展迅速，但在 COUPE 级光电先进封装与高精度自动耦合设备上仍需追赶。",
+      "name": "硅光集成与 CPO（光电共封装）",
+      "oneLiner": "将硅光引擎与交换芯片/GPU 封装在同一基板上，把电信号传输距离缩至厘米级，是突破 3.2T+ 互联功耗墙的终极路径。",
+      "physicsBottleneck": "CPO 面临三大世界级工程难题：一是硅本身无法高效发光，需外置大功率 CW 光源或异质集成 InP；二是上百根保偏光纤阵列的亚微米级无源/有源对准与回流焊耐高温封装；三是「可维护性」——单通道光引擎失效即可能报废昂贵的整颗交换/算力封装。",
+      "recentSignals": [
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-26",
+          "id": "sig-20261226-lco-silicon-cpo-333",
+          "impact": "自动关联至「硅光集成与 CPO（光电共封装）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "Pandaily",
+          "sourceType": "RSS",
+          "sourceUrl": "https://pandaily.com/suzhou-taihu-photonics-valley-8-inch-silicon-photonics-mass-production-line",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-26",
+              "name": "Pandaily",
+              "url": "https://pandaily.com/suzhou-taihu-photonics-valley-8-inch-silicon-photonics-mass-production-line"
+            }
+          ],
+          "summary": "An 8-inch 90nm silicon photonics mass-production line in Suzhou's Taihu Photonics Valley went into operation on December 26, with its first production wafer unveiled.",
+          "title": "Suzhou's First 8-Inch Silicon Photonics Mass-Production Line Goes Into Operation",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源 × 副官核验",
+          "date": "2026-12-04",
+          "id": "sig-20261204-lco-cpo",
+          "impact": "提前卡位硅光 PIC 设计、纳米级自动耦合装备与保偏 FAU 的上游厂商估值弹性凸显。",
+          "legacy": false,
+          "signal_type": "mass_production_or_design_win",
+          "sourceName": "东方财富网",
+          "sourceType": "RSS",
+          "sourceUrl": "http://finance.eastmoney.com/a/202612043947639338.html",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-04",
+              "name": "东方财富网",
+              "url": "http://finance.eastmoney.com/a/202612043947639338.html"
+            }
+          ],
+          "summary": "东方财富与产业链深度梳理显示，硅光正成为 1.6T 可插拔光模块默认高性价比路径，同时面向 102.4T+ 交换机的 CPO 光电共封装正加速推进产线级耦合设备与外置光源验证。",
+          "title": "光通信代际换挡：1.6T 规模出货与硅光渗透跃升，CPO 从概念走向产线工程验证",
+          "type": "技术突破"
+        }
+      ],
+      "subSegments": [
+        "CMOS 硅光 PIC 晶圆设计与流片",
+        "ELSFP 外置可插拔大功率激光源",
+        "FAU 保偏光纤阵列与微透镜耦合",
+        "CPO / NPO（近封装光学）交换与算力模组"
+      ],
+      "techBarrier": "极高",
+      "techRoutes": [
+        {
+          "advantage": "兼顾硅光晶圆级降本与现有数据中心运维生态",
+          "bottleneck": "仍未消除主板长距离高速电信号走线的功耗瓶颈",
+          "maturity": "规模放量",
+          "name": "硅光可插拔模块（过渡主流）",
+          "principle": "在标准 OSFP 模块内以硅光芯片替代分立 EML，保留可插拔运维优势"
+        },
+        {
+          "advantage": "互联功耗大幅下降，支撑 102.4T/204.8T 交换机与超大规模 Scale-Up 光互联",
+          "bottleneck": "封装良率、散热耦合、行业标准统一与产业链重构周期长",
+          "maturity": "工程导入",
+          "name": "CPO（光电共封装）+ 外置激光源（ELSFP）",
+          "principle": "光引擎紧邻电芯片封装，将易老化的激光器移至前面板独立插拔"
+        }
+      ],
+      "upstreamIds": [
+        "lco-optical-chip",
+        "lco-passive-optics"
+      ],
+      "vcOpportunity": "黄金切入",
+      "vcThesis": {
+        "focusAngle": "CPO 产业化将催生一批高壁垒早期标的：硅光 PIC/EIC 设计、外置大功率 CW 光源、保偏光纤阵列（FAU）、耐高温特种光胶及纳米级光电耦合封装设备。",
+        "keyMetrics": [
+          "硅光芯片插损、调制带宽与晶圆级测试良率",
+          "与国内头部交换芯片/GPU 厂商或封测厂的联合定义进展",
+          "耦合封装自动化设备精度（纳米级）与节拍效率"
+        ],
+        "redFlags": [
+          "脱离主流电芯片生态空谈纯光计算替代 GPU（商业化落地极遥远）",
+          "无实际流片实测数据、停留在论文仿真阶段"
+        ]
+      }
+    },
+    {
+      "companies": {
+        "domesticListed": [
+          "英维克",
+          "润泽科技",
+          "万国数据",
+          "世纪互联",
+          "曙光数创",
+          "浪潮信息"
+        ],
+        "domesticPrivate": [
+          "秦淮数据",
+          "合盈数据",
+          "各类区域算力中心集成服务商"
+        ],
+        "overseas": [
+          "Equinix",
+          "Digital Realty",
+          "Vertiv",
+          "Schneider Electric"
+        ]
+      },
+      "crossLinks": [],
+      "domesticStatus": "基本自主",
+      "downstreamIds": [],
+      "enName": "AI Data Center Liquid Cooling & Optical Network",
+      "id": "lco-dc-system",
+      "lastUpdated": "2026-12-24",
+      "layer": "downstream",
+      "localizationDetail": "中国在大型智算中心工程建设、预制模块化交付与液冷大规模部署经验上处于全球第一梯队。",
+      "name": "智算中心液冷系统与光网络集成",
+      "oneLiner": "面向万卡级智算集群的机电液一体化底座交付，核心考核指标是极限 PUE、零漏液可靠运行与高网络有效利用率。",
+      "physicsBottleneck": "智算中心单机柜功耗从传统 5–10kW 跳升至 40–120kW+，且 AI 训练负载存在秒级剧烈波动，对整座机房的冷源响应速度、配电变压器冲击耐受以及大规模光链路故障自动切换提出系统级挑战。",
+      "recentSignals": [
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-30",
+          "id": "sig-20261030-lco-dc-system-sec",
+          "impact": "自动关联至「智算中心液冷系统与光网络集成」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-30",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+            }
+          ],
+          "summary": "Amazon 于 2026-10-30 向美国 SEC 提交 10-Q 文件，类型：季报。",
+          "title": "Amazon（AMZN）：Amazon 季度财报 10-Q（截至 2026-09-30）",
+          "type": "代表公司动态"
+        },
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-10-29",
+          "id": "sig-20261029-lco-dc-system-sec",
+          "impact": "自动关联至「智算中心液冷系统与光网络集成」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": true,
+          "sourceName": "SEC EDGAR",
+          "sourceType": "SEC",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20261029.htm",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-10-29",
+              "name": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20261029.htm"
+            }
+          ],
+          "summary": "Amazon 于 2026-10-29 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+          "title": "Amazon（AMZN）：Amazon 2026 年第三季度业绩快报 · AMAZON.COM ANNOUNCES THIRD QUARTER RESULTS",
+          "type": "代表公司动态"
+        }
+      ],
+      "subSegments": [
+        "一次侧冷塔/干冷器与二次侧管网",
+        "模块化预制液冷智算方舱",
+        "无阻塞 Clos 光网络与 OCS 光交换部署",
+        "DCIM 智能热管理与能效调度"
+      ],
+      "techBarrier": "中",
+      "techRoutes": [
+        {
+          "advantage": "改造成本与技术风险最可控，适配当前绝大多数新建智算中心",
+          "bottleneck": "需同时维护风冷与液冷两套冷源系统",
+          "maturity": "绝对主流",
+          "name": "风液混合智算中心架构",
+          "principle": "核心计算节点采用冷板液冷，存储/交换与残余热量由精密空调风冷承担"
+        },
+        {
+          "advantage": "交付周期缩短一半，PUE 可压降至 1.15 以下",
+          "bottleneck": "前期定制化程度高，需与云厂/算力租赁商深度绑定",
+          "maturity": "快速推广",
+          "name": "全液冷预制模块化数据中心",
+          "principle": "在工厂完成供电、液冷 CDU、管路与机柜预集成，现场快速拼装"
+        }
+      ],
+      "upstreamIds": [
+        "lco-coldplate",
+        "lco-cdu",
+        "lco-immersion",
+        "lco-optical-module",
+        "lco-silicon-cpo"
+      ],
+      "vcOpportunity": "巨头红海",
+      "vcThesis": {
+        "focusAngle": "下游机房建设偏重资产基础设施投资，早期硬科技 VC 应聚焦「OCS 全光交换机、AI 机房实时能效/热场优化软件及漏液智能监测传感」。",
+        "keyMetrics": [
+          "实测运行 PUE/WUE 与满载稳定性记录",
+          "标准化预制模块占比（而非纯非标工程施工）",
+          "下游大客户长期算力托管锁定率"
+        ],
+        "redFlags": [
+          "重资产借债建机房却无锁定大客户（易沦为低上架率资产包袱）",
+          "纯工程总包属性、应收账款极高"
+        ]
+      }
+    }
+  ],
+  "track": {
+    "accent": "#0891B2",
+    "code": "T02",
+    "id": "liquid-cooling-optics",
+    "layers": [
+      {
+        "id": "upstream",
+        "name": "上游 · 冷却工质、关键流体件与光芯片",
+        "shortName": "上游"
+      },
+      {
+        "id": "midstream",
+        "name": "中游 · 液冷核心模组与高速光模块/CPO",
+        "shortName": "中游"
+      },
+      {
+        "id": "downstream",
+        "name": "下游 · 智算中心液冷系统与光网络部署",
+        "shortName": "下游"
+      }
+    ],
+    "name": "数据中心液冷与高速光互联",
+    "overview": "AI 算力单卡功耗突破千瓦、单机柜迈向百千瓦级，同时集群规模跃升至万卡乃至十万卡级，使「液冷散热」与「800G/1.6T 及硅光 CPO 高速光互联」成为数据中心最确定、价值量扩张最快的两大刚需底座。",
+    "shortName": "液冷与光互联",
+    "valueChainInsight": "光模块整机与液冷系统集成竞争加剧，真正决定毛利与定价权的是上游高速光芯片（EML/CW）、硅光/CPO 引擎、高可靠 CDU/快接头以及低 GWP 氟化冷却工质。"
+  }
+}

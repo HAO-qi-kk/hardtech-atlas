@@ -24,6 +24,9 @@ import sys
 from pathlib import Path
 from urllib.parse import urlparse, urlunparse
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import signal_rules as sr  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 TRACKS_DIR = DATA_DIR / "tracks"
@@ -32,6 +35,7 @@ UPDATES_PATH = DATA_DIR / "updates.json"
 INBOX_DIR = ROOT / "inbox"
 PROCESSED_DIR = INBOX_DIR / "processed"
 SYNC_SCRIPT = ROOT / "scripts" / "sync_bundle.py"
+BUILD_API_SCRIPT = ROOT / "scripts" / "build_api.py"
 
 VALID_SIGNAL_TYPES = {"技术突破", "量产进展", "国产替代", "新赛道扩展", "代表公司动态"}
 VALID_DOMESTIC = {"深度卡脖子", "加速替代中", "基本自主"}
@@ -87,6 +91,13 @@ def validate_date(s: str) -> bool:
     return bool(re.match(r"^\d{4}-\d{2}-\d{2}$", str(s or "")))
 
 
+def load_keyword_index():
+    path = DATA_DIR / "node_keywords.json"
+    if not path.exists():
+        return {"nodes": {}, "companies": []}
+    return sr.load_keyword_index(json.loads(path.read_text(encoding="utf-8")))
+
+
 def load_state():
     manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
     updates = (
@@ -116,20 +127,23 @@ def is_duplicate_signal(sig: dict, existing_signals: list[dict]) -> bool:
     return False
 
 
-def validate_and_apply_op(op: dict, manifest: dict, tracks: dict, updates: dict, stats: dict) -> list[str]:
+def validate_and_apply_op(op: dict, manifest: dict, tracks: dict, updates: dict, stats: dict, kw_index: dict | None = None) -> list[str]:
     errors = []
     action = op.get("op")
     if action == "append_signal":
-        req = ["date", "trackId", "nodeId", "type", "title", "summary", "sourceName"]
+        req = ["date", "trackId", "nodeId", "title", "summary", "sourceName"]
         for f in req:
             if not op.get(f):
                 errors.append(f"append_signal missing required field '{f}'")
         if errors:
             return errors
-        if not validate_date(op["date"]):
-            errors.append(f"invalid date format: {op['date']} (expected YYYY-MM-DD)")
-        if op["type"] not in VALID_SIGNAL_TYPES:
+        parsed_date = sr.parse_publish_date(op["date"])
+        if not parsed_date:
+            stats["rejected_signals"] = stats.get("rejected_signals", 0) + 1
+            return []
+        if op.get("type") and op["type"] not in VALID_SIGNAL_TYPES:
             errors.append(f"invalid signal type '{op['type']}', allowed: {sorted(VALID_SIGNAL_TYPES)}")
+            return errors
         tid, nid = op["trackId"], op["nodeId"]
         if tid not in tracks:
             errors.append(f"unknown trackId '{tid}'")
@@ -138,20 +152,41 @@ def validate_and_apply_op(op: dict, manifest: dict, tracks: dict, updates: dict,
         if node is None:
             errors.append(f"unknown nodeId '{nid}' in track '{tid}'")
             return errors
-        if errors:
-            return errors
+
+        admit = sr.admit_new_signal(op, kw_index or {"nodes": {}, "companies": []})
+        if not admit["ok"]:
+            stats["rejected_signals"] = stats.get("rejected_signals", 0) + 1
+            stats.setdefault("reject_reasons", {})
+            stats["reject_reasons"][admit["reason"]] = stats["reject_reasons"].get(admit["reason"], 0) + 1
+            return []
+
+        merge_target = sr.find_merge_target(op, updates["signals"])
+        if merge_target is not None:
+            sr.merge_into_existing(merge_target, op)
+            node.setdefault("recentSignals", [])
+            node_target = sr.find_merge_target(op, node["recentSignals"])
+            if node_target is not None:
+                sr.merge_into_existing(node_target, op)
+            stats["merged_signals"] = stats.get("merged_signals", 0) + 1
+            stats["dirty_tracks"].add(tid)
+            stats["dirty_updates"] = True
+            return []
 
         if is_duplicate_signal(op, updates["signals"]):
             stats["skipped_duplicates"] += 1
             return []
 
-        sig_id = op.get("id") or f"sig-{op['date'].replace('-', '')}-{nid}-{len(updates['signals']) + 1}"
+        sig_type = admit["signal_type"]
+        legacy_type = op.get("type") if op.get("type") in VALID_SIGNAL_TYPES else sr.SIGNAL_TYPE_TO_LEGACY_TYPE[sig_type]
+        sig_id = op.get("id") or f"sig-{parsed_date.replace('-', '')}-{nid}-{len(updates['signals']) + 1}"
         entry = {
             "id": sig_id,
-            "date": op["date"],
+            "date": parsed_date,
             "trackId": tid,
             "nodeId": nid,
-            "type": op["type"],
+            "type": legacy_type,
+            "signal_type": sig_type,
+            "legacy": False,
             "title": op["title"].strip(),
             "summary": op["summary"].strip(),
             "sourceName": op["sourceName"].strip(),
@@ -159,6 +194,9 @@ def validate_and_apply_op(op: dict, manifest: dict, tracks: dict, updates: dict,
             "impact": op.get("impact", "").strip(),
             "contributor": op.get("contributor", "通事情报源").strip(),
         }
+        if op.get("sourceType"):
+            entry["sourceType"] = op["sourceType"]
+        sr.ensure_sources(entry)
         updates["signals"].insert(0, entry)
         updates["signals"].sort(key=lambda x: x.get("date", ""), reverse=True)
 
@@ -283,12 +321,15 @@ def main():
         sys.exit(0)
 
     manifest, tracks, updates = load_state()
+    kw_index = load_keyword_index()
     stats = {
         "signals_added": 0,
         "nodes_patched": 0,
         "nodes_added": 0,
         "tracks_added": 0,
         "skipped_duplicates": 0,
+        "rejected_signals": 0,
+        "merged_signals": 0,
         "dirty_tracks": set(),
         "dirty_updates": False,
         "dirty_manifest": False,
@@ -319,7 +360,7 @@ def main():
             if not isinstance(op, dict):
                 file_errs.append(f"{fp.name}[{idx}]: operation must be an object")
                 continue
-            errs = validate_and_apply_op(op, manifest, tracks, updates, stats)
+            errs = validate_and_apply_op(op, manifest, tracks, updates, stats, kw_index)
             file_errs.extend([f"{fp.name}[{idx}]: {e}" for e in errs])
 
         if file_errs:
@@ -337,7 +378,9 @@ def main():
         f"{'[DRY-RUN] ' if args.dry_run else ''}Processed {len(processed_files)} file(s): "
         f"+{stats['signals_added']} signals, ~{stats['nodes_patched']} patched, "
         f"+{stats['nodes_added']} nodes, +{stats['tracks_added']} tracks, "
-        f"{stats['skipped_duplicates']} duplicate(s) skipped."
+        f"{stats['skipped_duplicates']} duplicate(s) skipped, "
+        f"{stats.get('rejected_signals', 0)} rejected, "
+        f"{stats.get('merged_signals', 0)} merged."
     )
 
     if args.dry_run:
@@ -364,6 +407,11 @@ def main():
         if res.returncode != 0:
             print(f"ERROR: sync_bundle.py failed: {res.stderr}", file=sys.stderr)
             sys.exit(2)
+        if BUILD_API_SCRIPT.exists():
+            api_res = subprocess.run([sys.executable, str(BUILD_API_SCRIPT)], capture_output=True, text=True)
+            if api_res.returncode != 0:
+                print(f"ERROR: build_api.py failed: {api_res.stderr}", file=sys.stderr)
+                sys.exit(2)
 
     # Archive processed inbox files
     for fp in processed_files:

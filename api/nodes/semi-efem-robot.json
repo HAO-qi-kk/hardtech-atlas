@@ -1,0 +1,266 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "新松机器人",
+        "北方华创（自研配套）",
+        "京仪装备"
+      ],
+      "domesticPrivate": [
+        "泓浒半导体",
+        "果纳半导体",
+        "大族富创得",
+        "微崇/半导体传输新锐",
+        "嘉芯/真空机械手创业公司"
+      ],
+      "overseas": [
+        "Brooks Automation（布鲁克斯）",
+        "RORZE（乐孜）",
+        "平田机工（Hirata）",
+        "大福（Daifuku）",
+        "安川（Yaskawa）"
+      ]
+    },
+    "crossLinks": [
+      {
+        "nodeId": "emb-reducer",
+        "reason": "半导体真空/大气洁净机械手同样依赖高精度零背隙传动与运动控制",
+        "trackId": "embodied-ai-robotics"
+      }
+    ],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "semi-etch",
+      "semi-deposition",
+      "semi-metrology",
+      "semi-cmp-clean"
+    ],
+    "enName": "Wafer Handling (EFEM / VTM / Cleanroom Robots)",
+    "id": "semi-efem-robot",
+    "lastUpdated": "2026-12-24",
+    "layer": "upstream",
+    "localizationDetail": "大气端 EFEM 与 Sorter 国内头部厂商已大比例切入国内主流设备整机厂与晶圆厂；但面向先进制程集群机台（Cluster Tool）的高可靠真空机械手与 VTM 平台仍由美日巨头占主导，国产正加速放量替代。",
+    "name": "晶圆传输系统（EFEM / Sorter / 洁净机械手）",
+    "oneLiner": "所有前道与封测工艺机台的「标配门户与搬运手臂」，在大气与超高真空环境下以亚毫米精度零颗粒搬运晶圆。",
+    "physicsBottleneck": "一片 12 寸先进制程晶圆价值数万美元，机械手在高频高速加减速搬运中必须做到「零微米级颗粒脱落（满足 Class 1 超洁净标准）、极低微振动、高真空防放气漏率以及百万次循环不停机（极高 MTBF）」，尤其是真空腔体内的真空机械手对磁流体密封与高温烘烤稳定性要求极为苛刻。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-30",
+        "id": "sig-20261030-semi-efem-robot-cninfo",
+        "impact": "自动关联至「晶圆传输系统（EFEM / Sorter / 洁净机械手）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641389.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-30",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641389.PDF"
+          }
+        ],
+        "summary": "北方华创（002371）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+        "title": "北方华创：2026年三季度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-16",
+        "id": "sig-20261016-semi-efem-robot-cninfo",
+        "impact": "自动关联至「晶圆传输系统（EFEM / Sorter / 洁净机械手）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607509.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-16",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607509.PDF"
+          }
+        ],
+        "summary": "北方华创（002371）于 2026-10-16 在巨潮资讯披露公告，类型：并购重组。",
+        "title": "北方华创：关于收购北京诺合键维设备有限公司100%股权暨关联交易的公告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-26",
+        "id": "sig-20260826-semi-efem-robot-cninfo",
+        "impact": "自动关联至「晶圆传输系统（EFEM / Sorter / 洁净机械手）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225501903.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-26",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225501903.PDF"
+          }
+        ],
+        "summary": "北方华创（002371）于 2026-08-26 在巨潮资讯披露公告，类型：半年报。",
+        "title": "北方华创：2026年半年度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-04-30",
+        "id": "sig-20260430-semi-efem-robot-cninfo",
+        "impact": "自动关联至「晶圆传输系统（EFEM / Sorter / 洁净机械手）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225259650.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-04-30",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225259650.PDF"
+          }
+        ],
+        "summary": "北方华创（002371）于 2026-04-30 在巨潮资讯披露公告，类型：季报。",
+        "title": "北方华创：2026年一季度报告",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "大气端前端模块（EFEM）与 Load Port",
+      "晶圆分选机（Wafer Sorter）",
+      "大气机械手与真空传输平台（VTM / 真空机械手）",
+      "磁流体密封与精密导轨传动"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "通用性强，几乎每台前道与后道工艺机台均需标配，国产替代最快",
+        "bottleneck": "需通过头部晶圆厂与整机厂漫长的颗粒度与可靠性验证",
+        "maturity": "国产规模放量",
+        "name": "大气端 EFEM 与 Load Port 模块",
+        "principle": "在层流微环境中完成 FOUP 晶圆盒对接、晶圆映射扫描与对准传输"
+      },
+      {
+        "advantage": "技术壁垒与单套价值量远高于大气端，毛利率高",
+        "bottleneck": "超高真空动态密封、无润滑耐磨材料与多腔室高精度调度软件壁垒极高",
+        "maturity": "加速替代攻坚",
+        "name": "真空传输模块（VTM）与真空机械手",
+        "principle": "在 10⁻⁷ Torr 超高真空中央腔室中多臂协同搬运晶圆至刻蚀/PVD/ALD 工艺腔"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "黄金切入",
+    "vcThesis": {
+      "focusAngle": "跨刻蚀/薄膜/量测全机台通用的「平台型卖水人」，重点关注「真空机械手/VTM、高精度 Load Port 以及面向 2.5D/3D 先进封装翘曲晶圆的专用传输分选设备」。",
+      "keyMetrics": [
+        "实测颗粒度增加值（Particle Adder）与平均无故障搬运次数（MCBF）",
+        "是否打入国内前三大前道设备整机厂主供应链并实现多机台复购",
+        "真空机械手等高毛利品类的营收占比"
+      ],
+      "redFlags": [
+        "拿普通工业 SCARA 机械臂换个外壳宣称半导体洁净机械手",
+        "高度依赖单一整机客户定制、标准化率低"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-30",
+      "id": "sig-20261030-semi-efem-robot-cninfo",
+      "impact": "自动关联至「晶圆传输系统（EFEM / Sorter / 洁净机械手）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "semi-efem-robot",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641389.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-30",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641389.PDF"
+        }
+      ],
+      "summary": "北方华创（002371）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+      "title": "北方华创：2026年三季度报告",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-16",
+      "id": "sig-20261016-semi-efem-robot-cninfo",
+      "impact": "自动关联至「晶圆传输系统（EFEM / Sorter / 洁净机械手）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "semi-efem-robot",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607509.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-16",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607509.PDF"
+        }
+      ],
+      "summary": "北方华创（002371）于 2026-10-16 在巨潮资讯披露公告，类型：并购重组。",
+      "title": "北方华创：关于收购北京诺合键维设备有限公司100%股权暨关联交易的公告",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-26",
+      "id": "sig-20260826-semi-efem-robot-cninfo",
+      "impact": "自动关联至「晶圆传输系统（EFEM / Sorter / 洁净机械手）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "semi-efem-robot",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225501903.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-26",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225501903.PDF"
+        }
+      ],
+      "summary": "北方华创（002371）于 2026-08-26 在巨潮资讯披露公告，类型：半年报。",
+      "title": "北方华创：2026年半年度报告",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-04-30",
+      "id": "sig-20260430-semi-efem-robot-cninfo",
+      "impact": "自动关联至「晶圆传输系统（EFEM / Sorter / 洁净机械手）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "semi-efem-robot",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225259650.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-04-30",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225259650.PDF"
+        }
+      ],
+      "summary": "北方华创（002371）于 2026-04-30 在巨潮资讯披露公告，类型：季报。",
+      "title": "北方华创：2026年一季度报告",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "semi-equipment-parts",
+  "trackName": "半导体关键设备与核心零部件"
+}
