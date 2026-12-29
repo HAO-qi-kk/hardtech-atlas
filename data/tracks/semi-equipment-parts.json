@@ -484,6 +484,18 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261228-semi-lithography-375",
+          "date": "2026-12-28",
+          "type": "代表公司动态",
+          "title": "Huawei's patent suggests a sanctions-swerving path to 1.4nm-class chip interconnects without EUV",
+          "summary": "Huawei could use 6X multipatterning and immersion DUV scanners to develop 1.4nm-class-like nodes without EUV lithography.",
+          "sourceName": "Tom's Hardware",
+          "sourceUrl": "https://tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1-4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-yields-loom-large",
+          "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261227-semi-lithography-358",
           "date": "2026-12-27",
           "type": "代表公司动态",
@@ -592,7 +604,7 @@
           "id": "sig-20260225-semi-lithography-sec"
         }
       ],
-      "lastUpdated": "2026-12-27"
+      "lastUpdated": "2026-12-28"
     },
     {
       "id": "semi-etch",
@@ -1321,6 +1333,18 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261228-semi-fab-line-376",
+          "date": "2026-12-28",
+          "type": "代表公司动态",
+          "title": "Early UK listings peg Intel's 144MB cache Nova Lake BFC CPUs at $500 to $713",
+          "summary": "A British retailer has shared pricing for the new Intel Nova Lake BFC chips, but there are still question marks over accuracy and availability.",
+          "sourceName": "Tom's Hardware",
+          "sourceUrl": "https://tomshardware.com/pc-components/cpus/early-uk-listings-peg-intels-144mb-cache-nova-lake-bfc-cpus-at-usd500-to-usd713-core-ultra-9-4970k-and-core-ultra-7-4870k-hint-at-higher-prices",
+          "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261224-semi-fab-line-64",
           "date": "2026-12-24",
           "type": "代表公司动态",
@@ -1549,7 +1573,7 @@
           "id": "sig-20260625-semi-fab-line-cninfo-2"
         }
       ],
-      "lastUpdated": "2026-12-24"
+      "lastUpdated": "2026-12-28"
     }
   ]
 }

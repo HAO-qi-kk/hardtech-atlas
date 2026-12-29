@@ -364,6 +364,18 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261229-ai-power-vrm-369",
+          "date": "2026-12-29",
+          "type": "代表公司动态",
+          "title": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India",
+          "summary": "MacDermid Alpha’s Bengaluru applications lab and localization plans aim to serve demand from EVs, data centers, and renewable energy.",
+          "sourceName": "EE Times",
+          "sourceUrl": "https://eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india",
+          "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261225-ai-power-vrm-330",
           "date": "2026-12-25",
           "type": "代表公司动态",
@@ -472,7 +484,7 @@
           "id": "sig-20260909-ai-power-vrm-sec"
         }
       ],
-      "lastUpdated": "2026-12-25"
+      "lastUpdated": "2026-12-29"
     },
     {
       "id": "ai-copper-interconnect",
@@ -648,6 +660,30 @@
         "focusAngle": "VC 绝不投 HBM 原厂本身，而是精准押注「HBM 卖水人」：GMC/LMC 环氧塑封料、低放射性球形氧化铝/硅微粉、临时键合胶、混合键合设备与高低温测试探针卡。"
       },
       "recentSignals": [
+        {
+          "id": "sig-20261229-ai-hbm-370",
+          "date": "2026-12-29",
+          "type": "代表公司动态",
+          "title": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)",
+          "summary": "A new technical paper titled “VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality” was published by researchers at Seoul National University.",
+          "sourceName": "Semiconductor Engineering",
+          "sourceUrl": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu",
+          "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "id": "sig-20261228-ai-hbm-373",
+          "date": "2026-12-28",
+          "type": "量产进展",
+          "title": "SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target",
+          "summary": "SK hynix has started mass production of its 8-high 32GB HBM4E memory for AI chips, ahead of Samsung’s reported March target.",
+          "sourceName": "Tom's Hardware",
+          "sourceUrl": "https://tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply",
+          "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
         {
           "id": "sig-20261227-ai-hbm-349",
           "date": "2026-12-27",
@@ -829,7 +865,7 @@
           "id": "sig-20260930-ai-hbm-sec"
         }
       ],
-      "lastUpdated": "2026-12-27"
+      "lastUpdated": "2026-12-29"
     },
     {
       "id": "ai-cowos",
@@ -1165,6 +1201,42 @@
         "focusAngle": "通用云端大芯片已进入资本与巨头淘汰赛；早期 VC 应聚焦「特定推理架构创新（如低延迟/存算一体）、端侧 AI 芯片、以及芯片互联 IP/EDA 工具链」。"
       },
       "recentSignals": [
+        {
+          "id": "sig-20261229-ai-gpu-asic-372",
+          "date": "2026-12-29",
+          "type": "代表公司动态",
+          "title": "I tamed my AMD Ryzen PC with this command-line tool, and it no longer sounds like a jet engine",
+          "summary": "AMD Ryzen AI Max chips are very powerful, but that can come at the cost of power consumption and noise.",
+          "sourceName": "XDA Developers",
+          "sourceUrl": "https://xda-developers.com/tamed-amd-ryzen-pc-with-this-command-line-tool-no-longer-sounds-like-jet-engine",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "id": "sig-20261229-ai-gpu-asic-371",
+          "date": "2026-12-29",
+          "type": "代表公司动态",
+          "title": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chai…",
+          "summary": "Nvidia's Middle Eastern supply chain may have been infiltrated by the Kinahan cartel amid claims that a senior employee has been bribed in exchange for the company's AI chips.",
+          "sourceName": "Tom's Hardware",
+          "sourceUrl": "https://tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "id": "sig-20261228-ai-gpu-asic-374",
+          "date": "2026-12-28",
+          "type": "代表公司动态",
+          "title": "Nvidia’s AI chips now use more EUV capacity for memory than for GPU dies, by one estimate",
+          "summary": "Epoch AI estimates that HBM accounts for about 58% of the EUV exposures behind Nvidia’s 2026 AI chips.",
+          "sourceName": "Tom's Hardware",
+          "sourceUrl": "https://tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
         {
           "id": "sig-20261228-ai-gpu-asic-364",
           "date": "2026-12-28",
@@ -1610,7 +1682,7 @@
           "id": "sig-20260430-ai-gpu-asic-cninfo"
         }
       ],
-      "lastUpdated": "2026-12-28"
+      "lastUpdated": "2026-12-29"
     },
     {
       "id": "ai-switch-chip",

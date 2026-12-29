@@ -1293,6 +1293,30 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261228-sw-cybersecurity-378",
+          "date": "2026-12-28",
+          "type": "代表公司动态",
+          "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.",
+          "sourceName": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield",
+          "impact": "自动关联至「网络安全与数据安全」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
+          "id": "sig-20261228-sw-cybersecurity-377",
+          "date": "2026-12-28",
+          "type": "代表公司动态",
+          "title": "Big scientific publisher down for five days due to cybersecurity incident",
+          "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+          "sourceName": "Ars Technica",
+          "sourceUrl": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident",
+          "impact": "自动关联至「网络安全与数据安全」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261228-sw-cybersecurity-368",
           "date": "2026-12-28",
           "type": "代表公司动态",
