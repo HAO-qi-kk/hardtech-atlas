@@ -1,0 +1,124 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "中科星图",
+        "超图软件"
+      ],
+      "domesticPrivate": [
+        "长光卫星"
+      ],
+      "overseas": [
+        "Maxar",
+        "Planet Labs"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "基本自主",
+    "downstreamIds": [],
+    "enName": "Remote Sensing & Geospatial Services",
+    "id": "aero-remote-sensing",
+    "lastUpdated": "2026-12-25",
+    "layer": "downstream",
+    "localizationDetail": "国内遥感卫星数据源持续丰富，数字地球与时空信息平台企业已上市；行业应用的标准化产品与持续付费模式仍在培育。",
+    "name": "卫星遥感与时空信息服务",
+    "oneLiner": "基于光学、雷达等遥感卫星数据的处理、解译与时空信息平台，服务自然资源、农业、应急与数字地球等场景。",
+    "physicsBottleneck": "遥感数据量大、重访周期与分辨率相互制约，云层遮挡影响光学成像；数据解译精度依赖样本与算法，商业化取决于行业客户的持续付费。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-25",
+        "id": "sig-20261225-aero-remote-sensing-326",
+        "impact": "自动关联至「卫星遥感与时空信息服务」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Al Jazeera",
+        "sourceType": "RSS",
+        "sourceUrl": "https://aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-25",
+            "name": "Al Jazeera",
+            "url": "https://aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites"
+          }
+        ],
+        "summary": "China launches remote-sensing satellites.",
+        "title": "China launches remote-sensing satellites",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "遥感数据处理与解译",
+      "数字地球与时空大数据平台",
+      "卫星测控与地面系统",
+      "行业遥感应用服务"
+    ],
+    "techBarrier": "中",
+    "techRoutes": [
+      {
+        "advantage": "图像直观、分辨率高",
+        "bottleneck": "受云层与光照影响",
+        "maturity": "成熟量产",
+        "name": "光学遥感",
+        "principle": "被动接收地物反射光成像"
+      },
+      {
+        "advantage": "全天时全天候",
+        "bottleneck": "图像解译门槛较高",
+        "maturity": "快速放量",
+        "name": "合成孔径雷达遥感",
+        "principle": "主动发射微波并接收回波成像"
+      },
+      {
+        "advantage": "处理效率高",
+        "bottleneck": "样本标注与泛化能力",
+        "maturity": "快速导入",
+        "name": "AI 遥感解译平台",
+        "principle": "用深度学习自动识别地物与变化"
+      }
+    ],
+    "upstreamIds": [
+      "aero-satellite"
+    ],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "关注遥感 AI 解译与时空大数据平台在行业场景的产品化。",
+      "keyMetrics": [
+        "数据获取成本与更新频率",
+        "行业客户续约率",
+        "标准化产品收入占比"
+      ],
+      "redFlags": [
+        "项目制收入为主、缺乏可复制产品",
+        "数据源依赖单一"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-25",
+      "id": "sig-20261225-aero-remote-sensing-326",
+      "impact": "自动关联至「卫星遥感与时空信息服务」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "aero-remote-sensing",
+      "sourceName": "Al Jazeera",
+      "sourceType": "RSS",
+      "sourceUrl": "https://aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-25",
+          "name": "Al Jazeera",
+          "url": "https://aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites"
+        }
+      ],
+      "summary": "China launches remote-sensing satellites.",
+      "title": "China launches remote-sensing satellites",
+      "trackId": "aerospace-commercial",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "aerospace-commercial",
+  "trackName": "商业航天与航空装备"
+}

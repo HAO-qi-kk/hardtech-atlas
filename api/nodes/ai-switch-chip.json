@@ -1,0 +1,793 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "盛科通信",
+        "中兴通讯"
+      ],
+      "domesticPrivate": [
+        "云合智网",
+        "星云智联",
+        "中科驭数",
+        "益思芯科技",
+        "芯启源"
+      ],
+      "overseas": [
+        "Broadcom（Tomahawk/Jericho）",
+        "NVIDIA（Quantum/Spectrum）",
+        "Marvell（Teralynx）",
+        "Cisco"
+      ]
+    },
+    "crossLinks": [
+      {
+        "nodeId": "lco-optical-module",
+        "reason": "51.2T 交换机单机需配套 64 个 800G 光模块，速率演进严格同步",
+        "trackId": "liquid-cooling-optics"
+      }
+    ],
+    "domesticStatus": "深度卡脖子",
+    "downstreamIds": [
+      "ai-server-oem"
+    ],
+    "enName": "High-Speed Ethernet Switch & SmartNIC/DPU",
+    "id": "ai-switch-chip",
+    "lastUpdated": "2026-12-25",
+    "layer": "midstream",
+    "localizationDetail": "中低端企业级交换芯片国内已实现突破，但面向智算中心的 25.6T/51.2T 高速交换芯片及 400G/800G 高速网卡仍高度依赖海外巨头，国产高端芯片正处于流片回片与头部云厂测试验证攻坚期。",
+    "name": "高速以太网交换芯片与网卡（Switch / NIC）",
+    "oneLiner": "决定万卡智算集群通信效率与拥塞控制的「神经中枢」，直接影响集群有效算力利用率。",
+    "physicsBottleneck": "51.2T 交换芯片集成了数百条 112G/224G 超高速 SerDes 通道，在极低纳秒级转发延迟下实现无损拥塞控制、大缓存调度与极高可靠性；单颗芯片研发投入大且必须通过大型云厂严苛的长期流量压测。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-25",
+        "id": "sig-20261225-ai-switch-chip-331",
+        "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "arXiv cs.AR",
+        "sourceType": "RSS",
+        "sourceUrl": "https://arxiv.org/abs/2612.40572",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-25",
+            "name": "arXiv cs.AR",
+            "url": "https://arxiv.org/abs/2612.40572"
+          }
+        ],
+        "summary": "论文摘要：Neural networks for Earth observation are reported by benchmark accuracy and parameter count, and neither tells whether a model will run on the accelerator a CubeSat carries.",
+        "title": "An Onboard Earth-Observation Processing Chain on a Dual-DPU CubeSat Module",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-16",
+        "id": "sig-20261216-ai-switch-chip-34",
+        "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-16",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+          }
+        ],
+        "summary": "Broadcom 于 2026-12-16 向美国 SEC 提交 10-K 文件，报告期/事件日 2026-11-01。",
+        "title": "Broadcom 年度财报 10-K（截至 2026-11-01）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-10",
+        "id": "sig-20261210-ai-switch-chip-sec",
+        "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026078397/mrvl-20261210.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-10",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026078397/mrvl-20261210.htm"
+          }
+        ],
+        "summary": "Marvell 于 2026-12-10 向美国 SEC 提交 8-K 文件，类型：重要公告。",
+        "title": "Marvell（MRVL）：Marvell 重要公告 · Marvell Technology, Inc. Declares Quarterly Dividend Payment",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-09",
+        "id": "sig-20261209-ai-switch-chip-39",
+        "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-09",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm"
+          }
+        ],
+        "summary": "Broadcom 于 2026-12-09 向美国 SEC 提交 8-K 文件，原文标题：Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend（营收 354 亿美元，同比增 97%）。",
+        "title": "Broadcom 2026 年第四季度及全年业绩快报（营收 354 亿美元，同比增 97%）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-01",
+        "id": "sig-20261201-ai-switch-chip-sec",
+        "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630233d3_8k.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-01",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630233d3_8k.htm"
+          }
+        ],
+        "summary": "Marvell 于 2026-12-01 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "Marvell（MRVL）：Marvell 2027 年第三季度业绩快报 · Marvell Technology, Inc. Reports Third Quarter of Fiscal Year 2027（营收 31.5 亿美元，同比增 52%）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-01",
+        "id": "sig-20261201-ai-switch-chip-sec-2",
+        "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-01",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm"
+          }
+        ],
+        "summary": "Marvell 于 2026-12-01 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "Marvell（MRVL）：Marvell 季度财报 10-Q（截至 2026-10-31）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-04",
+        "id": "sig-20261104-ai-switch-chip-sec",
+        "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000254/anet-20260930.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-04",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000254/anet-20260930.htm"
+          }
+        ],
+        "summary": "Arista Networks 于 2026-11-04 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "Arista Networks（ANET）：Arista Networks 季度财报 10-Q（截至 2026-09-30）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-03",
+        "id": "sig-20261103-ai-switch-chip-sec",
+        "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/anet-20261103.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-03",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/anet-20261103.htm"
+          }
+        ],
+        "summary": "Arista Networks 于 2026-11-03 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "Arista Networks（ANET）：Arista Networks 2026 年第三季度业绩快报 · Arista Networks, Inc. Reports Third Quarter 2026 Financial Results",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-02",
+        "id": "sig-20261102-ai-switch-chip-sec",
+        "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442717/d352474d8k.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-02",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442717/d352474d8k.htm"
+          }
+        ],
+        "summary": "Marvell 于 2026-11-02 向美国 SEC 提交 8-K 文件，类型：重大协议。",
+        "title": "Marvell（MRVL）：Marvell 签订重大协议：优先股发行承销协议",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-27",
+        "id": "sig-20261027-ai-switch-chip-cninfo",
+        "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623166.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-27",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623166.PDF"
+          }
+        ],
+        "summary": "中兴通讯（000063）于 2026-10-27 在巨潮资讯披露公告，类型：季报。",
+        "title": "中兴通讯：2026年三季度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-27",
+        "id": "sig-20261027-ai-switch-chip-sec",
+        "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": false,
+        "signal_type": "funding",
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526434271/d148323d8k.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-27",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526434271/d148323d8k.htm"
+          }
+        ],
+        "summary": "Broadcom 于 2026-10-27 向美国 SEC 提交 8-K 文件，类型：重大债务。",
+        "title": "Broadcom（AVGO）：Broadcom 安排融资合作方承接部分 AI 机柜采购协议义务",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-09-10",
+        "id": "sig-20260910-ai-switch-chip-sec",
+        "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-09-10",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm"
+          }
+        ],
+        "summary": "Broadcom 于 2026-09-10 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "Broadcom（AVGO）：Broadcom 季度财报 10-Q（截至 2026-08-02）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-22",
+        "id": "sig-20260822-ai-switch-chip-cninfo",
+        "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225490139.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-22",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225490139.PDF"
+          }
+        ],
+        "summary": "中兴通讯（000063）于 2026-08-22 在巨潮资讯披露公告，类型：半年报。",
+        "title": "中兴通讯：2026年半年度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-05",
+        "id": "sig-20260805-ai-switch-chip-sec",
+        "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000175/anet-20260630.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-05",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000175/anet-20260630.htm"
+          }
+        ],
+        "summary": "Arista Networks 于 2026-08-05 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "Arista Networks（ANET）：Arista Networks 季度财报 10-Q（截至 2026-06-30）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-04",
+        "id": "sig-20260804-ai-switch-chip-sec",
+        "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000174/anet-20260804.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-04",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000174/anet-20260804.htm"
+          }
+        ],
+        "summary": "Arista Networks 于 2026-08-04 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "Arista Networks（ANET）：Arista Networks 2026 年第二季度业绩快报 · Arista Networks, Inc. Reports Second Quarter 2026 Financial Results",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-04-25",
+        "id": "sig-20260425-ai-switch-chip-cninfo",
+        "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225179186.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-04-25",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225179186.PDF"
+          }
+        ],
+        "summary": "中兴通讯（000063）于 2026-04-25 在巨潮资讯披露公告，类型：季报。",
+        "title": "中兴通讯：2026年一季度报告",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "51.2T / 102.4T 高速交换芯片",
+      "400G / 800G 高性能网卡与 DPU",
+      "InfiniBand vs RoCEv2 / UEC 协议栈",
+      "Scale-Up 机柜内高速互联交换芯片"
+    ],
+    "techBarrier": "极高",
+    "techRoutes": [
+      {
+        "advantage": "超大规模训练集群通信效率与稳定性经过充分验证",
+        "bottleneck": "生态封闭、采购成本高昂且受出口管制制约",
+        "maturity": "成熟主流",
+        "name": "InfiniBand（专有封闭高性能网络）",
+        "principle": "基于信用机制的硬件级无损网络与极低延迟 RDMA 传输"
+      },
+      {
+        "advantage": "供应链开放、成本更优，已成为国内外云厂与国产集群主流选择",
+        "bottleneck": "大规模无损调优与长尾延迟控制复杂度高",
+        "maturity": "快速普及",
+        "name": "RoCEv2 / 超以太网联盟（UEC）开放网络",
+        "principle": "在标准以太网硬件上通过 PFC/ECN 与新型拥塞控制实现 RDMA"
+      }
+    ],
+    "upstreamIds": [
+      "ai-pcb-ccl"
+    ],
+    "vcOpportunity": "黄金切入",
+    "vcThesis": {
+      "focusAngle": "国产算力超节点爆发将直接催生 Scale-Up（柜内）与 Scale-Out（柜间）自主高速交换与 DPU/RDMA 网卡的黄金替代窗口。",
+      "keyMetrics": [
+        "112G/224G SerDes 自研率与实测误码率",
+        "头部互联网云厂或运营商实验室长时间满载丢包测试结果",
+        "SDK/SONiC 开放网络软件生态兼容度"
+      ],
+      "redFlags": [
+        "外购第三方低速 IP 拼凑、无底层交换架构与拥塞控制算法积累",
+        "DPU 定位模糊、找不到明确降本增效的真实付费场景"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-25",
+      "id": "sig-20261225-ai-switch-chip-331",
+      "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-switch-chip",
+      "sourceName": "arXiv cs.AR",
+      "sourceType": "RSS",
+      "sourceUrl": "https://arxiv.org/abs/2612.40572",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-25",
+          "name": "arXiv cs.AR",
+          "url": "https://arxiv.org/abs/2612.40572"
+        }
+      ],
+      "summary": "论文摘要：Neural networks for Earth observation are reported by benchmark accuracy and parameter count, and neither tells whether a model will run on the accelerator a CubeSat carries.",
+      "title": "An Onboard Earth-Observation Processing Chain on a Dual-DPU CubeSat Module",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-16",
+      "id": "sig-20261216-ai-switch-chip-34",
+      "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-switch-chip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-16",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+        }
+      ],
+      "summary": "Broadcom 于 2026-12-16 向美国 SEC 提交 10-K 文件，报告期/事件日 2026-11-01。",
+      "title": "Broadcom 年度财报 10-K（截至 2026-11-01）",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-10",
+      "id": "sig-20261210-ai-switch-chip-sec",
+      "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-switch-chip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026078397/mrvl-20261210.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-10",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026078397/mrvl-20261210.htm"
+        }
+      ],
+      "summary": "Marvell 于 2026-12-10 向美国 SEC 提交 8-K 文件，类型：重要公告。",
+      "title": "Marvell（MRVL）：Marvell 重要公告 · Marvell Technology, Inc. Declares Quarterly Dividend Payment",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-09",
+      "id": "sig-20261209-ai-switch-chip-39",
+      "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-switch-chip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-09",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm"
+        }
+      ],
+      "summary": "Broadcom 于 2026-12-09 向美国 SEC 提交 8-K 文件，原文标题：Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend（营收 354 亿美元，同比增 97%）。",
+      "title": "Broadcom 2026 年第四季度及全年业绩快报（营收 354 亿美元，同比增 97%）",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-01",
+      "id": "sig-20261201-ai-switch-chip-sec-2",
+      "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-switch-chip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-01",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm"
+        }
+      ],
+      "summary": "Marvell 于 2026-12-01 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Marvell（MRVL）：Marvell 季度财报 10-Q（截至 2026-10-31）",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-01",
+      "id": "sig-20261201-ai-switch-chip-sec",
+      "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-switch-chip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630233d3_8k.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-01",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630233d3_8k.htm"
+        }
+      ],
+      "summary": "Marvell 于 2026-12-01 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Marvell（MRVL）：Marvell 2027 年第三季度业绩快报 · Marvell Technology, Inc. Reports Third Quarter of Fiscal Year 2027（营收 31.5 亿美元，同比增 52%）",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-04",
+      "id": "sig-20261104-ai-switch-chip-sec",
+      "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-switch-chip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000254/anet-20260930.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-04",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000254/anet-20260930.htm"
+        }
+      ],
+      "summary": "Arista Networks 于 2026-11-04 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Arista Networks（ANET）：Arista Networks 季度财报 10-Q（截至 2026-09-30）",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-03",
+      "id": "sig-20261103-ai-switch-chip-sec",
+      "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-switch-chip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/anet-20261103.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-03",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/anet-20261103.htm"
+        }
+      ],
+      "summary": "Arista Networks 于 2026-11-03 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Arista Networks（ANET）：Arista Networks 2026 年第三季度业绩快报 · Arista Networks, Inc. Reports Third Quarter 2026 Financial Results",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-02",
+      "id": "sig-20261102-ai-switch-chip-sec",
+      "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-switch-chip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442717/d352474d8k.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-02",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442717/d352474d8k.htm"
+        }
+      ],
+      "summary": "Marvell 于 2026-11-02 向美国 SEC 提交 8-K 文件，类型：重大协议。",
+      "title": "Marvell（MRVL）：Marvell 签订重大协议：优先股发行承销协议",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-27",
+      "id": "sig-20261027-ai-switch-chip-sec",
+      "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "ai-switch-chip",
+      "signal_type": "funding",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526434271/d148323d8k.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-27",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526434271/d148323d8k.htm"
+        }
+      ],
+      "summary": "Broadcom 于 2026-10-27 向美国 SEC 提交 8-K 文件，类型：重大债务。",
+      "title": "Broadcom（AVGO）：Broadcom 安排融资合作方承接部分 AI 机柜采购协议义务",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-27",
+      "id": "sig-20261027-ai-switch-chip-cninfo",
+      "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-switch-chip",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623166.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-27",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623166.PDF"
+        }
+      ],
+      "summary": "中兴通讯（000063）于 2026-10-27 在巨潮资讯披露公告，类型：季报。",
+      "title": "中兴通讯：2026年三季度报告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-09-10",
+      "id": "sig-20260910-ai-switch-chip-sec",
+      "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-switch-chip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-09-10",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm"
+        }
+      ],
+      "summary": "Broadcom 于 2026-09-10 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Broadcom（AVGO）：Broadcom 季度财报 10-Q（截至 2026-08-02）",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-22",
+      "id": "sig-20260822-ai-switch-chip-cninfo",
+      "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-switch-chip",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225490139.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-22",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225490139.PDF"
+        }
+      ],
+      "summary": "中兴通讯（000063）于 2026-08-22 在巨潮资讯披露公告，类型：半年报。",
+      "title": "中兴通讯：2026年半年度报告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-05",
+      "id": "sig-20260805-ai-switch-chip-sec",
+      "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-switch-chip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000175/anet-20260630.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-05",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000175/anet-20260630.htm"
+        }
+      ],
+      "summary": "Arista Networks 于 2026-08-05 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Arista Networks（ANET）：Arista Networks 季度财报 10-Q（截至 2026-06-30）",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-04",
+      "id": "sig-20260804-ai-switch-chip-sec",
+      "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-switch-chip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000174/anet-20260804.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-04",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000174/anet-20260804.htm"
+        }
+      ],
+      "summary": "Arista Networks 于 2026-08-04 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Arista Networks（ANET）：Arista Networks 2026 年第二季度业绩快报 · Arista Networks, Inc. Reports Second Quarter 2026 Financial Results",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-04-25",
+      "id": "sig-20260425-ai-switch-chip-cninfo",
+      "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-switch-chip",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225179186.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-04-25",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225179186.PDF"
+        }
+      ],
+      "summary": "中兴通讯（000063）于 2026-04-25 在巨潮资讯披露公告，类型：季报。",
+      "title": "中兴通讯：2026年一季度报告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "ai-server-packaging",
+  "trackName": "AI 算力服务器与先进封装"
+}

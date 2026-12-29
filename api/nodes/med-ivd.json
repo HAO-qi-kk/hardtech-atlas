@@ -1,0 +1,87 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "新产业",
+        "安图生物",
+        "迈克生物",
+        "万孚生物",
+        "圣湘生物",
+        "艾德生物",
+        "凯普生物",
+        "达安基因"
+      ],
+      "domesticPrivate": [],
+      "overseas": [
+        "罗氏诊断（Roche Diagnostics）",
+        "雅培（Abbott）",
+        "丹纳赫（Danaher）"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "med-clinical-hospital",
+      "med-genomics"
+    ],
+    "enName": "In Vitro Diagnostics",
+    "id": "med-ivd",
+    "lastUpdated": "2026-12-25",
+    "layer": "midstream",
+    "localizationDetail": "国产体外诊断在生化、POCT 等领域替代程度较高，化学发光与分子诊断持续提升高端项目覆盖；集采与检测价格调整影响行业盈利。",
+    "name": "体外诊断（IVD）",
+    "oneLiner": "通过血液、体液等样本检测辅助疾病诊断的免疫、分子、生化与 POCT 诊断仪器及试剂。",
+    "physicsBottleneck": "诊断试剂的灵敏度、特异性与批间稳定性依赖核心原料与工艺，仪器与试剂封闭系统形成客户粘性；集采影响检测价格。",
+    "recentSignals": [],
+    "subSegments": [
+      "化学发光免疫诊断",
+      "分子诊断（PCR / 测序）",
+      "生化诊断",
+      "POCT 即时检测",
+      "伴随诊断"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "灵敏度高、自动化程度高",
+        "bottleneck": "高端项目菜单与原料依赖",
+        "maturity": "加速替代",
+        "name": "化学发光免疫分析",
+        "principle": "标记抗体与抗原结合产生光信号定量检测"
+      },
+      {
+        "advantage": "特异性强",
+        "bottleneck": "样本前处理与实验室要求",
+        "maturity": "规模量产",
+        "name": "实时荧光 PCR 分子诊断",
+        "principle": "扩增核酸并实时检测荧光信号"
+      },
+      {
+        "advantage": "出结果快、场景灵活",
+        "bottleneck": "精度与通量受限",
+        "maturity": "规模量产",
+        "name": "POCT 即时检测",
+        "principle": "小型化设备在床旁快速检测"
+      }
+    ],
+    "upstreamIds": [
+      "med-reagents"
+    ],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "关注伴随诊断、分子诊断与高端免疫诊断的差异化平台。",
+      "keyMetrics": [
+        "检测菜单丰富度与仪器装机",
+        "试剂单产与客户粘性",
+        "集采后的价格与份额变化"
+      ],
+      "redFlags": [
+        "依赖单一检测项目",
+        "缺乏仪器平台、只做试剂"
+      ]
+    }
+  },
+  "signals": [],
+  "trackId": "medtech-biotech",
+  "trackName": "高端医疗器械与生物制造"
+}

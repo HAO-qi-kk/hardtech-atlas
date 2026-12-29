@@ -1,0 +1,79 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "曙光数创",
+        "英维克",
+        "网宿科技（绿色云图）",
+        "高澜股份"
+      ],
+      "domesticPrivate": [
+        "兰洋科技",
+        "云酷智能",
+        "浸没专用密封光模块与防溶胀材料创业公司"
+      ],
+      "overseas": [
+        "GRC（Green Revolution Cooling）",
+        "Submer",
+        "LiquidStack",
+        " Asperitas"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "lco-dc-system"
+    ],
+    "enName": "Immersion Cooling Systems",
+    "id": "lco-immersion",
+    "lastUpdated": "2026-12-24",
+    "layer": "midstream",
+    "localizationDetail": "中国在浸没式液冷示范项目（尤其是超算与部分互联网数据中心）落地规模位居全球前列；但在通用 AI 服务器生态标准统一与低成本环保工质配套上仍在持续演进。",
+    "name": "浸没式液冷系统（单相 / 两相）",
+    "oneLiner": "将服务器主板直接浸入绝缘冷却液中实现 100% 器件均匀散热，是面向极高功耗密度与极致 PUE 的终极方案之一。",
+    "physicsBottleneck": "浸没式液冷面临的是「全产业链生态改造」瓶颈：标准光模块进液易折射率失配、主板元器件胶水/线缆易被冷却液溶胀析出、机房楼板承重翻倍以及服务器检修需吊装滴液，运维复杂度显著高于冷板式。",
+    "recentSignals": [],
+    "subSegments": [
+      "单相浸没 Tank 与循环系统",
+      "两相相变浸没密闭腔体",
+      "适配浸没的防腐蚀服务器与光模块",
+      "自动化吊装运维机械臂"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "系统常压运行无挥发损耗，冷却液成本可控，PUE 可低至 1.05–1.10",
+        "bottleneck": "油类液体粘稠导致运维繁琐、消防审批严格",
+        "maturity": "小规模商用",
+        "name": "单相浸没式液冷",
+        "principle": "服务器浸没于合成烃/硅油/氟化液中，靠液体强制循环带走热量"
+      },
+      {
+        "advantage": "散热能力极强且无循环泵能耗，适合超高热流密度集群",
+        "bottleneck": "氟化液极贵且开盖运维存在挥发损失与环保政策风险",
+        "maturity": "示范试点",
+        "name": "两相浸没式液冷",
+        "principle": "芯片发热使低沸点氟化液直接沸腾汽化，在顶部冷凝盘管液化滴落"
+      }
+    ],
+    "upstreamIds": [
+      "lco-coolant"
+    ],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "短期 AI 算力仍以冷板为主，浸没式 VC 机会偏向「浸没专用抗溶胀器件/密封光模块」或特定极端高密场景（如边缘模块化液冷舱）。",
+      "keyMetrics": [
+        "单槽实际承载功耗密度与年化冷却液挥发损耗率",
+        "全生命周期 TCO（含冷却液采购、楼板加固与运维）对比冷板的真实经济账",
+        "兼容浸没的光模块/连接器生态闭环度"
+      ],
+      "redFlags": [
+        "只算 PUE 节电账、故意忽略昂贵氟化液首充与运维损耗成本",
+        "拿普通机箱改个油缸就号称全栈浸没技术"
+      ]
+    }
+  },
+  "signals": [],
+  "trackId": "liquid-cooling-optics",
+  "trackName": "数据中心液冷与高速光互联"
+}

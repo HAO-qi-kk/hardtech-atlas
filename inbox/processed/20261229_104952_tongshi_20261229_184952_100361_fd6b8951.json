@@ -1,0 +1,21 @@
+{
+  "generatedBy": "hardtech-atlas/scripts/sync_from_tongshi.py",
+  "generatedAt": "2026-12-29 18:49 (Asia/Shanghai)",
+  "mode": "github-actions",
+  "operations": [
+    {
+      "op": "append_signal",
+      "date": "2026-12-29",
+      "trackId": "embodied-ai-robotics",
+      "nodeId": "emb-humanoid",
+      "type": "量产进展",
+      "signal_type": "mass_production_or_design_win",
+      "title": "人形机器人量产前夜，关节模组正在迎来一场变化",
+      "summary": "人形机器人这场竞争，哪家整机企业能笑到最后还不好说，做关节的倒是先成了赢家。",
+      "sourceName": "钛媒体",
+      "sourceUrl": "https://tmtpost.com/8256328.html",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+      "contributor": "通事情报源（零消耗自动映射）"
+    }
+  ]
+}

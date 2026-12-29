@@ -1,0 +1,262 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "英维克",
+        "川环科技（液冷管路）",
+        "中航光电",
+        "立讯精密",
+        "永贵电器"
+      ],
+      "domesticPrivate": [
+        "国内专注 OCP 标准 UQD/UQDB 精密快接头与高性能全氟醚密封件的新锐部件厂"
+      ],
+      "overseas": [
+        "史陶比尔（Stäubli）",
+        "派克汉尼汾（Parker）",
+        "丹佛斯（Danfoss）",
+        "安费诺（Amphenol）",
+        "CPC"
+      ]
+    },
+    "crossLinks": [
+      {
+        "nodeId": "ai-server-oem",
+        "reason": "单台液冷超节点整机柜需配置上百对高精度盲插快接头",
+        "trackId": "ai-server-packaging"
+      }
+    ],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "lco-coldplate",
+      "lco-cdu"
+    ],
+    "enName": "Universal Quick Disconnects (UQD) & Manifolds",
+    "id": "lco-uqd-manifold",
+    "lastUpdated": "2026-12-25",
+    "layer": "upstream",
+    "localizationDetail": "北美超大规模数据中心液冷快接头长期由史陶比尔、派克、丹佛斯等欧美流体巨头主导且交期极长；国内连接器与温控龙头正加速通过 OCP/大厂认证，在国产算力机柜与出海供应链中快速补位。",
+    "name": "UQD 液冷快接头与机柜分液歧管（Manifold）",
+    "oneLiner": "决定液冷服务器能否带液热插拔且「十年零滴漏」的关键流体精密连接件，是当前液冷供应链产能最紧缺、毛利最丰厚的细分环节之一。",
+    "physicsBottleneck": "AI 机柜内服务器节点支持带压热插拔，快接头必须在盲插存在毫米级轴向/径向偏差时依然顺滑锁紧，插拔瞬间残液滴漏量需控制在微升级（几乎干断），同时内部流道既要极低流阻（低 Cv 压降）又要在 7×24 小时高温冷却液冲刷下十年不老化漏液。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-25",
+        "id": "sig-20261225-lco-uqd-manifold-318",
+        "impact": "自动关联至「UQD 液冷快接头与机柜分液歧管（Manifold）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "arXiv cs.AI",
+        "sourceType": "RSS",
+        "sourceUrl": "https://arxiv.org/abs/2612.39938",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-25",
+            "name": "arXiv cs.AI",
+            "url": "https://arxiv.org/abs/2612.39938"
+          }
+        ],
+        "summary": "论文摘要：We reframe controllable text revision as Objective-Oriented Content Optimization, a constrained stochastic optimization problem over a discrete sequence space.",
+        "title": "OOCO: Objective-Oriented Content Optimization on Discrete Symbolic Manifolds",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-27",
+        "id": "sig-20261027-lco-uqd-manifold-cninfo",
+        "impact": "自动关联至「UQD 液冷快接头与机柜分液歧管（Manifold）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225622456.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-27",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225622456.PDF"
+          }
+        ],
+        "summary": "英维克（002837）于 2026-10-27 在巨潮资讯披露公告，类型：季报。",
+        "title": "英维克：2026年三季度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-25",
+        "id": "sig-20260825-lco-uqd-manifold-cninfo",
+        "impact": "自动关联至「UQD 液冷快接头与机柜分液歧管（Manifold）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225495981.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-25",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225495981.PDF"
+          }
+        ],
+        "summary": "英维克（002837）于 2026-08-25 在巨潮资讯披露公告，类型：半年报。",
+        "title": "英维克：2026年半年度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-04-21",
+        "id": "sig-20260421-lco-uqd-manifold-cninfo",
+        "impact": "自动关联至「UQD 液冷快接头与机柜分液歧管（Manifold）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-21/1225131821.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-04-21",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-21/1225131821.PDF"
+          }
+        ],
+        "summary": "英维克（002837）于 2026-04-21 在巨潮资讯披露公告，类型：季报。",
+        "title": "英维克：2026年一季度报告",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "盲插式 UQD / UQDB 通用快接头",
+      "机柜级不锈钢分液歧管（Manifold）",
+      "耐腐蚀 EPDM / 全氟醚密封圈",
+      "三元乙丙/铁氟龙防析出软管"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "标准成熟、结构可靠、单对成本相对可控",
+        "bottleneck": "占用机柜前面板运维空间，高密整机柜理管复杂",
+        "maturity": "成熟量产",
+        "name": "OCP 标准手动 UQD 快接头",
+        "principle": "平面无溢流阀芯结构，运维人员手动插拔锁紧"
+      },
+      {
+        "advantage": "适配新一代 Rack-Scale 液冷超节点，单柜用量大、单价高",
+        "bottleneck": "浮动容差机构精密加工、超低插拔力与防漏密封圈一致性要求极高",
+        "maturity": "紧缺放量",
+        "name": "盲插式 UQDB（Blind-Mate）背板快接头",
+        "principle": "服务器推入机柜时背部自动浮动对准并完成水路连通，支持高密整机柜"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "黄金切入",
+    "vcThesis": {
+      "focusAngle": "「小零件、高毛利、高安全门槛」的典型卖水人，重点看具备精密流体仿真、自有密封材料配方和盲插 UQDB 自动化检测产线的团队。",
+      "keyMetrics": [
+        "单次插拔滴漏量（微升级）、流通系数（Cv 值）与 5000 次插拔寿命测试",
+        "100% 气密性自动化检漏良率与洁净度控制（无金属碎屑析出）",
+        "是否进入头部服务器 ODM 或 GPU 原厂 AVL 认证清单"
+      ],
+      "redFlags": [
+        "拿普通工业气动/液压快接头直接改款、压降过大或插拔漏液",
+        "外购低端橡胶密封圈导致长期浸泡溶胀析出杂质堵塞冷板"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-25",
+      "id": "sig-20261225-lco-uqd-manifold-318",
+      "impact": "自动关联至「UQD 液冷快接头与机柜分液歧管（Manifold）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "lco-uqd-manifold",
+      "sourceName": "arXiv cs.AI",
+      "sourceType": "RSS",
+      "sourceUrl": "https://arxiv.org/abs/2612.39938",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-25",
+          "name": "arXiv cs.AI",
+          "url": "https://arxiv.org/abs/2612.39938"
+        }
+      ],
+      "summary": "论文摘要：We reframe controllable text revision as Objective-Oriented Content Optimization, a constrained stochastic optimization problem over a discrete sequence space.",
+      "title": "OOCO: Objective-Oriented Content Optimization on Discrete Symbolic Manifolds",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-27",
+      "id": "sig-20261027-lco-uqd-manifold-cninfo",
+      "impact": "自动关联至「UQD 液冷快接头与机柜分液歧管（Manifold）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "lco-uqd-manifold",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225622456.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-27",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225622456.PDF"
+        }
+      ],
+      "summary": "英维克（002837）于 2026-10-27 在巨潮资讯披露公告，类型：季报。",
+      "title": "英维克：2026年三季度报告",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-25",
+      "id": "sig-20260825-lco-uqd-manifold-cninfo",
+      "impact": "自动关联至「UQD 液冷快接头与机柜分液歧管（Manifold）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "lco-uqd-manifold",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225495981.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-25",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225495981.PDF"
+        }
+      ],
+      "summary": "英维克（002837）于 2026-08-25 在巨潮资讯披露公告，类型：半年报。",
+      "title": "英维克：2026年半年度报告",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-04-21",
+      "id": "sig-20260421-lco-uqd-manifold-cninfo",
+      "impact": "自动关联至「UQD 液冷快接头与机柜分液歧管（Manifold）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "lco-uqd-manifold",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-21/1225131821.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-04-21",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-04-21/1225131821.PDF"
+        }
+      ],
+      "summary": "英维克（002837）于 2026-04-21 在巨潮资讯披露公告，类型：季报。",
+      "title": "英维克：2026年一季度报告",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "liquid-cooling-optics",
+  "trackName": "数据中心液冷与高速光互联"
+}

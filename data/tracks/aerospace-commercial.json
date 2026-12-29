@@ -354,7 +354,16 @@
           "sourceUrl": "https://datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility",
           "impact": "自动关联至「航空发动机与燃气轮机」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-28",
+              "name": "Data Center Dynamics",
+              "url": "https://datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility"
+            }
+          ],
+          "source_count": 1
         }
       ],
       "lastUpdated": "2026-12-28"
@@ -451,7 +460,16 @@
           "sourceUrl": "https://engadget.com/2352646/why-spacex-starship-no-landing-legs",
           "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-27",
+              "name": "Engadget",
+              "url": "https://engadget.com/2352646/why-spacex-starship-no-landing-legs"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261224-aero-rocket-318",
@@ -463,7 +481,16 @@
           "sourceUrl": "https://theinformation.com/briefings/spacex-catches-ship-booster-first",
           "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-24",
+              "name": "The Information",
+              "url": "https://theinformation.com/briefings/spacex-catches-ship-booster-first"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261224-aero-rocket-310",
@@ -475,7 +502,16 @@
           "sourceUrl": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine",
           "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-24",
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261224-aero-rocket-309",
@@ -487,7 +523,16 @@
           "sourceUrl": "https://cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
           "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-24",
+              "name": "CNBC Top News",
+              "url": "https://cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261224-aero-rocket-308",
@@ -499,7 +544,16 @@
           "sourceUrl": "https://theinformation.com/briefings/spacex-says-throttled-starlink-internet-ukraine",
           "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-24",
+              "name": "The Information",
+              "url": "https://theinformation.com/briefings/spacex-says-throttled-starlink-internet-ukraine"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261224-aero-rocket-73",
@@ -511,7 +565,16 @@
           "sourceUrl": "https://engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use",
           "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-24",
+              "name": "Engadget",
+              "url": "https://engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261224-aero-rocket-72",
@@ -523,7 +586,16 @@
           "sourceUrl": "https://france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
           "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-24",
+              "name": "France 24",
+              "url": "https://france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261223-aero-rocket-312",
@@ -535,7 +607,16 @@
           "sourceUrl": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time",
           "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-23",
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261223-aero-rocket-322",
@@ -547,7 +628,16 @@
           "sourceUrl": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas",
           "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-23",
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261223-aero-rocket-321",
@@ -559,7 +649,17 @@
           "sourceUrl": "https://solidot.org/story?sid=86235",
           "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "signal_type": "tech_breakthrough",
+          "legacy": false,
+          "sources": [
+            {
+              "date": "2026-12-23",
+              "name": "Solidot",
+              "url": "https://solidot.org/story?sid=86235"
+            }
+          ],
+          "source_count": 1
         }
       ],
       "lastUpdated": "2026-12-27"
@@ -734,7 +834,16 @@
           "sourceUrl": "https://tmtpost.com/8238826.html",
           "impact": "自动关联至「无人机与低空飞行器」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-27",
+              "name": "钛媒体",
+              "url": "https://tmtpost.com/8238826.html"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261227-aero-drone-344",
@@ -746,7 +855,17 @@
           "sourceUrl": "https://36kr.com/p/4128879541675783",
           "impact": "自动关联至「无人机与低空飞行器」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "signal_type": "funding",
+          "legacy": false,
+          "sources": [
+            {
+              "date": "2026-12-27",
+              "name": "36氪",
+              "url": "https://36kr.com/p/4128879541675783"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261225-aero-drone-328",
@@ -758,7 +877,16 @@
           "sourceUrl": "https://dw.com/zh/伊朗无人机里惊现nvidia芯片/a-80296213?maca=chi-rss-chi-all-1127-rdf",
           "impact": "自动关联至「无人机与低空飞行器」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-25",
+              "name": "德国之声中文",
+              "url": "https://dw.com/zh/伊朗无人机里惊现nvidia芯片/a-80296213?maca=chi-rss-chi-all-1127-rdf"
+            }
+          ],
+          "source_count": 1
         },
         {
           "id": "sig-20261224-aero-drone-312",
@@ -770,7 +898,16 @@
           "sourceUrl": "https://dw.com/zh/spacex：乌克兰无人机未获得使用starlink和starshield服务的权限/a-80292515?maca=chi-rss-chi-all-1127-rdf",
           "impact": "自动关联至「无人机与低空飞行器」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-24",
+              "name": "德国之声中文",
+              "url": "https://dw.com/zh/spacex：乌克兰无人机未获得使用starlink和starshield服务的权限/a-80292515?maca=chi-rss-chi-all-1127-rdf"
+            }
+          ],
+          "source_count": 1
         }
       ],
       "lastUpdated": "2026-12-27"
@@ -1020,7 +1157,16 @@
           "sourceUrl": "https://aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites",
           "impact": "自动关联至「卫星遥感与时空信息服务」节点，供产业链跟踪参考；事实以原文为准。",
           "contributor": "通事情报源（零消耗自动映射）",
-          "sourceType": "RSS"
+          "sourceType": "RSS",
+          "legacy": true,
+          "sources": [
+            {
+              "date": "2026-12-25",
+              "name": "Al Jazeera",
+              "url": "https://aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites"
+            }
+          ],
+          "source_count": 1
         }
       ],
       "lastUpdated": "2026-12-25"

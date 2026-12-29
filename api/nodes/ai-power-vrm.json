@@ -1,0 +1,525 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "麦格米特",
+        "欧陆通",
+        "中国长城",
+        "杰华特",
+        "铂科新材"
+      ],
+      "domesticPrivate": [
+        "高功率密度服务器电源模组与多相大电流 DrMOS 芯片创业公司"
+      ],
+      "overseas": [
+        "台达电子（Delta）",
+        "光宝科技（Lite-On）",
+        "MPS（芯源系统）",
+        "英飞凌（Infineon）",
+        "Vicor"
+      ]
+    },
+    "crossLinks": [
+      {
+        "nodeId": "lco-coldplate",
+        "reason": "单机柜 100kW+ 高密供电与散热强耦合，推动液冷电源架兴起",
+        "trackId": "liquid-cooling-optics"
+      }
+    ],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "ai-server-oem"
+    ],
+    "enName": "AI Server Power Supply & VRM",
+    "id": "ai-power-vrm",
+    "lastUpdated": "2026-12-29",
+    "layer": "upstream",
+    "localizationDetail": "中低功率服务器电源国产已基本自主，但北美超大规模数据中心 5.5kW+ 钛金级电源架及核心多相控制器、高端 DrMOS 芯片仍由台达、光宝与 MPS/英飞凌主导；国内头部电源厂与芯片软磁材料厂正加速切入海外与国产算力供应链。",
+    "name": "AI 服务器电源与板级供电（PSU / VRM）",
+    "oneLiner": "将机柜高压交流/直流电高效转换为 0.8V 以下千安级芯片核心电流，直接决定单卡功耗上限与集群 PUE。",
+    "physicsBottleneck": "单颗旗舰 GPU 功耗突破 1000W–1400W 且核心电压低于 0.8V，意味着瞬态电流高达上千安培（di/dt 极剧烈）。传统水平供电在 PCB 铜箔上的 I²R 路径损耗已不可接受，必须转向 48V 母线、GaN/SiC 高频拓扑以及紧贴芯片背面的垂直供电（VPD）与超高电流密度的耦合电感。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-29",
+        "id": "sig-20261229-ai-power-vrm-369",
+        "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "EE Times",
+        "sourceType": "RSS",
+        "sourceUrl": "https://eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-29",
+            "name": "EE Times",
+            "url": "https://eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india"
+          }
+        ],
+        "summary": "MacDermid Alpha’s Bengaluru applications lab and localization plans aim to serve demand from EVs, data centers, and renewable energy.",
+        "title": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-25",
+        "id": "sig-20261225-ai-power-vrm-330",
+        "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "EE News Europe",
+        "sourceType": "RSS",
+        "sourceUrl": "https://eenewseurope.com/en/mit-lincoln-laboratory-scales-up-gan-and-2d-materials-research",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-25",
+            "name": "EE News Europe",
+            "url": "https://eenewseurope.com/en/mit-lincoln-laboratory-scales-up-gan-and-2d-materials-research"
+          }
+        ],
+        "summary": "MIT Lincoln Laboratory is expanding its semiconductor pilot-line capabilities with two advanced metal-organic chemical vapor deposition (MOCVD) systems from German equipment manufacturer AIXTRON.",
+        "title": "MIT Lincoln Laboratory scales up GaN and 2D materials research",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-22",
+        "id": "sig-20261222-ai-power-vrm-44",
+        "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Power Electronics News (SiC/GaN)",
+        "sourceType": "RSS",
+        "sourceUrl": "https://powerelectronicsnews.com/stmicroelectronics-on-gan-and-sic-selection-for-800-v-ai-data-centers",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-22",
+            "name": "Power Electronics News (SiC/GaN)",
+            "url": "https://powerelectronicsnews.com/stmicroelectronics-on-gan-and-sic-selection-for-800-v-ai-data-centers"
+          }
+        ],
+        "summary": "Increasing GPU power consumption is making traditional 48-V power distribution difficult to sustain in high-density AI data centers.",
+        "title": "STMicroelectronics on GaN and SiC Selection for 800-V AI Data Centers",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-19",
+        "id": "sig-20261219-ai-power-vrm-56",
+        "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Power Electronics News (SiC/GaN)",
+        "sourceType": "RSS",
+        "sourceUrl": "https://powerelectronicsnews.com/pcim-india-2026-high-voltage-modules-for-indian-railways-energy-storage-for-ai-data-centers-enphases-iq-sst-and-gan-supercluster-demos-power-electronics-week-insights",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-19",
+            "name": "Power Electronics News (SiC/GaN)",
+            "url": "https://powerelectronicsnews.com/pcim-india-2026-high-voltage-modules-for-indian-railways-energy-storage-for-ai-data-centers-enphases-iq-sst-and-gan-supercluster-demos-power-electronics-week-insights"
+          }
+        ],
+        "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers.",
+        "title": "PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN…",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-24",
+        "id": "sig-20261124-ai-power-vrm-sec",
+        "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000087/adi-20261124.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-24",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000087/adi-20261124.htm"
+          }
+        ],
+        "summary": "Analog Devices 于 2026-11-24 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "Analog Devices（ADI）：Analog Devices 2026 年第四季度业绩快报 · Analog Devices Reports Record Fourth Quarter and Fiscal 2026 Financial Results（营收 152 亿美",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-24",
+        "id": "sig-20261124-ai-power-vrm-sec-2",
+        "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-24",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm"
+          }
+        ],
+        "summary": "Analog Devices 于 2026-11-24 向美国 SEC 提交 10-K 文件，类型：年报。",
+        "title": "Analog Devices（ADI）：Analog Devices 年度财报 10-K（截至 2026-10-31）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-23",
+        "id": "sig-20261023-ai-power-vrm-sec",
+        "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-23",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm"
+          }
+        ],
+        "summary": "Texas Instruments 于 2026-10-23 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "Texas Instruments（TXN）：Texas Instruments 季度财报 10-Q（截至 2026-09-30）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-21",
+        "id": "sig-20261021-ai-power-vrm-sec",
+        "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000165/txn-20261021.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-21",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000165/txn-20261021.htm"
+          }
+        ],
+        "summary": "Texas Instruments 于 2026-10-21 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "Texas Instruments（TXN）：Texas Instruments 2026 年第三季度业绩快报 · TI reports third quarter 2026 financial results and shareholder returns",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-09-17",
+        "id": "sig-20260917-ai-power-vrm-sec",
+        "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/97476/000095010326014118/dp253473_8k.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-09-17",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/97476/000095010326014118/dp253473_8k.htm"
+          }
+        ],
+        "summary": "Texas Instruments 于 2026-09-17 向美国 SEC 提交 8-K 文件，类型：监管披露。",
+        "title": "Texas Instruments（TXN）：Texas Instruments 监管披露 · TI increases dividend",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-09-09",
+        "id": "sig-20260909-ai-power-vrm-sec",
+        "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6281/000119312526385938/d924057d8k.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-09-09",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/6281/000119312526385938/d924057d8k.htm"
+          }
+        ],
+        "summary": "Analog Devices 于 2026-09-09 向美国 SEC 提交 8-K 文件，类型：并购/资产处置。",
+        "title": "Analog Devices（ADI）：Analog Devices 宣布收购 Alif",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "3kW–5.5kW+ 高密 PSU/Power Shelf",
+      "48V 转 12V/0.8V 两级供电架构",
+      "多相控制器与 DrMOS / 垂直供电（VPD）",
+      "GaN / SiC 功率器件与铜排母线"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "大幅降低母线铜损，提升单电源架功率密度",
+        "bottleneck": "高温高密环境下磁性元件损耗与电磁兼容（EMI）设计难度大",
+        "maturity": "规模量产",
+        "name": "48V 母线 + GaN/SiC 高效率 PSU",
+        "principle": "机柜采用 48V 直流母线配合氮化镓/碳化硅 PFC 与 LLC 拓扑，效率达钛金级（>96%）"
+      },
+      {
+        "advantage": "显著降低 PDN 阻抗与路径压降，释放正面布线空间",
+        "bottleneck": "封装散热冲突、微型大电流电感工艺壁垒高、单卡成本上升",
+        "maturity": "前沿导入",
+        "name": "板级垂直供电（VPD / 背面供电）",
+        "principle": "将功率级与微型磁感器件直接置于 GPU 封装正下方，缩短供电距离至毫米级"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "重点关注大电流多相电源管理芯片、芯片级金属软磁粉芯/耦合电感，以及适配 HVDC/巴拿马电源的新型机柜配电方案。",
+      "keyMetrics": [
+        "满载转换效率与功率密度（W/in³）实测",
+        "大电流瞬态响应压降（Droop）指标",
+        "头部服务器 ODM 或国产 GPU 厂商参考设计导入进度"
+      ],
+      "redFlags": [
+        "只做工业通用开关电源、未过服务器安规与长期满载老化测试",
+        "核心功率芯片与磁性材料全部外采导致毛利过薄"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-29",
+      "id": "sig-20261229-ai-power-vrm-369",
+      "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-power-vrm",
+      "sourceName": "EE Times",
+      "sourceType": "RSS",
+      "sourceUrl": "https://eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-29",
+          "name": "EE Times",
+          "url": "https://eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india"
+        }
+      ],
+      "summary": "MacDermid Alpha’s Bengaluru applications lab and localization plans aim to serve demand from EVs, data centers, and renewable energy.",
+      "title": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-25",
+      "id": "sig-20261225-ai-power-vrm-330",
+      "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-power-vrm",
+      "sourceName": "EE News Europe",
+      "sourceType": "RSS",
+      "sourceUrl": "https://eenewseurope.com/en/mit-lincoln-laboratory-scales-up-gan-and-2d-materials-research",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-25",
+          "name": "EE News Europe",
+          "url": "https://eenewseurope.com/en/mit-lincoln-laboratory-scales-up-gan-and-2d-materials-research"
+        }
+      ],
+      "summary": "MIT Lincoln Laboratory is expanding its semiconductor pilot-line capabilities with two advanced metal-organic chemical vapor deposition (MOCVD) systems from German equipment manufacturer AIXTRON.",
+      "title": "MIT Lincoln Laboratory scales up GaN and 2D materials research",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-22",
+      "id": "sig-20261222-ai-power-vrm-44",
+      "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-power-vrm",
+      "sourceName": "Power Electronics News (SiC/GaN)",
+      "sourceType": "RSS",
+      "sourceUrl": "https://powerelectronicsnews.com/stmicroelectronics-on-gan-and-sic-selection-for-800-v-ai-data-centers",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-22",
+          "name": "Power Electronics News (SiC/GaN)",
+          "url": "https://powerelectronicsnews.com/stmicroelectronics-on-gan-and-sic-selection-for-800-v-ai-data-centers"
+        }
+      ],
+      "summary": "Increasing GPU power consumption is making traditional 48-V power distribution difficult to sustain in high-density AI data centers.",
+      "title": "STMicroelectronics on GaN and SiC Selection for 800-V AI Data Centers",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-19",
+      "id": "sig-20261219-ai-power-vrm-56",
+      "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-power-vrm",
+      "sourceName": "Power Electronics News (SiC/GaN)",
+      "sourceType": "RSS",
+      "sourceUrl": "https://powerelectronicsnews.com/pcim-india-2026-high-voltage-modules-for-indian-railways-energy-storage-for-ai-data-centers-enphases-iq-sst-and-gan-supercluster-demos-power-electronics-week-insights",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-19",
+          "name": "Power Electronics News (SiC/GaN)",
+          "url": "https://powerelectronicsnews.com/pcim-india-2026-high-voltage-modules-for-indian-railways-energy-storage-for-ai-data-centers-enphases-iq-sst-and-gan-supercluster-demos-power-electronics-week-insights"
+        }
+      ],
+      "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers.",
+      "title": "PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN…",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-24",
+      "id": "sig-20261124-ai-power-vrm-sec-2",
+      "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-power-vrm",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-24",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm"
+        }
+      ],
+      "summary": "Analog Devices 于 2026-11-24 向美国 SEC 提交 10-K 文件，类型：年报。",
+      "title": "Analog Devices（ADI）：Analog Devices 年度财报 10-K（截至 2026-10-31）",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-24",
+      "id": "sig-20261124-ai-power-vrm-sec",
+      "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-power-vrm",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000087/adi-20261124.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-24",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000087/adi-20261124.htm"
+        }
+      ],
+      "summary": "Analog Devices 于 2026-11-24 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Analog Devices（ADI）：Analog Devices 2026 年第四季度业绩快报 · Analog Devices Reports Record Fourth Quarter and Fiscal 2026 Financial Results（营收 152 亿美",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-23",
+      "id": "sig-20261023-ai-power-vrm-sec",
+      "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-power-vrm",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-23",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm"
+        }
+      ],
+      "summary": "Texas Instruments 于 2026-10-23 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Texas Instruments（TXN）：Texas Instruments 季度财报 10-Q（截至 2026-09-30）",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-21",
+      "id": "sig-20261021-ai-power-vrm-sec",
+      "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-power-vrm",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000165/txn-20261021.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-21",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000165/txn-20261021.htm"
+        }
+      ],
+      "summary": "Texas Instruments 于 2026-10-21 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Texas Instruments（TXN）：Texas Instruments 2026 年第三季度业绩快报 · TI reports third quarter 2026 financial results and shareholder returns",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-09-17",
+      "id": "sig-20260917-ai-power-vrm-sec",
+      "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-power-vrm",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/97476/000095010326014118/dp253473_8k.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-09-17",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/97476/000095010326014118/dp253473_8k.htm"
+        }
+      ],
+      "summary": "Texas Instruments 于 2026-09-17 向美国 SEC 提交 8-K 文件，类型：监管披露。",
+      "title": "Texas Instruments（TXN）：Texas Instruments 监管披露 · TI increases dividend",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-09-09",
+      "id": "sig-20260909-ai-power-vrm-sec",
+      "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-power-vrm",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6281/000119312526385938/d924057d8k.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-09-09",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/6281/000119312526385938/d924057d8k.htm"
+        }
+      ],
+      "summary": "Analog Devices 于 2026-09-09 向美国 SEC 提交 8-K 文件，类型：并购/资产处置。",
+      "title": "Analog Devices（ADI）：Analog Devices 宣布收购 Alif",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "ai-server-packaging",
+  "trackName": "AI 算力服务器与先进封装"
+}

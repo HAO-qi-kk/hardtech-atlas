@@ -1,0 +1,53 @@
+{
+  "count": 2,
+  "generated_at": "2026-12-29",
+  "month": "2026-06",
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-06-25",
+      "id": "sig-20260625-semi-fab-line-cninfo-2",
+      "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "semi-fab-line",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-06-25/1225386200.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-06-25",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-06-25/1225386200.PDF"
+        }
+      ],
+      "summary": "中芯国际（688981）于 2026-06-25 在巨潮资讯披露公告，类型：并购重组。",
+      "title": "中芯国际：中芯国际集成电路制造有限公司发行股份购买资产暨关联交易实施情况暨新增股份上市公告书",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-06-25",
+      "id": "sig-20260625-semi-fab-line-cninfo",
+      "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "semi-fab-line",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-06-25/1225386195.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-06-25",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-06-25/1225386195.PDF"
+        }
+      ],
+      "summary": "中芯国际（688981）于 2026-06-25 在巨潮资讯披露公告，类型：并购重组。",
+      "title": "中芯国际：中芯国际关于发行股份购买资产暨关联交易之发行结果暨股本变动的公告",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    }
+  ]
+}

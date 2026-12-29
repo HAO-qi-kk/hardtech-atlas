@@ -1,0 +1,221 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "百济神州",
+        "恒瑞医药",
+        "信达生物",
+        "君实生物",
+        "荣昌生物",
+        "康方生物"
+      ],
+      "domesticPrivate": [],
+      "overseas": [
+        "辉瑞（Pfizer）",
+        "默沙东（Merck & Co.）",
+        "罗氏（Roche）"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "med-clinical-hospital"
+    ],
+    "enName": "Innovative Drugs & Biologics",
+    "id": "med-biopharma",
+    "lastUpdated": "2026-12-28",
+    "layer": "midstream",
+    "localizationDetail": "国内创新药企业数量快速增加，对外授权交易活跃，部分产品已在海外获批；同靶点内卷与医保支付能力仍是商业化挑战。",
+    "name": "创新药与生物制品",
+    "oneLiner": "抗体、双抗、ADC、细胞与基因治疗、疫苗等创新生物药与小分子创新药的研发与商业化。",
+    "physicsBottleneck": "创新药研发周期长、临床失败率高，靶点选择、分子成药性与临床设计决定成功率；生物药生产依赖细胞培养工艺与质量一致性。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-28",
+        "id": "sig-20261228-med-biopharma-354",
+        "impact": "自动关联至「创新药与生物制品」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "36氪",
+        "sourceType": "RSS",
+        "sourceUrl": "https://36kr.com/newsflashes/4131092461364993",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-28",
+            "name": "36氪",
+            "url": "https://36kr.com/newsflashes/4131092461364993"
+          }
+        ],
+        "summary": "康诺亚-B公告，中国国家药品监督管理局已于近日批准司普奇拜单抗（抗IL-4Rα单克隆抗体，商品名：康悦达®，研发代号：CM310）治疗结节性痒疹(PN)的新适应症上市申请。",
+        "title": "康诺亚-B：国家药监局批准司普奇拜单抗用于治疗结节性痒疹的新适应症上市申请",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-28",
+        "id": "sig-20261228-med-biopharma-351",
+        "impact": "自动关联至「创新药与生物制品」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "36氪",
+        "sourceType": "RSS",
+        "sourceUrl": "https://36kr.com/newsflashes/4131115188053769",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-28",
+            "name": "36氪",
+            "url": "https://36kr.com/newsflashes/4131115188053769"
+          }
+        ],
+        "summary": "信达生物港交所公告，依莫芙普-α注射液（重组人血管内皮生长因子受体/人补体受体1融合蛋白）的新药上市申请已获中国国家药品监督管理局药品审评中心受理，用于治疗新生血管（湿性）年龄相关性黄斑变性（“nAMD”）。",
+        "title": "信达生物：依莫芙普-α注射液新药上市申请获国家药监局受理",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-25",
+        "id": "sig-20261225-med-biopharma-320",
+        "impact": "自动关联至「创新药与生物制品」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "钛媒体",
+        "sourceType": "RSS",
+        "sourceUrl": "https://tmtpost.com/8252931.html",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-25",
+            "name": "钛媒体",
+            "url": "https://tmtpost.com/8252931.html"
+          }
+        ],
+        "summary": "巅峰与坠落，开拓药业的残酷叙事。",
+        "title": "以妆养药，一家另类创新药企的生存实录",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "单抗 / 双抗 / ADC",
+      "小分子创新药",
+      "细胞与基因治疗",
+      "疫苗",
+      "重组蛋白药物"
+    ],
+    "techBarrier": "极高",
+    "techRoutes": [
+      {
+        "advantage": "靶向性强",
+        "bottleneck": "同靶点竞争激烈",
+        "maturity": "规模放量",
+        "name": "抗体与双特异性抗体",
+        "principle": "工程化抗体特异性结合靶点发挥作用"
+      },
+      {
+        "advantage": "兼顾靶向与杀伤",
+        "bottleneck": "连接子稳定性与毒性平衡",
+        "maturity": "快速放量",
+        "name": "抗体偶联药物（ADC）",
+        "principle": "抗体携带细胞毒药物精准递送至肿瘤"
+      },
+      {
+        "advantage": "有望实现持久疗效",
+        "bottleneck": "生产成本高、工艺复杂",
+        "maturity": "早期商业化",
+        "name": "细胞与基因治疗",
+        "principle": "改造细胞或导入基因治疗疾病"
+      }
+    ],
+    "upstreamIds": [
+      "med-cxo",
+      "med-reagents",
+      "med-ai-pharma",
+      "med-biomaterials"
+    ],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "关注具备全球权益与差异化机制的创新药平台。",
+      "keyMetrics": [
+        "临床数据与差异化程度",
+        "对外授权与海外权益",
+        "商业化销售与医保准入"
+      ],
+      "redFlags": [
+        "跟随式靶点、缺乏差异化",
+        "现金流无法覆盖临床开支"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-med-biopharma-354",
+      "impact": "自动关联至「创新药与生物制品」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "med-biopharma",
+      "sourceName": "36氪",
+      "sourceType": "RSS",
+      "sourceUrl": "https://36kr.com/newsflashes/4131092461364993",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "36氪",
+          "url": "https://36kr.com/newsflashes/4131092461364993"
+        }
+      ],
+      "summary": "康诺亚-B公告，中国国家药品监督管理局已于近日批准司普奇拜单抗（抗IL-4Rα单克隆抗体，商品名：康悦达®，研发代号：CM310）治疗结节性痒疹(PN)的新适应症上市申请。",
+      "title": "康诺亚-B：国家药监局批准司普奇拜单抗用于治疗结节性痒疹的新适应症上市申请",
+      "trackId": "medtech-biotech",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-med-biopharma-351",
+      "impact": "自动关联至「创新药与生物制品」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "med-biopharma",
+      "sourceName": "36氪",
+      "sourceType": "RSS",
+      "sourceUrl": "https://36kr.com/newsflashes/4131115188053769",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "36氪",
+          "url": "https://36kr.com/newsflashes/4131115188053769"
+        }
+      ],
+      "summary": "信达生物港交所公告，依莫芙普-α注射液（重组人血管内皮生长因子受体/人补体受体1融合蛋白）的新药上市申请已获中国国家药品监督管理局药品审评中心受理，用于治疗新生血管（湿性）年龄相关性黄斑变性（“nAMD”）。",
+      "title": "信达生物：依莫芙普-α注射液新药上市申请获国家药监局受理",
+      "trackId": "medtech-biotech",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-25",
+      "id": "sig-20261225-med-biopharma-320",
+      "impact": "自动关联至「创新药与生物制品」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "med-biopharma",
+      "sourceName": "钛媒体",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tmtpost.com/8252931.html",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-25",
+          "name": "钛媒体",
+          "url": "https://tmtpost.com/8252931.html"
+        }
+      ],
+      "summary": "巅峰与坠落，开拓药业的残酷叙事。",
+      "title": "以妆养药，一家另类创新药企的生存实录",
+      "trackId": "medtech-biotech",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "medtech-biotech",
+  "trackName": "高端医疗器械与生物制造"
+}

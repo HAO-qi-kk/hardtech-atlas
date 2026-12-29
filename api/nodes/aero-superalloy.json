@@ -1,0 +1,84 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "钢研高纳",
+        "图南股份",
+        "西部超导",
+        "航宇科技",
+        "航材股份",
+        "中航重机",
+        "三角防务"
+      ],
+      "domesticPrivate": [],
+      "overseas": [
+        "精密铸件（PCC）",
+        "ATI",
+        "卡朋特科技（Carpenter Technology）"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "aero-engine",
+      "aero-rocket",
+      "aero-airframe"
+    ],
+    "enName": "Superalloys, Titanium & Aerospace Forgings",
+    "id": "aero-superalloy",
+    "lastUpdated": "2026-12-25",
+    "layer": "upstream",
+    "localizationDetail": "国内高温合金与钛合金已形成较完整的熔炼、锻造产业链，航空发动机与商业航天需求带动批产扩能；高端单晶叶片、大尺寸盘件的长寿命一致性与批次稳定性仍是主要追赶方向。",
+    "name": "高温合金与航空特种金属（钛合金 / 锻铸件）",
+    "oneLiner": "航空发动机热端部件、火箭发动机与机体承力结构所依赖的高温合金、钛合金及大型锻铸件，决定耐温等级、疲劳寿命与批产一致性。",
+    "physicsBottleneck": "高温合金在接近熔点的温度下长期承受离心与热疲劳载荷，成分纯净度、晶粒组织控制与大型锻件的变形均匀性直接决定寿命；钛合金需在高强度与可加工性之间兼顾，熔炼与锻造工艺窗口窄。",
+    "recentSignals": [],
+    "subSegments": [
+      "镍基高温合金（涡轮盘 / 叶片）",
+      "钛合金结构件与紧固件",
+      "航空发动机环形锻件",
+      "大型模锻件与精密铸件"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "强度与疲劳性能好、工艺成熟",
+        "bottleneck": "大型盘件组织均匀性与探伤要求高",
+        "maturity": "成熟量产",
+        "name": "变形高温合金",
+        "principle": "通过锻造与热处理获得细晶组织，用于涡轮盘等承力热端件"
+      },
+      {
+        "advantage": "耐温能力更高",
+        "bottleneck": "单晶成品率与复杂冷却内腔铸造难度大",
+        "maturity": "加速替代",
+        "name": "铸造 / 单晶高温合金",
+        "principle": "定向凝固或单晶铸造消除晶界，用于涡轮叶片"
+      },
+      {
+        "advantage": "可成形复杂结构、减少材料浪费",
+        "bottleneck": "粉末纯净度与缺陷控制要求严苛",
+        "maturity": "小批量产",
+        "name": "粉末高温合金与增材制造",
+        "principle": "粉末冶金或金属 3D 打印成形复杂构件"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "关注面向商业航天与航空发动机批产的高温合金、环形锻件与钛合金精密构件，以及金属增材制造的航空级工艺。",
+      "keyMetrics": [
+        "批次成分与组织一致性及探伤合格率",
+        "主机厂或发动机厂的定型与批量供货记录",
+        "产能爬坡后的单位成本变化"
+      ],
+      "redFlags": [
+        "仅有试样或小批交付、缺乏定型型号",
+        "依赖外购坯料、缺乏熔炼自控能力"
+      ]
+    }
+  },
+  "signals": [],
+  "trackId": "aerospace-commercial",
+  "trackName": "商业航天与航空装备"
+}

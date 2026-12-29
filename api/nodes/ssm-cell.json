@@ -1,0 +1,714 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "宁德时代",
+        "比亚迪",
+        "国轩高科",
+        "亿纬锂能",
+        "孚能科技",
+        "欣旺达"
+      ],
+      "domesticPrivate": [
+        "卫蓝新能源",
+        "清陶能源",
+        "太蓝新能源",
+        "辉能科技",
+        "恩力动力"
+      ],
+      "overseas": [
+        "丰田（Toyota）",
+        "三星 SDI",
+        "LG 新能源",
+        "QuantumScape",
+        "Solid Power",
+        "Factorial Energy"
+      ]
+    },
+    "crossLinks": [
+      {
+        "nodeId": "emb-humanoid",
+        "reason": "高能量密度与本征安全的固态电池是突破人形机器人续航瓶颈的关键",
+        "trackId": "embodied-ai-robotics"
+      }
+    ],
+    "domesticStatus": "基本自主",
+    "downstreamIds": [],
+    "enName": "Semi-Solid & All-Solid-State Battery Cells",
+    "id": "ssm-cell",
+    "lastUpdated": "2026-12-23",
+    "layer": "downstream",
+    "localizationDetail": "中国在半固态电池商业化装车进度上全球领先，全固态电池研发亦已进入头部电芯厂与车企百兆瓦级中试线密集验证阶段。",
+    "name": "半固态 / 全固态电芯与车规/低空装车",
+    "oneLiner": "从「固液混合半固态率先装车」向「全固态 2027–2030 年小批量示范与量产」阶梯演进的下一代动力能源载体。",
+    "physicsBottleneck": "全固态电芯在工程化落地前面临「高堆叠压力悖论」：为了维持固-固界面接触，实验室全固态电芯往往需要施加数十兆帕（MPa）的极高外部夹紧力，但真实车载电池包无法承受如此沉重的夹具结构；必须将工作压力降至 1MPa 以下同时保证 1000 次以上循环与快充能力。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-23",
+        "id": "sig-20261223-ssm-cell-41",
+        "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Charged EVs (Battery Tech)",
+        "sourceType": "RSS",
+        "sourceUrl": "https://chargedevs.com/newswire/chalmers-researchers-develop-three-minute-capacity-test-for-used-battery-cells",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-23",
+            "name": "Charged EVs (Battery Tech)",
+            "url": "https://chargedevs.com/newswire/chalmers-researchers-develop-three-minute-capacity-test-for-used-battery-cells"
+          }
+        ],
+        "summary": "Researchers at Chalmers University of Technology in Sweden have developed a test that takes about three minutes to estimate how much capacity a used battery cell has lost.",
+        "title": "Chalmers researchers develop three-minute capacity test for used battery cells",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-23",
+        "id": "sig-20261223-ssm-cell-39",
+        "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Charged EVs (Battery Tech)",
+        "sourceType": "RSS",
+        "sourceUrl": "https://chargedevs.com/newswire/spc-energy-to-produce-sodium-ion-cells-at-porsches-cellforce-battery-plant-in-germany",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-23",
+            "name": "Charged EVs (Battery Tech)",
+            "url": "https://chargedevs.com/newswire/spc-energy-to-produce-sodium-ion-cells-at-porsches-cellforce-battery-plant-in-germany"
+          }
+        ],
+        "summary": "SPC Energy is taking over the Cellforce Group battery plant in Kirchentellinsfurt, Germany, from Porsche, and plans to invest approximately €130 million to produce cylindrical sodium-ion cells at the site.",
+        "title": "SPC Energy to produce sodium-ion cells at Porsche’s Cellforce battery plant in Germany",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源 × 副官核验",
+        "date": "2026-12-23",
+        "id": "sig-20261223-ssm-standard",
+        "impact": "利好已跑通低堆叠压力大电芯安全测试的电芯厂及干法/等静压中试装备供应商。",
+        "legacy": true,
+        "sourceName": "新浪财经 / 中信建投研报",
+        "sourceType": "RSS",
+        "sourceUrl": "https://finance.sina.com.cn/stock/hyyj/2026-12-23/doc-inkfamze1572340.shtml",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-23",
+            "name": "新浪财经 / 中信建投研报",
+            "url": "https://finance.sina.com.cn/stock/hyyj/2026-12-23/doc-inkfamze1572340.shtml"
+          }
+        ],
+        "summary": "券商研报跟踪显示，固态电池安全国家标准制定正式启动，产业推进从纯材料概念全面转向半固态装车与全固态中试工程验证的分层落地阶段。",
+        "title": "固态电池安全国标启动，行业进入工程验证与分层落地期",
+        "type": "量产进展"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-22",
+        "id": "sig-20261222-ssm-cell-43",
+        "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": false,
+        "signal_type": "funding",
+        "sourceName": "Battery Power Online",
+        "sourceType": "RSS",
+        "sourceUrl": "https://batterypoweronline.com/news/follow-the-money-beo-raises-47-1m-for-industrial-batteries-jihou-lands-44-7m-for-sodium-ion-cells-lionvolt-closes-33-7m-series-a",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-22",
+            "name": "Battery Power Online",
+            "url": "https://batterypoweronline.com/news/follow-the-money-beo-raises-47-1m-for-industrial-batteries-jihou-lands-44-7m-for-sodium-ion-cells-lionvolt-closes-33-7m-series-a"
+          }
+        ],
+        "summary": "BATTERY POWER ONLINE | Yin Gong Technology raises nearly RMB 200M for anode-free sodium-ion production; Edgecom Energy funds a battery-storage offering for commercial sites.",
+        "title": "Follow the Money: BEO Raises $47.1M for Industrial Batteries, Jihou Lands $44.7M for Sodium-Ion Cells, LionVolt Closes $…",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-17",
+        "id": "sig-20261217-ssm-cell-cninfo",
+        "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-12-17/1225732429.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-17",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-12-17/1225732429.PDF"
+          }
+        ],
+        "summary": "宁德时代（300750）于 2026-12-17 在巨潮资讯披露公告，类型：并购重组。",
+        "title": "宁德时代：关于参股公司股权重组暨关联交易的公告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-02",
+        "id": "sig-20261202-ssm-cell-cninfo",
+        "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225704377.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-02",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225704377.PDF"
+          }
+        ],
+        "summary": "宁德时代（300750）于 2026-12-02 在巨潮资讯披露公告，类型：扩产/投资。",
+        "title": "宁德时代：关于参与投资的基金完成私募投资基金备案的公告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-27",
+        "id": "sig-20261127-ssm-cell-cninfo",
+        "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-11-27/1225693283.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-27",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-11-27/1225693283.PDF"
+          }
+        ],
+        "summary": "宁德时代（300750）于 2026-11-27 在巨潮资讯披露公告，类型：扩产/投资。",
+        "title": "宁德时代：关于全资子公司参与投资产业投资基金的公告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-30",
+        "id": "sig-20261030-ssm-cell-cninfo",
+        "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641442.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-30",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641442.PDF"
+          }
+        ],
+        "summary": "比亚迪（002594）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+        "title": "比亚迪：2026年三季度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-24",
+        "id": "sig-20261024-ssm-cell-cninfo",
+        "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620235.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-24",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620235.PDF"
+          }
+        ],
+        "summary": "亿纬锂能（300014）于 2026-10-24 在巨潮资讯披露公告，类型：季报。",
+        "title": "亿纬锂能：2026年三季度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-21",
+        "id": "sig-20261021-ssm-cell-cninfo",
+        "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613175.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-21",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613175.PDF"
+          }
+        ],
+        "summary": "宁德时代（300750）于 2026-10-21 在巨潮资讯披露公告，类型：季报。",
+        "title": "宁德时代：2026年三季度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-15",
+        "id": "sig-20261015-ssm-cell-cninfo",
+        "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225607397.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-15",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225607397.PDF"
+          }
+        ],
+        "summary": "亿纬锂能（300014）于 2026-10-15 在巨潮资讯披露公告，类型：业绩快报/预告。",
+        "title": "亿纬锂能：2026年前三季度业绩预告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-29",
+        "id": "sig-20260829-ssm-cell-cninfo",
+        "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531835.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-29",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531835.PDF"
+          }
+        ],
+        "summary": "比亚迪（002594）于 2026-08-29 在巨潮资讯披露公告，类型：半年报。",
+        "title": "比亚迪：2026年半年度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-20",
+        "id": "sig-20260820-ssm-cell-cninfo",
+        "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225483571.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-20",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225483571.PDF"
+          }
+        ],
+        "summary": "亿纬锂能（300014）于 2026-08-20 在巨潮资讯披露公告，类型：半年报。",
+        "title": "亿纬锂能：2026年半年度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-04-29",
+        "id": "sig-20260429-ssm-cell-cninfo",
+        "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225233071.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-04-29",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225233071.PDF"
+          }
+        ],
+        "summary": "比亚迪（002594）于 2026-04-29 在巨潮资讯披露公告，类型：季报。",
+        "title": "比亚迪：2026年一季度报告",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "半固态（固液混合）高能电芯（350–400Wh/kg）",
+      "硫化物全固态电芯（400–500Wh/kg）",
+      "eVTOL 低空飞行器高倍率固态电池",
+      "人形机器人高安全紧凑型固态电池包"
+    ],
+    "techBarrier": "极高",
+    "techRoutes": [
+      {
+        "advantage": "可复用现有大部分锂电产线，率先实现高端电动车、无人机与机器人装车",
+        "bottleneck": "仍含微量液态成分，安全与能量密度提升幅度相对全固态有限",
+        "maturity": "已装车量产",
+        "name": "半固态（原位固化 / 固液混合）",
+        "principle": "保留 5%–10% 液态电解液润湿界面，配合氧化物电解质涂层与硅碳负极"
+      },
+      {
+        "advantage": "彻底消除电解液燃烧隐患，能量密度迈向 400–500Wh/kg 平台",
+        "bottleneck": "极片制造装备重构、界面低压力循环寿命与 GWh 级良率成本均待跨越",
+        "maturity": "中试示范线",
+        "name": "全固态电池（无液态电解液）",
+        "principle": "完全采用硫化物/卤化物固态电解质膜配合干法极片、等静压致密化与硅碳/锂金属负极"
+      }
+    ],
+    "upstreamIds": [
+      "ssm-electrolyte",
+      "ssm-anode",
+      "ssm-cathode",
+      "ssm-binder-additive",
+      "ssm-special-polymer",
+      "ssm-dry-electrode-wip"
+    ],
+    "vcOpportunity": "巨头红海",
+    "vcThesis": {
+      "focusAngle": "电芯制造是百亿资本游戏，早期 VC 除非遇到极其稀缺的颠覆性技术且定位细分高溢价场景（如航空/特种），否则应坚定投资上游「固态电解质、硫化锂、硅碳/粘结剂与干法/等静压新装备」。",
+      "keyMetrics": [
+        "低外部堆叠压力（<1–2MPa）下的真实大电芯（Ah 级，非扣电）循环寿命与倍率",
+        "针刺/热箱国标及车规安全实测",
+        "单 Wh 成本测算与差异化先发付费场景（如 eVTOL/特种/机器人）"
+      ],
+      "redFlags": [
+        "用实验室几毫安时扣式电池数据外推成车载大电芯性能",
+        "重资产自建 GWh 电芯厂与宁德/比亚迪正面硬刚"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源 × 副官核验",
+      "date": "2026-12-23",
+      "id": "sig-20261223-ssm-standard",
+      "impact": "利好已跑通低堆叠压力大电芯安全测试的电芯厂及干法/等静压中试装备供应商。",
+      "legacy": true,
+      "nodeId": "ssm-cell",
+      "sourceName": "新浪财经 / 中信建投研报",
+      "sourceType": "RSS",
+      "sourceUrl": "https://finance.sina.com.cn/stock/hyyj/2026-12-23/doc-inkfamze1572340.shtml",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-23",
+          "name": "新浪财经 / 中信建投研报",
+          "url": "https://finance.sina.com.cn/stock/hyyj/2026-12-23/doc-inkfamze1572340.shtml"
+        }
+      ],
+      "summary": "券商研报跟踪显示，固态电池安全国家标准制定正式启动，产业推进从纯材料概念全面转向半固态装车与全固态中试工程验证的分层落地阶段。",
+      "title": "固态电池安全国标启动，行业进入工程验证与分层落地期",
+      "trackId": "solid-state-materials",
+      "type": "量产进展"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-23",
+      "id": "sig-20261223-ssm-cell-41",
+      "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-cell",
+      "sourceName": "Charged EVs (Battery Tech)",
+      "sourceType": "RSS",
+      "sourceUrl": "https://chargedevs.com/newswire/chalmers-researchers-develop-three-minute-capacity-test-for-used-battery-cells",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-23",
+          "name": "Charged EVs (Battery Tech)",
+          "url": "https://chargedevs.com/newswire/chalmers-researchers-develop-three-minute-capacity-test-for-used-battery-cells"
+        }
+      ],
+      "summary": "Researchers at Chalmers University of Technology in Sweden have developed a test that takes about three minutes to estimate how much capacity a used battery cell has lost.",
+      "title": "Chalmers researchers develop three-minute capacity test for used battery cells",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-23",
+      "id": "sig-20261223-ssm-cell-39",
+      "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-cell",
+      "sourceName": "Charged EVs (Battery Tech)",
+      "sourceType": "RSS",
+      "sourceUrl": "https://chargedevs.com/newswire/spc-energy-to-produce-sodium-ion-cells-at-porsches-cellforce-battery-plant-in-germany",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-23",
+          "name": "Charged EVs (Battery Tech)",
+          "url": "https://chargedevs.com/newswire/spc-energy-to-produce-sodium-ion-cells-at-porsches-cellforce-battery-plant-in-germany"
+        }
+      ],
+      "summary": "SPC Energy is taking over the Cellforce Group battery plant in Kirchentellinsfurt, Germany, from Porsche, and plans to invest approximately €130 million to produce cylindrical sodium-ion cells at the site.",
+      "title": "SPC Energy to produce sodium-ion cells at Porsche’s Cellforce battery plant in Germany",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-22",
+      "id": "sig-20261222-ssm-cell-43",
+      "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "ssm-cell",
+      "signal_type": "funding",
+      "sourceName": "Battery Power Online",
+      "sourceType": "RSS",
+      "sourceUrl": "https://batterypoweronline.com/news/follow-the-money-beo-raises-47-1m-for-industrial-batteries-jihou-lands-44-7m-for-sodium-ion-cells-lionvolt-closes-33-7m-series-a",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-22",
+          "name": "Battery Power Online",
+          "url": "https://batterypoweronline.com/news/follow-the-money-beo-raises-47-1m-for-industrial-batteries-jihou-lands-44-7m-for-sodium-ion-cells-lionvolt-closes-33-7m-series-a"
+        }
+      ],
+      "summary": "BATTERY POWER ONLINE | Yin Gong Technology raises nearly RMB 200M for anode-free sodium-ion production; Edgecom Energy funds a battery-storage offering for commercial sites.",
+      "title": "Follow the Money: BEO Raises $47.1M for Industrial Batteries, Jihou Lands $44.7M for Sodium-Ion Cells, LionVolt Closes $…",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-17",
+      "id": "sig-20261217-ssm-cell-cninfo",
+      "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-cell",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-12-17/1225732429.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-17",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-17/1225732429.PDF"
+        }
+      ],
+      "summary": "宁德时代（300750）于 2026-12-17 在巨潮资讯披露公告，类型：并购重组。",
+      "title": "宁德时代：关于参股公司股权重组暨关联交易的公告",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-02",
+      "id": "sig-20261202-ssm-cell-cninfo",
+      "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-cell",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225704377.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-02",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225704377.PDF"
+        }
+      ],
+      "summary": "宁德时代（300750）于 2026-12-02 在巨潮资讯披露公告，类型：扩产/投资。",
+      "title": "宁德时代：关于参与投资的基金完成私募投资基金备案的公告",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-27",
+      "id": "sig-20261127-ssm-cell-cninfo",
+      "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-cell",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-11-27/1225693283.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-27",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-11-27/1225693283.PDF"
+        }
+      ],
+      "summary": "宁德时代（300750）于 2026-11-27 在巨潮资讯披露公告，类型：扩产/投资。",
+      "title": "宁德时代：关于全资子公司参与投资产业投资基金的公告",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-30",
+      "id": "sig-20261030-ssm-cell-cninfo",
+      "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-cell",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641442.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-30",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641442.PDF"
+        }
+      ],
+      "summary": "比亚迪（002594）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+      "title": "比亚迪：2026年三季度报告",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-24",
+      "id": "sig-20261024-ssm-cell-cninfo",
+      "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-cell",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620235.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-24",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620235.PDF"
+        }
+      ],
+      "summary": "亿纬锂能（300014）于 2026-10-24 在巨潮资讯披露公告，类型：季报。",
+      "title": "亿纬锂能：2026年三季度报告",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-21",
+      "id": "sig-20261021-ssm-cell-cninfo",
+      "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-cell",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613175.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-21",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613175.PDF"
+        }
+      ],
+      "summary": "宁德时代（300750）于 2026-10-21 在巨潮资讯披露公告，类型：季报。",
+      "title": "宁德时代：2026年三季度报告",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-15",
+      "id": "sig-20261015-ssm-cell-cninfo",
+      "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-cell",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225607397.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-15",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225607397.PDF"
+        }
+      ],
+      "summary": "亿纬锂能（300014）于 2026-10-15 在巨潮资讯披露公告，类型：业绩快报/预告。",
+      "title": "亿纬锂能：2026年前三季度业绩预告",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-29",
+      "id": "sig-20260829-ssm-cell-cninfo",
+      "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-cell",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531835.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-29",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531835.PDF"
+        }
+      ],
+      "summary": "比亚迪（002594）于 2026-08-29 在巨潮资讯披露公告，类型：半年报。",
+      "title": "比亚迪：2026年半年度报告",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-20",
+      "id": "sig-20260820-ssm-cell-cninfo",
+      "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-cell",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225483571.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-20",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225483571.PDF"
+        }
+      ],
+      "summary": "亿纬锂能（300014）于 2026-08-20 在巨潮资讯披露公告，类型：半年报。",
+      "title": "亿纬锂能：2026年半年度报告",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-04-29",
+      "id": "sig-20260429-ssm-cell-cninfo",
+      "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-cell",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225233071.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-04-29",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225233071.PDF"
+        }
+      ],
+      "summary": "比亚迪（002594）于 2026-04-29 在巨潮资讯披露公告，类型：季报。",
+      "title": "比亚迪：2026年一季度报告",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "solid-state-materials",
+  "trackName": "固态电池与关键新材料"
+}

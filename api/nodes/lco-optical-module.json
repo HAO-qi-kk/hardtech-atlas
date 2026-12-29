@@ -1,0 +1,359 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "中际旭创",
+        "新易盛",
+        "光迅科技",
+        "华工科技",
+        "天孚通信（光引擎）",
+        "剑桥科技"
+      ],
+      "domesticPrivate": [
+        "海信宽带",
+        "索尔思光电（被并购/产业整合中）",
+        "硅光/薄膜铌酸锂光模块新锐团队"
+      ],
+      "overseas": [
+        "Coherent",
+        "Cisco（Acacia）",
+        "Fabrinet（核心代工）",
+        "Applied Optoelectronics"
+      ]
+    },
+    "crossLinks": [
+      {
+        "nodeId": "ai-switch-chip",
+        "reason": "51.2T/102.4T 交换机放量直接驱动 800G/1.6T 光模块配比跃升",
+        "trackId": "ai-server-packaging"
+      },
+      {
+        "nodeId": "ai-copper-interconnect",
+        "reason": "短距柜内铜互联与柜间高速光模块构成完整互联体系",
+        "trackId": "ai-server-packaging"
+      }
+    ],
+    "domesticStatus": "基本自主",
+    "downstreamIds": [
+      "lco-dc-system"
+    ],
+    "enName": "800G / 1.6T Optical Transceivers",
+    "id": "lco-optical-module",
+    "lastUpdated": "2026-12-24",
+    "layer": "midstream",
+    "localizationDetail": "高速光模块整机封装制造是中国大陆具备全球绝对主导地位的优势产业，多家国内龙头位居全球出货前列；核心短板集中在上游高端光芯片与 DSP 电芯片。",
+    "name": "800G / 1.6T 高速光模块",
+    "oneLiner": "连接 GPU 服务器与高速交换机的光电转换核心部件，是 AI 算力基础设施中业绩兑现最快、弹性最大的「卖水人」环节。",
+    "physicsBottleneck": "从 800G 迈向 1.6T，单通道速率跃升至 200G，对光引擎亚微米级无源/有源耦合对准精度、高速高频封装散热（单模块功耗达 15–30W）以及海量出货下的一致性测试吞吐量提出极高制造管理门槛。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-lco-optical-module-60",
+        "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "钛媒体",
+        "sourceType": "RSS",
+        "sourceUrl": "https://tmtpost.com/8251652.html",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "钛媒体",
+            "url": "https://tmtpost.com/8251652.html"
+          }
+        ],
+        "summary": "两大光模块巨头参与战配。",
+        "title": "北交所最贵新股来了，中际旭创供应商IPO，业绩狂飙现金流却承压",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-14",
+        "id": "sig-20261214-lco-optical-module-48",
+        "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Fibre Systems (Optical Networking)",
+        "sourceType": "RSS",
+        "sourceUrl": "https://fibre-systems.com/article/maximising-gpu-use-requires-scalable-reliable-power-efficient-optical-backbone",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-14",
+            "name": "Fibre Systems (Optical Networking)",
+            "url": "https://fibre-systems.com/article/maximising-gpu-use-requires-scalable-reliable-power-efficient-optical-backbone"
+          }
+        ],
+        "summary": "Maximising GPU use requires a scalable, reliable and power efficient optical backbone Keely Portway Dec 14th 2026 14:41.",
+        "title": "Maximising GPU use requires a scalable, reliable and power efficient optical backbone",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-30",
+        "id": "sig-20261030-lco-optical-module-cninfo",
+        "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225642947.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-30",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225642947.PDF"
+          }
+        ],
+        "summary": "新易盛（300502）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+        "title": "新易盛：2026年三季度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-30",
+        "id": "sig-20261030-lco-optical-module-cninfo-2",
+        "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643953.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-30",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643953.PDF"
+          }
+        ],
+        "summary": "中际旭创（300308）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+        "title": "中际旭创：2026年三季度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-25",
+        "id": "sig-20260825-lco-optical-module-cninfo",
+        "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225499406.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-25",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225499406.PDF"
+          }
+        ],
+        "summary": "新易盛（300502）于 2026-08-25 在巨潮资讯披露公告，类型：半年报。",
+        "title": "新易盛：2026年半年度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-22",
+        "id": "sig-20260822-lco-optical-module-cninfo",
+        "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225491753.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-22",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225491753.PDF"
+          }
+        ],
+        "summary": "中际旭创（300308）于 2026-08-22 在巨潮资讯披露公告，类型：半年报。",
+        "title": "中际旭创：2026年半年度报告",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "800G OSFP / QSFP-DD（EML / 硅光）",
+      "1.6T OSFP（单波 200G）",
+      "LPO（线性驱动可插拔光学）",
+      "LRO（线性接收光学）"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "互操作性强、链路鲁棒性最高，是北美与国内云厂主力方案",
+        "bottleneck": "DSP 芯片占功耗与成本比重大，高速下散热压力显著",
+        "maturity": "绝对主流",
+        "name": "传统 DSP 可插拔光模块（800G/1.6T）",
+        "principle": "内置高性能数字信号处理（DSP）芯片做时钟恢复与色散补偿"
+      },
+      {
+        "advantage": "功耗与延迟大幅降低、BOM 成本下降，特别适合短距智算集群",
+        "bottleneck": "系统联调要求高，跨厂商互操作性与长距误码容忍度受限",
+        "maturity": "批量导入",
+        "name": "LPO（线性驱动可插拔光学）",
+        "principle": "去除模块内 DSP 芯片，依赖交换机侧 SerDes 直接线性驱动光引擎"
+      }
+    ],
+    "upstreamIds": [
+      "lco-optical-chip",
+      "lco-passive-optics"
+    ],
+    "vcOpportunity": "巨头红海",
+    "vcThesis": {
+      "focusAngle": "光模块整机已是上市巨头天下；早期 VC 应坚决避开常规模块组装，转向「硅光/CPO 光学引擎、薄膜铌酸锂芯片、高速自动化耦合设备及 OCS 全光交换机」。",
+      "keyMetrics": [
+        "单波 200G 耦合良率与高速自动化测试产能",
+        "是否掌握自研硅光芯片或差异化 LPO/NPO 方案",
+        "北美或国内头部云厂商直接认证资格"
+      ],
+      "redFlags": [
+        "早期创业公司做常规可插拔光模块组装（完全拼不过上市龙头规模与供应链）",
+        "缺乏上游芯片自研能力、沦为纯贴片代工"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-lco-optical-module-60",
+      "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "lco-optical-module",
+      "sourceName": "钛媒体",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tmtpost.com/8251652.html",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "钛媒体",
+          "url": "https://tmtpost.com/8251652.html"
+        }
+      ],
+      "summary": "两大光模块巨头参与战配。",
+      "title": "北交所最贵新股来了，中际旭创供应商IPO，业绩狂飙现金流却承压",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-14",
+      "id": "sig-20261214-lco-optical-module-48",
+      "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "lco-optical-module",
+      "sourceName": "Fibre Systems (Optical Networking)",
+      "sourceType": "RSS",
+      "sourceUrl": "https://fibre-systems.com/article/maximising-gpu-use-requires-scalable-reliable-power-efficient-optical-backbone",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-14",
+          "name": "Fibre Systems (Optical Networking)",
+          "url": "https://fibre-systems.com/article/maximising-gpu-use-requires-scalable-reliable-power-efficient-optical-backbone"
+        }
+      ],
+      "summary": "Maximising GPU use requires a scalable, reliable and power efficient optical backbone Keely Portway Dec 14th 2026 14:41.",
+      "title": "Maximising GPU use requires a scalable, reliable and power efficient optical backbone",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-30",
+      "id": "sig-20261030-lco-optical-module-cninfo-2",
+      "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "lco-optical-module",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643953.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-30",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643953.PDF"
+        }
+      ],
+      "summary": "中际旭创（300308）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+      "title": "中际旭创：2026年三季度报告",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-30",
+      "id": "sig-20261030-lco-optical-module-cninfo",
+      "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "lco-optical-module",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225642947.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-30",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225642947.PDF"
+        }
+      ],
+      "summary": "新易盛（300502）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+      "title": "新易盛：2026年三季度报告",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-25",
+      "id": "sig-20260825-lco-optical-module-cninfo",
+      "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "lco-optical-module",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225499406.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-25",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225499406.PDF"
+        }
+      ],
+      "summary": "新易盛（300502）于 2026-08-25 在巨潮资讯披露公告，类型：半年报。",
+      "title": "新易盛：2026年半年度报告",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-22",
+      "id": "sig-20260822-lco-optical-module-cninfo",
+      "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "lco-optical-module",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225491753.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-22",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225491753.PDF"
+        }
+      ],
+      "summary": "中际旭创（300308）于 2026-08-22 在巨潮资讯披露公告，类型：半年报。",
+      "title": "中际旭创：2026年半年度报告",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "liquid-cooling-optics",
+  "trackName": "数据中心液冷与高速光互联"
+}

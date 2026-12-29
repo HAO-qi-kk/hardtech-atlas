@@ -6,8 +6,9 @@ import { spawn } from "node:child_process";
 import { writeFileSync, mkdirSync } from "node:fs";
 import http from "node:http";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 
-const ROOT = "/workspace/projects/hardtech-atlas";
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SHOT_DIR = path.join(ROOT, "screenshots");
 mkdirSync(SHOT_DIR, { recursive: true });
 

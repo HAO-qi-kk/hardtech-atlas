@@ -1,0 +1,1827 @@
+{
+  "count": 79,
+  "generated_at": "2026-12-29",
+  "month": "2026-10",
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-31",
+      "id": "sig-20261031-semi-etch-cninfo",
+      "impact": "自动关联至「刻蚀设备（CCP 介质 / ICP 硅与金属刻蚀）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "semi-etch",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225742273.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-31",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225742273.PDF"
+        }
+      ],
+      "summary": "中微公司（688012）于 2026-10-31 在巨潮资讯披露公告，类型：季报。",
+      "title": "中微公司：2026年第三季度报告",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-31",
+      "id": "sig-20261031-semi-cmp-clean-cninfo-2",
+      "impact": "自动关联至「CMP 化学机械抛光与清洗设备」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "semi-cmp-clean",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225648256.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-31",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225648256.PDF"
+        }
+      ],
+      "summary": "华海清科（688120）于 2026-10-31 在巨潮资讯披露公告，类型：季报。",
+      "title": "华海清科：2026年第三季度报告",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-31",
+      "id": "sig-20261031-semi-cmp-clean-cninfo",
+      "impact": "自动关联至「CMP 化学机械抛光与清洗设备」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "semi-cmp-clean",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225646767.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-31",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225646767.PDF"
+        }
+      ],
+      "summary": "安集科技（688019）于 2026-10-31 在巨潮资讯披露公告，类型：季报。",
+      "title": "安集科技：2026年第三季度报告",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-30",
+      "id": "sig-20261030-sw-eda-ip-cninfo",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641220.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-30",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641220.PDF"
+        }
+      ],
+      "summary": "华大九天（301269）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+      "title": "华大九天：2026年三季度报告",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-30",
+      "id": "sig-20261030-ssm-sic-gan-cninfo",
+      "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-sic-gan",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225642261.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-30",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225642261.PDF"
+        }
+      ],
+      "summary": "三安光电（600703）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+      "title": "三安光电：三安光电股份有限公司2026年第三季度报告",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-30",
+      "id": "sig-20261030-ssm-cell-cninfo",
+      "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-cell",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641442.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-30",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641442.PDF"
+        }
+      ],
+      "summary": "比亚迪（002594）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+      "title": "比亚迪：2026年三季度报告",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-30",
+      "id": "sig-20261030-semi-fab-line-sec",
+      "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-fab-line",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-30",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm"
+        }
+      ],
+      "summary": "Intel 于 2026-10-30 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Intel（INTC）：Intel 季度财报 10-Q（截至 2026-09-26）",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-30",
+      "id": "sig-20261030-semi-efem-robot-cninfo",
+      "impact": "自动关联至「晶圆传输系统（EFEM / Sorter / 洁净机械手）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "semi-efem-robot",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641389.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-30",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641389.PDF"
+        }
+      ],
+      "summary": "北方华创（002371）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+      "title": "北方华创：2026年三季度报告",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-30",
+      "id": "sig-20261030-med-imaging-cninfo",
+      "impact": "自动关联至「医学影像设备与核心部件」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "med-imaging",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641895.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-30",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641895.PDF"
+        }
+      ],
+      "summary": "迈瑞医疗（300760）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+      "title": "迈瑞医疗：2026年三季度报告",
+      "trackId": "medtech-biotech",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-30",
+      "id": "sig-20261030-lco-optical-module-cninfo-2",
+      "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "lco-optical-module",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643953.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-30",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643953.PDF"
+        }
+      ],
+      "summary": "中际旭创（300308）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+      "title": "中际旭创：2026年三季度报告",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-30",
+      "id": "sig-20261030-lco-optical-module-cninfo",
+      "impact": "自动关联至「800G / 1.6T 高速光模块」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "lco-optical-module",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225642947.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-30",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225642947.PDF"
+        }
+      ],
+      "summary": "新易盛（300502）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+      "title": "新易盛：2026年三季度报告",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-30",
+      "id": "sig-20261030-lco-dc-system-sec",
+      "impact": "自动关联至「智算中心液冷系统与光网络集成」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "lco-dc-system",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-30",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+        }
+      ],
+      "summary": "Amazon 于 2026-10-30 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Amazon（AMZN）：Amazon 季度财报 10-Q（截至 2026-09-30）",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-30",
+      "id": "sig-20261030-emb-humanoid-cninfo",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "emb-humanoid",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225640534.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-30",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225640534.PDF"
+        }
+      ],
+      "summary": "埃斯顿（002747）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+      "title": "埃斯顿：2026年三季度报告",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-30",
+      "id": "sig-20261030-ai-server-oem-cninfo-2",
+      "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-server-oem",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643427.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-30",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643427.PDF"
+        }
+      ],
+      "summary": "紫光股份（000938）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+      "title": "紫光股份：2026年三季度报告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-30",
+      "id": "sig-20261030-ai-server-oem-cninfo",
+      "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-server-oem",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225639532.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-30",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225639532.PDF"
+        }
+      ],
+      "summary": "工业富联（601138）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+      "title": "工业富联：富士康工业互联网股份有限公司2026年第三季度报告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-30",
+      "id": "sig-20261030-ai-pcb-ccl-cninfo",
+      "impact": "自动关联至「高端 AI PCB 与高频高速覆铜板（CCL）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-pcb-ccl",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225644504.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-30",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225644504.PDF"
+        }
+      ],
+      "summary": "生益科技（600183）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+      "title": "生益科技：生益科技2026年第三季度报告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-30",
+      "id": "sig-20261030-ai-memory-interface-cninfo",
+      "impact": "自动关联至「内存接口芯片与高速互连芯片（RCD / CXL）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-memory-interface",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643270.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-30",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643270.PDF"
+        }
+      ],
+      "summary": "澜起科技（688008）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+      "title": "澜起科技：澜起科技2026年第三季度报告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-30",
+      "id": "sig-20261030-ai-cowos-cninfo",
+      "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-cowos",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225640437.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-30",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225640437.PDF"
+        }
+      ],
+      "summary": "通富微电（002156）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+      "title": "通富微电：2026年三季度报告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-29",
+      "id": "sig-20261029-sw-ai-foundation-sec-2",
+      "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-ai-foundation",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-29",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
+        }
+      ],
+      "summary": "Alphabet 于 2026-10-29 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Alphabet（GOOGL）：Alphabet 季度财报 10-Q（截至 2026-09-30）",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-29",
+      "id": "sig-20261029-sw-ai-foundation-sec",
+      "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-ai-foundation",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526438017/d183592d8k.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-29",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526438017/d183592d8k.htm"
+        }
+      ],
+      "summary": "Meta Platforms 于 2026-10-29 向美国 SEC 提交 8-K 文件，类型：重大协议。",
+      "title": "Meta Platforms（META）：Meta Platforms 签订重大协议：强制可转换优先股发行承销协议",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-29",
+      "id": "sig-20261029-semi-metrology-sec",
+      "impact": "自动关联至「前道量检测设备（明暗场光学 / 电子束 / 套刻）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-metrology",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/klac-20260930.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-29",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/klac-20260930.htm"
+        }
+      ],
+      "summary": "KLA 于 2026-10-29 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "KLA（KLAC）：KLA 季度财报 10-Q（截至 2026-09-30）",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-29",
+      "id": "sig-20261029-semi-fab-line-sec",
+      "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-fab-line",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/intc-20261029.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-29",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/intc-20261029.htm"
+        }
+      ],
+      "summary": "Intel 于 2026-10-29 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Intel（INTC）：Intel 2026 年第四季度业绩快报 · Intel Corporation（营收 165 亿美元，同比增 21%）",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-29",
+      "id": "sig-20261029-semi-deposition-cninfo",
+      "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "semi-deposition",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225635956.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-29",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225635956.PDF"
+        }
+      ],
+      "summary": "盛美上海（688082）于 2026-10-29 在巨潮资讯披露公告，类型：季报。",
+      "title": "盛美上海：2026年第三季度报告",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-29",
+      "id": "sig-20261029-med-imaging-cninfo",
+      "impact": "自动关联至「医学影像设备与核心部件」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "med-imaging",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634248.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-29",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634248.PDF"
+        }
+      ],
+      "summary": "联影医疗（688271）于 2026-10-29 在巨潮资讯披露公告，类型：季报。",
+      "title": "联影医疗：联影医疗2026年第三季度报告",
+      "trackId": "medtech-biotech",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-29",
+      "id": "sig-20261029-lco-passive-optics-cninfo",
+      "impact": "自动关联至「无源光器件（FAU 光纤阵列 / MT 插芯 / 光隔离器）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "lco-passive-optics",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225645208.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-29",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225645208.PDF"
+        }
+      ],
+      "summary": "天孚通信（300394）于 2026-10-29 在巨潮资讯披露公告，类型：重大合同。",
+      "title": "天孚通信：关于泰国子公司签订《土地买卖协议》的公告",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-29",
+      "id": "sig-20261029-lco-dc-system-sec",
+      "impact": "自动关联至「智算中心液冷系统与光网络集成」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "lco-dc-system",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20261029.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-29",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20261029.htm"
+        }
+      ],
+      "summary": "Amazon 于 2026-10-29 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Amazon（AMZN）：Amazon 2026 年第三季度业绩快报 · AMAZON.COM ANNOUNCES THIRD QUARTER RESULTS",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-29",
+      "id": "sig-20261029-ai-server-oem-cninfo",
+      "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-server-oem",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637120.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-29",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637120.PDF"
+        }
+      ],
+      "summary": "浪潮信息（000977）于 2026-10-29 在巨潮资讯披露公告，类型：季报。",
+      "title": "浪潮信息：2026年三季度报告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-28",
+      "id": "sig-20261028-sw-enterprise-apps-cninfo",
+      "impact": "自动关联至「企业级应用与办公软件」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "sw-enterprise-apps",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630176.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-28",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630176.PDF"
+        }
+      ],
+      "summary": "金山办公（688111）于 2026-10-28 在巨潮资讯披露公告，类型：季报。",
+      "title": "金山办公：金山办公2026年第三季度报告",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-28",
+      "id": "sig-20261028-sw-eda-ip-sec",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000121/cdns-20260930.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-28",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000121/cdns-20260930.htm"
+        }
+      ],
+      "summary": "Cadence 于 2026-10-28 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Cadence（CDNS）：Cadence 季度财报 10-Q（截至 2026-09-30）",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-28",
+      "id": "sig-20261028-sw-database-sec",
+      "impact": "自动关联至「数据库与数据基础软件」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-database",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526435853/d75538d8k.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-28",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526435853/d75538d8k.htm"
+        }
+      ],
+      "summary": "Oracle 于 2026-10-28 向美国 SEC 提交 8-K 文件，类型：重要公告。",
+      "title": "Oracle（ORCL）：Oracle 举办 2026 投资者日",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-28",
+      "id": "sig-20261028-sw-ai-foundation-sec-4",
+      "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-ai-foundation",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436149/msft-20261028.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-28",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436149/msft-20261028.htm"
+        }
+      ],
+      "summary": "Microsoft 于 2026-10-28 向美国 SEC 提交 8-K 文件，类型：重要公告。",
+      "title": "Microsoft（MSFT）：Microsoft 因业务分部调整重述此前报告的分部财务数据",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-28",
+      "id": "sig-20261028-sw-ai-foundation-sec-3",
+      "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-ai-foundation",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-28",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm"
+        }
+      ],
+      "summary": "Microsoft 于 2026-10-28 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Microsoft（MSFT）：Microsoft 季度财报 10-Q（截至 2026-09-30）",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-28",
+      "id": "sig-20261028-sw-ai-foundation-sec-2",
+      "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-ai-foundation",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/msft-20261028.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-28",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/msft-20261028.htm"
+        }
+      ],
+      "summary": "Microsoft 于 2026-10-28 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Microsoft（MSFT）：Microsoft 第一季度业绩快报 · Microsoft Announces First Quarter Results（营收 923 亿美元，同比增 19%）",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-28",
+      "id": "sig-20261028-sw-ai-foundation-sec",
+      "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-ai-foundation",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/goog-20261028.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-28",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/goog-20261028.htm"
+        }
+      ],
+      "summary": "Alphabet 于 2026-10-28 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Alphabet（GOOGL）：Alphabet 2026 年第三季度业绩快报 · Alphabet Announces Third Quarter 2026 Results",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-28",
+      "id": "sig-20261028-semi-metrology-sec",
+      "impact": "自动关联至「前道量检测设备（明暗场光学 / 电子束 / 套刻）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-metrology",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000032/klac-20261028.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-28",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000032/klac-20261028.htm"
+        }
+      ],
+      "summary": "KLA 于 2026-10-28 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "KLA（KLAC）：KLA 2027 年第一季度业绩快报",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-28",
+      "id": "sig-20261028-lco-cdu-sec-2",
+      "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "lco-cdu",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/vrt-20260930.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-28",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/vrt-20260930.htm"
+        }
+      ],
+      "summary": "Vertiv 于 2026-10-28 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Vertiv（VRT）：Vertiv 季度财报 10-Q（截至 2026-09-30）",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-28",
+      "id": "sig-20261028-lco-cdu-sec",
+      "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "lco-cdu",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067707/vrt-20261028.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-28",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067707/vrt-20261028.htm"
+        }
+      ],
+      "summary": "Vertiv 于 2026-10-28 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Vertiv（VRT）：Vertiv 2026 年第三季度业绩快报 · Vertiv Reports Strong Third Quarter 2026 with Net Sales Growth of 61%, Organic Orders Growth over 100% a",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-28",
+      "id": "sig-20261028-ai-pcb-ccl-cninfo",
+      "impact": "自动关联至「高端 AI PCB 与高频高速覆铜板（CCL）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-pcb-ccl",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627804.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-28",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627804.PDF"
+        }
+      ],
+      "summary": "沪电股份（002463）于 2026-10-28 在巨潮资讯披露公告，类型：季报。",
+      "title": "沪电股份：2026年三季度报告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-28",
+      "id": "sig-20261028-ai-gpu-asic-cninfo",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225631545.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-28",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225631545.PDF"
+        }
+      ],
+      "summary": "海光信息（688041）于 2026-10-28 在巨潮资讯披露公告，类型：扩产/投资。",
+      "title": "海光信息：海光信息技术股份有限公司关于公司对外投资暨关联交易的公告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-27",
+      "id": "sig-20261027-sw-cad-cae-cninfo",
+      "impact": "自动关联至「CAD / CAE 研发设计与仿真软件」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "sw-cad-cae",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623368.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-27",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623368.PDF"
+        }
+      ],
+      "summary": "中望软件（688083）于 2026-10-27 在巨潮资讯披露公告，类型：季报。",
+      "title": "中望软件：2026年第三季度报告",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-27",
+      "id": "sig-20261027-ssm-electrolyte-cninfo",
+      "impact": "自动关联至「固态电解质（硫化物 / 氧化物 / 聚合物）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-electrolyte",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225624902.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-27",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225624902.PDF"
+        }
+      ],
+      "summary": "当升科技（300073）于 2026-10-27 在巨潮资讯披露公告，类型：季报。",
+      "title": "当升科技：2026年三季度报告",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-27",
+      "id": "sig-20261027-lco-uqd-manifold-cninfo",
+      "impact": "自动关联至「UQD 液冷快接头与机柜分液歧管（Manifold）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "lco-uqd-manifold",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225622456.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-27",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225622456.PDF"
+        }
+      ],
+      "summary": "英维克（002837）于 2026-10-27 在巨潮资讯披露公告，类型：季报。",
+      "title": "英维克：2026年三季度报告",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-27",
+      "id": "sig-20261027-lco-cdu-sec",
+      "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "lco-cdu",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067393/vrt-20261027.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-27",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067393/vrt-20261027.htm"
+        }
+      ],
+      "summary": "Vertiv 于 2026-10-27 向美国 SEC 提交 8-K 文件，类型：并购/资产处置。",
+      "title": "Vertiv（VRT）：Vertiv 并购/资产交易公告 · Vertiv Completes Acquisition of UtilityInnovation Group",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-27",
+      "id": "sig-20261027-lco-cdu-cninfo",
+      "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "lco-cdu",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225631920.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-27",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225631920.PDF"
+        }
+      ],
+      "summary": "曙光数创（920808）于 2026-10-27 在巨潮资讯披露公告，类型：季报。",
+      "title": "曙光数创：2026年三季度报告",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-27",
+      "id": "sig-20261027-emb-humanoid-cninfo",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "emb-humanoid",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623209.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-27",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623209.PDF"
+        }
+      ],
+      "summary": "汇川技术（300124）于 2026-10-27 在巨潮资讯披露公告，类型：季报。",
+      "title": "汇川技术：2026年三季度报告",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-27",
+      "id": "sig-20261027-ai-switch-chip-sec",
+      "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "ai-switch-chip",
+      "signal_type": "funding",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526434271/d148323d8k.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-27",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526434271/d148323d8k.htm"
+        }
+      ],
+      "summary": "Broadcom 于 2026-10-27 向美国 SEC 提交 8-K 文件，类型：重大债务。",
+      "title": "Broadcom（AVGO）：Broadcom 安排融资合作方承接部分 AI 机柜采购协议义务",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-27",
+      "id": "sig-20261027-ai-switch-chip-cninfo",
+      "impact": "自动关联至「高速以太网交换芯片与网卡（Switch / NIC）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-switch-chip",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623166.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-27",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623166.PDF"
+        }
+      ],
+      "summary": "中兴通讯（000063）于 2026-10-27 在巨潮资讯披露公告，类型：季报。",
+      "title": "中兴通讯：2026年三季度报告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-26",
+      "id": "sig-20261026-sw-eda-ip-sec",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000116/cdns-20261023.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-26",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000116/cdns-20261023.htm"
+        }
+      ],
+      "summary": "Cadence 于 2026-10-26 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Cadence（CDNS）：Cadence 2026 年第三季度业绩快报 · Cadence Reports Third Quarter 2026 Financial Results",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-26",
+      "id": "sig-20261026-semi-deposition-sec",
+      "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-deposition",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6951/000162828026067303/amat-20261026.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-26",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026067303/amat-20261026.htm"
+        }
+      ],
+      "summary": "Applied Materials 于 2026-10-26 向美国 SEC 提交 8-K 文件，类型：重要公告。",
+      "title": "Applied Materials（AMAT）：Applied Materials 重要公告 · Applied Materials to Increase its Strategic Investment in BE Semiconductor Industries",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-24",
+      "id": "sig-20261024-ssm-cell-cninfo",
+      "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-cell",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620235.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-24",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620235.PDF"
+        }
+      ],
+      "summary": "亿纬锂能（300014）于 2026-10-24 在巨潮资讯披露公告，类型：季报。",
+      "title": "亿纬锂能：2026年三季度报告",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-24",
+      "id": "sig-20261024-ai-gpu-asic-cninfo",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620944.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-24",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620944.PDF"
+        }
+      ],
+      "summary": "寒武纪（688256）于 2026-10-24 在巨潮资讯披露公告，类型：季报。",
+      "title": "寒武纪：2026年第三季度报告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-23",
+      "id": "sig-20261023-ai-power-vrm-sec",
+      "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-power-vrm",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-23",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm"
+        }
+      ],
+      "summary": "Texas Instruments 于 2026-10-23 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Texas Instruments（TXN）：Texas Instruments 季度财报 10-Q（截至 2026-09-30）",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-23",
+      "id": "sig-20261023-ai-cowos-cninfo",
+      "impact": "自动关联至「CoWoS 与 2.5D/3D 先进封装」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-cowos",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225617213.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-23",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225617213.PDF"
+        }
+      ],
+      "summary": "长电科技（600584）于 2026-10-23 在巨潮资讯披露公告，类型：季报。",
+      "title": "长电科技：江苏长电科技股份有限公司2026年第三季度报告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-23",
+      "id": "sig-20261023-ai-abf-substrate-cninfo-2",
+      "impact": "自动关联至「ABF 高端封装载板与玻璃基板」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": false,
+      "nodeId": "ai-abf-substrate",
+      "signal_type": "funding",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225616982.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-23",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225616982.PDF"
+        }
+      ],
+      "summary": "深南电路（002916）于 2026-10-23 在巨潮资讯披露公告，类型：定增融资。",
+      "title": "深南电路：关于调整2026年度向特定对象发行股票发行数量上限的公告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-23",
+      "id": "sig-20261023-ai-abf-substrate-cninfo",
+      "impact": "自动关联至「ABF 高端封装载板与玻璃基板」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-abf-substrate",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225616402.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-23",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225616402.PDF"
+        }
+      ],
+      "summary": "深南电路（002916）于 2026-10-23 在巨潮资讯披露公告，类型：季报。",
+      "title": "深南电路：2026年三季度报告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-22",
+      "id": "sig-20261022-semi-etch-sec",
+      "impact": "自动关联至「刻蚀设备（CCP 介质 / ICP 硅与金属刻蚀）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-etch",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-22",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm"
+        }
+      ],
+      "summary": "Lam Research 于 2026-10-22 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Lam Research（LRCX）：Lam Research 季度财报 10-Q（截至 2026-09-27）",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-22",
+      "id": "sig-20261022-emb-humanoid-sec",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "emb-humanoid",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-22",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm"
+        }
+      ],
+      "summary": "Tesla 于 2026-10-22 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Tesla（TSLA）：Tesla 季度财报 10-Q（截至 2026-09-30）",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-21",
+      "id": "sig-20261021-ssm-cell-cninfo",
+      "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-cell",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613175.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-21",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613175.PDF"
+        }
+      ],
+      "summary": "宁德时代（300750）于 2026-10-21 在巨潮资讯披露公告，类型：季报。",
+      "title": "宁德时代：2026年三季度报告",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-21",
+      "id": "sig-20261021-semi-etch-sec",
+      "impact": "自动关联至「刻蚀设备（CCP 介质 / ICP 硅与金属刻蚀）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-etch",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000052/lrcx-20261021.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-21",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000052/lrcx-20261021.htm"
+        }
+      ],
+      "summary": "Lam Research 于 2026-10-21 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Lam Research（LRCX）：Lam Research 季度业绩快报 · Lam Research Corporation Reports Financial Results for the Quarter Ended",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-21",
+      "id": "sig-20261021-emb-humanoid-sec",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "emb-humanoid",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/tsla-20261021.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-21",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/tsla-20261021.htm"
+        }
+      ],
+      "summary": "Tesla 于 2026-10-21 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Tesla（TSLA）：Tesla 2026 年第三季度业绩快报",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-21",
+      "id": "sig-20261021-ai-power-vrm-sec",
+      "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-power-vrm",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000165/txn-20261021.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-21",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000165/txn-20261021.htm"
+        }
+      ],
+      "summary": "Texas Instruments 于 2026-10-21 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Texas Instruments（TXN）：Texas Instruments 2026 年第三季度业绩快报 · TI reports third quarter 2026 financial results and shareholder returns",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-20",
+      "id": "sig-20261020-sw-ai-foundation-cninfo",
+      "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "sw-ai-foundation",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-20/1225611744.pdf",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-20",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-20/1225611744.pdf"
+        }
+      ],
+      "summary": "科大讯飞（002230）于 2026-10-20 在巨潮资讯披露公告，类型：季报。",
+      "title": "科大讯飞：2026年三季度报告",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-20",
+      "id": "sig-20261020-ai-server-oem-sec",
+      "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-server-oem",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000025/smci-20261020.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-20",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000025/smci-20261020.htm"
+        }
+      ],
+      "summary": "Supermicro 于 2026-10-20 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Supermicro（SMCI）：Supermicro 2027 年第一季度业绩快报 · Supermicro Provides First Quarter of Fiscal Year 2027 Preliminary Business Update",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-20",
+      "id": "sig-20261020-ai-gpu-asic-cninfo",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-20/1225611145.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-20",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-20/1225611145.PDF"
+        }
+      ],
+      "summary": "海光信息（688041）于 2026-10-20 在巨潮资讯披露公告，类型：季报。",
+      "title": "海光信息：海光信息技术股份有限公司2026年第三季度报告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源 × 副官核验",
+      "date": "2026-10-19",
+      "id": "sig-20261019-semi-overview",
+      "impact": "加速推动射频电源、ESC 静电吸盘、磁悬浮分子泵与精密光学子系统的一级市场国产替代投融资。",
+      "legacy": true,
+      "nodeId": "semi-lithography",
+      "sourceName": "科技棱镜 / 今日头条",
+      "sourceType": "RSS",
+      "sourceUrl": "https://www.toutiao.com/article/7698217537045430818/",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-19",
+          "name": "科技棱镜 / 今日头条",
+          "url": "https://www.toutiao.com/article/7698217537045430818/"
+        }
+      ],
+      "summary": "深圳湾芯展公开产业一线反馈显示，国内前道刻蚀、薄膜沉积与清洗已进入与海外龙头同台竞争阶段，光刻、高端量检测及关键精密零部件成为下一阶段资本攻坚重点。",
+      "title": "2026 湾芯展透视国产半导体设备梯队：刻蚀/薄膜/清洗迈向同台竞争，光刻与高端量测补课加速",
+      "trackId": "semi-equipment-parts",
+      "type": "国产替代"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-17",
+      "id": "sig-20261017-semi-cmp-clean-cninfo",
+      "impact": "自动关联至「CMP 化学机械抛光与清洗设备」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": false,
+      "nodeId": "semi-cmp-clean",
+      "signal_type": "funding",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-17/1225609137.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-17",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-17/1225609137.PDF"
+        }
+      ],
+      "summary": "华海清科（688120）于 2026-10-17 在巨潮资讯披露公告，类型：定增融资。",
+      "title": "华海清科：华海清科股份有限公司向特定对象发行股票上市公告书",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-16",
+      "id": "sig-20261016-semi-efem-robot-cninfo",
+      "impact": "自动关联至「晶圆传输系统（EFEM / Sorter / 洁净机械手）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "semi-efem-robot",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607509.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-16",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607509.PDF"
+        }
+      ],
+      "summary": "北方华创（002371）于 2026-10-16 在巨潮资讯披露公告，类型：并购重组。",
+      "title": "北方华创：关于收购北京诺合键维设备有限公司100%股权暨关联交易的公告",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-16",
+      "id": "sig-20261016-ai-abf-substrate-cninfo",
+      "impact": "自动关联至「ABF 高端封装载板与玻璃基板」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-abf-substrate",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607636.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-16",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607636.PDF"
+        }
+      ],
+      "summary": "深南电路（002916）于 2026-10-16 在巨潮资讯披露公告，类型：业绩快报/预告。",
+      "title": "深南电路：2026年前三季度业绩预告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-15",
+      "id": "sig-20261015-ssm-cell-cninfo",
+      "impact": "自动关联至「半固态 / 全固态电芯与车规/低空装车」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-cell",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225607397.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-15",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225607397.PDF"
+        }
+      ],
+      "summary": "亿纬锂能（300014）于 2026-10-15 在巨潮资讯披露公告，类型：业绩快报/预告。",
+      "title": "亿纬锂能：2026年前三季度业绩预告",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-15",
+      "id": "sig-20261015-lco-cdu-cninfo",
+      "impact": "自动关联至「CDU（冷却液分配单元）与二次侧循环系统」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "lco-cdu",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225607315.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-15",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225607315.PDF"
+        }
+      ],
+      "summary": "曙光数创（920808）于 2026-10-15 在巨潮资讯披露公告，类型：扩产/投资。",
+      "title": "曙光数创：对外投资暨关联交易的公告",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-15",
+      "id": "sig-20261015-ai-server-oem-cninfo",
+      "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-server-oem",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225604445.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-15",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225604445.PDF"
+        }
+      ],
+      "summary": "紫光股份（000938）于 2026-10-15 在巨潮资讯披露公告，类型：业绩快报/预告。",
+      "title": "紫光股份：2026年前三季度业绩预告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-15",
+      "id": "sig-20261015-ai-pcb-ccl-cninfo",
+      "impact": "自动关联至「高端 AI PCB 与高频高速覆铜板（CCL）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-pcb-ccl",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225604423.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-15",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225604423.PDF"
+        }
+      ],
+      "summary": "沪电股份（002463）于 2026-10-15 在巨潮资讯披露公告，类型：业绩快报/预告。",
+      "title": "沪电股份：2026年前三季度业绩预告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-14",
+      "id": "sig-20261014-semi-lithography-sec",
+      "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-lithography",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/form6-kquarterlyfilings.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-14",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/form6-kquarterlyfilings.htm"
+        }
+      ],
+      "summary": "ASML 于 2026-10-14 向美国 SEC 提交 6-K 文件，类型：业绩快报。",
+      "title": "ASML（ASML）：ASML 2026 年第三季度业绩：净销售额 117 亿欧元，净利润 50 亿欧元；2026 全年净销售额预期 44–45 亿欧元",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-14",
+      "id": "sig-20261014-ai-server-oem-cninfo",
+      "impact": "自动关联至「AI 服务器整机与智算集群集成（OEM / ODM）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-server-oem",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-14/1225603446.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-14",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-14/1225603446.PDF"
+        }
+      ],
+      "summary": "浪潮信息（000977）于 2026-10-14 在巨潮资讯披露公告，类型：业绩快报/预告。",
+      "title": "浪潮信息：2026年前三季度业绩预告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-13",
+      "id": "sig-20261013-sw-eda-ip-cninfo",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-13/1225604132.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-13",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-13/1225604132.PDF"
+        }
+      ],
+      "summary": "华大九天（301269）于 2026-10-13 在巨潮资讯披露公告，类型：扩产/投资。",
+      "title": "华大九天：关于终止投资合肥中湾聚芯创业投资基金合伙企业（有限合伙）暨关联交易的公告",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-13",
+      "id": "sig-20261013-semi-etch-cninfo",
+      "impact": "自动关联至「刻蚀设备（CCP 介质 / ICP 硅与金属刻蚀）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "semi-etch",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-13/1225601964.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-13",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-13/1225601964.PDF"
+        }
+      ],
+      "summary": "中微公司（688012）于 2026-10-13 在巨潮资讯披露公告，类型：扩产/投资。",
+      "title": "中微公司：关于公司对外投资暨关联交易的公告",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-09",
+      "id": "sig-20261009-ai-hbm-sec",
+      "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-hbm",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-09",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
+        }
+      ],
+      "summary": "Micron 于 2026-10-09 向美国 SEC 提交 10-K 文件，类型：年报。",
+      "title": "Micron（MU）：Micron 年度财报 10-K（截至 2026-09-03）",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-05",
+      "id": "sig-20261005-sw-eda-ip-sec",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/883241/000119312526413359/d830308d8k.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-05",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526413359/d830308d8k.htm"
+        }
+      ],
+      "summary": "Synopsys 于 2026-10-05 向美国 SEC 提交 8-K 文件，类型：回购。",
+      "title": "Synopsys（SNPS）：Synopsys 签订加速股票回购协议（约 10 亿美元）",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-02",
+      "id": "sig-20261002-emb-humanoid-sec",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "emb-humanoid",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026064366/tsla-20261002.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-02",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026064366/tsla-20261002.htm"
+        }
+      ],
+      "summary": "Tesla 于 2026-10-02 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Tesla（TSLA）：Tesla 2026 年第三季度业绩快报 · Tesla Third Quarter 2026 Production, Deliveries & Deployments",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    }
+  ]
+}

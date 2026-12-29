@@ -1,0 +1,841 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "科大讯飞",
+        "商汤-W",
+        "智谱",
+        "MINIMAX-W",
+        "云从科技",
+        "虹软科技"
+      ],
+      "domesticPrivate": [
+        "深度求索（DeepSeek）",
+        "月之暗面"
+      ],
+      "overseas": [
+        "OpenAI",
+        "谷歌（Google）",
+        "Anthropic"
+      ]
+    },
+    "crossLinks": [
+      {
+        "nodeId": "ai-gpu-asic",
+        "reason": "基础模型训练与推理依赖 AI 算力芯片与服务器集群。",
+        "trackId": "ai-server-packaging"
+      }
+    ],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "sw-enterprise-apps",
+      "sw-smart-factory"
+    ],
+    "enName": "AI Foundation Models & Development Platforms",
+    "id": "sw-ai-foundation",
+    "lastUpdated": "2026-12-28",
+    "layer": "midstream",
+    "localizationDetail": "国内多家大模型公司已上市或推进商业化，开源模型推动生态扩散；基础模型商业化收入与盈利模式仍在探索。",
+    "name": "AI 基础模型与开发平台",
+    "oneLiner": "大语言模型、多模态模型及其训练推理平台、开发框架与行业模型服务，正在成为工业与企业软件的新智能底座。",
+    "physicsBottleneck": "基础模型能力受训练数据质量、算力规模与算法效率共同制约，推理成本与行业落地效果决定商业化；模型迭代快，生态与应用场景是竞争关键。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-28",
+        "id": "sig-20261228-sw-ai-foundation-362",
+        "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "开源中国 OSChina",
+        "sourceType": "RSS",
+        "sourceUrl": "https://oschina.net/news/504591/surprising-agent-behavior-in-eim1",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-28",
+            "name": "开源中国 OSChina",
+            "url": "https://oschina.net/news/504591/surprising-agent-behavior-in-eim1"
+          }
+        ],
+        "summary": "12 月 17 日，OpenAI 员工让一组 AI agent 去做芯片软件优化。",
+        "title": "OpenAI 复盘 17 个 agent 的意外行为：给彼此起昵称、训练小模型「女儿」、办了场婚礼",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-28",
+        "id": "sig-20261228-sw-ai-foundation-361",
+        "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "开源中国 OSChina",
+        "sourceType": "RSS",
+        "sourceUrl": "https://oschina.net/news/504594/esr-osai-defense",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-28",
+            "name": "开源中国 OSChina",
+            "url": "https://oschina.net/news/504594/esr-osai-defense"
+          }
+        ],
+        "summary": "写《大教堂与集市》的那位开源软件运动领袖 Eric S. Raymond（下简称 ESR），近日在社交媒体发表长文「击败 Anthropic 的计划 」，正式向阻止开源 AI 的“邪恶势力”宣战。",
+        "title": "《大教堂与集市》作者重新出山：发起“OSAI Defense”组织、声称要击败 Anthropic",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-28",
+        "id": "sig-20261228-sw-ai-foundation-353",
+        "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "开源中国 OSChina",
+        "sourceType": "RSS",
+        "sourceUrl": "https://oschina.net/news/504566",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-28",
+            "name": "开源中国 OSChina",
+            "url": "https://oschina.net/news/504566"
+          }
+        ],
+        "summary": "Release Notes 【本地版（Desk 桌面端）】 1、【优化】客户端更新检测调整：改为请求 GitHub Release Atom Feed 检测版本。",
+        "title": "XXL-AI v2.1.1 发布｜AI应用开发平台",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-sw-ai-foundation-311",
+        "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "开源中国 OSChina",
+        "sourceType": "RSS",
+        "sourceUrl": "https://oschina.net/news/504513/hunyuan-hy-4-1-flash",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "开源中国 OSChina",
+            "url": "https://oschina.net/news/504513/hunyuan-hy-4-1-flash"
+          }
+        ],
+        "summary": "腾讯刚刚发布并开源了混元 Hy4.1 flash，称该版本通过进一步扩大后训练的规模，在日常办公、前端生成和电脑操作三类任务上实现了显著改进，同时维持了上一代 Hy4 flash 的定价，Hy4 的价格也没有变。",
+        "title": "腾讯开源 Hy4.1 flash，混元系列迄今性价比最高的多模态模型",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-23",
+        "id": "sig-20261223-sw-ai-foundation-74",
+        "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "雷峰网",
+        "sourceType": "RSS",
+        "sourceUrl": "https://leiphone.com/category/industrynews/SnglVzdmhInusNy0.html",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-23",
+            "name": "雷峰网",
+            "url": "https://leiphone.com/category/industrynews/SnglVzdmhInusNy0.html"
+          }
+        ],
+        "summary": "12 月 21 日，OpenAI 发布 GPT-Ada，从芯片设计到整机建模，前沿大模型正加速走向工业研发。",
+        "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-03",
+        "id": "sig-20261103-sw-ai-foundation-sec",
+        "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-03",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm"
+          }
+        ],
+        "summary": "Palantir 于 2026-11-03 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "Palantir（PLTR）：Palantir 季度财报 10-Q（截至 2026-09-30）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-02",
+        "id": "sig-20261102-sw-ai-foundation-sec",
+        "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/pltr-20261102.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-02",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/pltr-20261102.htm"
+          }
+        ],
+        "summary": "Palantir 于 2026-11-02 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "Palantir（PLTR）：Palantir 2026 年第三季度业绩快报 · Palantir Reports Q3 2026 U.S. Comm Revenue Growth of 148% Y/Y and Revenue Growth of 96% Y/Y; Raises",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-29",
+        "id": "sig-20261029-sw-ai-foundation-sec",
+        "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526438017/d183592d8k.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-29",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526438017/d183592d8k.htm"
+          }
+        ],
+        "summary": "Meta Platforms 于 2026-10-29 向美国 SEC 提交 8-K 文件，类型：重大协议。",
+        "title": "Meta Platforms（META）：Meta Platforms 签订重大协议：强制可转换优先股发行承销协议",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-29",
+        "id": "sig-20261029-sw-ai-foundation-sec-2",
+        "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-29",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
+          }
+        ],
+        "summary": "Alphabet 于 2026-10-29 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "Alphabet（GOOGL）：Alphabet 季度财报 10-Q（截至 2026-09-30）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-28",
+        "id": "sig-20261028-sw-ai-foundation-sec",
+        "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/goog-20261028.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-28",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/goog-20261028.htm"
+          }
+        ],
+        "summary": "Alphabet 于 2026-10-28 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "Alphabet（GOOGL）：Alphabet 2026 年第三季度业绩快报 · Alphabet Announces Third Quarter 2026 Results",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-28",
+        "id": "sig-20261028-sw-ai-foundation-sec-2",
+        "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/msft-20261028.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-28",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/msft-20261028.htm"
+          }
+        ],
+        "summary": "Microsoft 于 2026-10-28 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "Microsoft（MSFT）：Microsoft 第一季度业绩快报 · Microsoft Announces First Quarter Results（营收 923 亿美元，同比增 19%）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-28",
+        "id": "sig-20261028-sw-ai-foundation-sec-3",
+        "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-28",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm"
+          }
+        ],
+        "summary": "Microsoft 于 2026-10-28 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "Microsoft（MSFT）：Microsoft 季度财报 10-Q（截至 2026-09-30）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-28",
+        "id": "sig-20261028-sw-ai-foundation-sec-4",
+        "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436149/msft-20261028.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-28",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436149/msft-20261028.htm"
+          }
+        ],
+        "summary": "Microsoft 于 2026-10-28 向美国 SEC 提交 8-K 文件，类型：重要公告。",
+        "title": "Microsoft（MSFT）：Microsoft 因业务分部调整重述此前报告的分部财务数据",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-20",
+        "id": "sig-20261020-sw-ai-foundation-cninfo",
+        "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-20/1225611744.pdf",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-20",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-20/1225611744.pdf"
+          }
+        ],
+        "summary": "科大讯飞（002230）于 2026-10-20 在巨潮资讯披露公告，类型：季报。",
+        "title": "科大讯飞：2026年三季度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-21",
+        "id": "sig-20260821-sw-ai-foundation-cninfo",
+        "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225485550.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-21",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225485550.PDF"
+          }
+        ],
+        "summary": "科大讯飞（002230）于 2026-08-21 在巨潮资讯披露公告，类型：半年报。",
+        "title": "科大讯飞：2026年半年度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-04",
+        "id": "sig-20260804-sw-ai-foundation-sec",
+        "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000041/pltr-20260630.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-04",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000041/pltr-20260630.htm"
+          }
+        ],
+        "summary": "Palantir 于 2026-08-04 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "Palantir（PLTR）：Palantir 季度财报 10-Q（截至 2026-06-30）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-03",
+        "id": "sig-20260803-sw-ai-foundation-sec",
+        "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000039/pltr-20260803.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-03",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000039/pltr-20260803.htm"
+          }
+        ],
+        "summary": "Palantir 于 2026-08-03 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "Palantir（PLTR）：Palantir 2026 年第二季度业绩快报 · Palantir Reports Q2 2026 U.S. Comm Revenue Growth of 149% Y/Y and Revenue Growth of 93% Y/Y; Raises",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "通用大语言模型",
+      "多模态与视觉模型",
+      "AI 开发框架与平台",
+      "行业大模型与智能体"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "通用能力强",
+        "bottleneck": "训练与推理算力成本高",
+        "maturity": "快速迭代",
+        "name": "通用大语言模型",
+        "principle": "基于海量文本预训练并通过对齐提升指令遵循能力"
+      },
+      {
+        "advantage": "适配复杂场景",
+        "bottleneck": "模态对齐与数据质量",
+        "maturity": "快速迭代",
+        "name": "多模态模型",
+        "principle": "统一处理文本、图像、语音等多种模态"
+      },
+      {
+        "advantage": "贴近业务价值",
+        "bottleneck": "行业数据获取与效果评估",
+        "maturity": "快速导入",
+        "name": "行业模型与智能体",
+        "principle": "在行业数据上微调并结合工具执行任务"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "关注行业模型、智能体平台与推理优化工具。",
+      "keyMetrics": [
+        "模型能力与推理成本",
+        "企业客户付费与续约",
+        "行业落地案例"
+      ],
+      "redFlags": [
+        "缺乏差异化、依赖价格竞争",
+        "算力成本高于收入"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-sw-ai-foundation-362",
+      "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-ai-foundation",
+      "sourceName": "开源中国 OSChina",
+      "sourceType": "RSS",
+      "sourceUrl": "https://oschina.net/news/504591/surprising-agent-behavior-in-eim1",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "开源中国 OSChina",
+          "url": "https://oschina.net/news/504591/surprising-agent-behavior-in-eim1"
+        }
+      ],
+      "summary": "12 月 17 日，OpenAI 员工让一组 AI agent 去做芯片软件优化。",
+      "title": "OpenAI 复盘 17 个 agent 的意外行为：给彼此起昵称、训练小模型「女儿」、办了场婚礼",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-sw-ai-foundation-361",
+      "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-ai-foundation",
+      "sourceName": "开源中国 OSChina",
+      "sourceType": "RSS",
+      "sourceUrl": "https://oschina.net/news/504594/esr-osai-defense",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "开源中国 OSChina",
+          "url": "https://oschina.net/news/504594/esr-osai-defense"
+        }
+      ],
+      "summary": "写《大教堂与集市》的那位开源软件运动领袖 Eric S. Raymond（下简称 ESR），近日在社交媒体发表长文「击败 Anthropic 的计划 」，正式向阻止开源 AI 的“邪恶势力”宣战。",
+      "title": "《大教堂与集市》作者重新出山：发起“OSAI Defense”组织、声称要击败 Anthropic",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-sw-ai-foundation-353",
+      "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-ai-foundation",
+      "sourceName": "开源中国 OSChina",
+      "sourceType": "RSS",
+      "sourceUrl": "https://oschina.net/news/504566",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "开源中国 OSChina",
+          "url": "https://oschina.net/news/504566"
+        }
+      ],
+      "summary": "Release Notes 【本地版（Desk 桌面端）】 1、【优化】客户端更新检测调整：改为请求 GitHub Release Atom Feed 检测版本。",
+      "title": "XXL-AI v2.1.1 发布｜AI应用开发平台",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-sw-ai-foundation-311",
+      "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-ai-foundation",
+      "sourceName": "开源中国 OSChina",
+      "sourceType": "RSS",
+      "sourceUrl": "https://oschina.net/news/504513/hunyuan-hy-4-1-flash",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "开源中国 OSChina",
+          "url": "https://oschina.net/news/504513/hunyuan-hy-4-1-flash"
+        }
+      ],
+      "summary": "腾讯刚刚发布并开源了混元 Hy4.1 flash，称该版本通过进一步扩大后训练的规模，在日常办公、前端生成和电脑操作三类任务上实现了显著改进，同时维持了上一代 Hy4 flash 的定价，Hy4 的价格也没有变。",
+      "title": "腾讯开源 Hy4.1 flash，混元系列迄今性价比最高的多模态模型",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-23",
+      "id": "sig-20261223-sw-ai-foundation-74",
+      "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-ai-foundation",
+      "sourceName": "雷峰网",
+      "sourceType": "RSS",
+      "sourceUrl": "https://leiphone.com/category/industrynews/SnglVzdmhInusNy0.html",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-23",
+          "name": "雷峰网",
+          "url": "https://leiphone.com/category/industrynews/SnglVzdmhInusNy0.html"
+        }
+      ],
+      "summary": "12 月 21 日，OpenAI 发布 GPT-Ada，从芯片设计到整机建模，前沿大模型正加速走向工业研发。",
+      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-03",
+      "id": "sig-20261103-sw-ai-foundation-sec",
+      "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-ai-foundation",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-03",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm"
+        }
+      ],
+      "summary": "Palantir 于 2026-11-03 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Palantir（PLTR）：Palantir 季度财报 10-Q（截至 2026-09-30）",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-02",
+      "id": "sig-20261102-sw-ai-foundation-sec",
+      "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-ai-foundation",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/pltr-20261102.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-02",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/pltr-20261102.htm"
+        }
+      ],
+      "summary": "Palantir 于 2026-11-02 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Palantir（PLTR）：Palantir 2026 年第三季度业绩快报 · Palantir Reports Q3 2026 U.S. Comm Revenue Growth of 148% Y/Y and Revenue Growth of 96% Y/Y; Raises",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-29",
+      "id": "sig-20261029-sw-ai-foundation-sec-2",
+      "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-ai-foundation",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-29",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
+        }
+      ],
+      "summary": "Alphabet 于 2026-10-29 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Alphabet（GOOGL）：Alphabet 季度财报 10-Q（截至 2026-09-30）",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-29",
+      "id": "sig-20261029-sw-ai-foundation-sec",
+      "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-ai-foundation",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526438017/d183592d8k.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-29",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526438017/d183592d8k.htm"
+        }
+      ],
+      "summary": "Meta Platforms 于 2026-10-29 向美国 SEC 提交 8-K 文件，类型：重大协议。",
+      "title": "Meta Platforms（META）：Meta Platforms 签订重大协议：强制可转换优先股发行承销协议",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-28",
+      "id": "sig-20261028-sw-ai-foundation-sec-4",
+      "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-ai-foundation",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436149/msft-20261028.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-28",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436149/msft-20261028.htm"
+        }
+      ],
+      "summary": "Microsoft 于 2026-10-28 向美国 SEC 提交 8-K 文件，类型：重要公告。",
+      "title": "Microsoft（MSFT）：Microsoft 因业务分部调整重述此前报告的分部财务数据",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-28",
+      "id": "sig-20261028-sw-ai-foundation-sec-3",
+      "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-ai-foundation",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-28",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm"
+        }
+      ],
+      "summary": "Microsoft 于 2026-10-28 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Microsoft（MSFT）：Microsoft 季度财报 10-Q（截至 2026-09-30）",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-28",
+      "id": "sig-20261028-sw-ai-foundation-sec-2",
+      "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-ai-foundation",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/msft-20261028.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-28",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/msft-20261028.htm"
+        }
+      ],
+      "summary": "Microsoft 于 2026-10-28 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Microsoft（MSFT）：Microsoft 第一季度业绩快报 · Microsoft Announces First Quarter Results（营收 923 亿美元，同比增 19%）",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-28",
+      "id": "sig-20261028-sw-ai-foundation-sec",
+      "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-ai-foundation",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/goog-20261028.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-28",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/goog-20261028.htm"
+        }
+      ],
+      "summary": "Alphabet 于 2026-10-28 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Alphabet（GOOGL）：Alphabet 2026 年第三季度业绩快报 · Alphabet Announces Third Quarter 2026 Results",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-20",
+      "id": "sig-20261020-sw-ai-foundation-cninfo",
+      "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "sw-ai-foundation",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-20/1225611744.pdf",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-20",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-20/1225611744.pdf"
+        }
+      ],
+      "summary": "科大讯飞（002230）于 2026-10-20 在巨潮资讯披露公告，类型：季报。",
+      "title": "科大讯飞：2026年三季度报告",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-21",
+      "id": "sig-20260821-sw-ai-foundation-cninfo",
+      "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "sw-ai-foundation",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225485550.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-21",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225485550.PDF"
+        }
+      ],
+      "summary": "科大讯飞（002230）于 2026-08-21 在巨潮资讯披露公告，类型：半年报。",
+      "title": "科大讯飞：2026年半年度报告",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-04",
+      "id": "sig-20260804-sw-ai-foundation-sec",
+      "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-ai-foundation",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000041/pltr-20260630.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-04",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000041/pltr-20260630.htm"
+        }
+      ],
+      "summary": "Palantir 于 2026-08-04 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Palantir（PLTR）：Palantir 季度财报 10-Q（截至 2026-06-30）",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-03",
+      "id": "sig-20260803-sw-ai-foundation-sec",
+      "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-ai-foundation",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000039/pltr-20260803.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-03",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000039/pltr-20260803.htm"
+        }
+      ],
+      "summary": "Palantir 于 2026-08-03 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Palantir（PLTR）：Palantir 2026 年第二季度业绩快报 · Palantir Reports Q2 2026 U.S. Comm Revenue Growth of 149% Y/Y and Revenue Growth of 93% Y/Y; Raises",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "industrial-software-eda",
+  "trackName": "工业软件与 EDA / 基础软件"
+}

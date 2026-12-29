@@ -110,6 +110,26 @@
     return eco.curatedLinks.find((l) => l.nodeId === nodeId && l.label === label) || null;
   }
 
+  const SIGNAL_TYPE_LABEL = {
+    funding: "融资",
+    mass_production_or_design_win: "量产/定点",
+    tech_breakthrough: "技术突破",
+    policy: "政策",
+  };
+
+  function signalTypeBadge(s) {
+    if (s.legacy || !s.signal_type) {
+      return '<span class="sig-type-badge sig-legacy">历史</span>';
+    }
+    const label = SIGNAL_TYPE_LABEL[s.signal_type] || s.signal_type;
+    return '<span class="sig-type-badge sig-' + escapeHtml(s.signal_type) + '">' + escapeHtml(label) + "</span>";
+  }
+
+  function sourceCountNote(s) {
+    const n = s.source_count || (s.sources && s.sources.length) || 0;
+    return n > 1 ? '<span class="src-count">' + n + " 个来源</span>" : "";
+  }
+
   function sourceTypeBadge(s) {
     let st = s.sourceType;
     if (!st) {
@@ -574,7 +594,7 @@
     const signalsHtml = node.recentSignals && node.recentSignals.length > 0
       ? node.recentSignals.map((s) =>
           '<div class="signal-card">' +
-            '<div class="signal-meta"><span class="signal-date">' + escapeHtml(s.date) + '</span>' + sourceTypeBadge(s) + '<span class="badge badge-ok">' + escapeHtml(s.type) + '</span><span>' + escapeHtml(s.contributor || "通事情报源") + '</span></div>' +
+            '<div class="signal-meta"><span class="signal-date">' + escapeHtml(s.date) + '</span>' + sourceTypeBadge(s) + signalTypeBadge(s) + sourceCountNote(s) + '<span class="badge badge-ok">' + escapeHtml(s.type) + '</span><span>' + escapeHtml(s.contributor || "通事情报源") + '</span></div>' +
             '<div class="signal-title">' + escapeHtml(s.title) + '</div>' +
             '<p class="signal-summary">' + escapeHtml(s.summary) + '</p>' +
             (s.impact ? '<div class="signal-impact"><strong>产业链影响：</strong>' + escapeHtml(s.impact) + '</div>' : "") +
@@ -657,9 +677,16 @@
   function renderUpdatesFeed() {
     const tid = $("feedTrackFilter").value;
     const type = $("feedTypeFilter").value;
+    const sigTypeEl = $("feedSignalTypeFilter");
+    const sigType = sigTypeEl ? sigTypeEl.value : "ALL";
     const list = (state.updates.signals || []).filter((s) => {
       if (tid !== "ALL" && s.trackId !== tid) return false;
       if (type !== "ALL" && s.type !== type) return false;
+      if (sigType === "legacy") {
+        if (!(s.legacy || !s.signal_type)) return false;
+      } else if (sigType !== "ALL" && s.signal_type !== sigType) {
+        return false;
+      }
       return true;
     });
     const body = $("updatesBody");
@@ -671,7 +698,7 @@
       const tr = state.tracks[s.trackId];
       const nd = tr && tr.nodes.find((n) => n.id === s.nodeId);
       return '<article class="signal-card clickable" data-jump-track="' + escapeHtml(s.trackId) + '" data-jump-node="' + escapeHtml(s.nodeId) + '">' +
-        '<div class="signal-meta"><span class="signal-date">' + escapeHtml(s.date) + '</span>' + sourceTypeBadge(s) + '<span class="badge badge-ok">' + escapeHtml(s.type) + '</span>' +
+        '<div class="signal-meta"><span class="signal-date">' + escapeHtml(s.date) + '</span>' + sourceTypeBadge(s) + signalTypeBadge(s) + sourceCountNote(s) + '<span class="badge badge-ok">' + escapeHtml(s.type) + '</span>' +
         (tr ? '<span class="search-track-pill" style="border-left:3px solid ' + escapeHtml(tr.accent) + '">' + escapeHtml(tr.code) + " " + escapeHtml(tr.shortName) + '</span>' : "") + '</div>' +
         '<div class="signal-title">' + escapeHtml(s.title) + '</div>' +
         '<p class="signal-summary">' + escapeHtml(s.summary) + '</p>' +
@@ -910,6 +937,7 @@
     $("closeUpdatesBtn").addEventListener("click", () => closeUpdatesDrawer());
     $("feedTrackFilter").addEventListener("change", renderUpdatesFeed);
     $("feedTypeFilter").addEventListener("change", renderUpdatesFeed);
+    if ($("feedSignalTypeFilter")) $("feedSignalTypeFilter").addEventListener("change", renderUpdatesFeed);
     $("backdrop").addEventListener("click", () => { closeNodeDrawer(false); closeUpdatesDrawer(false); closeGrowthModal(false); $("backdrop").hidden = true; });
     $("themeToggleBtn").addEventListener("click", () => applyTheme(state.theme === "light" ? "dark" : "light"));
     document.addEventListener("keydown", (e) => {

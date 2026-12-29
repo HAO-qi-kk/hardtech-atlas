@@ -1,0 +1,266 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "兴森科技",
+        "深南电路",
+        "珠海越亚（领先 IC 载板）",
+        "沃格光电（玻璃基）"
+      ],
+      "domesticPrivate": [
+        "华正/国产 ABF 绝缘膜研发团队",
+        "专注 TGV 玻璃基板激光改性及镀铜工艺的新锐企业"
+      ],
+      "overseas": [
+        "揖斐电（Ibiden）",
+        "欣兴电子（Unimicron）",
+        "新光电气（Shinko）",
+        "南亚电路板",
+        "味之素（Ajinomoto，ABF 膜）"
+      ]
+    },
+    "crossLinks": [
+      {
+        "nodeId": "ssm-special-polymer",
+        "reason": "ABF 增层绝缘膜与电子级特种环氧/低介电树脂同属高纯电子材料体系",
+        "trackId": "solid-state-materials"
+      }
+    ],
+    "domesticStatus": "深度卡脖子",
+    "downstreamIds": [
+      "ai-cowos",
+      "ai-gpu-asic"
+    ],
+    "enName": "ABF Packaging Substrates & Glass Core",
+    "id": "ai-abf-substrate",
+    "lastUpdated": "2026-12-24",
+    "layer": "upstream",
+    "localizationDetail": "国内载板厂（深南、兴森等）正全力突破 16–20 层高阶 ABF 载板产能与良率爬坡；但最上游的 ABF 增层绝缘膜及顶级 20 层以上 AI GPU 载板仍高度依赖日台巨头。",
+    "name": "ABF 高端封装载板与玻璃基板",
+    "oneLiner": "连接 CoWoS 硅中介层与服务器主板的超高密度封装载板，核心增层绝缘膜（ABF）长期由日本味之素垄断。",
+    "physicsBottleneck": "AI GPU 封装面积跃升至 100×100mm 以上、层数达 20–26 层，传统有机玻纤芯板在回流焊高温下极易产生微米级翘曲，导致微凸块虚焊；同时半加成法（SAP）要在 5/5μm 线宽线距下维持高良率，且最上游 ABF 绝缘膜配方（低 CTE + 极低粗糙度激光成孔 + 高镀铜结合力）壁垒极深。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-ai-abf-substrate-cninfo",
+        "impact": "自动关联至「ABF 高端封装载板与玻璃基板」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": false,
+        "signal_type": "funding",
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740863.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740863.PDF"
+          }
+        ],
+        "summary": "深南电路（002916）于 2026-12-24 在巨潮资讯披露公告，类型：定增融资。",
+        "title": "深南电路：深南电路股份有限公司向特定对象发行股票发行情况报告书",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-23",
+        "id": "sig-20261023-ai-abf-substrate-cninfo",
+        "impact": "自动关联至「ABF 高端封装载板与玻璃基板」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225616402.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-23",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225616402.PDF"
+          }
+        ],
+        "summary": "深南电路（002916）于 2026-10-23 在巨潮资讯披露公告，类型：季报。",
+        "title": "深南电路：2026年三季度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-23",
+        "id": "sig-20261023-ai-abf-substrate-cninfo-2",
+        "impact": "自动关联至「ABF 高端封装载板与玻璃基板」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": false,
+        "signal_type": "funding",
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225616982.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-23",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225616982.PDF"
+          }
+        ],
+        "summary": "深南电路（002916）于 2026-10-23 在巨潮资讯披露公告，类型：定增融资。",
+        "title": "深南电路：关于调整2026年度向特定对象发行股票发行数量上限的公告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-16",
+        "id": "sig-20261016-ai-abf-substrate-cninfo",
+        "impact": "自动关联至「ABF 高端封装载板与玻璃基板」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607636.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-16",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607636.PDF"
+          }
+        ],
+        "summary": "深南电路（002916）于 2026-10-16 在巨潮资讯披露公告，类型：业绩快报/预告。",
+        "title": "深南电路：2026年前三季度业绩预告",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "20 层+ 超大尺寸 ABF 载板",
+      "味之素增层膜（ABF）绝缘介质",
+      "SAP/mSAP 半加成法微细线路",
+      "下一代玻璃核心基板（TGV）"
+    ],
+    "techBarrier": "极高",
+    "techRoutes": [
+      {
+        "advantage": "当前全球 AI GPU 与 CPU 唯一成熟大规模量产的封装载板方案",
+        "bottleneck": "超过 100mm 超大尺寸时有机芯板翘曲与信号损耗逼近物理极限",
+        "maturity": "主流规模量产",
+        "name": "传统有机芯板 + ABF 增层载板",
+        "principle": "以 BT/低膨胀树脂玻纤为芯板，双面逐层压合 ABF 膜并激光钻孔电镀微细线路"
+      },
+      {
+        "advantage": "翘曲度骤降、可支持更细线宽与更高频信号传输，适合超大尺寸多 Die 封装",
+        "bottleneck": "玻璃脆性易微裂、深孔无空洞填铜良率与整机可靠性仍在爬坡",
+        "maturity": "中试验证",
+        "name": "玻璃核心基板（Glass Core + TGV）",
+        "principle": "以极高平坦度、极低热膨胀系数的硼硅/石英玻璃替代有机芯板，激光诱导刻蚀通孔镀铜"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "黄金切入",
+    "vcThesis": {
+      "focusAngle": "载板制造重资产门槛极高，早期 VC 应重点狙击「国产 ABF 增层膜材料、mSAP 专用电子化学品/电镀液，以及 TGV 玻璃通孔核心激光/检测专机」。",
+      "keyMetrics": [
+        "载板线宽线距（能否稳定做到 8/8μm 及以下）与大尺寸翘曲度控制",
+        "国产 ABF 替代膜的剥离强度、介电损耗及激光盲孔残留物实测",
+        "TGV 玻璃通孔深宽比及冷热冲击微裂纹通过率"
+      ],
+      "redFlags": [
+        "重资产新建常规 BT/低层载板产线（资本开支巨大且良率爬坡极烧钱）",
+        "仅停留在实验室玻璃打孔样品、缺乏整板金属化与可靠性数据"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-ai-abf-substrate-cninfo",
+      "impact": "自动关联至「ABF 高端封装载板与玻璃基板」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": false,
+      "nodeId": "ai-abf-substrate",
+      "signal_type": "funding",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740863.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740863.PDF"
+        }
+      ],
+      "summary": "深南电路（002916）于 2026-12-24 在巨潮资讯披露公告，类型：定增融资。",
+      "title": "深南电路：深南电路股份有限公司向特定对象发行股票发行情况报告书",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-23",
+      "id": "sig-20261023-ai-abf-substrate-cninfo-2",
+      "impact": "自动关联至「ABF 高端封装载板与玻璃基板」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": false,
+      "nodeId": "ai-abf-substrate",
+      "signal_type": "funding",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225616982.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-23",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225616982.PDF"
+        }
+      ],
+      "summary": "深南电路（002916）于 2026-10-23 在巨潮资讯披露公告，类型：定增融资。",
+      "title": "深南电路：关于调整2026年度向特定对象发行股票发行数量上限的公告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-23",
+      "id": "sig-20261023-ai-abf-substrate-cninfo",
+      "impact": "自动关联至「ABF 高端封装载板与玻璃基板」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-abf-substrate",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225616402.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-23",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225616402.PDF"
+        }
+      ],
+      "summary": "深南电路（002916）于 2026-10-23 在巨潮资讯披露公告，类型：季报。",
+      "title": "深南电路：2026年三季度报告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-16",
+      "id": "sig-20261016-ai-abf-substrate-cninfo",
+      "impact": "自动关联至「ABF 高端封装载板与玻璃基板」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-abf-substrate",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607636.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-16",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607636.PDF"
+        }
+      ],
+      "summary": "深南电路（002916）于 2026-10-16 在巨潮资讯披露公告，类型：业绩快报/预告。",
+      "title": "深南电路：2026年前三季度业绩预告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "ai-server-packaging",
+  "trackName": "AI 算力服务器与先进封装"
+}

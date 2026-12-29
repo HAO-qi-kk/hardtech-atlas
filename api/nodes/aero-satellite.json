@@ -1,0 +1,88 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "中国卫星",
+        "航天环宇",
+        "上海瀚讯",
+        "航天电子",
+        "雷科防务"
+      ],
+      "domesticPrivate": [
+        "银河航天",
+        "长光卫星",
+        "微纳星空"
+      ],
+      "overseas": [
+        "SpaceX（星链）",
+        "空客防务与航天（Airbus Defence and Space）",
+        "泰雷兹阿莱尼亚宇航（Thales Alenia Space）"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "aero-satcom",
+      "aero-remote-sensing"
+    ],
+    "enName": "Satellite Manufacturing & Payloads",
+    "id": "aero-satellite",
+    "lastUpdated": "2026-12-25",
+    "layer": "midstream",
+    "localizationDetail": "国内卫星制造形成国家队与商业卫星公司并行格局，地面测试、结构与载荷配套企业逐步上市；低轨星座批产对低成本载荷与自动化总装测试提出新要求。",
+    "name": "卫星制造与星载载荷",
+    "oneLiner": "通信、遥感与导航卫星的平台与有效载荷制造，低轨星座推动卫星从单件研制转向标准化、批量化生产。",
+    "physicsBottleneck": "卫星需在真空、温度交变与辐射环境中长期工作，载荷的功耗、热控与天线波束性能相互制约；批产要求标准化接口、自动化测试与一致的元器件质量。",
+    "recentSignals": [],
+    "subSegments": [
+      "卫星平台与整星制造",
+      "通信与遥感有效载荷",
+      "星载相控阵天线",
+      "卫星结构与地面测试设备"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "单位带宽成本低",
+        "bottleneck": "载荷功耗与热控复杂",
+        "maturity": "快速放量",
+        "name": "高通量通信卫星",
+        "principle": "多波束与频率复用提升单星通信容量"
+      },
+      {
+        "advantage": "单星成本低、组网快",
+        "bottleneck": "批产质量一致性与在轨可靠性",
+        "maturity": "快速导入",
+        "name": "低轨星座小卫星批产",
+        "principle": "标准化平台与流水线总装测试"
+      },
+      {
+        "advantage": "全天时或高分辨率观测",
+        "bottleneck": "载荷功耗、数据率与成本平衡",
+        "maturity": "成熟量产",
+        "name": "合成孔径雷达与光学遥感载荷",
+        "principle": "主动微波成像或高分辨率光学成像"
+      }
+    ],
+    "upstreamIds": [
+      "aero-composites",
+      "aero-avionics"
+    ],
+    "vcOpportunity": "黄金切入",
+    "vcThesis": {
+      "focusAngle": "关注星载相控阵、低成本卫星平台与地面测试装备等批产瓶颈环节。",
+      "keyMetrics": [
+        "单星研制成本与批产节拍",
+        "载荷在轨性能与寿命",
+        "星座客户订单与交付节奏"
+      ],
+      "redFlags": [
+        "只展示单星样机、缺乏批产能力",
+        "忽视频谱与轨道资源约束"
+      ]
+    }
+  },
+  "signals": [],
+  "trackId": "aerospace-commercial",
+  "trackName": "商业航天与航空装备"
+}

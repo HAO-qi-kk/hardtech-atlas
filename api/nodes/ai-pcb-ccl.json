@@ -1,0 +1,269 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "生益科技",
+        "沪电股份",
+        "胜宏科技",
+        "深南电路",
+        "南亚新材"
+      ],
+      "domesticPrivate": [
+        "上游特种电子树脂与 HVLP 铜箔新锐材料商（多处于送样验证期）"
+      ],
+      "overseas": [
+        "台光电子（EMC）",
+        "松下电工（Panasonic）",
+        "联茂（ITEQ）",
+        "TTM Technologies"
+      ]
+    },
+    "crossLinks": [
+      {
+        "nodeId": "ssm-special-polymer",
+        "reason": "高频低介电树脂与特种高分子薄膜同属电子级高分子合成体系",
+        "trackId": "solid-state-materials"
+      }
+    ],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "ai-gpu-asic",
+      "ai-server-oem"
+    ],
+    "enName": "High-Layer AI PCB & High-Speed CCL",
+    "id": "ai-pcb-ccl",
+    "lastUpdated": "2026-12-24",
+    "layer": "upstream",
+    "localizationDetail": "AI 服务器 PCB 制造环节中国大陆与台资厂已具备全球一线竞争力；但 M8 级超低损耗覆铜板及最上游电子级 PPO 树脂、低介电二代玻纤布、HVLP4 铜箔仍由台系与日系主导，国产正处于加速验证与份额提升阶段。",
+    "name": "高端 AI PCB 与高频高速覆铜板（CCL）",
+    "oneLiner": "承载 GPU 模组与交换背板高速差分信号的物理底座，核心指标是极低介电损耗（Df）与高层数微孔可靠性。",
+    "physicsBottleneck": "当单通道 SerDes 速率从 112G 迈向 224G 时，趋肤效应与介质损耗急剧放大。普通 FR-4 板材信号衰减过快无法满足眼图裕量，必须采用 M7/M8 级碳氢/PPO 树脂体系配合极低粗糙度 HVLP 铜箔与低 Dk/Df 电子玻纤布；同时 30 层以上高厚径比背钻孔的对准精度与压合翘曲直接决定良率。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-16",
+        "id": "sig-20261116-ai-pcb-ccl-cninfo",
+        "impact": "自动关联至「高端 AI PCB 与高频高速覆铜板（CCL）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-11-16/1225674433.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-16",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-11-16/1225674433.PDF"
+          }
+        ],
+        "summary": "胜宏科技（300476）于 2026-11-16 在巨潮资讯披露公告，类型：扩产/投资。",
+        "title": "胜宏科技：关于向三级全资子公司增资的公告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-30",
+        "id": "sig-20261030-ai-pcb-ccl-cninfo",
+        "impact": "自动关联至「高端 AI PCB 与高频高速覆铜板（CCL）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225644504.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-30",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225644504.PDF"
+          }
+        ],
+        "summary": "生益科技（600183）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+        "title": "生益科技：生益科技2026年第三季度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-28",
+        "id": "sig-20261028-ai-pcb-ccl-cninfo",
+        "impact": "自动关联至「高端 AI PCB 与高频高速覆铜板（CCL）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627804.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-28",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627804.PDF"
+          }
+        ],
+        "summary": "沪电股份（002463）于 2026-10-28 在巨潮资讯披露公告，类型：季报。",
+        "title": "沪电股份：2026年三季度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-15",
+        "id": "sig-20261015-ai-pcb-ccl-cninfo",
+        "impact": "自动关联至「高端 AI PCB 与高频高速覆铜板（CCL）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225604423.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-15",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225604423.PDF"
+          }
+        ],
+        "summary": "沪电股份（002463）于 2026-10-15 在巨潮资讯披露公告，类型：业绩快报/预告。",
+        "title": "沪电股份：2026年前三季度业绩预告",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "M7/M8 级超低损耗 CCL",
+      "20–40 层高多层主板/UBB",
+      "高阶 HDI 与 OAM 加速卡板",
+      "HVLP 反转铜箔与低介电玻纤布"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "Df 可低至 0.002 以下，兼顾耐热性与多层压合工艺兼容性",
+        "bottleneck": "上游电子级 PPO 树脂、球形硅微粉与 HVLP4 铜箔供给紧张",
+        "maturity": "规模量产",
+        "name": "碳氢 / 改性 PPO 超低损耗 CCL（M7/M8）",
+        "principle": "以聚苯醚（PPO）或碳氢树脂替代传统环氧树脂，降低极性基团带来的高频介电损耗"
+      },
+      {
+        "advantage": "超高频射频与极速背板损耗最优",
+        "bottleneck": "热膨胀系数（CTE）大、钻孔与电镀结合力差，高多层加工成本极高",
+        "maturity": "细分成熟",
+        "name": "PTFE（聚四氟乙烯）覆铜板",
+        "principle": "利用非极性氟碳键实现极低介电常数与损耗"
+      },
+      {
+        "advantage": "适配 GPU OAM 模组高密度布线与高速信号完整性",
+        "bottleneck": "激光钻孔与多次压合累计公差大，良率爬坡周期长",
+        "maturity": "快速放量",
+        "name": "高阶 HDI（Anylayer）+ 高多层混压",
+        "principle": "通过激光盲埋孔实现 BGA 高密度扇出，减少信号过孔残桩（Stub）"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "PCB 成品厂偏重资产且格局已定，早期 VC 应往最上游「电子级特种树脂、低介电玻纤/石英布、高频铜箔及激光钻孔耗材」切入。",
+      "keyMetrics": [
+        "终端云厂商/头部 PCB 厂 M7/M8 认证通过情况",
+        "Df/Dk 批次稳定性与耐热分层（T288）测试数据",
+        "上游树脂/填料自研比例与毛利率"
+      ],
+      "redFlags": [
+        "仅做中低层常规 PCB 却包装成 AI 算力概念",
+        "缺乏独立配方能力、纯外购预浸料代工",
+        "单一客户依赖且账期过长"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-16",
+      "id": "sig-20261116-ai-pcb-ccl-cninfo",
+      "impact": "自动关联至「高端 AI PCB 与高频高速覆铜板（CCL）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-pcb-ccl",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-11-16/1225674433.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-16",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-11-16/1225674433.PDF"
+        }
+      ],
+      "summary": "胜宏科技（300476）于 2026-11-16 在巨潮资讯披露公告，类型：扩产/投资。",
+      "title": "胜宏科技：关于向三级全资子公司增资的公告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-30",
+      "id": "sig-20261030-ai-pcb-ccl-cninfo",
+      "impact": "自动关联至「高端 AI PCB 与高频高速覆铜板（CCL）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-pcb-ccl",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225644504.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-30",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225644504.PDF"
+        }
+      ],
+      "summary": "生益科技（600183）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+      "title": "生益科技：生益科技2026年第三季度报告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-28",
+      "id": "sig-20261028-ai-pcb-ccl-cninfo",
+      "impact": "自动关联至「高端 AI PCB 与高频高速覆铜板（CCL）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-pcb-ccl",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627804.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-28",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627804.PDF"
+        }
+      ],
+      "summary": "沪电股份（002463）于 2026-10-28 在巨潮资讯披露公告，类型：季报。",
+      "title": "沪电股份：2026年三季度报告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-15",
+      "id": "sig-20261015-ai-pcb-ccl-cninfo",
+      "impact": "自动关联至「高端 AI PCB 与高频高速覆铜板（CCL）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-pcb-ccl",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225604423.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-15",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225604423.PDF"
+        }
+      ],
+      "summary": "沪电股份（002463）于 2026-10-15 在巨潮资讯披露公告，类型：业绩快报/预告。",
+      "title": "沪电股份：2026年前三季度业绩预告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "ai-server-packaging",
+  "trackName": "AI 算力服务器与先进封装"
+}

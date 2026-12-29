@@ -1,0 +1,536 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "源杰科技",
+        "仕佳光子",
+        "长光华芯",
+        "光迅科技",
+        "永鼎股份"
+      ],
+      "domesticPrivate": [
+        "云岭光电",
+        "敏芯半导体（光芯片）",
+        "优迅股份（电芯片）",
+        "薄膜铌酸锂调制器新锐企业"
+      ],
+      "overseas": [
+        "Lumentum",
+        "Coherent（原 II-VI）",
+        "博通（Broadcom）",
+        "住友电工（Sumitomo）",
+        "三菱电机"
+      ]
+    },
+    "crossLinks": [
+      {
+        "nodeId": "semi-deposition",
+        "reason": "磷化铟/砷化镓化合物外延高度依赖高精度 MOCVD 薄膜沉积设备",
+        "trackId": "semi-equipment-parts"
+      }
+    ],
+    "domesticStatus": "深度卡脖子",
+    "downstreamIds": [
+      "lco-optical-module",
+      "lco-silicon-cpo"
+    ],
+    "enName": "High-Speed Optical Chips (EML / CW / DFB)",
+    "id": "lco-optical-chip",
+    "lastUpdated": "2026-12-24",
+    "layer": "upstream",
+    "localizationDetail": "10G/25G 中低速光芯片国产化已较为充分；但 AI 算力急需的 100G/200G EML 激光器、大功率 CW 光源及配套高速电芯片（DSP/TIA/Driver）仍主要由美日巨头主导，国内领先厂商正处于送样认证与小批量起量阶段。",
+    "name": "高速光芯片（EML / CW / DFB / 硅光调制器）",
+    "oneLiner": "光模块中最核心的电光转换器件，占高端光模块 BOM 成本比重最高，也是国产光通信最深度的卡脖子环节。",
+    "physicsBottleneck": "高速光芯片属于磷化铟（InP）/砷化镓（GaAs）化合物半导体 IDM 工艺，核心壁垒在于量子阱外延层原子级厚度控制、高调制带宽下的消光比与色散平衡，以及高温非制冷环境下的万小时级可靠性良率。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-lco-optical-chip-50",
+        "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Semiconductor Digest",
+        "sourceType": "RSS",
+        "sourceUrl": "https://semiconductor-digest.com/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "Semiconductor Digest",
+            "url": "https://semiconductor-digest.com/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics"
+          }
+        ],
+        "summary": "Sivers' 100 mW lasers are available in both bare die and chip-on-submount (CoS) formats, providing flexibility to support different customer integration requirements.",
+        "title": "Sivers Semiconductors Announces $5.8M Initial InP Laser Purchase Order from WT Microelectronics",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源 × 副官核验",
+        "date": "2026-12-20",
+        "id": "sig-20261220-lco-16t",
+        "impact": "高功率 CW DFB 激光器、硅光 PIC 芯片及保偏 FAU 阵列成为光互联确定性最高的紧缺环节。",
+        "legacy": true,
+        "sourceName": "中时新闻网 / 产业链追踪",
+        "sourceType": "RSS",
+        "sourceUrl": "https://www.chinatimes.com/realtimenews/20261220000020-260410",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-20",
+            "name": "中时新闻网 / 产业链追踪",
+            "url": "https://www.chinatimes.com/realtimenews/20261220000020-260410"
+          }
+        ],
+        "summary": "供应链追踪指出，1.6T 光模块步入规模放量前夜，上游 InP EML 激光器芯片预计至 2027 年仍存在 15%–20% 供需缺口，倒逼云厂商加速采用「大功率 CW 光源 + 硅光调制器」路径。",
+        "title": "1.6T 光模块需求爆发叠加 EML 缺口 15%–20%，加速「CW + 硅光」渗透",
+        "type": "技术突破"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-19",
+        "id": "sig-20261119-lco-optical-chip-sec",
+        "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/820318/000119312526467737/d867801d8k.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-19",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526467737/d867801d8k.htm"
+          }
+        ],
+        "summary": "Coherent 于 2026-11-19 向美国 SEC 提交 8-K 文件，类型：回购。",
+        "title": "Coherent（COHR）：Coherent 董事会批准股票回购授权（最高约 20 亿美元）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-04",
+        "id": "sig-20261104-lco-optical-chip-sec",
+        "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000023/iivi-20260930.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-04",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000023/iivi-20260930.htm"
+          }
+        ],
+        "summary": "Coherent 于 2026-11-04 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "Coherent（COHR）：Coherent 季度财报 10-Q（截至 2026-09-30）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-04",
+        "id": "sig-20261104-lco-optical-chip-sec-2",
+        "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/820318/000119312526447200/d176836d8k.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-04",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526447200/d176836d8k.htm"
+          }
+        ],
+        "summary": "Coherent 于 2026-11-04 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "Coherent（COHR）：Coherent 2027 年第一季度业绩快报 · Coherent Corp.",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-03",
+        "id": "sig-20261103-lco-optical-chip-sec",
+        "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026069615/lite-20260926.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-03",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026069615/lite-20260926.htm"
+          }
+        ],
+        "summary": "Lumentum 于 2026-11-03 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "Lumentum（LITE）：Lumentum 季度财报 10-Q（截至 2026-09-26）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-02",
+        "id": "sig-20261102-lco-optical-chip-sec",
+        "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1633978/000119312526442758/d163169d8k.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-02",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1633978/000119312526442758/d163169d8k.htm"
+          }
+        ],
+        "summary": "Lumentum 于 2026-11-02 向美国 SEC 提交 8-K 文件，类型：重大协议。",
+        "title": "Lumentum（LITE）：Lumentum 签订重大协议：优先股发行承销协议",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-02",
+        "id": "sig-20261102-lco-optical-chip-sec-2",
+        "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026068655/lite-20261102.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-02",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026068655/lite-20261102.htm"
+          }
+        ],
+        "summary": "Lumentum 于 2026-11-02 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "Lumentum（LITE）：Lumentum 2027 年第一季度业绩快报 · LUMENTUM ANNOUNCES FIRST QUARTER OF FISCAL YEAR 2027 FINANCIAL RESULTS",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-17",
+        "id": "sig-20260817-lco-optical-chip-sec",
+        "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026057358/lite-20260627.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-17",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026057358/lite-20260627.htm"
+          }
+        ],
+        "summary": "Lumentum 于 2026-08-17 向美国 SEC 提交 10-K 文件，类型：年报。",
+        "title": "Lumentum（LITE）：Lumentum 年度财报 10-K（截至 2026-06-27）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-14",
+        "id": "sig-20260814-lco-optical-chip-sec",
+        "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-14",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm"
+          }
+        ],
+        "summary": "Coherent 于 2026-08-14 向美国 SEC 提交 10-K 文件，类型：年报。",
+        "title": "Coherent（COHR）：Coherent 年度财报 10-K（截至 2026-06-30）",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "100G/200G 单波 EML 激光器芯片",
+      "大功率连续波 CW DFB 光源（配硅光）",
+      "VCSEL 短距多模激光器",
+      "高速 PD/APD 光电探测器芯片"
+    ],
+    "techBarrier": "极高",
+    "techRoutes": [
+      {
+        "advantage": "传输距离远、色散小，是 800G/1.6T 传统分立方案主力",
+        "bottleneck": "外延与光栅工艺极复杂，全球产能高度紧张，单颗成本高",
+        "maturity": "成熟紧缺",
+        "name": "EML（电吸收调制激光器）",
+        "principle": "在 InP 衬底上单片集成激光器与电吸收调制器"
+      },
+      {
+        "advantage": "大幅降低激光器芯片难度，便于大规模晶圆级降本与向 CPO 演进",
+        "bottleneck": "硅光耦合损耗较大，要求 CW 激光器具备极高输出功率与高墙插效率",
+        "maturity": "快速放量",
+        "name": "CW 连续波激光器 + 硅光调制器",
+        "principle": "InP 芯片只负责发稳定连续光，由 CMOS 硅光芯片完成高速电光调制"
+      },
+      {
+        "advantage": "轻松突破单波 200G/400G 带宽极限，插损与半波电压低",
+        "bottleneck": "晶圆尺寸小、刻蚀工艺成熟度与封装成本尚在爬坡",
+        "maturity": "前沿导入",
+        "name": "薄膜铌酸锂（TFLN）调制器",
+        "principle": "利用铌酸锂晶体极佳的线性泡克耳斯电光效应实现超高带宽调制"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "黄金切入",
+    "vcThesis": {
+      "focusAngle": "AI 算力光芯片供需缺口长期存在，早期 VC 重点关注「大功率 CW 光源、200G EML、薄膜铌酸锂调制器以及光模块配套高速模拟电芯片（TIA/Driver）」。",
+      "keyMetrics": [
+        "单波 100G/200G 实测眼图、带宽与高温老化失效率",
+        "是否具备自有化合物外延/流片 IDM 产线或锁定稳定代工产能",
+        "头部光模块大厂的验证批次与实际出货量"
+      ],
+      "redFlags": [
+        "仅做中低速电信光芯片却按 AI 高速光芯片估值",
+        "外延片全部外购导致良率与交期不可控"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-lco-optical-chip-50",
+      "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "lco-optical-chip",
+      "sourceName": "Semiconductor Digest",
+      "sourceType": "RSS",
+      "sourceUrl": "https://semiconductor-digest.com/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "Semiconductor Digest",
+          "url": "https://semiconductor-digest.com/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics"
+        }
+      ],
+      "summary": "Sivers' 100 mW lasers are available in both bare die and chip-on-submount (CoS) formats, providing flexibility to support different customer integration requirements.",
+      "title": "Sivers Semiconductors Announces $5.8M Initial InP Laser Purchase Order from WT Microelectronics",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源 × 副官核验",
+      "date": "2026-12-20",
+      "id": "sig-20261220-lco-16t",
+      "impact": "高功率 CW DFB 激光器、硅光 PIC 芯片及保偏 FAU 阵列成为光互联确定性最高的紧缺环节。",
+      "legacy": true,
+      "nodeId": "lco-optical-chip",
+      "sourceName": "中时新闻网 / 产业链追踪",
+      "sourceType": "RSS",
+      "sourceUrl": "https://www.chinatimes.com/realtimenews/20261220000020-260410",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-20",
+          "name": "中时新闻网 / 产业链追踪",
+          "url": "https://www.chinatimes.com/realtimenews/20261220000020-260410"
+        }
+      ],
+      "summary": "供应链追踪指出，1.6T 光模块步入规模放量前夜，上游 InP EML 激光器芯片预计至 2027 年仍存在 15%–20% 供需缺口，倒逼云厂商加速采用「大功率 CW 光源 + 硅光调制器」路径。",
+      "title": "1.6T 光模块需求爆发叠加 EML 缺口 15%–20%，加速「CW + 硅光」渗透",
+      "trackId": "liquid-cooling-optics",
+      "type": "技术突破"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-19",
+      "id": "sig-20261119-lco-optical-chip-sec",
+      "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "lco-optical-chip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/820318/000119312526467737/d867801d8k.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-19",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526467737/d867801d8k.htm"
+        }
+      ],
+      "summary": "Coherent 于 2026-11-19 向美国 SEC 提交 8-K 文件，类型：回购。",
+      "title": "Coherent（COHR）：Coherent 董事会批准股票回购授权（最高约 20 亿美元）",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-04",
+      "id": "sig-20261104-lco-optical-chip-sec-2",
+      "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "lco-optical-chip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/820318/000119312526447200/d176836d8k.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-04",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526447200/d176836d8k.htm"
+        }
+      ],
+      "summary": "Coherent 于 2026-11-04 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Coherent（COHR）：Coherent 2027 年第一季度业绩快报 · Coherent Corp.",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-04",
+      "id": "sig-20261104-lco-optical-chip-sec",
+      "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "lco-optical-chip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000023/iivi-20260930.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-04",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000023/iivi-20260930.htm"
+        }
+      ],
+      "summary": "Coherent 于 2026-11-04 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Coherent（COHR）：Coherent 季度财报 10-Q（截至 2026-09-30）",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-03",
+      "id": "sig-20261103-lco-optical-chip-sec",
+      "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "lco-optical-chip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026069615/lite-20260926.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-03",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026069615/lite-20260926.htm"
+        }
+      ],
+      "summary": "Lumentum 于 2026-11-03 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Lumentum（LITE）：Lumentum 季度财报 10-Q（截至 2026-09-26）",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-02",
+      "id": "sig-20261102-lco-optical-chip-sec-2",
+      "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "lco-optical-chip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026068655/lite-20261102.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-02",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026068655/lite-20261102.htm"
+        }
+      ],
+      "summary": "Lumentum 于 2026-11-02 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Lumentum（LITE）：Lumentum 2027 年第一季度业绩快报 · LUMENTUM ANNOUNCES FIRST QUARTER OF FISCAL YEAR 2027 FINANCIAL RESULTS",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-02",
+      "id": "sig-20261102-lco-optical-chip-sec",
+      "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "lco-optical-chip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1633978/000119312526442758/d163169d8k.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-02",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1633978/000119312526442758/d163169d8k.htm"
+        }
+      ],
+      "summary": "Lumentum 于 2026-11-02 向美国 SEC 提交 8-K 文件，类型：重大协议。",
+      "title": "Lumentum（LITE）：Lumentum 签订重大协议：优先股发行承销协议",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-17",
+      "id": "sig-20260817-lco-optical-chip-sec",
+      "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "lco-optical-chip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026057358/lite-20260627.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-17",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026057358/lite-20260627.htm"
+        }
+      ],
+      "summary": "Lumentum 于 2026-08-17 向美国 SEC 提交 10-K 文件，类型：年报。",
+      "title": "Lumentum（LITE）：Lumentum 年度财报 10-K（截至 2026-06-27）",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-14",
+      "id": "sig-20260814-lco-optical-chip-sec",
+      "impact": "自动关联至「高速光芯片（EML / CW / DFB / 硅光调制器）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "lco-optical-chip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-14",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm"
+        }
+      ],
+      "summary": "Coherent 于 2026-08-14 向美国 SEC 提交 10-K 文件，类型：年报。",
+      "title": "Coherent（COHR）：Coherent 年度财报 10-K（截至 2026-06-30）",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "liquid-cooling-optics",
+  "trackName": "数据中心液冷与高速光互联"
+}

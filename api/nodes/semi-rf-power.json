@@ -1,0 +1,76 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "英杰电气（布局射频）",
+        "北方华创（自研）"
+      ],
+      "domesticPrivate": [
+        "恒运昌",
+        "傲图/北广科技（射频）",
+        "川仪/半导体级射频电源与匹配器新锐团队"
+      ],
+      "overseas": [
+        "MKS Instruments（ENI）",
+        "Advanced Energy（AE）",
+        "Comet",
+        "DAIHEN（大阪变压器）"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "深度卡脖子",
+    "downstreamIds": [
+      "semi-etch",
+      "semi-deposition"
+    ],
+    "enName": "RF Power Generators & Impedance Matchers",
+    "id": "semi-rf-power",
+    "lastUpdated": "2026-12-24",
+    "layer": "upstream",
+    "localizationDetail": "半导体级射频电源长期由美国 MKS 与 AE 双巨头垄断全球七成以上市场，是刻蚀与薄膜设备最敏感的卡脖子子系统之一；近年来国内头部创业企业已率先在主流国产刻蚀/PECVD 机台上实现批量验证出货，正迈向多频脉冲高端型号替代。",
+    "name": "射频电源与自动匹配器（RF Generator / Matcher）",
+    "oneLiner": "刻蚀与 PECVD/PVD 腔体激发并精准控制等离子体能量的「心脏」，单台先进刻蚀机需配多台高功率脉冲射频电源。",
+    "physicsBottleneck": "等离子体负载阻抗在微秒级刻蚀脉冲切换中剧烈跳变，射频电源必须在千瓦至数万瓦高功率下实现毫秒甚至微秒级自动频率调谐（AFT）与阻抗匹配、瞬间抑制腔室电弧（Arcing）而不损伤昂贵晶圆，且长期输出功率稳定度需达到千分之几量级。",
+    "recentSignals": [],
+    "subSegments": [
+      "13.56MHz / 2MHz / 40MHz / 60MHz 射频发生器",
+      "高速多级脉冲射频电源（先进刻蚀刚需）",
+      "毫秒级自动阻抗匹配器（RF Matcher）",
+      "射频传感器与固态功率放大模块"
+    ],
+    "techBarrier": "极高",
+    "techRoutes": [
+      {
+        "advantage": "成熟可靠，覆盖绝大多数主流成熟与先进制程刻蚀/薄膜机台",
+        "bottleneck": "机械电容响应速度受限于毫秒级，应对超快脉冲刻蚀存在极限",
+        "maturity": "主流紧缺",
+        "name": "固态 LDMOS 射频发生器 + 机械真空电容匹配器",
+        "principle": "采用高耐压固态射频功率管合成高频能量，通过步进电机驱动真空可变电容匹配阻抗"
+      },
+      {
+        "advantage": "精准调控高深宽比（HARC）刻蚀离子能量分布，大幅减少微槽扭曲与充电损伤",
+        "bottleneck": "核心高频大功率射频管、实时阻抗采样与复杂控制算法壁垒极高",
+        "maturity": "先进节点攻坚",
+        "name": "全固态电子匹配 + 多级超快脉冲射频电源",
+        "principle": "引入电子开关电容阵列与敏捷变频（AFT）算法实现微秒级无机械磨损阻抗匹配"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "黄金切入",
+    "vcThesis": {
+      "focusAngle": "单机价值量高、海外绝对垄断、整机厂替代意愿极强——是半导体上游零部件中确定性最高的早期 VC 黄金赛道之一。",
+      "keyMetrics": [
+        "多级脉冲响应速度、电弧抑制反应时间（微秒级）与满载功率稳定性",
+        "与国内头部前道刻蚀/薄膜整机厂的机台联合验证及正片量产装机台数",
+        "核心功率器件与高压真空电容等二级零部件的自主可控度"
+      ],
+      "redFlags": [
+        "拿光伏/工业感应加热电源冒充半导体前道高频脉冲射频电源",
+        "缺少等离子体负载实测台架验证、只能接纯阻性假负载测试"
+      ]
+    }
+  },
+  "signals": [],
+  "trackId": "semi-equipment-parts",
+  "trackName": "半导体关键设备与核心零部件"
+}

@@ -1,0 +1,85 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "新宙邦",
+        "巨化股份",
+        "永和股份",
+        "东阳光",
+        "润禾材料"
+      ],
+      "domesticPrivate": [
+        "诺亚氟化工",
+        "国产低 GWP 环保氟化液与合成绝缘冷却液新锐企业"
+      ],
+      "overseas": [
+        "3M（退出中）",
+        "索尔维（Syensqo）",
+        "科慕（Chemours）",
+        "AGC",
+        "嘉实多（Castrol）"
+      ]
+    },
+    "crossLinks": [
+      {
+        "nodeId": "ssm-special-polymer",
+        "reason": "均依托含氟精细化工合成与超纯精馏提纯工艺",
+        "trackId": "solid-state-materials"
+      }
+    ],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "lco-immersion",
+      "lco-coldplate"
+    ],
+    "enName": "Dielectric Coolants & Fluorinated Liquids",
+    "id": "lco-coolant",
+    "lastUpdated": "2026-12-24",
+    "layer": "upstream",
+    "localizationDetail": "随着 3M 逐步退出 PFAS 业务，国内含氟化工龙头与新锐企业迎来历史性替代窗口；冷板工质已基本自主，但两相浸没用高端低 GWP 氟化液仍处于加速验证与放量期。",
+    "name": "冷却工质与电子氟化液",
+    "oneLiner": "浸没式与冷板式液冷循环的「血液」，核心要求是高导热、极佳绝缘性、低粘度及环保合规（低 GWP / 非 PFAS）。",
+    "physicsBottleneck": "电子级氟化液需在沸点精准控制（相变浸没通常要求 45–60℃）、极低介电常数、高击穿电压、与 PCB/光模块材料长期化学相容性之间取得平衡；叠加 3M 宣布退出 PFAS 氟化液业务，全球面临巨大的环保低 GWP 替代缺口。",
+    "recentSignals": [],
+    "subSegments": [
+      "氢氟醚（HFE）与全氟聚醚（PFPE）",
+      "全氟烯烃环保型氟化液",
+      "合成碳氢/硅油绝缘冷却液",
+      "冷板用去离子水/丙二醇防腐蚀配方"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "成本远低于氟化液，无 PFAS 环保风险，适合大规模单相浸没",
+        "bottleneck": "粘度较高导致泵送功耗增加，存在一定闪点/消防认证要求",
+        "maturity": "商业化推广",
+        "name": "单相合成碳氢 / 酯类冷却液",
+        "principle": "通过精制合成烃类液体循环带走热量，不发生相变"
+      },
+      {
+        "advantage": "不可燃、极低粘度、支持高换热效率的两相浸没液冷",
+        "bottleneck": "合成路线长、副产物提纯难，单价仍高昂",
+        "maturity": "加速替代",
+        "name": "环保型低 GWP 电子氟化液",
+        "principle": "通过分子结构改性引入不饱和键或醚键，在保持不可燃与低沸点同时大幅缩短大气寿命"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "黄金切入",
+    "vcThesis": {
+      "focusAngle": "3M 退出留下的真空是典型的材料替代大机会，重点看有原创低 GWP 分子设计且已通过头部服务器/数据中心材料相容性测试的团队。",
+      "keyMetrics": [
+        "沸点分布纯度、介电强度与长期高温老化酸值变化",
+        "与服务器 PCB、光模块及密封件的 1000 小时材料相容性测试",
+        "环保法规合规性（GWP 值与 PFAS 规避路径）"
+      ],
+      "redFlags": [
+        "直接复刻即将被欧美禁用的高 GWP 传统全氟化合物",
+        "缺乏精馏提纯能力、杂质导致设备腐蚀风险"
+      ]
+    }
+  },
+  "signals": [],
+  "trackId": "liquid-cooling-optics",
+  "trackName": "数据中心液冷与高速光互联"
+}

@@ -1,0 +1,181 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "兆威机电",
+        "鸣志电器（核心件）",
+        "雷赛智能"
+      ],
+      "domesticPrivate": [
+        "因时机器人",
+        "灵心巧手",
+        "傲意科技",
+        "帕西尼感知",
+        "强脑科技",
+        "灵巧智能"
+      ],
+      "overseas": [
+        "Shadow Robot",
+        "Tesla（22-DoF 灵巧手）",
+        "Schunk（雄克）",
+        "Clone Robotics"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "emb-humanoid"
+    ],
+    "enName": "Anthropomorphic Dexterous Hands",
+    "id": "emb-dexterous-hand",
+    "lastUpdated": "2026-12-24",
+    "layer": "midstream",
+    "localizationDetail": "中国企业在灵巧手商业化出货量与性价比迭代速度上已走在全球最前列（如因时等已实现万台级交付），当前竞争焦点正快速转向「高自由度耐用性 + 触觉闭环抓取」。",
+    "name": "仿人灵巧手（Dexterous Hand）",
+    "oneLiner": "具身智能完成「最后一厘米」精细操作的核心末端执行器，正从 6 自由度向 16–22 自由度全驱/欠驱高灵巧演进。",
+    "physicsBottleneck": "人手在极小掌骨空间内集成了 20+ 自由度与数万个触觉感受器。工程上同时追求「高自由度、足够抓握力（单指 10N+）、高响应速度、手掌级轻量尺寸、数百万次折弯不断裂的耐久度、以及万元级以下成本」，构成极难解的多目标物理约束。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-emb-dexterous-hand-322",
+        "impact": "自动关联至「仿人灵巧手（Dexterous Hand）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Hugging Face Daily Papers",
+        "sourceType": "RSS",
+        "sourceUrl": "https://huggingface.co/papers/2612.40532",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "Hugging Face Daily Papers",
+            "url": "https://huggingface.co/papers/2612.40532"
+          }
+        ],
+        "summary": "论文摘要：We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands.",
+        "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源 × 副官核验",
+        "date": "2026-12-19",
+        "id": "sig-20261219-emb-hand",
+        "impact": "倒逼上游微型丝杠、空心杯电机、六维力传感器及视触觉电子皮肤加速工程降本与耐久验证。",
+        "legacy": true,
+        "sourceName": "行业研究 / ITBear",
+        "sourceType": "RSS",
+        "sourceUrl": "https://m.itbear.com.cn/html/2026-12/1638558.html",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-19",
+            "name": "行业研究 / ITBear",
+            "url": "https://m.itbear.com.cn/html/2026-12/1638558.html"
+          }
+        ],
+        "summary": "2026 年底行业跟踪显示，具身智能竞争已从舞台运动演示全面转向工厂与商业场景实操，具备百万次耐用度与指尖触觉/力控闭环的灵巧手成为量产卡点。",
+        "title": "人形机器人转向真实场景验证，高自由度灵巧手与力觉感知成核心焦点",
+        "type": "技术突破"
+      }
+    ],
+    "subSegments": [
+      "连杆驱动灵巧手",
+      "腱绳（肌腱）驱动高自由度灵巧手",
+      "直驱微型伺服电缸灵巧手",
+      "指尖视触觉/阵列触觉集成"
+    ],
+    "techBarrier": "极高",
+    "techRoutes": [
+      {
+        "advantage": "抓握力大、定位精准、结构紧凑可靠，最早实现规模出货",
+        "bottleneck": "受手掌空间限制，主动自由度通常在 6–12 个，侧摆与精细灵巧度受限",
+        "maturity": "规模量产",
+        "name": "微型伺服电缸 + 连杆驱动",
+        "principle": "在手掌内集成微型空心杯电机+丝杠电缸，通过刚性连杆驱动手指屈伸"
+      },
+      {
+        "advantage": "手部极轻、容易做出 16–22 个类人高自由度与柔顺包络抓取",
+        "bottleneck": "腱绳长期受力蠕变松弛、摩擦非线性建模难、装配维护复杂",
+        "maturity": "快速迭代",
+        "name": "腱绳（肌腱）驱动方案",
+        "principle": "将执行电机外置至前臂，通过高强特种纤维/钢丝腱绳牵引手指多关节"
+      },
+      {
+        "advantage": "控制直接、无腱绳蠕变问题，可实现高自由度全驱",
+        "bottleneck": "超微型齿轮箱与散热工艺极难，单只成本高昂",
+        "maturity": "前沿导入",
+        "name": "微型直驱 / 齿轮箱内置方案",
+        "principle": "将超微型电机与行星/谐波齿轮箱直接嵌入指节内部"
+      }
+    ],
+    "upstreamIds": [
+      "emb-motor",
+      "emb-screw",
+      "emb-force-sensor",
+      "emb-tactile-skin"
+    ],
+    "vcOpportunity": "黄金切入",
+    "vcThesis": {
+      "focusAngle": "灵巧手是独立于人形本体形态的通用增量市场（既可配人形也可配传统工业/协作臂），重点投「耐用度过关 + 触觉力控闭环 + 成本可控」的头部新锐。",
+      "keyMetrics": [
+        "满载抓握疲劳寿命（能否稳定过百万次循环不松弛/不断裂）",
+        "手掌级重量、最大指尖力与 BOM 降本曲线",
+        "真实付费客户复购与跨本体（机械臂/人形）通用适配能力"
+      ],
+      "redFlags": [
+        "演示视频靠遥操作摆拍、连续抓握几百次即出现腱绳松弛或过热",
+        "缺乏上游微电缸/触觉传感自研能力"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-emb-dexterous-hand-322",
+      "impact": "自动关联至「仿人灵巧手（Dexterous Hand）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "emb-dexterous-hand",
+      "sourceName": "Hugging Face Daily Papers",
+      "sourceType": "RSS",
+      "sourceUrl": "https://huggingface.co/papers/2612.40532",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers/2612.40532"
+        }
+      ],
+      "summary": "论文摘要：We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands.",
+      "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源 × 副官核验",
+      "date": "2026-12-19",
+      "id": "sig-20261219-emb-hand",
+      "impact": "倒逼上游微型丝杠、空心杯电机、六维力传感器及视触觉电子皮肤加速工程降本与耐久验证。",
+      "legacy": true,
+      "nodeId": "emb-dexterous-hand",
+      "sourceName": "行业研究 / ITBear",
+      "sourceType": "RSS",
+      "sourceUrl": "https://m.itbear.com.cn/html/2026-12/1638558.html",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-19",
+          "name": "行业研究 / ITBear",
+          "url": "https://m.itbear.com.cn/html/2026-12/1638558.html"
+        }
+      ],
+      "summary": "2026 年底行业跟踪显示，具身智能竞争已从舞台运动演示全面转向工厂与商业场景实操，具备百万次耐用度与指尖触觉/力控闭环的灵巧手成为量产卡点。",
+      "title": "人形机器人转向真实场景验证，高自由度灵巧手与力觉感知成核心焦点",
+      "trackId": "embodied-ai-robotics",
+      "type": "技术突破"
+    }
+  ],
+  "trackId": "embodied-ai-robotics",
+  "trackName": "具身智能 / 人形机器人"
+}

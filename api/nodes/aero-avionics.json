@@ -1,0 +1,87 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "中航机载",
+        "航天电子",
+        "智明达",
+        "晨曦航空",
+        "航天电器",
+        "理工导航",
+        "星网宇达",
+        "天奥电子",
+        "新光光电"
+      ],
+      "domesticPrivate": [],
+      "overseas": [
+        "霍尼韦尔（Honeywell）",
+        "柯林斯宇航（Collins Aerospace）",
+        "赛峰（Safran）"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "aero-satellite",
+      "aero-rocket",
+      "aero-drone",
+      "aero-airframe"
+    ],
+    "enName": "Avionics, Inertial Navigation & Spaceborne Electronics",
+    "id": "aero-avionics",
+    "lastUpdated": "2026-12-25",
+    "layer": "upstream",
+    "localizationDetail": "国内机载计算机、惯性导航与宇航连接器已形成多家上市供应商，低轨星座批产推动宇航级电子向低成本、高可靠方向演进；高端惯性器件与抗辐照核心芯片仍有提升空间。",
+    "name": "航电、惯性导航与星载电子",
+    "oneLiner": "飞机、火箭与卫星上的飞行控制、惯性导航、机载计算与星载电子模块，以及宇航级连接器和高可靠电子元器件。",
+    "physicsBottleneck": "宇航与航空电子需在振动、温度循环与辐射环境下长期可靠工作，惯性器件的零偏稳定性、抗辐照设计与高可靠封装筛选决定系统精度与寿命。",
+    "recentSignals": [],
+    "subSegments": [
+      "惯性导航与组合导航",
+      "机载嵌入式计算机与显控",
+      "星载电子与宇航级芯片",
+      "宇航级连接器与高可靠元器件"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "精度高、寿命长、无运动部件",
+        "bottleneck": "高精度器件成本高、体积较大",
+        "maturity": "成熟量产",
+        "name": "激光 / 光纤陀螺惯导",
+        "principle": "利用萨格纳克效应测量角速度"
+      },
+      {
+        "advantage": "体积小、成本低、易批量",
+        "bottleneck": "长期稳定性与温漂控制难度大",
+        "maturity": "快速放量",
+        "name": "MEMS 惯性器件",
+        "principle": "微机电结构检测角速度与加速度"
+      },
+      {
+        "advantage": "适配低轨星座批产的成本要求",
+        "bottleneck": "商用器件筛选与在轨验证周期长",
+        "maturity": "加速导入",
+        "name": "抗辐照星载电子",
+        "principle": "通过工艺加固与系统级容错提升空间辐射耐受性"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "黄金切入",
+    "vcThesis": {
+      "focusAngle": "关注低轨星座批产所需的低成本星载电子、MEMS 惯导与宇航级元器件。",
+      "keyMetrics": [
+        "惯性器件零偏稳定性与温度漂移",
+        "抗辐照与环境试验通过记录",
+        "星座或主机厂批产配套订单"
+      ],
+      "redFlags": [
+        "仅有地面演示、缺乏环境适应性验证",
+        "核心敏感器件完全外购"
+      ]
+    }
+  },
+  "signals": [],
+  "trackId": "aerospace-commercial",
+  "trackName": "商业航天与航空装备"
+}

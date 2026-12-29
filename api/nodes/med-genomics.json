@@ -1,0 +1,81 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "华大智造",
+        "华大基因",
+        "贝瑞基因"
+      ],
+      "domesticPrivate": [],
+      "overseas": [
+        "因美纳（Illumina）",
+        "赛默飞世尔（Thermo Fisher）",
+        "牛津纳米孔（Oxford Nanopore）"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "med-clinical-hospital"
+    ],
+    "enName": "Genomic Sequencing & Multi-Omics",
+    "id": "med-genomics",
+    "lastUpdated": "2026-12-25",
+    "layer": "downstream",
+    "localizationDetail": "国产基因测序仪已实现临床级产品上市并拓展海外市场，基因检测服务覆盖产前、肿瘤等领域；高端测序平台与海外市场准入仍在竞争。",
+    "name": "基因测序与多组学",
+    "oneLiner": "基因测序仪、测序试剂与基因检测服务，以及多组学数据分析，应用于无创产前检测、肿瘤基因检测与科研。",
+    "physicsBottleneck": "测序仪的核心在于生化反应、光学检测与流体控制的协同，测序准确性与通量决定临床应用；检测服务依赖样本质量、解读数据库与临床认可。",
+    "recentSignals": [],
+    "subSegments": [
+      "基因测序仪与试剂",
+      "无创产前与生殖遗传检测",
+      "肿瘤基因检测",
+      "多组学数据分析"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "通量高、成本低",
+        "bottleneck": "短读长对复杂结构解析有限",
+        "maturity": "规模量产",
+        "name": "高通量短读长测序",
+        "principle": "边合成边测序实现大规模并行读取"
+      },
+      {
+        "advantage": "适合结构变异与全长转录本",
+        "bottleneck": "准确率与成本仍在优化",
+        "maturity": "快速导入",
+        "name": "单分子长读长测序",
+        "principle": "直接读取单分子长片段序列"
+      },
+      {
+        "advantage": "贴近临床需求",
+        "bottleneck": "支付与合规要求高",
+        "maturity": "成熟量产",
+        "name": "基因检测服务",
+        "principle": "结合测序与生物信息分析提供临床报告"
+      }
+    ],
+    "upstreamIds": [
+      "med-reagents",
+      "med-ivd"
+    ],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "关注测序工具国产化与多组学临床应用。",
+      "keyMetrics": [
+        "测序仪装机与试剂消耗",
+        "检测服务的临床渠道",
+        "海外注册与合规"
+      ],
+      "redFlags": [
+        "依赖单一检测项目收入",
+        "数据合规风险"
+      ]
+    }
+  },
+  "signals": [],
+  "trackId": "medtech-biotech",
+  "trackName": "高端医疗器械与生物制造"
+}

@@ -1,0 +1,85 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "拓普集团",
+        "三花智控",
+        "绿的谐波",
+        "步科股份",
+        "鸣志电器",
+        "雷赛智能"
+      ],
+      "domesticPrivate": [
+        "钛虎机器人",
+        "因时机器人（微缸）",
+        "高擎机电",
+        "灵足时代",
+        "本末科技（直驱）"
+      ],
+      "overseas": [
+        "Tesla（自研执行器）",
+        "Maxon",
+        "TQ-RoboDrive"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "基本自主",
+    "downstreamIds": [
+      "emb-humanoid"
+    ],
+    "enName": "Integrated Rotary & Linear Actuators",
+    "id": "emb-actuator",
+    "lastUpdated": "2026-12-24",
+    "layer": "midstream",
+    "localizationDetail": "中国凭借庞大的新能源汽车电驱与精密制造供应链，在一体化关节执行器的快速打样、机电集成与降本能力上已处于全球领先位置，汽车 Tier1 巨头正加速大举切入。",
+    "name": "一体化关节执行器（旋转 / 线性模组）",
+    "oneLiner": "将电机、减速器/丝杠、编码器、驱动器与力传感高度集成为标准关节总成，占人形机器人硬件 BOM 成本一半以上。",
+    "physicsBottleneck": "一体化关节的核心难题不是简单把零件拧在一起，而是在极致紧凑的体积与重量限制下，完成机电热磁一体化仿真、解决大电流驱动板紧贴发热电机带来的温升失效、以及实现数十万次动态冲击后的密封防漏油与一致性品控。",
+    "recentSignals": [],
+    "subSegments": [
+      "谐波/行星旋转一体化关节",
+      "行星滚柱丝杠线性推杆模组",
+      "紧凑型双编码器与高密驱动器",
+      "关节热管理与轻量化结构件"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "结构紧凑、运动范围大、控制建模相对简单",
+        "bottleneck": "下肢承重关节需极高瞬态扭矩，对电机与减速器抗冲击要求苛刻",
+        "maturity": "规模量产",
+        "name": "全旋转关节方案（QDD 行星 / 谐波）",
+        "principle": "全身关节均采用电机+减速器直接驱动旋转"
+      },
+      {
+        "advantage": "模拟人体肌肉直线发力，断电自锁与大推力承重效率更优",
+        "bottleneck": "丝杠成本高、连杆机构空间布局与动力学解算更复杂",
+        "maturity": "快速导入",
+        "name": "旋转 + 线性混合方案（仿生肌腱推杆）",
+        "principle": "上肢与髋部旋转用谐波，膝/踝等大推力关节采用行星滚柱丝杠线性推杆"
+      }
+    ],
+    "upstreamIds": [
+      "emb-reducer",
+      "emb-screw",
+      "emb-motor",
+      "emb-lightweight-materials"
+    ],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "大关节总成正在快速成为汽车 Tier1 巨头（三花/拓普等）的规模战场，早期 VC 应避开纯总成组装，聚焦上游核心零部件或「微型特种执行器」。",
+      "keyMetrics": [
+        "核心零部件（电机/减速器/驱动算法）自研比例与毛利率",
+        "连续动态冲击与高低温老化测试通过率",
+        "能否实现标准化模块化平台出货（而非纯跟着本体厂做非标定制）"
+      ],
+      "redFlags": [
+        "上游电机减速器全外购组装、毛利被汽车 Tier1 巨头碾压",
+        "单一本体客户绑定且无核心控制/传感壁垒"
+      ]
+    }
+  },
+  "signals": [],
+  "trackId": "embodied-ai-robotics",
+  "trackName": "具身智能 / 人形机器人"
+}

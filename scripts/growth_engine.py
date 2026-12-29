@@ -15,8 +15,14 @@ from __future__ import annotations
 import datetime as dt
 import json
 import re
+import sys
 from pathlib import Path
 from zoneinfo import ZoneInfo
+
+_SCRIPTS = Path(__file__).resolve().parent
+if str(_SCRIPTS) not in sys.path:
+    sys.path.insert(0, str(_SCRIPTS))
+import signal_rules as sr  # noqa: E402
 
 SHANGHAI = ZoneInfo("Asia/Shanghai")
 NEW_DAYS = 14
@@ -373,6 +379,7 @@ def filing_signals(feeds: dict, code_node: dict, node_track: dict, tracks: dict)
             "sourceName": "巨潮资讯 CNINFO",
             "sourceUrl": url,
             "sourceType": "巨潮PDF",
+            "event_type": ev,
             "impact": f"自动关联至「{node_name[nid]}」节点，供产业链跟踪参考；事实以公告原文为准。",
             "contributor": "通事情报源（零消耗自动映射）",
         })
@@ -399,6 +406,7 @@ def filing_signals(feeds: dict, code_node: dict, node_track: dict, tracks: dict)
             "sourceName": "SEC EDGAR",
             "sourceUrl": url,
             "sourceType": "SEC",
+            "event_type": ev,
             "impact": f"自动关联至「{node_name[nid]}」节点，供产业链跟踪参考；事实以原文为准。",
             "contributor": "通事情报源（零消耗自动映射）",
         })
@@ -408,6 +416,8 @@ def filing_signals(feeds: dict, code_node: dict, node_track: dict, tracks: dict)
 def merge_filing_signals(atlas: Path, tracks: dict, manifest: dict, sigs: list[dict]) -> dict:
     updates_path = atlas / "data" / "updates.json"
     updates = load_json(updates_path)
+    kw_path = atlas / "data" / "node_keywords.json"
+    kw_index = sr.load_keyword_index(load_json(kw_path)) if kw_path.exists() else {"nodes": {}, "companies": []}
     existing_urls = {norm_url(s.get("sourceUrl", "")) for s in updates.get("signals", [])}
     existing_ids = {s.get("id") for s in updates.get("signals", [])}
     added = {"巨潮PDF": 0, "SEC": 0}
@@ -416,6 +426,20 @@ def merge_filing_signals(atlas: Path, tracks: dict, manifest: dict, sigs: list[d
         key = norm_url(s["sourceUrl"])
         if key in existing_urls:
             continue
+        admit = sr.admit_new_signal(s, kw_index)
+        if not admit["ok"]:
+            continue
+        merge_target = sr.find_merge_target(s, updates.get("signals", []))
+        if merge_target is not None:
+            sr.merge_into_existing(merge_target, s)
+            node = next(n for n in tracks[s["trackId"]]["nodes"] if n["id"] == s["nodeId"])
+            node.setdefault("recentSignals", [])
+            node_target = sr.find_merge_target(s, node["recentSignals"])
+            if node_target is not None:
+                sr.merge_into_existing(node_target, s)
+            dirty_tracks.add(s["trackId"])
+            existing_urls.add(key)
+            continue
         base = f"sig-{s['date'].replace('-', '')}-{s['nodeId']}-{'cninfo' if s['sourceType'] == '巨潮PDF' else 'sec'}"
         sid = base
         k = 1
@@ -423,6 +447,10 @@ def merge_filing_signals(atlas: Path, tracks: dict, manifest: dict, sigs: list[d
             k += 1
             sid = f"{base}-{k}"
         entry = dict(s, id=sid)
+        entry["signal_type"] = admit["signal_type"]
+        entry["legacy"] = False
+        entry["type"] = sr.SIGNAL_TYPE_TO_LEGACY_TYPE.get(admit["signal_type"], entry.get("type") or "代表公司动态")
+        sr.ensure_sources(entry)
         updates["signals"].append(entry)
         existing_urls.add(key)
         existing_ids.add(sid)
@@ -433,7 +461,7 @@ def merge_filing_signals(atlas: Path, tracks: dict, manifest: dict, sigs: list[d
             node["recentSignals"].sort(key=lambda x: x.get("date", ""), reverse=True)
         dirty_tracks.add(s["trackId"])
         added[s["sourceType"]] += 1
-    if added["巨潮PDF"] or added["SEC"]:
+    if added["巨潮PDF"] or added["SEC"] or dirty_tracks:
         updates["signals"].sort(key=lambda x: x.get("date", ""), reverse=True)
         dump_json(updates_path, updates)
         for item in manifest["tracks"]:

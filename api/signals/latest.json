@@ -1,0 +1,1164 @@
+{
+  "count": 50,
+  "generated_at": "2026-12-29",
+  "limit": 50,
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-29",
+      "id": "sig-20261229-emb-humanoid-379",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "emb-humanoid",
+      "signal_type": "mass_production_or_design_win",
+      "sourceName": "钛媒体",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tmtpost.com/8256328.html",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-29",
+          "name": "钛媒体",
+          "url": "https://tmtpost.com/8256328.html"
+        }
+      ],
+      "summary": "人形机器人这场竞争，哪家整机企业能笑到最后还不好说，做关节的倒是先成了赢家。",
+      "title": "人形机器人量产前夜，关节模组正在迎来一场变化",
+      "trackId": "embodied-ai-robotics",
+      "type": "量产进展"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-29",
+      "id": "sig-20261229-ai-power-vrm-369",
+      "impact": "自动关联至「AI 服务器电源与板级供电（PSU / VRM）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-power-vrm",
+      "sourceName": "EE Times",
+      "sourceType": "RSS",
+      "sourceUrl": "https://eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-29",
+          "name": "EE Times",
+          "url": "https://eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india"
+        }
+      ],
+      "summary": "MacDermid Alpha’s Bengaluru applications lab and localization plans aim to serve demand from EVs, data centers, and renewable energy.",
+      "title": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-29",
+      "id": "sig-20261229-ai-hbm-370",
+      "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-hbm",
+      "sourceName": "Semiconductor Engineering",
+      "sourceType": "RSS",
+      "sourceUrl": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-29",
+          "name": "Semiconductor Engineering",
+          "url": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu"
+        }
+      ],
+      "summary": "A new technical paper titled “VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality” was published by researchers at Seoul National University.",
+      "title": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-29",
+      "id": "sig-20261229-ai-gpu-asic-372",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "XDA Developers",
+      "sourceType": "RSS",
+      "sourceUrl": "https://xda-developers.com/tamed-amd-ryzen-pc-with-this-command-line-tool-no-longer-sounds-like-jet-engine",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-29",
+          "name": "XDA Developers",
+          "url": "https://xda-developers.com/tamed-amd-ryzen-pc-with-this-command-line-tool-no-longer-sounds-like-jet-engine"
+        }
+      ],
+      "summary": "AMD Ryzen AI Max chips are very powerful, but that can come at the cost of power consumption and noise.",
+      "title": "I tamed my AMD Ryzen PC with this command-line tool, and it no longer sounds like a jet engine",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-29",
+      "id": "sig-20261229-ai-gpu-asic-371",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "Tom's Hardware",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-29",
+          "name": "Tom's Hardware",
+          "url": "https://tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo"
+        }
+      ],
+      "summary": "Nvidia's Middle Eastern supply chain may have been infiltrated by the Kinahan cartel amid claims that a senior employee has been bribed in exchange for the company's AI chips.",
+      "title": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chai…",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-sw-eda-ip-366",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "InfoQ 中文",
+      "sourceType": "RSS",
+      "sourceUrl": "https://infoq.cn/article/E31vw6hU1RLvEwPOGBQP",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "InfoQ 中文",
+          "url": "https://infoq.cn/article/E31vw6hU1RLvEwPOGBQP"
+        }
+      ],
+      "summary": "海量用户设备运行于 Arm 架构，你的软件做好专属优化了吗？",
+      "title": "海量用户设备运行于 Arm 架构，你的软件做好专属优化了吗？",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-sw-cybersecurity-378",
+      "impact": "自动关联至「网络安全与数据安全」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-cybersecurity",
+      "sourceName": "TechCrunch",
+      "sourceType": "RSS",
+      "sourceUrl": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield"
+        }
+      ],
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.",
+      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-sw-cybersecurity-377",
+      "impact": "自动关联至「网络安全与数据安全」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-cybersecurity",
+      "sourceName": "Ars Technica",
+      "sourceType": "RSS",
+      "sourceUrl": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident"
+        }
+      ],
+      "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+      "title": "Big scientific publisher down for five days due to cybersecurity incident",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-sw-cybersecurity-368",
+      "impact": "自动关联至「网络安全与数据安全」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-cybersecurity",
+      "sourceName": "Hacker News 热榜",
+      "sourceType": "RSS",
+      "sourceUrl": "https://it.arizona.edu/incident",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "Hacker News 热榜",
+          "url": "https://it.arizona.edu/incident"
+        }
+      ],
+      "summary": "HN 热榜第 7 位 · 125 分 · 10 条讨论。",
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-sw-cad-cae-355",
+      "impact": "自动关联至「CAD / CAE 研发设计与仿真软件」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-cad-cae",
+      "sourceName": "XDA Developers",
+      "sourceType": "RSS",
+      "sourceUrl": "https://xda-developers.com/cant-use-cad-so-gave-claude-caliper-measurements-printed-what-it-designed",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "XDA Developers",
+          "url": "https://xda-developers.com/cant-use-cad-so-gave-claude-caliper-measurements-printed-what-it-designed"
+        }
+      ],
+      "summary": "Good enough beats perfect for my mother's plants.",
+      "title": "I can't use CAD, so I gave Claude my caliper measurements and printed what it designed",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-sw-ai-foundation-362",
+      "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-ai-foundation",
+      "sourceName": "开源中国 OSChina",
+      "sourceType": "RSS",
+      "sourceUrl": "https://oschina.net/news/504591/surprising-agent-behavior-in-eim1",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "开源中国 OSChina",
+          "url": "https://oschina.net/news/504591/surprising-agent-behavior-in-eim1"
+        }
+      ],
+      "summary": "12 月 17 日，OpenAI 员工让一组 AI agent 去做芯片软件优化。",
+      "title": "OpenAI 复盘 17 个 agent 的意外行为：给彼此起昵称、训练小模型「女儿」、办了场婚礼",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-sw-ai-foundation-361",
+      "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-ai-foundation",
+      "sourceName": "开源中国 OSChina",
+      "sourceType": "RSS",
+      "sourceUrl": "https://oschina.net/news/504594/esr-osai-defense",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "开源中国 OSChina",
+          "url": "https://oschina.net/news/504594/esr-osai-defense"
+        }
+      ],
+      "summary": "写《大教堂与集市》的那位开源软件运动领袖 Eric S. Raymond（下简称 ESR），近日在社交媒体发表长文「击败 Anthropic 的计划 」，正式向阻止开源 AI 的“邪恶势力”宣战。",
+      "title": "《大教堂与集市》作者重新出山：发起“OSAI Defense”组织、声称要击败 Anthropic",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-sw-ai-foundation-353",
+      "impact": "自动关联至「AI 基础模型与开发平台」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-ai-foundation",
+      "sourceName": "开源中国 OSChina",
+      "sourceType": "RSS",
+      "sourceUrl": "https://oschina.net/news/504566",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "开源中国 OSChina",
+          "url": "https://oschina.net/news/504566"
+        }
+      ],
+      "summary": "Release Notes 【本地版（Desk 桌面端）】 1、【优化】客户端更新检测调整：改为请求 GitHub Release Atom Feed 检测版本。",
+      "title": "XXL-AI v2.1.1 发布｜AI应用开发平台",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-semi-vacuum-pump-352",
+      "impact": "自动关联至「半导体干式真空泵与尾气处理（Scrubber）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "semi-vacuum-pump",
+      "signal_type": "policy",
+      "sourceName": "36氪",
+      "sourceType": "RSS",
+      "sourceUrl": "https://36kr.com/newsflashes/4131100060215048",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "36氪",
+          "url": "https://36kr.com/newsflashes/4131100060215048"
+        }
+      ],
+      "summary": "美国总统特朗普当地时间12月27日在社交媒体平台上发文称，自己不会签署《2026年出口管制现代化法案》，理由是“它没有必要，且会严重损害美中关系”。",
+      "title": "特朗普发文称不会签署芯片管制法案，因为它“没有必要”且会严重损害美中关系",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-semi-lithography-375",
+      "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "semi-lithography",
+      "signal_type": "policy",
+      "sourceName": "Tom's Hardware",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1-4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-yields-loom-large",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "Tom's Hardware",
+          "url": "https://tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1-4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-yields-loom-large"
+        }
+      ],
+      "summary": "Huawei could use 6X multipatterning and immersion DUV scanners to develop 1.4nm-class-like nodes without EUV lithography.",
+      "title": "Huawei's patent suggests a sanctions-swerving path to 1.4nm-class chip interconnects without EUV",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-semi-fab-line-376",
+      "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-fab-line",
+      "sourceName": "Tom's Hardware",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tomshardware.com/pc-components/cpus/early-uk-listings-peg-intels-144mb-cache-nova-lake-bfc-cpus-at-usd500-to-usd713-core-ultra-9-4970k-and-core-ultra-7-4870k-hint-at-higher-prices",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "Tom's Hardware",
+          "url": "https://tomshardware.com/pc-components/cpus/early-uk-listings-peg-intels-144mb-cache-nova-lake-bfc-cpus-at-usd500-to-usd713-core-ultra-9-4970k-and-core-ultra-7-4870k-hint-at-higher-prices"
+        }
+      ],
+      "summary": "A British retailer has shared pricing for the new Intel Nova Lake BFC chips, but there are still question marks over accuracy and availability.",
+      "title": "Early UK listings peg Intel's 144MB cache Nova Lake BFC CPUs at $500 to $713",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-med-biopharma-354",
+      "impact": "自动关联至「创新药与生物制品」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "med-biopharma",
+      "sourceName": "36氪",
+      "sourceType": "RSS",
+      "sourceUrl": "https://36kr.com/newsflashes/4131092461364993",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "36氪",
+          "url": "https://36kr.com/newsflashes/4131092461364993"
+        }
+      ],
+      "summary": "康诺亚-B公告，中国国家药品监督管理局已于近日批准司普奇拜单抗（抗IL-4Rα单克隆抗体，商品名：康悦达®，研发代号：CM310）治疗结节性痒疹(PN)的新适应症上市申请。",
+      "title": "康诺亚-B：国家药监局批准司普奇拜单抗用于治疗结节性痒疹的新适应症上市申请",
+      "trackId": "medtech-biotech",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-med-biopharma-351",
+      "impact": "自动关联至「创新药与生物制品」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "med-biopharma",
+      "sourceName": "36氪",
+      "sourceType": "RSS",
+      "sourceUrl": "https://36kr.com/newsflashes/4131115188053769",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "36氪",
+          "url": "https://36kr.com/newsflashes/4131115188053769"
+        }
+      ],
+      "summary": "信达生物港交所公告，依莫芙普-α注射液（重组人血管内皮生长因子受体/人补体受体1融合蛋白）的新药上市申请已获中国国家药品监督管理局药品审评中心受理，用于治疗新生血管（湿性）年龄相关性黄斑变性（“nAMD”）。",
+      "title": "信达生物：依莫芙普-α注射液新药上市申请获国家药监局受理",
+      "trackId": "medtech-biotech",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-emb-humanoid-367",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "emb-humanoid",
+      "sourceName": "36氪",
+      "sourceType": "RSS",
+      "sourceUrl": "https://36kr.com/newsflashes/4131863767934721",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "36氪",
+          "url": "https://36kr.com/newsflashes/4131863767934721"
+        }
+      ],
+      "summary": "秦川机床发布股票交易异常波动公告，公司目前主要从事工业机器人关节减速器相关产品的业务，暂未直接生产销售人形机器人关节产品。",
+      "title": "3天2板秦川机床：暂未直接生产销售人形机器人关节产品",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-emb-humanoid-365",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "emb-humanoid",
+      "sourceName": "36氪",
+      "sourceType": "RSS",
+      "sourceUrl": "https://36kr.com/p/4131369112790528",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "36氪",
+          "url": "https://36kr.com/p/4131369112790528"
+        }
+      ],
+      "summary": "12月28日，茉莉奶白与优必选合作的具身智能机器人茶饮旗舰店正式开业，用户可在现场体验机器人迎宾、点单、表演、互动、制茶等服务。",
+      "title": "优必选联合茉莉奶白，落地全球首家具身智能机器人茶饮旗舰店｜最前线",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-ai-hbm-373",
+      "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "ai-hbm",
+      "signal_type": "mass_production_or_design_win",
+      "sourceName": "Tom's Hardware",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "Tom's Hardware",
+          "url": "https://tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply"
+        }
+      ],
+      "summary": "SK hynix has started mass production of its 8-high 32GB HBM4E memory for AI chips, ahead of Samsung’s reported March target.",
+      "title": "SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target",
+      "trackId": "ai-server-packaging",
+      "type": "量产进展"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-ai-gpu-asic-374",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "Tom's Hardware",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "Tom's Hardware",
+          "url": "https://tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell"
+        }
+      ],
+      "summary": "Epoch AI estimates that HBM accounts for about 58% of the EUV exposures behind Nvidia’s 2026 AI chips.",
+      "title": "Nvidia’s AI chips now use more EUV capacity for memory than for GPU dies, by one estimate",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-ai-gpu-asic-364",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "德国之声中文",
+      "sourceType": "RSS",
+      "sourceUrl": "https://dw.com/zh/涉转运英伟达芯片：megaspeed在新加坡被起诉/a-80306471?maca=chi-rss-chi-all-1127-rdf",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "德国之声中文",
+          "url": "https://dw.com/zh/涉转运英伟达芯片：megaspeed在新加坡被起诉/a-80306471?maca=chi-rss-chi-all-1127-rdf"
+        }
+      ],
+      "summary": "位于新加坡的Megaspeed公司受到指控，非法转运价值超过1.6亿美元的使用英伟达芯片的服务器。",
+      "title": "涉转运英伟达芯片：Megaspeed在新加坡被起诉",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-ai-gpu-asic-360",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "WSJ World News",
+      "sourceType": "RSS",
+      "sourceUrl": "https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "WSJ World News",
+          "url": "https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews"
+        }
+      ],
+      "summary": "Authorities said the company whose executive had an affair with Jensen Huang conspired to illegally transfer nearly $162 million worth of servers.",
+      "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-ai-gpu-asic-359",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "NPR World",
+      "sourceType": "RSS",
+      "sourceUrl": "https://npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "NPR World",
+          "url": "https://npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
+        }
+      ],
+      "summary": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips.",
+      "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-ai-gpu-asic-350",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "Gamers Nexus",
+      "sourceType": "RSS",
+      "sourceUrl": "https://www.youtube.com/watch?v=dq1M4FwWnoA",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "Gamers Nexus",
+          "url": "https://www.youtube.com/watch?v=dq1M4FwWnoA"
+        }
+      ],
+      "summary": "Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY In hardware news this past week, NZXT is back in the headlines for its nightmarish RMA process, NVIDIA is looking at rental GPU prices as it explores reta…",
+      "title": "HW News - NZXT Rips Off RMA Customers, NVIDIA's $5/Hr GPU Rentals, Epic's AI Hypocrisy",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-aero-engine-363",
+      "impact": "自动关联至「航空发动机与燃气轮机」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "aero-engine",
+      "sourceName": "Data Center Dynamics",
+      "sourceType": "RSS",
+      "sourceUrl": "https://datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "Data Center Dynamics",
+          "url": "https://datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility"
+        }
+      ],
+      "summary": "Many hyperscale campuses plan to run on on-site gas turbines for years, presenting a new engineering problem.",
+      "title": "Gas turbines as prime power: what changes when the on-site plant is the utility",
+      "trackId": "aerospace-commercial",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-27",
+      "id": "sig-20261227-sw-os-346",
+      "impact": "自动关联至「操作系统与基础中间件」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-os",
+      "sourceName": "爱范儿",
+      "sourceType": "RSS",
+      "sourceUrl": "https://ifanr.com/1704626",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-27",
+          "name": "爱范儿",
+          "url": "https://ifanr.com/1704626"
+        }
+      ],
+      "summary": "一个操作系统的生长，千千万万人的接力。",
+      "title": "鸿蒙的第一个 1 亿，属于谁？",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-27",
+      "id": "sig-20261227-sw-cad-cae-348",
+      "impact": "自动关联至「CAD / CAE 研发设计与仿真软件」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-cad-cae",
+      "sourceName": "钛媒体",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tmtpost.com/8254397.html",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-27",
+          "name": "钛媒体",
+          "url": "https://tmtpost.com/8254397.html"
+        }
+      ],
+      "summary": "北理智车：世界首创车载电磁弹射系统。",
+      "title": "北理智车：世界首创车载电磁弹射系统的技术和应用 | 钛资本航空航天组",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-27",
+      "id": "sig-20261227-semi-lithography-358",
+      "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-lithography",
+      "sourceName": "Hacker News 热榜",
+      "sourceType": "RSS",
+      "sourceUrl": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-27",
+          "name": "Hacker News 热榜",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+        }
+      ],
+      "summary": "HN 热榜第 5 位 · 343 分 · 270 条讨论。",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-27",
+      "id": "sig-20261227-ai-memory-interface-357",
+      "impact": "自动关联至「内存接口芯片与高速互连芯片（RCD / CXL）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-memory-interface",
+      "sourceName": "Tom's Hardware",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-27",
+          "name": "Tom's Hardware",
+          "url": "https://tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead"
+        }
+      ],
+      "summary": "Not the first in the world, but one of the first platforms from a renowned maker to feature MCIO and MXIO connectors to route 192 PCIe 6.0 lanes.",
+      "title": "Asus server motherboard ditches onboard PCIe slots entirely for copper cables",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-27",
+      "id": "sig-20261227-ai-memory-interface-341",
+      "impact": "自动关联至「内存接口芯片与高速互连芯片（RCD / CXL）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-memory-interface",
+      "sourceName": "XDA Developers",
+      "sourceType": "RSS",
+      "sourceUrl": "https://xda-developers.com/an-empty-pcie-x1-slot-can-add-25gbe-extra-usb-or-another-ssd-and-most-pcs-have-one-sitting-unused",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-27",
+          "name": "XDA Developers",
+          "url": "https://xda-developers.com/an-empty-pcie-x1-slot-can-add-25gbe-extra-usb-or-another-ssd-and-most-pcs-have-one-sitting-unused"
+        }
+      ],
+      "summary": "Your motherboard's vacant PCIe x1 slots are hiding some neat PC upgrades.",
+      "title": "An empty PCIe x1 slot can add 2.5GbE, extra USB, or another SSD, and most PCs have one sitting unused",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-27",
+      "id": "sig-20261227-ai-hbm-349",
+      "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-hbm",
+      "sourceName": "钛媒体",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tmtpost.com/8254393.html",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-27",
+          "name": "钛媒体",
+          "url": "https://tmtpost.com/8254393.html"
+        }
+      ],
+      "summary": "存储芯片盈利的达摩克利斯之剑仍悬于头顶。",
+      "title": "繁荣的HBM市场，难救存储毛利率",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-27",
+      "id": "sig-20261227-ai-gpu-asic-356",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "Tom's Hardware",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-27",
+          "name": "Tom's Hardware",
+          "url": "https://tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers"
+        }
+      ],
+      "summary": "Nvidia to become a frontier AI model company and rent out its AI chips, therefore compete with AWS, OpenAI, and others.",
+      "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-27",
+      "id": "sig-20261227-ai-gpu-asic-345",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "德国之声中文",
+      "sourceType": "RSS",
+      "sourceUrl": "https://dw.com/zh/路透独家：英伟达在华受挫之际，英特尔获得中国ai芯片大额采购承诺/a-80284611?maca=chi-rss-chi-all-1127-rdf",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-27",
+          "name": "德国之声中文",
+          "url": "https://dw.com/zh/路透独家：英伟达在华受挫之际，英特尔获得中国ai芯片大额采购承诺/a-80284611?maca=chi-rss-chi-all-1127-rdf"
+        }
+      ],
+      "summary": "美国芯片巨头英伟达在中国市场接连受挫，竞争对手英特尔迎来新商机。",
+      "title": "路透独家：英伟达在华受挫之际，英特尔获得中国AI芯片大额采购承诺",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-27",
+      "id": "sig-20261227-aero-rocket-340",
+      "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "aero-rocket",
+      "sourceName": "Engadget",
+      "sourceType": "RSS",
+      "sourceUrl": "https://engadget.com/2352646/why-spacex-starship-no-landing-legs",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-27",
+          "name": "Engadget",
+          "url": "https://engadget.com/2352646/why-spacex-starship-no-landing-legs"
+        }
+      ],
+      "summary": "How do you 'catch' a spaceship? And how do you do it consistently?",
+      "title": "Why doesn't SpaceX's Starship rocket have landing legs?",
+      "trackId": "aerospace-commercial",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-27",
+      "id": "sig-20261227-aero-drone-347",
+      "impact": "自动关联至「无人机与低空飞行器」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "aero-drone",
+      "sourceName": "钛媒体",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tmtpost.com/8238826.html",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-27",
+          "name": "钛媒体",
+          "url": "https://tmtpost.com/8238826.html"
+        }
+      ],
+      "summary": "增程+全倾转，捅破eVTOL商业化的窗户纸。",
+      "title": "飞行时代李德彪：增程+全倾转，捅破eVTOL商业化的窗户纸 | 钛资本航空航天组",
+      "trackId": "aerospace-commercial",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-27",
+      "id": "sig-20261227-aero-drone-344",
+      "impact": "自动关联至「无人机与低空飞行器」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "aero-drone",
+      "signal_type": "funding",
+      "sourceName": "36氪",
+      "sourceType": "RSS",
+      "sourceUrl": "https://36kr.com/p/4128879541675783",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-27",
+          "name": "36氪",
+          "url": "https://36kr.com/p/4128879541675783"
+        }
+      ],
+      "summary": "硬氪获悉，全倾转eVTOL企业「蜻蜓翼行」近日完成Pre-A+轮数千万元融资，本轮由中关村资本、航投集团、顺德科创联合出手。",
+      "title": "北航系团队做全倾转eVTOL，对标Joby Aviation、半年再获数千万融资｜硬氪首发",
+      "trackId": "aerospace-commercial",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-26",
+      "id": "sig-20261226-sw-enterprise-apps-324",
+      "impact": "自动关联至「企业级应用与办公软件」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-enterprise-apps",
+      "sourceName": "Seeking Alpha",
+      "sourceType": "RSS",
+      "sourceUrl": "https://seekingalpha.com/article/4980282-xpeng-overseas-ev-boom-rich-saas-opportunities-and-technical-bottoming-reiterate-buy",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-26",
+          "name": "Seeking Alpha",
+          "url": "https://seekingalpha.com/article/4980282-xpeng-overseas-ev-boom-rich-saas-opportunities-and-technical-bottoming-reiterate-buy"
+        }
+      ],
+      "summary": "XPeng: Overseas EV Boom, Rich SaaS Opportunities, And Technical Bottoming - Reiterate Buy.",
+      "title": "XPeng: Overseas EV Boom, Rich SaaS Opportunities, And Technical Bottoming - Reiterate Buy",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-26",
+      "id": "sig-20261226-sw-enterprise-apps-313",
+      "impact": "自动关联至「企业级应用与办公软件」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-enterprise-apps",
+      "sourceName": "InfoQ 中文",
+      "sourceType": "RSS",
+      "sourceUrl": "https://infoq.cn/article/uErhTgt26mbueQtsplB9",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-26",
+          "name": "InfoQ 中文",
+          "url": "https://infoq.cn/article/uErhTgt26mbueQtsplB9"
+        }
+      ],
+      "summary": "效率为什么没变成利润：一家美业SaaS从60分到95分的AI原生实践。",
+      "title": "效率为什么没变成利润：一家美业SaaS从60分到95分的AI原生实践",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-26",
+      "id": "sig-20261226-ssm-sic-gan-343",
+      "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "ssm-sic-gan",
+      "signal_type": "mass_production_or_design_win",
+      "sourceName": "Charged EVs (Battery Tech)",
+      "sourceType": "RSS",
+      "sourceUrl": "https://chargedevs.com/newswire/epc-begins-mass-production-of-100-v-epc2375-gan-fet-for-motor-drives-and-dc-dc-converters",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-26",
+          "name": "Charged EVs (Battery Tech)",
+          "url": "https://chargedevs.com/newswire/epc-begins-mass-production-of-100-v-epc2375-gan-fet-for-motor-drives-and-dc-dc-converters"
+        }
+      ],
+      "summary": "Efficient Power Conversion (EPC) has begun mass production of the EPC2375, a 100 V gallium nitride (GaN) FET for high-current power conversion applications, including motor drives, industrial power supplies.",
+      "title": "EPC begins mass production of 100 V EPC2375 GaN FET for motor drives and DC-DC converters",
+      "trackId": "solid-state-materials",
+      "type": "量产进展"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-26",
+      "id": "sig-20261226-semi-lithography-335",
+      "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-lithography",
+      "sourceName": "Seeking Alpha",
+      "sourceType": "RSS",
+      "sourceUrl": "https://seekingalpha.com/article/4980379-asml-chip-controls-vs-rare-earth-metallica-nothing-else-matters",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-26",
+          "name": "Seeking Alpha",
+          "url": "https://seekingalpha.com/article/4980379-asml-chip-controls-vs-rare-earth-metallica-nothing-else-matters"
+        }
+      ],
+      "summary": "ASML: Chip Controls Vs. Rare Earth Metallica, And Why Nothing Else Matters.",
+      "title": "ASML: Chip Controls Vs. Rare Earth Metallica, And Why Nothing Else Matters",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-26",
+      "id": "sig-20261226-med-biomaterials-334",
+      "impact": "自动关联至「生物医用材料与药用包装材料」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "med-biomaterials",
+      "sourceName": "36氪",
+      "sourceType": "RSS",
+      "sourceUrl": "https://36kr.com/newsflashes/4128842112280071",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-26",
+          "name": "36氪",
+          "url": "https://36kr.com/newsflashes/4128842112280071"
+        }
+      ],
+      "summary": "12月21日，华熙生物旗下华熙当康在京东健康独家首发国内首款L-麦角硫因饮——美丽肌因ECM细胞饮。",
+      "title": "华熙生物推出国内首款口服麦角硫因ECM细胞饮",
+      "trackId": "medtech-biotech",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-26",
+      "id": "sig-20261226-lco-silicon-cpo-333",
+      "impact": "自动关联至「硅光集成与 CPO（光电共封装）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "lco-silicon-cpo",
+      "sourceName": "Pandaily",
+      "sourceType": "RSS",
+      "sourceUrl": "https://pandaily.com/suzhou-taihu-photonics-valley-8-inch-silicon-photonics-mass-production-line",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-26",
+          "name": "Pandaily",
+          "url": "https://pandaily.com/suzhou-taihu-photonics-valley-8-inch-silicon-photonics-mass-production-line"
+        }
+      ],
+      "summary": "An 8-inch 90nm silicon photonics mass-production line in Suzhou's Taihu Photonics Valley went into operation on December 26, with its first production wafer unveiled.",
+      "title": "Suzhou's First 8-Inch Silicon Photonics Mass-Production Line Goes Into Operation",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-26",
+      "id": "sig-20261226-emb-humanoid-336",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "emb-humanoid",
+      "signal_type": "mass_production_or_design_win",
+      "sourceName": "36氪",
+      "sourceType": "RSS",
+      "sourceUrl": "https://36kr.com/newsflashes/4128752051955461",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-26",
+          "name": "36氪",
+          "url": "https://36kr.com/newsflashes/4128752051955461"
+        }
+      ],
+      "summary": "从中国电子信息产业发展研究院了解到，2026年我国人形机器人产量再创新高，出货量占到全球九成以上。",
+      "title": "2026年我国人形机器人出货量占全球九成以上",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-26",
+      "id": "sig-20261226-ai-gpu-asic-342",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "Tom's Hardware",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-26",
+          "name": "Tom's Hardware",
+          "url": "https://tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops"
+        }
+      ],
+      "summary": "Fermion Research’s Neutrino-2 shrinks Thinking Machines Lab’s Inkling 2 Mini to 4.8GB, small enough for a 16GB MacBook Air.",
+      "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-26",
+      "id": "sig-20261226-ai-gpu-asic-323",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "Hacker News 热榜",
+      "sourceType": "RSS",
+      "sourceUrl": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-26",
+          "name": "Hacker News 热榜",
+          "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp"
+        }
+      ],
+      "summary": "HN 热榜第 25 位 · 35 分 · 1 条讨论。",
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-25",
+      "id": "sig-20261225-sw-eda-ip-321",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "开源中国 OSChina",
+      "sourceType": "RSS",
+      "sourceUrl": "https://oschina.net/doc/866",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-25",
+          "name": "开源中国 OSChina",
+          "url": "https://oschina.net/doc/866"
+        }
+      ],
+      "summary": "温度传感器突然报出高值，可能是设备真的升温了，也可能是传感器读数偏高。",
+      "title": "开源 Python 库 Badgers 用因果图模拟数据质量问题",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-25",
+      "id": "sig-20261225-sw-eda-ip-319",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "36氪",
+      "sourceType": "RSS",
+      "sourceUrl": "https://36kr.com/newsflashes/4127564267444995",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-25",
+          "name": "36氪",
+          "url": "https://36kr.com/newsflashes/4127564267444995"
+        }
+      ],
+      "summary": "京仪装备公告，公司拟在北京经济技术开发区投资建设高端半导体设备产业化项目，项目总投资约11.55亿元(含土地出让金)，预计整体建设周期为4年，主要围绕高端半导体专用温控设备及半导体专用真空泵等产品进行产线布局。",
+      "title": "京仪装备：拟投资约11.55亿元建设高端半导体设备产业化项目",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-25",
+      "id": "sig-20261225-sw-database-327",
+      "impact": "自动关联至「数据库与数据基础软件」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-database",
+      "sourceName": "Solidot",
+      "sourceType": "RSS",
+      "sourceUrl": "https://solidot.org/story?sid=86257",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-25",
+          "name": "Solidot",
+          "url": "https://solidot.org/story?sid=86257"
+        }
+      ],
+      "summary": "甲骨文在 2017 年大幅削减了 Solaris 团队，将 Solaris v11.4 作为 Solaris 操作系统的最后一个大版本。",
+      "title": "Solaris 11.4 将成为甲骨文唯一支持的版本",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    }
+  ]
+}

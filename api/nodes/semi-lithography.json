@@ -1,0 +1,540 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "芯碁微装（直写光刻）",
+        "茂莱光学（精密光学）",
+        "福晶科技",
+        "奥普光电",
+        "苏大维格",
+        "张江高科（参股微电子装备）"
+      ],
+      "domesticPrivate": [
+        "上海微电子（SMEE）",
+        "科益虹源（准分子光源）",
+        "国望光学",
+        "华卓精科（双工件台）"
+      ],
+      "overseas": [
+        "ASML",
+        "尼康（Nikon）",
+        "佳能（Canon）",
+        "蔡司（Zeiss，物镜）",
+        "Cymer（光源）"
+      ]
+    },
+    "crossLinks": [
+      {
+        "nodeId": "ai-gpu-asic",
+        "reason": "先进算力芯片制程演进直接受制于高端光刻产能",
+        "trackId": "ai-server-packaging"
+      }
+    ],
+    "domesticStatus": "深度卡脖子",
+    "downstreamIds": [
+      "semi-fab-line"
+    ],
+    "enName": "Lithography Systems & Optical/Light Subsystems",
+    "id": "semi-lithography",
+    "lastUpdated": "2026-12-28",
+    "layer": "midstream",
+    "localizationDetail": "前道高端 DUV/EUV 光刻机整机是国产半导体最深度的战略卡脖子环节，由国家级体系化力量协同攻关；在后道先进封装光刻、激光直写及上游精密光学元件、运动台与检测子系统方面，国产市场化企业正快速成长。",
+    "name": "光刻机与核心光学/光源子系统",
+    "oneLiner": "半导体制造皇冠上的明珠，通过极精密光学投影将掩膜版纳米级电路图形转移至晶圆光刻胶上。",
+    "physicsBottleneck": "光刻机是人类工业精密制造的极限：双工件台需在超高加速度下实现亚纳米级同步运动定位（套刻精度 <2nm）；投影物镜由数十片超大口径非球面透镜/反射镜组成，面型精度要求原子级；光源则需极窄线宽、超高脉冲稳定度的准分子激光或极紫外等离子体光源。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-28",
+        "id": "sig-20261228-semi-lithography-375",
+        "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": false,
+        "signal_type": "policy",
+        "sourceName": "Tom's Hardware",
+        "sourceType": "RSS",
+        "sourceUrl": "https://tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1-4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-yields-loom-large",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-28",
+            "name": "Tom's Hardware",
+            "url": "https://tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1-4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-yields-loom-large"
+          }
+        ],
+        "summary": "Huawei could use 6X multipatterning and immersion DUV scanners to develop 1.4nm-class-like nodes without EUV lithography.",
+        "title": "Huawei's patent suggests a sanctions-swerving path to 1.4nm-class chip interconnects without EUV",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-27",
+        "id": "sig-20261227-semi-lithography-358",
+        "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Hacker News 热榜",
+        "sourceType": "RSS",
+        "sourceUrl": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-27",
+            "name": "Hacker News 热榜",
+            "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+          }
+        ],
+        "summary": "HN 热榜第 5 位 · 343 分 · 270 条讨论。",
+        "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-26",
+        "id": "sig-20261226-semi-lithography-335",
+        "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Seeking Alpha",
+        "sourceType": "RSS",
+        "sourceUrl": "https://seekingalpha.com/article/4980379-asml-chip-controls-vs-rare-earth-metallica-nothing-else-matters",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-26",
+            "name": "Seeking Alpha",
+            "url": "https://seekingalpha.com/article/4980379-asml-chip-controls-vs-rare-earth-metallica-nothing-else-matters"
+          }
+        ],
+        "summary": "ASML: Chip Controls Vs. Rare Earth Metallica, And Why Nothing Else Matters.",
+        "title": "ASML: Chip Controls Vs. Rare Earth Metallica, And Why Nothing Else Matters",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-25",
+        "id": "sig-20261225-semi-lithography-329",
+        "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "36氪",
+        "sourceType": "RSS",
+        "sourceUrl": "https://36kr.com/newsflashes/4127624338463494",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-25",
+            "name": "36氪",
+            "url": "https://36kr.com/newsflashes/4127624338463494"
+          }
+        ],
+        "summary": "东方嘉盛公告，公司股票连续三个交易日收盘价格涨幅偏离值累计超过20%，属于股票交易异常波动。",
+        "title": "东方嘉盛：不销售光刻机及零部件，不涉及光刻机及零部件的研发、生产、制造",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-semi-lithography-20",
+        "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "CNBC Top News",
+        "sourceType": "RSS",
+        "sourceUrl": "https://cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "CNBC Top News",
+            "url": "https://cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
+          }
+        ],
+        "summary": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
+        "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源 × 副官核验",
+        "date": "2026-10-19",
+        "id": "sig-20261019-semi-overview",
+        "impact": "加速推动射频电源、ESC 静电吸盘、磁悬浮分子泵与精密光学子系统的一级市场国产替代投融资。",
+        "legacy": true,
+        "sourceName": "科技棱镜 / 今日头条",
+        "sourceType": "RSS",
+        "sourceUrl": "https://www.toutiao.com/article/7698217537045430818/",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-19",
+            "name": "科技棱镜 / 今日头条",
+            "url": "https://www.toutiao.com/article/7698217537045430818/"
+          }
+        ],
+        "summary": "深圳湾芯展公开产业一线反馈显示，国内前道刻蚀、薄膜沉积与清洗已进入与海外龙头同台竞争阶段，光刻、高端量检测及关键精密零部件成为下一阶段资本攻坚重点。",
+        "title": "2026 湾芯展透视国产半导体设备梯队：刻蚀/薄膜/清洗迈向同台竞争，光刻与高端量测补课加速",
+        "type": "国产替代"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-14",
+        "id": "sig-20261014-semi-lithography-sec",
+        "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/form6-kquarterlyfilings.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-14",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/form6-kquarterlyfilings.htm"
+          }
+        ],
+        "summary": "ASML 于 2026-10-14 向美国 SEC 提交 6-K 文件，类型：业绩快报。",
+        "title": "ASML（ASML）：ASML 2026 年第三季度业绩：净销售额 117 亿欧元，净利润 50 亿欧元；2026 全年净销售额预期 44–45 亿欧元",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-07-15",
+        "id": "sig-20260715-semi-lithography-sec",
+        "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/form6-kquarterlyfilings.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-07-15",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/form6-kquarterlyfilings.htm"
+          }
+        ],
+        "summary": "ASML 于 2026-07-15 向美国 SEC 提交 6-K 文件，类型：业绩快报。",
+        "title": "ASML（ASML）：ASML 2026 年第二季度业绩：净销售额 93 亿欧元，净利润 29 亿欧元；2026 全年净销售额预期 43–45 亿欧元",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-04-15",
+        "id": "sig-20260415-semi-lithography-sec",
+        "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/937966/000162828026025147/form6-kquarterlyfilings.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-04-15",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026025147/form6-kquarterlyfilings.htm"
+          }
+        ],
+        "summary": "ASML 于 2026-04-15 向美国 SEC 提交 6-K 文件，类型：业绩快报。",
+        "title": "ASML（ASML）：ASML 2026 年第一季度业绩：净销售额 88 亿欧元，净利润 28 亿欧元；2026 全年净销售额预期 36–40 亿欧元",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-02-25",
+        "id": "sig-20260225-semi-lithography-sec",
+        "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-02-25",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm"
+          }
+        ],
+        "summary": "ASML 于 2026-02-25 向美国 SEC 提交 20-F 文件，类型：年报。",
+        "title": "ASML（ASML）：ASML 年度财报 20-F（截至 2025-12-31）",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "EUV 极紫外与 ArFi 浸没式 DUV 光刻机",
+      "ArF 干式 / KrF / i-line 成熟制程光刻机",
+      "先进封装光刻机（大视场/高景深）",
+      "双工件台、准分子激光光源与精密物镜"
+    ],
+    "techBarrier": "极高",
+    "techRoutes": [
+      {
+        "advantage": "覆盖 28nm 以上全部成熟制程及通过多重曝光支撑部分先进逻辑/存储",
+        "bottleneck": "多重曝光显著推高成本与良率控制难度",
+        "maturity": "全球主流/国产攻坚",
+        "name": "DUV（KrF / ArF / 浸没式 ArFi）光刻",
+        "principle": "采用 248nm/193nm 准分子激光配合水浸没提升数值孔径（NA），结合多重曝光"
+      },
+      {
+        "advantage": "单次曝光即可实现 7nm 以下先进制程图形化，大幅简化工艺步数",
+        "bottleneck": "全系统由 ASML 全球独家垄断，涉及十万级顶级精密部件协同",
+        "maturity": "海外垄断",
+        "name": "EUV（极紫外 13.5nm）光刻",
+        "principle": "激光轰击锡液滴产生 13.5nm 极紫外光，在全真空下经多层膜反射镜曝光"
+      },
+      {
+        "advantage": "技术门槛相对前道 EUV 友好，且受益于 Chiplet 与先进封装爆发",
+        "bottleneck": "高吞吐量（WPH）与大尺寸面板/晶圆翘曲自适应对准",
+        "maturity": "国产快速放量",
+        "name": "先进封装光刻机 & 激光直写（无掩膜）",
+        "principle": "针对 2.5D/3D 封装微米级 RDL 重布线与翘曲晶圆的大景深光刻或无掩膜直写"
+      }
+    ],
+    "upstreamIds": [
+      "semi-efem-robot"
+    ],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "前道整机非市场化 VC 标的，早期 VC 应精准布局「先进封装光刻/直写设备、涂胶显影（Track）核心模块，以及精密光学透镜/激光器/超精密气浮运动台」。",
+      "keyMetrics": [
+        "光学元件面型精度（RMS 纳米/亚纳米级）与激光损伤阈值",
+        "先进封装光刻机的分辨率（1–2 微米 RDL）、大翘曲适应性与每小时产出（WPH）",
+        "是否切入国家级核心装备配套体系或头部封测厂量产线"
+      ],
+      "redFlags": [
+        "早期小团队空谈自研前道高端光刻机整机（完全违背工程规律与资本规律）",
+        "仅做常规消费级光学镜头冒充半导体精密光学"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-semi-lithography-375",
+      "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "semi-lithography",
+      "signal_type": "policy",
+      "sourceName": "Tom's Hardware",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1-4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-yields-loom-large",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "Tom's Hardware",
+          "url": "https://tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1-4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-yields-loom-large"
+        }
+      ],
+      "summary": "Huawei could use 6X multipatterning and immersion DUV scanners to develop 1.4nm-class-like nodes without EUV lithography.",
+      "title": "Huawei's patent suggests a sanctions-swerving path to 1.4nm-class chip interconnects without EUV",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-27",
+      "id": "sig-20261227-semi-lithography-358",
+      "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-lithography",
+      "sourceName": "Hacker News 热榜",
+      "sourceType": "RSS",
+      "sourceUrl": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-27",
+          "name": "Hacker News 热榜",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+        }
+      ],
+      "summary": "HN 热榜第 5 位 · 343 分 · 270 条讨论。",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-26",
+      "id": "sig-20261226-semi-lithography-335",
+      "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-lithography",
+      "sourceName": "Seeking Alpha",
+      "sourceType": "RSS",
+      "sourceUrl": "https://seekingalpha.com/article/4980379-asml-chip-controls-vs-rare-earth-metallica-nothing-else-matters",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-26",
+          "name": "Seeking Alpha",
+          "url": "https://seekingalpha.com/article/4980379-asml-chip-controls-vs-rare-earth-metallica-nothing-else-matters"
+        }
+      ],
+      "summary": "ASML: Chip Controls Vs. Rare Earth Metallica, And Why Nothing Else Matters.",
+      "title": "ASML: Chip Controls Vs. Rare Earth Metallica, And Why Nothing Else Matters",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-25",
+      "id": "sig-20261225-semi-lithography-329",
+      "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-lithography",
+      "sourceName": "36氪",
+      "sourceType": "RSS",
+      "sourceUrl": "https://36kr.com/newsflashes/4127624338463494",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-25",
+          "name": "36氪",
+          "url": "https://36kr.com/newsflashes/4127624338463494"
+        }
+      ],
+      "summary": "东方嘉盛公告，公司股票连续三个交易日收盘价格涨幅偏离值累计超过20%，属于股票交易异常波动。",
+      "title": "东方嘉盛：不销售光刻机及零部件，不涉及光刻机及零部件的研发、生产、制造",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-semi-lithography-20",
+      "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-lithography",
+      "sourceName": "CNBC Top News",
+      "sourceType": "RSS",
+      "sourceUrl": "https://cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "CNBC Top News",
+          "url": "https://cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
+        }
+      ],
+      "summary": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
+      "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源 × 副官核验",
+      "date": "2026-10-19",
+      "id": "sig-20261019-semi-overview",
+      "impact": "加速推动射频电源、ESC 静电吸盘、磁悬浮分子泵与精密光学子系统的一级市场国产替代投融资。",
+      "legacy": true,
+      "nodeId": "semi-lithography",
+      "sourceName": "科技棱镜 / 今日头条",
+      "sourceType": "RSS",
+      "sourceUrl": "https://www.toutiao.com/article/7698217537045430818/",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-19",
+          "name": "科技棱镜 / 今日头条",
+          "url": "https://www.toutiao.com/article/7698217537045430818/"
+        }
+      ],
+      "summary": "深圳湾芯展公开产业一线反馈显示，国内前道刻蚀、薄膜沉积与清洗已进入与海外龙头同台竞争阶段，光刻、高端量检测及关键精密零部件成为下一阶段资本攻坚重点。",
+      "title": "2026 湾芯展透视国产半导体设备梯队：刻蚀/薄膜/清洗迈向同台竞争，光刻与高端量测补课加速",
+      "trackId": "semi-equipment-parts",
+      "type": "国产替代"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-14",
+      "id": "sig-20261014-semi-lithography-sec",
+      "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-lithography",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/form6-kquarterlyfilings.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-14",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/form6-kquarterlyfilings.htm"
+        }
+      ],
+      "summary": "ASML 于 2026-10-14 向美国 SEC 提交 6-K 文件，类型：业绩快报。",
+      "title": "ASML（ASML）：ASML 2026 年第三季度业绩：净销售额 117 亿欧元，净利润 50 亿欧元；2026 全年净销售额预期 44–45 亿欧元",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-07-15",
+      "id": "sig-20260715-semi-lithography-sec",
+      "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-lithography",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/form6-kquarterlyfilings.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-07-15",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/form6-kquarterlyfilings.htm"
+        }
+      ],
+      "summary": "ASML 于 2026-07-15 向美国 SEC 提交 6-K 文件，类型：业绩快报。",
+      "title": "ASML（ASML）：ASML 2026 年第二季度业绩：净销售额 93 亿欧元，净利润 29 亿欧元；2026 全年净销售额预期 43–45 亿欧元",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-04-15",
+      "id": "sig-20260415-semi-lithography-sec",
+      "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-lithography",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/937966/000162828026025147/form6-kquarterlyfilings.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-04-15",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026025147/form6-kquarterlyfilings.htm"
+        }
+      ],
+      "summary": "ASML 于 2026-04-15 向美国 SEC 提交 6-K 文件，类型：业绩快报。",
+      "title": "ASML（ASML）：ASML 2026 年第一季度业绩：净销售额 88 亿欧元，净利润 28 亿欧元；2026 全年净销售额预期 36–40 亿欧元",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-02-25",
+      "id": "sig-20260225-semi-lithography-sec",
+      "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-lithography",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-02-25",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm"
+        }
+      ],
+      "summary": "ASML 于 2026-02-25 向美国 SEC 提交 20-F 文件，类型：年报。",
+      "title": "ASML（ASML）：ASML 年度财报 20-F（截至 2025-12-31）",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "semi-equipment-parts",
+  "trackName": "半导体关键设备与核心零部件"
+}

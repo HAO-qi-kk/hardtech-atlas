@@ -1,0 +1,87 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "天智航",
+        "微创机器人-B",
+        "精锋医疗-B",
+        "真健康医疗-B"
+      ],
+      "domesticPrivate": [],
+      "overseas": [
+        "直觉外科（Intuitive Surgical）",
+        "史赛克（Stryker）",
+        "美敦力（Medtronic）"
+      ]
+    },
+    "crossLinks": [
+      {
+        "nodeId": "emb-force-sensor",
+        "reason": "手术机器人依赖高精度力反馈与精密传动，与具身智能的力传感、执行器技术同源。",
+        "trackId": "embodied-ai-robotics"
+      }
+    ],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "med-clinical-hospital"
+    ],
+    "enName": "Surgical Robots & Intelligent Surgery Systems",
+    "id": "med-surgical-robot",
+    "lastUpdated": "2026-12-25",
+    "layer": "midstream",
+    "localizationDetail": "国产手术机器人已有多款产品获批上市并进入医院，部分企业推进海外注册；装机后的手术量、耗材收入与医生使用习惯是商业化关键。",
+    "name": "手术机器人与智能手术系统",
+    "oneLiner": "腔镜、骨科、神经外科、穿刺与血管介入等手术机器人，结合三维影像导航与力反馈提升手术精度。",
+    "physicsBottleneck": "手术机器人要求亚毫米级定位精度、低延迟力反馈与高可靠性，机械臂结构、主从控制算法与手术器械耗材共同决定临床效果；注册审评与医生培训周期长。",
+    "recentSignals": [],
+    "subSegments": [
+      "腔镜手术机器人",
+      "骨科手术机器人",
+      "神经外科与穿刺手术机器人",
+      "血管介入手术机器人"
+    ],
+    "techBarrier": "极高",
+    "techRoutes": [
+      {
+        "advantage": "操作灵活、视野立体",
+        "bottleneck": "设备与耗材成本高",
+        "maturity": "加速替代",
+        "name": "多孔腔镜手术机器人",
+        "principle": "主从遥操作控制多支机械臂完成微创手术"
+      },
+      {
+        "advantage": "定位精度高",
+        "bottleneck": "适应术式相对有限",
+        "maturity": "加速替代",
+        "name": "骨科导航手术机器人",
+        "principle": "结合影像导航引导机械臂定位截骨或置钉"
+      },
+      {
+        "advantage": "减少医生辐射暴露",
+        "bottleneck": "临床路径与收费模式待完善",
+        "maturity": "前沿导入",
+        "name": "经皮穿刺与介入机器人",
+        "principle": "在影像引导下完成穿刺或导管操控"
+      }
+    ],
+    "upstreamIds": [
+      "med-imaging"
+    ],
+    "vcOpportunity": "黄金切入",
+    "vcThesis": {
+      "focusAngle": "关注专科手术机器人与高值手术器械耗材的国产替代。",
+      "keyMetrics": [
+        "注册获批术式范围",
+        "装机量与单台设备手术量",
+        "耗材复购与海外注册进展"
+      ],
+      "redFlags": [
+        "装机后使用率低",
+        "忽视医生培训与临床证据"
+      ]
+    }
+  },
+  "signals": [],
+  "trackId": "medtech-biotech",
+  "trackName": "高端医疗器械与生物制造"
+}

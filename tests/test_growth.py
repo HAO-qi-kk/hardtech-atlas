@@ -186,7 +186,7 @@ class TestBundle(unittest.TestCase):
         self.assertEqual(len(b["updates"]["signals"]), len(load(DATA / "updates.json")["signals"]))
 
     def test_scripts_are_stdlib_only(self):
-        for name in ("growth_engine.py", "sync_from_tongshi.py", "sync_bundle.py"):
+        for name in ("growth_engine.py", "sync_from_tongshi.py", "sync_bundle.py", "ingest_update.py", "signal_rules.py", "build_api.py", "backfill_signal_types.py"):
             src = (ROOT / "scripts" / name).read_text(encoding="utf-8")
             for bad in ("import requests", "openai", "qcc", "企查查api"):
                 self.assertNotIn(bad, src.lower() if bad != "企查查api" else src)

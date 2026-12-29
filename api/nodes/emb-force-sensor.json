@@ -1,0 +1,90 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "柯力传感",
+        "东华测试",
+        "汉威科技",
+        "敏芯股份",
+        "安培龙"
+      ],
+      "domesticPrivate": [
+        "坤维科技",
+        "宇立仪器（SRI）",
+        "鑫精诚",
+        "蓝点触控",
+        "海伯森",
+        "瑞尔特"
+      ],
+      "overseas": [
+        "ATI Industrial Automation",
+        "Bota Systems",
+        "OnRobot",
+        "Kistler",
+        "Robotiq"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "emb-dexterous-hand",
+      "emb-humanoid"
+    ],
+    "enName": "6-Axis Force/Torque Sensors",
+    "id": "emb-force-sensor",
+    "lastUpdated": "2026-12-24",
+    "layer": "upstream",
+    "localizationDetail": "得益于国内协作机器人与人形机器人爆发，国产头部厂商（如坤维、宇立等）在国内协作与人形市场已占据领先份额，正加速通过自动化标定产线与 MEMS/硅应变技术向千元级车规量产突破。",
+    "name": "六维力传感器与力控感知",
+    "oneLiner": "同时测量空间三个方向的力（Fx/Fy/Fz）与力矩（Mx/My/Mz），是机器人实现柔顺装配、防摔平衡与精密操作的「触觉神经」。",
+    "physicsBottleneck": "核心物理难点在于「高灵敏度与高抗过载刚度」的天然矛盾，以及六维分量之间的维间耦合串扰（施加 Z 向力时不能误报 X 向力矩）。此外，传统金属应变片高度依赖熟练技师手工贴片，六维联合标定耗时极长，严重制约产能与降本。",
+    "recentSignals": [],
+    "subSegments": [
+      "金属应变片式六维力传感器",
+      "硅应变片（MEMS）六维力传感器",
+      "光学/电容式新型力传感器",
+      "腕部/踝部与指尖微型多维力传感"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "技术最成熟、温漂控制好、精度与长期稳定性经过工业验证",
+        "bottleneck": "手工贴片与逐个六维标定导致人工依赖重、难以快速降到千元以下",
+        "maturity": "主流规模量产",
+        "name": "金属箔式应变片路线",
+        "principle": "在精密弹性体表面粘贴金属应变片，通过惠斯通电桥检测微形变"
+      },
+      {
+        "advantage": "灵敏度高、易实现小型化与自动化批量制造，降本潜力大",
+        "bottleneck": "温度漂移补偿算法复杂、芯片与弹性体热匹配及抗冲击封装难度大",
+        "maturity": "快速导入",
+        "name": "MEMS 硅应变片 / 玻璃微熔路线",
+        "principle": "利用半导体压阻效应（灵敏度远高于金属）或微熔烧结替代胶水贴片"
+      },
+      {
+        "advantage": "无需贴片、抗电磁干扰（光学），结构简单易于低成本量产",
+        "bottleneck": "零点漂移、环境光/温湿度稳定性与工业级长期精度尚待大规模验证",
+        "maturity": "前沿探索",
+        "name": "光学 / 磁电式六维力传感",
+        "principle": "通过检测弹性体微形变引起的光斑位移或磁场变化解算六维力"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "黄金切入",
+    "vcThesis": {
+      "focusAngle": "六维力传感跨工业臂、协作臂、人形与医疗机器人通用，早期 VC 重点关注「具备 MEMS/非胶贴片工艺降本潜力」以及「指尖微型多维力+触觉融合」团队。",
+      "keyMetrics": [
+        "满量程准度与维间串扰误差（优质工业级要求 <1%–2% FS）",
+        "自动化六维联合标定设备自研能力与单台标定耗时",
+        "抗过载倍数（防机器人跌倒损坏）与温漂指标"
+      ],
+      "redFlags": [
+        "仅能做一维称重传感器却宣称六维力突破、串扰指标不达标",
+        "缺乏自动标定台架、产能锁死在几千台/年"
+      ]
+    }
+  },
+  "signals": [],
+  "trackId": "embodied-ai-robotics",
+  "trackName": "具身智能 / 人形机器人"
+}

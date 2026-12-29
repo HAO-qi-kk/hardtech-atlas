@@ -1,0 +1,214 @@
+{
+  "count": 9,
+  "generated_at": "2026-12-29",
+  "month": "2026-07",
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-07-31",
+      "id": "sig-20260731-sw-os-sec",
+      "impact": "自动关联至「操作系统与基础中间件」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-os",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-07-31",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm"
+        }
+      ],
+      "summary": "Apple 于 2026-07-31 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Apple（AAPL）：Apple 季度财报 10-Q（截至 2026-06-27）",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-07-29",
+      "id": "sig-20260729-sw-enterprise-apps-cninfo",
+      "impact": "自动关联至「企业级应用与办公软件」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "sw-enterprise-apps",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-07-29/1225444795.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-07-29",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-07-29/1225444795.PDF"
+        }
+      ],
+      "summary": "金山办公（688111）于 2026-07-29 在巨潮资讯披露公告，类型：业绩快报/预告。",
+      "title": "金山办公：金山办公关于2026年半年度业绩预告的自愿性披露公告",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-07-29",
+      "id": "sig-20260729-sw-eda-ip-sec-2",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000092/cdns-20260630.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-07-29",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000092/cdns-20260630.htm"
+        }
+      ],
+      "summary": "Cadence 于 2026-07-29 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Cadence（CDNS）：Cadence 季度财报 10-Q（截至 2026-06-30）",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-07-29",
+      "id": "sig-20260729-sw-eda-ip-sec",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000113/arm-20260729.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-07-29",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000113/arm-20260729.htm"
+        }
+      ],
+      "summary": "Arm Holdings 于 2026-07-29 向美国 SEC 提交 6-K 文件，类型：重要公告。",
+      "title": "Arm Holdings（ARM）：Arm Holdings 重要公告 · Arm Holdings plc Reports Results for the First Quarter of the Fiscal Year Ending 2027",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-07-27",
+      "id": "sig-20260727-sw-eda-ip-sec",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000089/cdns-20260727.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-07-27",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000089/cdns-20260727.htm"
+        }
+      ],
+      "summary": "Cadence 于 2026-07-27 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Cadence（CDNS）：Cadence 2026 年第二季度业绩快报 · Cadence Reports Second Quarter 2026 Financial Results",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-07-24",
+      "id": "sig-20260724-semi-fab-line-sec",
+      "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-fab-line",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000157/intc-20260627.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-07-24",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000157/intc-20260627.htm"
+        }
+      ],
+      "summary": "Intel 于 2026-07-24 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Intel（INTC）：Intel 季度财报 10-Q（截至 2026-06-27）",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-07-15",
+      "id": "sig-20260715-semi-lithography-sec",
+      "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-lithography",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/form6-kquarterlyfilings.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-07-15",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/form6-kquarterlyfilings.htm"
+        }
+      ],
+      "summary": "ASML 于 2026-07-15 向美国 SEC 提交 6-K 文件，类型：业绩快报。",
+      "title": "ASML（ASML）：ASML 2026 年第二季度业绩：净销售额 93 亿欧元，净利润 29 亿欧元；2026 全年净销售额预期 43–45 亿欧元",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-07-14",
+      "id": "sig-20260714-ssm-sic-gan-cninfo",
+      "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-sic-gan",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-07-14/1225421778.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-07-14",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-07-14/1225421778.PDF"
+        }
+      ],
+      "summary": "三安光电（600703）于 2026-07-14 在巨潮资讯披露公告，类型：业绩快报/预告。",
+      "title": "三安光电：三安光电股份有限公司2026年半年度业绩预告",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-07-10",
+      "id": "sig-20260710-emb-reducer-cninfo",
+      "impact": "自动关联至「精密减速器（谐波 / RV / 行星）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "emb-reducer",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-07-10/1225418036.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-07-10",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-07-10/1225418036.PDF"
+        }
+      ],
+      "summary": "绿的谐波（688017）于 2026-07-10 在巨潮资讯披露公告，类型：年报。",
+      "title": "绿的谐波：2025年年度报告(更正后)",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    }
+  ]
+}

@@ -1,0 +1,393 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "奇安信",
+        "深信服",
+        "安恒信息",
+        "绿盟科技",
+        "启明星辰",
+        "三六零",
+        "格尔软件"
+      ],
+      "domesticPrivate": [],
+      "overseas": [
+        "Palo Alto Networks",
+        "CrowdStrike",
+        "Fortinet"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "基本自主",
+    "downstreamIds": [],
+    "enName": "Cybersecurity & Data Security",
+    "id": "sw-cybersecurity",
+    "lastUpdated": "2026-12-28",
+    "layer": "downstream",
+    "localizationDetail": "国内网络安全市场以本土厂商为主，数据安全、云安全与工业安全成为新增长方向；行业预算与项目周期影响收入节奏。",
+    "name": "网络安全与数据安全",
+    "oneLiner": "网络边界安全、终端安全、云安全、数据安全与密码安全产品及服务，保障工业系统、政企与关键基础设施安全。",
+    "physicsBottleneck": "攻防对抗持续演化，安全产品需要持续的威胁情报、检测能力与响应速度；工业控制系统对实时性与可用性要求高，安全措施不能影响生产。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-28",
+        "id": "sig-20261228-sw-cybersecurity-378",
+        "impact": "自动关联至「网络安全与数据安全」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "TechCrunch",
+        "sourceType": "RSS",
+        "sourceUrl": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-28",
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield"
+          }
+        ],
+        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.",
+        "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-28",
+        "id": "sig-20261228-sw-cybersecurity-377",
+        "impact": "自动关联至「网络安全与数据安全」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Ars Technica",
+        "sourceType": "RSS",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-28",
+            "name": "Ars Technica",
+            "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident"
+          }
+        ],
+        "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+        "title": "Big scientific publisher down for five days due to cybersecurity incident",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-28",
+        "id": "sig-20261228-sw-cybersecurity-368",
+        "impact": "自动关联至「网络安全与数据安全」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Hacker News 热榜",
+        "sourceType": "RSS",
+        "sourceUrl": "https://it.arizona.edu/incident",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-28",
+            "name": "Hacker News 热榜",
+            "url": "https://it.arizona.edu/incident"
+          }
+        ],
+        "summary": "HN 热榜第 7 位 · 125 分 · 10 条讨论。",
+        "title": "University of Arizona Systems Down After Cybersecurity Incident",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-25",
+        "id": "sig-20261225-sw-cybersecurity-315",
+        "impact": "自动关联至「网络安全与数据安全」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Hacker News 热榜",
+        "sourceType": "RSS",
+        "sourceUrl": "https://status.zerotier.com/posts/details/PEAUZTB",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-25",
+            "name": "Hacker News 热榜",
+            "url": "https://status.zerotier.com/posts/details/PEAUZTB"
+          }
+        ],
+        "summary": "HN 热榜第 11 位 · 134 分 · 55 条讨论。",
+        "title": "Zerotier Data Security Incident",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-25",
+        "id": "sig-20261225-sw-cybersecurity-307",
+        "impact": "自动关联至「网络安全与数据安全」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "CNBC Top News",
+        "sourceType": "RSS",
+        "sourceUrl": "https://cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-25",
+            "name": "CNBC Top News",
+            "url": "https://cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
+          }
+        ],
+        "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+        "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-sw-cybersecurity-70",
+        "impact": "自动关联至「网络安全与数据安全」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "TechCrunch",
+        "sourceType": "RSS",
+        "sourceUrl": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats"
+          }
+        ],
+        "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+        "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-sw-cybersecurity-69",
+        "impact": "自动关联至「网络安全与数据安全」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "The Information",
+        "sourceType": "RSS",
+        "sourceUrl": "https://theinformation.com/briefings/palo-alto-networks-buy-cybersecurity-startup-terra-security",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "The Information",
+            "url": "https://theinformation.com/briefings/palo-alto-networks-buy-cybersecurity-startup-terra-security"
+          }
+        ],
+        "summary": "Palo Alto Networks extended its dealmaking streak with an agreement to buy Terra Security, an Israeli startup that uses AI agents to test corporate cybersecurity defenses.",
+        "title": "Palo Alto Networks to Buy Cybersecurity Startup Terra Security",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "边界与网络安全",
+      "终端与云安全",
+      "数据安全",
+      "密码与身份安全",
+      "工业控制系统安全"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "部署成熟",
+        "bottleneck": "难以应对内部威胁",
+        "maturity": "成熟量产",
+        "name": "边界安全与防火墙",
+        "principle": "通过访问控制与入侵检测保护网络边界"
+      },
+      {
+        "advantage": "适应云与远程办公",
+        "bottleneck": "改造成本与兼容性",
+        "maturity": "快速导入",
+        "name": "零信任与身份安全",
+        "principle": "以身份为中心持续验证访问请求"
+      },
+      {
+        "advantage": "满足合规要求",
+        "bottleneck": "性能与易用性平衡",
+        "maturity": "加速替代",
+        "name": "数据安全与密码技术",
+        "principle": "通过加密、脱敏与访问控制保护数据"
+      }
+    ],
+    "upstreamIds": [
+      "sw-os"
+    ],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "关注数据安全、工业安全与 AI 安全等新兴方向。",
+      "keyMetrics": [
+        "产品检测能力与威胁情报",
+        "订阅化收入占比",
+        "行业客户续约"
+      ],
+      "redFlags": [
+        "产品同质化、依赖渠道",
+        "回款周期长"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-sw-cybersecurity-378",
+      "impact": "自动关联至「网络安全与数据安全」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-cybersecurity",
+      "sourceName": "TechCrunch",
+      "sourceType": "RSS",
+      "sourceUrl": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield"
+        }
+      ],
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.",
+      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-sw-cybersecurity-377",
+      "impact": "自动关联至「网络安全与数据安全」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-cybersecurity",
+      "sourceName": "Ars Technica",
+      "sourceType": "RSS",
+      "sourceUrl": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident"
+        }
+      ],
+      "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+      "title": "Big scientific publisher down for five days due to cybersecurity incident",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-sw-cybersecurity-368",
+      "impact": "自动关联至「网络安全与数据安全」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-cybersecurity",
+      "sourceName": "Hacker News 热榜",
+      "sourceType": "RSS",
+      "sourceUrl": "https://it.arizona.edu/incident",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "Hacker News 热榜",
+          "url": "https://it.arizona.edu/incident"
+        }
+      ],
+      "summary": "HN 热榜第 7 位 · 125 分 · 10 条讨论。",
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-25",
+      "id": "sig-20261225-sw-cybersecurity-315",
+      "impact": "自动关联至「网络安全与数据安全」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-cybersecurity",
+      "sourceName": "Hacker News 热榜",
+      "sourceType": "RSS",
+      "sourceUrl": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-25",
+          "name": "Hacker News 热榜",
+          "url": "https://status.zerotier.com/posts/details/PEAUZTB"
+        }
+      ],
+      "summary": "HN 热榜第 11 位 · 134 分 · 55 条讨论。",
+      "title": "Zerotier Data Security Incident",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-25",
+      "id": "sig-20261225-sw-cybersecurity-307",
+      "impact": "自动关联至「网络安全与数据安全」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-cybersecurity",
+      "sourceName": "CNBC Top News",
+      "sourceType": "RSS",
+      "sourceUrl": "https://cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-25",
+          "name": "CNBC Top News",
+          "url": "https://cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
+        }
+      ],
+      "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-sw-cybersecurity-70",
+      "impact": "自动关联至「网络安全与数据安全」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-cybersecurity",
+      "sourceName": "TechCrunch",
+      "sourceType": "RSS",
+      "sourceUrl": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats"
+        }
+      ],
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-sw-cybersecurity-69",
+      "impact": "自动关联至「网络安全与数据安全」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-cybersecurity",
+      "sourceName": "The Information",
+      "sourceType": "RSS",
+      "sourceUrl": "https://theinformation.com/briefings/palo-alto-networks-buy-cybersecurity-startup-terra-security",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "The Information",
+          "url": "https://theinformation.com/briefings/palo-alto-networks-buy-cybersecurity-startup-terra-security"
+        }
+      ],
+      "summary": "Palo Alto Networks extended its dealmaking streak with an agreement to buy Terra Security, an Israeli startup that uses AI agents to test corporate cybersecurity defenses.",
+      "title": "Palo Alto Networks to Buy Cybersecurity Startup Terra Security",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "industrial-software-eda",
+  "trackName": "工业软件与 EDA / 基础软件"
+}

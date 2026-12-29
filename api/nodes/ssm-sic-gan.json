@@ -1,0 +1,711 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "天岳先进",
+        "天科合达（领先衬底）",
+        "晶盛机电",
+        "三安光电",
+        "英诺赛科（GaN 港股）",
+        "露笑科技"
+      ],
+      "domesticPrivate": [
+        "烁科晶体",
+        "同光股份",
+        "瀚天天成（外延）",
+        "专注 SiC 激光剥离设备与液相法长晶的新锐企业"
+      ],
+      "overseas": [
+        "Wolfspeed",
+        "Coherent",
+        "罗姆（ROHM）",
+        "英飞凌（Infineon / Siltectra）",
+        "昭和电工（Resonac）"
+      ]
+    },
+    "crossLinks": [
+      {
+        "nodeId": "ai-power-vrm",
+        "reason": "AI 服务器 5.5kW+ 钛金级高密电源广泛采用 GaN 与 SiC 功率器件",
+        "trackId": "ai-server-packaging"
+      },
+      {
+        "nodeId": "semi-cmp-clean",
+        "reason": "SiC 硬度仅次于金刚石，对高效减薄与特种 CMP 抛光耗材提出极高要求",
+        "trackId": "semi-equipment-parts"
+      }
+    ],
+    "domesticStatus": "基本自主",
+    "downstreamIds": [
+      "ssm-cell"
+    ],
+    "enName": "Wide-Bandgap Substrates & Epi (SiC / GaN)",
+    "id": "ssm-sic-gan",
+    "lastUpdated": "2026-12-26",
+    "layer": "upstream",
+    "localizationDetail": "中国已成为全球碳化硅衬底产能与出货量核心力量，6 英寸已充分国产化并主导全球降本，头部厂商 8 英寸衬底正加速放量并切入海外车规大厂供应链。",
+    "name": "第三代半导体衬底与外延（SiC / GaN）",
+    "oneLiner": "支撑 800V 新能源车电驱、AI 服务器高压电源与特高压电网的宽禁带功率半导体材料底座，正全面向 8 英寸升级。",
+    "physicsBottleneck": "SiC 长晶炉在 2300℃ 以上黑箱高温下缓慢升华生长，微管与基平面位错（BPD）控制极难，且晶体硬度极高导致传统金刚线切割损耗大、加工耗时极长；行业在 6 英寸陷入剧烈价格战后，胜负手已全面转向「8 英寸低缺陷良率」与「激光剥离（Laser Slicing）替代线切」的降本革命。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-26",
+        "id": "sig-20261226-ssm-sic-gan-343",
+        "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": false,
+        "signal_type": "mass_production_or_design_win",
+        "sourceName": "Charged EVs (Battery Tech)",
+        "sourceType": "RSS",
+        "sourceUrl": "https://chargedevs.com/newswire/epc-begins-mass-production-of-100-v-epc2375-gan-fet-for-motor-drives-and-dc-dc-converters",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-26",
+            "name": "Charged EVs (Battery Tech)",
+            "url": "https://chargedevs.com/newswire/epc-begins-mass-production-of-100-v-epc2375-gan-fet-for-motor-drives-and-dc-dc-converters"
+          }
+        ],
+        "summary": "Efficient Power Conversion (EPC) has begun mass production of the EPC2375, a 100 V gallium nitride (GaN) FET for high-current power conversion applications, including motor drives, industrial power supplies.",
+        "title": "EPC begins mass production of 100 V EPC2375 GaN FET for motor drives and DC-DC converters",
+        "type": "量产进展"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-25",
+        "id": "sig-20261225-ssm-sic-gan-325",
+        "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Power Electronics News (SiC/GaN)",
+        "sourceType": "RSS",
+        "sourceUrl": "https://powerelectronicsnews.com/why-dc-link-capacitor-film-is-becoming-a-limit-in-sic-and-gan-converters",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-25",
+            "name": "Power Electronics News (SiC/GaN)",
+            "url": "https://powerelectronicsnews.com/why-dc-link-capacitor-film-is-becoming-a-limit-in-sic-and-gan-converters"
+          }
+        ],
+        "summary": "Peak Nano argues that high-voltage SiC and GaN converters strain BOPP DC-link films, favoring nanolayered alternatives.",
+        "title": "Why DC-Link Capacitor Film Is Becoming a Limit in SiC and GaN Converters",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-23",
+        "id": "sig-20261223-ssm-sic-gan-27",
+        "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "EE Times",
+        "sourceType": "RSS",
+        "sourceUrl": "https://eetimes.com/wolfspeed-at-electronica-2026-powering-the-future-of-ai-data-centers-and-grid-infrastructure",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-23",
+            "name": "EE Times",
+            "url": "https://eetimes.com/wolfspeed-at-electronica-2026-powering-the-future-of-ai-data-centers-and-grid-infrastructure"
+          }
+        ],
+        "summary": "Explore how Wolfspeed’s silicon carbide innovations aim to boost AI data centers and grid infrastructure efficiency—watch the discussion.",
+        "title": "Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-22",
+        "id": "sig-20261222-ssm-sic-gan-42",
+        "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Semiconductor Digest",
+        "sourceType": "RSS",
+        "sourceUrl": "https://semiconductor-digest.com/infineon-and-resonac-expand-partnership-for-200mm-sic-manufacturing",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-22",
+            "name": "Semiconductor Digest",
+            "url": "https://semiconductor-digest.com/infineon-and-resonac-expand-partnership-for-200mm-sic-manufacturing"
+          }
+        ],
+        "summary": "Infineon Technologies AG and Resonac Corporation have signed a new multi-year supply agreement for 200-millimeter silicon carbide (SiC) epitaxial materials, further strengthening the companies’ long-term partnership.",
+        "title": "Infineon and Resonac Expand Partnership for 200mm SiC Manufacturing",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-21",
+        "id": "sig-20261221-ssm-sic-gan-54",
+        "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Power Electronics News (SiC/GaN)",
+        "sourceType": "RSS",
+        "sourceUrl": "https://powerelectronicsnews.com/high-voltage-semi-superjunction-sic-devices-provide-a-path-to-higher-efficiency",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-21",
+            "name": "Power Electronics News (SiC/GaN)",
+            "url": "https://powerelectronicsnews.com/high-voltage-semi-superjunction-sic-devices-provide-a-path-to-higher-efficiency"
+          }
+        ],
+        "summary": "Trench sidewall and channeling Al implants enable semi-superjunction SiC MOSFETs that lower 3.3-kV on-resistance in simulations.",
+        "title": "High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-07",
+        "id": "sig-20261207-ssm-sic-gan-sec",
+        "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1097864/000114036126047209/ef20087028_8k.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-07",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1097864/000114036126047209/ef20087028_8k.htm"
+          }
+        ],
+        "summary": "onsemi 于 2026-12-07 向美国 SEC 提交 8-K 文件，类型：并购/资产处置。",
+        "title": "onsemi（ON）：onsemi 宣布收购 Ferric（交易金额约 6 亿美元）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-12",
+        "id": "sig-20261112-ssm-sic-gan-sec",
+        "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1097864/000114036126043431/ef20085485_8k.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-12",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1097864/000114036126043431/ef20085485_8k.htm"
+          }
+        ],
+        "summary": "onsemi 于 2026-11-12 向美国 SEC 提交 8-K 文件，类型：重大债务。",
+        "title": "onsemi（ON）：onsemi 签订新的循环信贷协议",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-05",
+        "id": "sig-20261105-ssm-sic-gan-sec",
+        "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/895419/000089541926000081/wolf-20260927.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-05",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/895419/000089541926000081/wolf-20260927.htm"
+          }
+        ],
+        "summary": "Wolfspeed 于 2026-11-05 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "Wolfspeed（WOLF）：Wolfspeed 季度财报 10-Q（截至 2026-09-27）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-04",
+        "id": "sig-20261104-ssm-sic-gan-sec",
+        "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/895419/000089541926000075/wolf-20261104.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-04",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/895419/000089541926000075/wolf-20261104.htm"
+          }
+        ],
+        "summary": "Wolfspeed 于 2026-11-04 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "Wolfspeed（WOLF）：Wolfspeed 2027 年第一季度业绩快报 · Wolfspeed Reports Financial Results for the First Quarter of Fiscal 2027",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-02",
+        "id": "sig-20261102-ssm-sic-gan-sec",
+        "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1097864/000109786426000021/on-20261002.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-02",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1097864/000109786426000021/on-20261002.htm"
+          }
+        ],
+        "summary": "onsemi 于 2026-11-02 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "onsemi（ON）：onsemi 季度财报 10-Q（截至 2026-10-02）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-02",
+        "id": "sig-20261102-ssm-sic-gan-sec-2",
+        "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1097864/000114036126041580/ef20084671_8k.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-02",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1097864/000114036126041580/ef20084671_8k.htm"
+          }
+        ],
+        "summary": "onsemi 于 2026-11-02 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "onsemi（ON）：onsemi 2026 年第三季度业绩快报 · onsemi Reports Third Quarter 2026 Results",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-30",
+        "id": "sig-20261030-ssm-sic-gan-cninfo",
+        "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225642261.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-30",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225642261.PDF"
+          }
+        ],
+        "summary": "三安光电（600703）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+        "title": "三安光电：三安光电股份有限公司2026年第三季度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-26",
+        "id": "sig-20260826-ssm-sic-gan-cninfo",
+        "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225501696.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-26",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225501696.PDF"
+          }
+        ],
+        "summary": "三安光电（600703）于 2026-08-26 在巨潮资讯披露公告，类型：半年报。",
+        "title": "三安光电：三安光电股份有限公司2026年半年度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-07-14",
+        "id": "sig-20260714-ssm-sic-gan-cninfo",
+        "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-07-14/1225421778.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-07-14",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-07-14/1225421778.PDF"
+          }
+        ],
+        "summary": "三安光电（600703）于 2026-07-14 在巨潮资讯披露公告，类型：业绩快报/预告。",
+        "title": "三安光电：三安光电股份有限公司2026年半年度业绩预告",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "8 英寸导电型碳化硅（SiC）衬底",
+      "半绝缘型 SiC 衬底（射频/AR 光学新应用）",
+      "SiC 高压外延片与硅基氮化镓（GaN-on-Si）外延",
+      "液相法长晶与激光剥离切片新工艺"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "产业链最成熟，全球 6 寸/8 寸导电型衬底绝对主力",
+        "bottleneck": "生长速度慢、8 英寸热场均匀性与边缘开裂控制难度倍增",
+        "maturity": "8 英寸放量",
+        "name": "PVT 物理气相传输法（8 英寸升级）",
+        "principle": "高温石墨坩埚内 SiC 粉料升华并在籽晶上重结晶生长"
+      },
+      {
+        "advantage": "理论晶体位错密度极低（适合高压厚晶），激光剥离可将单晶锭出片率提升 30%–50%",
+        "bottleneck": "液相法溶剂夹杂与碳化硅纯度控制、激光剥离后表面损伤层高效抛光",
+        "maturity": "前沿导入",
+        "name": "液相法（LPE）长晶 + 激光剥离切片",
+        "principle": "在高温助熔剂溶液中近热力学平衡生长晶体，配合超快激光隐形切割剥离晶圆"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "常规 6 英寸衬底已过 VC 投资窗口，重点关注「SiC 激光剥离/快速减薄抛光工艺设备」以及「面向 AI 服务器电源的大功率 GaN/氧化镓（Ga2O3）下一代材料」。",
+      "keyMetrics": [
+        "8 英寸衬底真实良率（车规级微管/BPD 密度）与出货占比",
+        "激光剥离单晶锭出片数提升幅度与单位成本下降测算",
+        "在 AI 电源 GaN/SiC 或 AR 光波导半绝缘 SiC 等高毛利新场景的切入进展"
+      ],
+      "redFlags": [
+        "重资产新投 6 英寸普通 PVT 长晶产能（已深陷价格战红海）"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-26",
+      "id": "sig-20261226-ssm-sic-gan-343",
+      "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "ssm-sic-gan",
+      "signal_type": "mass_production_or_design_win",
+      "sourceName": "Charged EVs (Battery Tech)",
+      "sourceType": "RSS",
+      "sourceUrl": "https://chargedevs.com/newswire/epc-begins-mass-production-of-100-v-epc2375-gan-fet-for-motor-drives-and-dc-dc-converters",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-26",
+          "name": "Charged EVs (Battery Tech)",
+          "url": "https://chargedevs.com/newswire/epc-begins-mass-production-of-100-v-epc2375-gan-fet-for-motor-drives-and-dc-dc-converters"
+        }
+      ],
+      "summary": "Efficient Power Conversion (EPC) has begun mass production of the EPC2375, a 100 V gallium nitride (GaN) FET for high-current power conversion applications, including motor drives, industrial power supplies.",
+      "title": "EPC begins mass production of 100 V EPC2375 GaN FET for motor drives and DC-DC converters",
+      "trackId": "solid-state-materials",
+      "type": "量产进展"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-25",
+      "id": "sig-20261225-ssm-sic-gan-325",
+      "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-sic-gan",
+      "sourceName": "Power Electronics News (SiC/GaN)",
+      "sourceType": "RSS",
+      "sourceUrl": "https://powerelectronicsnews.com/why-dc-link-capacitor-film-is-becoming-a-limit-in-sic-and-gan-converters",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-25",
+          "name": "Power Electronics News (SiC/GaN)",
+          "url": "https://powerelectronicsnews.com/why-dc-link-capacitor-film-is-becoming-a-limit-in-sic-and-gan-converters"
+        }
+      ],
+      "summary": "Peak Nano argues that high-voltage SiC and GaN converters strain BOPP DC-link films, favoring nanolayered alternatives.",
+      "title": "Why DC-Link Capacitor Film Is Becoming a Limit in SiC and GaN Converters",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-23",
+      "id": "sig-20261223-ssm-sic-gan-27",
+      "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-sic-gan",
+      "sourceName": "EE Times",
+      "sourceType": "RSS",
+      "sourceUrl": "https://eetimes.com/wolfspeed-at-electronica-2026-powering-the-future-of-ai-data-centers-and-grid-infrastructure",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-23",
+          "name": "EE Times",
+          "url": "https://eetimes.com/wolfspeed-at-electronica-2026-powering-the-future-of-ai-data-centers-and-grid-infrastructure"
+        }
+      ],
+      "summary": "Explore how Wolfspeed’s silicon carbide innovations aim to boost AI data centers and grid infrastructure efficiency—watch the discussion.",
+      "title": "Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-22",
+      "id": "sig-20261222-ssm-sic-gan-42",
+      "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-sic-gan",
+      "sourceName": "Semiconductor Digest",
+      "sourceType": "RSS",
+      "sourceUrl": "https://semiconductor-digest.com/infineon-and-resonac-expand-partnership-for-200mm-sic-manufacturing",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-22",
+          "name": "Semiconductor Digest",
+          "url": "https://semiconductor-digest.com/infineon-and-resonac-expand-partnership-for-200mm-sic-manufacturing"
+        }
+      ],
+      "summary": "Infineon Technologies AG and Resonac Corporation have signed a new multi-year supply agreement for 200-millimeter silicon carbide (SiC) epitaxial materials, further strengthening the companies’ long-term partnership.",
+      "title": "Infineon and Resonac Expand Partnership for 200mm SiC Manufacturing",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-21",
+      "id": "sig-20261221-ssm-sic-gan-54",
+      "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-sic-gan",
+      "sourceName": "Power Electronics News (SiC/GaN)",
+      "sourceType": "RSS",
+      "sourceUrl": "https://powerelectronicsnews.com/high-voltage-semi-superjunction-sic-devices-provide-a-path-to-higher-efficiency",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-21",
+          "name": "Power Electronics News (SiC/GaN)",
+          "url": "https://powerelectronicsnews.com/high-voltage-semi-superjunction-sic-devices-provide-a-path-to-higher-efficiency"
+        }
+      ],
+      "summary": "Trench sidewall and channeling Al implants enable semi-superjunction SiC MOSFETs that lower 3.3-kV on-resistance in simulations.",
+      "title": "High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-07",
+      "id": "sig-20261207-ssm-sic-gan-sec",
+      "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-sic-gan",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1097864/000114036126047209/ef20087028_8k.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-07",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1097864/000114036126047209/ef20087028_8k.htm"
+        }
+      ],
+      "summary": "onsemi 于 2026-12-07 向美国 SEC 提交 8-K 文件，类型：并购/资产处置。",
+      "title": "onsemi（ON）：onsemi 宣布收购 Ferric（交易金额约 6 亿美元）",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-12",
+      "id": "sig-20261112-ssm-sic-gan-sec",
+      "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-sic-gan",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1097864/000114036126043431/ef20085485_8k.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-12",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1097864/000114036126043431/ef20085485_8k.htm"
+        }
+      ],
+      "summary": "onsemi 于 2026-11-12 向美国 SEC 提交 8-K 文件，类型：重大债务。",
+      "title": "onsemi（ON）：onsemi 签订新的循环信贷协议",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-05",
+      "id": "sig-20261105-ssm-sic-gan-sec",
+      "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-sic-gan",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/895419/000089541926000081/wolf-20260927.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-05",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/895419/000089541926000081/wolf-20260927.htm"
+        }
+      ],
+      "summary": "Wolfspeed 于 2026-11-05 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Wolfspeed（WOLF）：Wolfspeed 季度财报 10-Q（截至 2026-09-27）",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-04",
+      "id": "sig-20261104-ssm-sic-gan-sec",
+      "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-sic-gan",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/895419/000089541926000075/wolf-20261104.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-04",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/895419/000089541926000075/wolf-20261104.htm"
+        }
+      ],
+      "summary": "Wolfspeed 于 2026-11-04 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Wolfspeed（WOLF）：Wolfspeed 2027 年第一季度业绩快报 · Wolfspeed Reports Financial Results for the First Quarter of Fiscal 2027",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-02",
+      "id": "sig-20261102-ssm-sic-gan-sec-2",
+      "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-sic-gan",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1097864/000114036126041580/ef20084671_8k.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-02",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1097864/000114036126041580/ef20084671_8k.htm"
+        }
+      ],
+      "summary": "onsemi 于 2026-11-02 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "onsemi（ON）：onsemi 2026 年第三季度业绩快报 · onsemi Reports Third Quarter 2026 Results",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-02",
+      "id": "sig-20261102-ssm-sic-gan-sec",
+      "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-sic-gan",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1097864/000109786426000021/on-20261002.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-02",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1097864/000109786426000021/on-20261002.htm"
+        }
+      ],
+      "summary": "onsemi 于 2026-11-02 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "onsemi（ON）：onsemi 季度财报 10-Q（截至 2026-10-02）",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-30",
+      "id": "sig-20261030-ssm-sic-gan-cninfo",
+      "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-sic-gan",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225642261.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-30",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225642261.PDF"
+        }
+      ],
+      "summary": "三安光电（600703）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+      "title": "三安光电：三安光电股份有限公司2026年第三季度报告",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-26",
+      "id": "sig-20260826-ssm-sic-gan-cninfo",
+      "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-sic-gan",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225501696.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-26",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225501696.PDF"
+        }
+      ],
+      "summary": "三安光电（600703）于 2026-08-26 在巨潮资讯披露公告，类型：半年报。",
+      "title": "三安光电：三安光电股份有限公司2026年半年度报告",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-07-14",
+      "id": "sig-20260714-ssm-sic-gan-cninfo",
+      "impact": "自动关联至「第三代半导体衬底与外延（SiC / GaN）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ssm-sic-gan",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-07-14/1225421778.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-07-14",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-07-14/1225421778.PDF"
+        }
+      ],
+      "summary": "三安光电（600703）于 2026-07-14 在巨潮资讯披露公告，类型：业绩快报/预告。",
+      "title": "三安光电：三安光电股份有限公司2026年半年度业绩预告",
+      "trackId": "solid-state-materials",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "solid-state-materials",
+  "trackName": "固态电池与关键新材料"
+}

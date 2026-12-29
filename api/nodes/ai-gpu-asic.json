@@ -1,0 +1,1868 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "寒武纪",
+        "海光信息",
+        "摩尔线程",
+        "壁仞科技"
+      ],
+      "domesticPrivate": [
+        "燧原科技",
+        "沐曦集成电路",
+        "昆仑芯",
+        "瀚博半导体",
+        "后摩智能"
+      ],
+      "overseas": [
+        "NVIDIA",
+        "AMD",
+        "Broadcom（ASIC 设计服务）",
+        "Google（TPU）",
+        "Marvell"
+      ]
+    },
+    "crossLinks": [
+      {
+        "nodeId": "semi-lithography",
+        "reason": "先进制程流片与良率直接受制于光刻与刻蚀设备供给",
+        "trackId": "semi-equipment-parts"
+      },
+      {
+        "nodeId": "lco-optical-module",
+        "reason": "万卡集群有效算力利用率（MFU）高度依赖高速光互联带宽",
+        "trackId": "liquid-cooling-optics"
+      }
+    ],
+    "domesticStatus": "深度卡脖子",
+    "downstreamIds": [
+      "ai-server-oem"
+    ],
+    "enName": "AI GPU & Custom ASIC",
+    "id": "ai-gpu-asic",
+    "lastUpdated": "2026-12-29",
+    "layer": "midstream",
+    "localizationDetail": "国产云端 AI 芯片在推理与部分中小规模训练场景已实现规模商用替代，但受限于先进制程代工、HBM 供给以及万卡集群软件栈稳定性，在超大规模前沿模型训练上与海外旗舰仍有代差。",
+    "name": "GPU / AI ASIC 算力芯片",
+    "oneLiner": "智算集群的核心计算引擎，竞争已从单卡浮点算力全面演进为「芯片架构 + 集群互联 + 软件生态」的立体战争。",
+    "physicsBottleneck": "大模型推理本质是访存带宽受限（Memory-Bound），单纯堆砌计算单元难以提升 Token 生成速度；更深层的壁垒在于万卡级集群通信拓扑、FP8/FP4 低精度数值稳定性，以及对标 CUDA 的编译器与算子库生态成熟度。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-29",
+        "id": "sig-20261229-ai-gpu-asic-372",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "XDA Developers",
+        "sourceType": "RSS",
+        "sourceUrl": "https://xda-developers.com/tamed-amd-ryzen-pc-with-this-command-line-tool-no-longer-sounds-like-jet-engine",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-29",
+            "name": "XDA Developers",
+            "url": "https://xda-developers.com/tamed-amd-ryzen-pc-with-this-command-line-tool-no-longer-sounds-like-jet-engine"
+          }
+        ],
+        "summary": "AMD Ryzen AI Max chips are very powerful, but that can come at the cost of power consumption and noise.",
+        "title": "I tamed my AMD Ryzen PC with this command-line tool, and it no longer sounds like a jet engine",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-29",
+        "id": "sig-20261229-ai-gpu-asic-371",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Tom's Hardware",
+        "sourceType": "RSS",
+        "sourceUrl": "https://tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-29",
+            "name": "Tom's Hardware",
+            "url": "https://tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo"
+          }
+        ],
+        "summary": "Nvidia's Middle Eastern supply chain may have been infiltrated by the Kinahan cartel amid claims that a senior employee has been bribed in exchange for the company's AI chips.",
+        "title": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chai…",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-28",
+        "id": "sig-20261228-ai-gpu-asic-374",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Tom's Hardware",
+        "sourceType": "RSS",
+        "sourceUrl": "https://tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-28",
+            "name": "Tom's Hardware",
+            "url": "https://tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell"
+          }
+        ],
+        "summary": "Epoch AI estimates that HBM accounts for about 58% of the EUV exposures behind Nvidia’s 2026 AI chips.",
+        "title": "Nvidia’s AI chips now use more EUV capacity for memory than for GPU dies, by one estimate",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-28",
+        "id": "sig-20261228-ai-gpu-asic-364",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "德国之声中文",
+        "sourceType": "RSS",
+        "sourceUrl": "https://dw.com/zh/涉转运英伟达芯片：megaspeed在新加坡被起诉/a-80306471?maca=chi-rss-chi-all-1127-rdf",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-28",
+            "name": "德国之声中文",
+            "url": "https://dw.com/zh/涉转运英伟达芯片：megaspeed在新加坡被起诉/a-80306471?maca=chi-rss-chi-all-1127-rdf"
+          }
+        ],
+        "summary": "位于新加坡的Megaspeed公司受到指控，非法转运价值超过1.6亿美元的使用英伟达芯片的服务器。",
+        "title": "涉转运英伟达芯片：Megaspeed在新加坡被起诉",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-28",
+        "id": "sig-20261228-ai-gpu-asic-360",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "WSJ World News",
+        "sourceType": "RSS",
+        "sourceUrl": "https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-28",
+            "name": "WSJ World News",
+            "url": "https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews"
+          }
+        ],
+        "summary": "Authorities said the company whose executive had an affair with Jensen Huang conspired to illegally transfer nearly $162 million worth of servers.",
+        "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-28",
+        "id": "sig-20261228-ai-gpu-asic-359",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "NPR World",
+        "sourceType": "RSS",
+        "sourceUrl": "https://npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-28",
+            "name": "NPR World",
+            "url": "https://npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
+          }
+        ],
+        "summary": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips.",
+        "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-28",
+        "id": "sig-20261228-ai-gpu-asic-350",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Gamers Nexus",
+        "sourceType": "RSS",
+        "sourceUrl": "https://www.youtube.com/watch?v=dq1M4FwWnoA",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-28",
+            "name": "Gamers Nexus",
+            "url": "https://www.youtube.com/watch?v=dq1M4FwWnoA"
+          }
+        ],
+        "summary": "Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY In hardware news this past week, NZXT is back in the headlines for its nightmarish RMA process, NVIDIA is looking at rental GPU prices as it explores reta…",
+        "title": "HW News - NZXT Rips Off RMA Customers, NVIDIA's $5/Hr GPU Rentals, Epic's AI Hypocrisy",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-27",
+        "id": "sig-20261227-ai-gpu-asic-356",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Tom's Hardware",
+        "sourceType": "RSS",
+        "sourceUrl": "https://tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-27",
+            "name": "Tom's Hardware",
+            "url": "https://tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers"
+          }
+        ],
+        "summary": "Nvidia to become a frontier AI model company and rent out its AI chips, therefore compete with AWS, OpenAI, and others.",
+        "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-27",
+        "id": "sig-20261227-ai-gpu-asic-345",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "德国之声中文",
+        "sourceType": "RSS",
+        "sourceUrl": "https://dw.com/zh/路透独家：英伟达在华受挫之际，英特尔获得中国ai芯片大额采购承诺/a-80284611?maca=chi-rss-chi-all-1127-rdf",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-27",
+            "name": "德国之声中文",
+            "url": "https://dw.com/zh/路透独家：英伟达在华受挫之际，英特尔获得中国ai芯片大额采购承诺/a-80284611?maca=chi-rss-chi-all-1127-rdf"
+          }
+        ],
+        "summary": "美国芯片巨头英伟达在中国市场接连受挫，竞争对手英特尔迎来新商机。",
+        "title": "路透独家：英伟达在华受挫之际，英特尔获得中国AI芯片大额采购承诺",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-26",
+        "id": "sig-20261226-ai-gpu-asic-342",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Tom's Hardware",
+        "sourceType": "RSS",
+        "sourceUrl": "https://tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-26",
+            "name": "Tom's Hardware",
+            "url": "https://tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops"
+          }
+        ],
+        "summary": "Fermion Research’s Neutrino-2 shrinks Thinking Machines Lab’s Inkling 2 Mini to 4.8GB, small enough for a 16GB MacBook Air.",
+        "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-26",
+        "id": "sig-20261226-ai-gpu-asic-323",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Hacker News 热榜",
+        "sourceType": "RSS",
+        "sourceUrl": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-26",
+            "name": "Hacker News 热榜",
+            "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp"
+          }
+        ],
+        "summary": "HN 热榜第 25 位 · 35 分 · 1 条讨论。",
+        "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-25",
+        "id": "sig-20261225-ai-gpu-asic-338",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "arXiv cs.AR",
+        "sourceType": "RSS",
+        "sourceUrl": "https://arxiv.org/abs/2612.40521",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-25",
+            "name": "arXiv cs.AR",
+            "url": "https://arxiv.org/abs/2612.40521"
+          }
+        ],
+        "summary": "论文摘要：Draft-tree speculative decoding boosts token acceptance over linear chains, yet rarely speeds up modern hybrid-attention LLMs running inside static accelerator graphs.",
+        "title": "PlateauTree: Hardware-Tile-Aligned Draft-Tree Speculative Decoding on Ascend NPUs",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-25",
+        "id": "sig-20261225-ai-gpu-asic-337",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "arXiv cs.AR",
+        "sourceType": "RSS",
+        "sourceUrl": "https://arxiv.org/abs/2612.40881",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-25",
+            "name": "arXiv cs.AR",
+            "url": "https://arxiv.org/abs/2612.40881"
+          }
+        ],
+        "summary": "论文摘要：On-device language-model agents assume that greedy decoding is deterministic, so the same prompt on the same device should always return the same answer.",
+        "title": "NDGuard: Detecting and Fixing LLM Inference Nondeterminism on Edge NPUs",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-25",
+        "id": "sig-20261225-ai-gpu-asic-332",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "arXiv cs.AR",
+        "sourceType": "RSS",
+        "sourceUrl": "https://arxiv.org/abs/2612.40642",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-25",
+            "name": "arXiv cs.AR",
+            "url": "https://arxiv.org/abs/2612.40642"
+          }
+        ],
+        "summary": "论文摘要：Deploying large language models on smartphones and automotive NPUs is bounded by memory capacity and decoding bandwidth.",
+        "title": "eTorch-QNN: An Open and Extendable Low-Bit LLM Deployment Framework with ExecuTorch and QNN on Qualcomm NPUs",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-25",
+        "id": "sig-20261225-ai-gpu-asic-317",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Tom's Hardware",
+        "sourceType": "RSS",
+        "sourceUrl": "https://tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-25",
+            "name": "Tom's Hardware",
+            "url": "https://tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added"
+          }
+        ],
+        "summary": "Linux 7.5 is set to benefit from a patch that makes certain memory management operations up to 8% faster on AMD Zen CPUs.",
+        "title": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted — certain memory operations up to…",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-25",
+        "id": "sig-20261225-ai-gpu-asic-316",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Al Jazeera",
+        "sourceType": "RSS",
+        "sourceUrl": "https://aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-25",
+            "name": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases"
+          }
+        ],
+        "summary": "Nvidia chips have found their way into Iran despite a US ban on semiconductor sales to Tehran, the NY Times reports.",
+        "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-25",
+        "id": "sig-20261225-ai-gpu-asic-62",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Tom's Hardware",
+        "sourceType": "RSS",
+        "sourceUrl": "https://tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-25",
+            "name": "Tom's Hardware",
+            "url": "https://tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers"
+          }
+        ],
+        "summary": "New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia chips, disrupting operations for resellers and brokers who'd export chips to Chinese companies.",
+        "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to b…",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-ai-gpu-asic-59",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Tom's Hardware",
+        "sourceType": "RSS",
+        "sourceUrl": "https://tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "Tom's Hardware",
+            "url": "https://tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls"
+          }
+        ],
+        "summary": "A new smuggling method has emerged, with Nvidia servers making their way to China.",
+        "title": "Working Nvidia AI servers declared 'destroyed in a fire' smuggled to China as scrap — smugglers reportedly certify strip…",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-ai-gpu-asic-40",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "arXiv cs.AR",
+        "sourceType": "RSS",
+        "sourceUrl": "https://arxiv.org/abs/2612.38030",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "arXiv cs.AR",
+            "url": "https://arxiv.org/abs/2612.38030"
+          }
+        ],
+        "summary": "论文摘要：GPUs dominate AI computation, and LLM workloads have become a major source of data centre load. Their power draw fluctuates at millisecond scale both during training and inference.",
+        "title": "Software-Defined Temporal Super-Resolution of GPU Power Sensing for LLM Inference",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-23",
+        "id": "sig-20261223-ai-gpu-asic-51",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Data Center Dynamics",
+        "sourceType": "RSS",
+        "sourceUrl": "https://datacenterdynamics.com/en/news/nvidia-mulls-development-of-data-center-in-albania-countrys-prime-minister-says",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-23",
+            "name": "Data Center Dynamics",
+            "url": "https://datacenterdynamics.com/en/news/nvidia-mulls-development-of-data-center-in-albania-countrys-prime-minister-says"
+          }
+        ],
+        "summary": "Comments follow a visit by an Nvidia-led delegation earlier this month to the cities of Elbasan and Durrës.",
+        "title": "Nvidia mulls development of data center in Albania, country’s prime minister says",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-23",
+        "id": "sig-20261223-ai-gpu-asic-25",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "GSMArena",
+        "sourceType": "RSS",
+        "sourceUrl": "https://gsmarena.com/chinas_ai_giants_are_reportedly_lining_up_for_intel_chips_instead_of_nvidias-news-76024.php",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-23",
+            "name": "GSMArena",
+            "url": "https://gsmarena.com/chinas_ai_giants_are_reportedly_lining_up_for_intel_chips_instead_of_nvidias-news-76024.php"
+          }
+        ],
+        "summary": "Intel unveiled Crescent Island in October 2025, and customer sampling is underway for the data center AI chip, which it now markets as the GPU D-Series.",
+        "title": "China's AI giants are reportedly lining up for Intel chips instead of Nvidia's",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-23",
+        "id": "sig-20261223-ai-gpu-asic-24",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Tom's Hardware",
+        "sourceType": "RSS",
+        "sourceUrl": "https://tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-23",
+            "name": "Tom's Hardware",
+            "url": "https://tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom"
+          }
+        ],
+        "summary": "How is the proliferation of custom silicon set to affect AI and HPC markets going forward? And we explore what the future holds for dedicated GPUs.",
+        "title": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are buil…",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-22",
+        "id": "sig-20261222-ai-gpu-asic-30",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "EE Times",
+        "sourceType": "RSS",
+        "sourceUrl": "https://eetimes.com/pcim-asia-new-delhi-ai-data-centers-spur-changes-in-rack-level-and-gpu-power-delivery",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-22",
+            "name": "EE Times",
+            "url": "https://eetimes.com/pcim-asia-new-delhi-ai-data-centers-spur-changes-in-rack-level-and-gpu-power-delivery"
+          }
+        ],
+        "summary": "Infineon's Gerald Deboy explains how AI data centers are shifting from 48 V to 800 V DC and pushing power delivery closer to GPUs as rack loads near 1 MW.",
+        "title": "PCIM Asia New Delhi: AI Data Centers Spur Changes in Rack-Level and GPU Power Delivery",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-11",
+        "id": "sig-20261211-ai-gpu-asic-36",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "PyTorch Blog",
+        "sourceType": "RSS",
+        "sourceUrl": "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-11",
+            "name": "PyTorch Blog",
+            "url": "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan"
+          }
+        ],
+        "summary": "Meta’s PyTorch team and NVIDIA sped up a workload modeled on Muse Spark Open pretraining by 4x on NVIDIA Vera Rubin NVL72 versus an initial NVIDIA GB300 NVL72 baseline, with...",
+        "title": "Meta and NVIDIA Accelerate a Muse Spark Open Pretraining Workload 4× on Vera Rubin NVL72 with TorchTitan",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-09",
+        "id": "sig-20261209-ai-gpu-asic-38",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-09",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+          }
+        ],
+        "summary": "NVIDIA 于 2026-12-09 向美国 SEC 提交 10-Q 文件，报告期/事件日 2026-10-25。",
+        "title": "NVIDIA 季度财报 10-Q（截至 2026-10-25）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-17",
+        "id": "sig-20261117-ai-gpu-asic-sec",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-17",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm"
+          }
+        ],
+        "summary": "NVIDIA 于 2026-11-17 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "NVIDIA（NVDA）：NVIDIA 2027 年第三季度业绩快报 · NVIDIA Announces Financial Results for Third Quarter Fiscal 2027（营收 1158 亿美元，同比增 103%）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-16",
+        "id": "sig-20261116-ai-gpu-asic-sec",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2488/000119312526462340/d105780d8ka.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-16",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526462340/d105780d8ka.htm"
+          }
+        ],
+        "summary": "AMD 于 2026-11-16 向美国 SEC 提交 8-K/A 文件，类型：并购/资产处置。",
+        "title": "AMD（AMD）：AMD 宣布收购 World Labs（修订）（交易金额约 82 亿美元），以股票支付",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-04",
+        "id": "sig-20261104-ai-gpu-asic-sec",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-04",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
+          }
+        ],
+        "summary": "AMD 于 2026-11-04 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "AMD（AMD）：AMD 季度财报 10-Q（截至 2026-09-26）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-04",
+        "id": "sig-20261104-ai-gpu-asic-sec-2",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000127/qcom-20261104.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-04",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000127/qcom-20261104.htm"
+          }
+        ],
+        "summary": "Qualcomm 于 2026-11-04 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "Qualcomm（QCOM）：Qualcomm 2026 年第四季度业绩快报 · Qualcomm Contact:",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-04",
+        "id": "sig-20261104-ai-gpu-asic-sec-3",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-04",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm"
+          }
+        ],
+        "summary": "Qualcomm 于 2026-11-04 向美国 SEC 提交 10-K 文件，类型：年报。",
+        "title": "Qualcomm（QCOM）：Qualcomm 年度财报 10-K（截至 2026-09-27）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-03",
+        "id": "sig-20261103-ai-gpu-asic-sec",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amd-20261103.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-03",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amd-20261103.htm"
+          }
+        ],
+        "summary": "AMD 于 2026-11-03 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "AMD（AMD）：AMD 2026 年第三季度业绩快报 · AMD Financial Results Third Quarter 2026（营收 134 亿美元，同比增 45%）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-28",
+        "id": "sig-20261028-ai-gpu-asic-cninfo",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225631545.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-28",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225631545.PDF"
+          }
+        ],
+        "summary": "海光信息（688041）于 2026-10-28 在巨潮资讯披露公告，类型：扩产/投资。",
+        "title": "海光信息：海光信息技术股份有限公司关于公司对外投资暨关联交易的公告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-24",
+        "id": "sig-20261024-ai-gpu-asic-cninfo",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620944.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-24",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620944.PDF"
+          }
+        ],
+        "summary": "寒武纪（688256）于 2026-10-24 在巨潮资讯披露公告，类型：季报。",
+        "title": "寒武纪：2026年第三季度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-20",
+        "id": "sig-20261020-ai-gpu-asic-cninfo",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-20/1225611145.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-20",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-20/1225611145.PDF"
+          }
+        ],
+        "summary": "海光信息（688041）于 2026-10-20 在巨潮资讯披露公告，类型：季报。",
+        "title": "海光信息：海光信息技术股份有限公司2026年第三季度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-09-28",
+        "id": "sig-20260928-ai-gpu-asic-sec",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000182/amd-20260926.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-09-28",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000182/amd-20260926.htm"
+          }
+        ],
+        "summary": "AMD 于 2026-09-28 向美国 SEC 提交 8-K 文件，类型：并购/资产处置。",
+        "title": "AMD（AMD）：AMD 宣布收购 World Labs Technologies（交易金额约 82 亿美元），以股票支付",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-09-08",
+        "id": "sig-20260908-ai-gpu-asic-sec",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": false,
+        "signal_type": "funding",
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/804328/000110465926105718/tm2623289d1_8k.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-09-08",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/804328/000110465926105718/tm2623289d1_8k.htm"
+          }
+        ],
+        "summary": "Qualcomm 于 2026-09-08 向美国 SEC 提交 8-K 文件，类型：增发融资。",
+        "title": "Qualcomm（QCOM）：Qualcomm 增发融资/非注册股份发行",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-09-03",
+        "id": "sig-20260903-ai-gpu-asic-sec",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-09-03",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm"
+          }
+        ],
+        "summary": "NVIDIA 于 2026-09-03 向美国 SEC 提交 8-K 文件，类型：并购/资产处置。",
+        "title": "NVIDIA（NVDA）：NVIDIA 宣布收购 Hugging Face（交易金额约 119 亿美元）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-26",
+        "id": "sig-20260826-ai-gpu-asic-sec",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-26",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
+          }
+        ],
+        "summary": "NVIDIA 于 2026-08-26 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "NVIDIA（NVDA）：NVIDIA 季度财报 10-Q（截至 2026-07-26）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-08",
+        "id": "sig-20260808-ai-gpu-asic-cninfo",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-08/1225464969.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-08",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-08/1225464969.PDF"
+          }
+        ],
+        "summary": "寒武纪（688256）于 2026-08-08 在巨潮资讯披露公告，类型：半年报。",
+        "title": "寒武纪：2026年半年度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-04-30",
+        "id": "sig-20260430-ai-gpu-asic-cninfo",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225264337.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-04-30",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225264337.PDF"
+          }
+        ],
+        "summary": "寒武纪（688256）于 2026-04-30 在巨潮资讯披露公告，类型：季报。",
+        "title": "寒武纪：2026年第一季度报告",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "云端通用训练/推理 GPU",
+      "云厂商定制 AI ASIC（TPU/Trainium 等）",
+      "高性价比大模型推理专用芯片",
+      "端侧/边缘 NPU 芯片"
+    ],
+    "techBarrier": "极高",
+    "techRoutes": [
+      {
+        "advantage": "通用性强，能第一时间适配各类新模型架构与多模态算法",
+        "bottleneck": "芯片面积大、功耗与单卡成本高，软件生态追赶门槛极高",
+        "maturity": "绝对主流",
+        "name": "通用 GPU（GPGPU）架构",
+        "principle": "大规模并行 SIMT 计算核心配合完整编程生态（CUDA 等）"
+      },
+      {
+        "advantage": "单位功耗与单位成本下的推理/训练性价比显著优于通用 GPU",
+        "bottleneck": "仅适合超大规模单一负载，算法范式变化时灵活性不足",
+        "maturity": "规模放量",
+        "name": "云端定制 AI ASIC（脉动阵列 / DSA）",
+        "principle": "针对 Transformer 矩阵乘加定制数据流，剔除图形与冗余控制单元"
+      },
+      {
+        "advantage": "在低延迟 Token 生成与端侧低功耗推理上具备理论能效优势",
+        "bottleneck": "片上存储容量受限，大模型权重切分与编译器工具链尚待成熟",
+        "maturity": "早期商业化",
+        "name": "存算一体 / 近存计算推理芯片",
+        "principle": "将 SRAM 或新兴存储紧邻计算单元布置，大幅减少数据搬运能耗"
+      }
+    ],
+    "upstreamIds": [
+      "ai-abf-substrate",
+      "ai-hbm",
+      "ai-cowos",
+      "ai-pcb-ccl"
+    ],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "通用云端大芯片已进入资本与巨头淘汰赛；早期 VC 应聚焦「特定推理架构创新（如低延迟/存算一体）、端侧 AI 芯片、以及芯片互联 IP/EDA 工具链」。",
+      "keyMetrics": [
+        "主流开源大模型开箱即用适配速度与实测 Tokens/s/W",
+        "真实付费商业客户复购率（剔除政策性一次性采购）",
+        "单颗流片成本与现金流能否撑过两代产品迭代"
+      ],
+      "redFlags": [
+        "盲目宣称「硬件算力对标海外旗舰」却拿不出真实集群 MFU 数据",
+        "团队缺编译器/软件栈核心大牛、只重硬件设计",
+        "无差异化场景定位的通用大芯片（资本黑洞）"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-29",
+      "id": "sig-20261229-ai-gpu-asic-372",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "XDA Developers",
+      "sourceType": "RSS",
+      "sourceUrl": "https://xda-developers.com/tamed-amd-ryzen-pc-with-this-command-line-tool-no-longer-sounds-like-jet-engine",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-29",
+          "name": "XDA Developers",
+          "url": "https://xda-developers.com/tamed-amd-ryzen-pc-with-this-command-line-tool-no-longer-sounds-like-jet-engine"
+        }
+      ],
+      "summary": "AMD Ryzen AI Max chips are very powerful, but that can come at the cost of power consumption and noise.",
+      "title": "I tamed my AMD Ryzen PC with this command-line tool, and it no longer sounds like a jet engine",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-29",
+      "id": "sig-20261229-ai-gpu-asic-371",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "Tom's Hardware",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-29",
+          "name": "Tom's Hardware",
+          "url": "https://tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo"
+        }
+      ],
+      "summary": "Nvidia's Middle Eastern supply chain may have been infiltrated by the Kinahan cartel amid claims that a senior employee has been bribed in exchange for the company's AI chips.",
+      "title": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chai…",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-ai-gpu-asic-374",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "Tom's Hardware",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "Tom's Hardware",
+          "url": "https://tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell"
+        }
+      ],
+      "summary": "Epoch AI estimates that HBM accounts for about 58% of the EUV exposures behind Nvidia’s 2026 AI chips.",
+      "title": "Nvidia’s AI chips now use more EUV capacity for memory than for GPU dies, by one estimate",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-ai-gpu-asic-364",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "德国之声中文",
+      "sourceType": "RSS",
+      "sourceUrl": "https://dw.com/zh/涉转运英伟达芯片：megaspeed在新加坡被起诉/a-80306471?maca=chi-rss-chi-all-1127-rdf",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "德国之声中文",
+          "url": "https://dw.com/zh/涉转运英伟达芯片：megaspeed在新加坡被起诉/a-80306471?maca=chi-rss-chi-all-1127-rdf"
+        }
+      ],
+      "summary": "位于新加坡的Megaspeed公司受到指控，非法转运价值超过1.6亿美元的使用英伟达芯片的服务器。",
+      "title": "涉转运英伟达芯片：Megaspeed在新加坡被起诉",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-ai-gpu-asic-360",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "WSJ World News",
+      "sourceType": "RSS",
+      "sourceUrl": "https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "WSJ World News",
+          "url": "https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews"
+        }
+      ],
+      "summary": "Authorities said the company whose executive had an affair with Jensen Huang conspired to illegally transfer nearly $162 million worth of servers.",
+      "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-ai-gpu-asic-359",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "NPR World",
+      "sourceType": "RSS",
+      "sourceUrl": "https://npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "NPR World",
+          "url": "https://npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
+        }
+      ],
+      "summary": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips.",
+      "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-ai-gpu-asic-350",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "Gamers Nexus",
+      "sourceType": "RSS",
+      "sourceUrl": "https://www.youtube.com/watch?v=dq1M4FwWnoA",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "Gamers Nexus",
+          "url": "https://www.youtube.com/watch?v=dq1M4FwWnoA"
+        }
+      ],
+      "summary": "Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY In hardware news this past week, NZXT is back in the headlines for its nightmarish RMA process, NVIDIA is looking at rental GPU prices as it explores reta…",
+      "title": "HW News - NZXT Rips Off RMA Customers, NVIDIA's $5/Hr GPU Rentals, Epic's AI Hypocrisy",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-27",
+      "id": "sig-20261227-ai-gpu-asic-356",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "Tom's Hardware",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-27",
+          "name": "Tom's Hardware",
+          "url": "https://tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers"
+        }
+      ],
+      "summary": "Nvidia to become a frontier AI model company and rent out its AI chips, therefore compete with AWS, OpenAI, and others.",
+      "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-27",
+      "id": "sig-20261227-ai-gpu-asic-345",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "德国之声中文",
+      "sourceType": "RSS",
+      "sourceUrl": "https://dw.com/zh/路透独家：英伟达在华受挫之际，英特尔获得中国ai芯片大额采购承诺/a-80284611?maca=chi-rss-chi-all-1127-rdf",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-27",
+          "name": "德国之声中文",
+          "url": "https://dw.com/zh/路透独家：英伟达在华受挫之际，英特尔获得中国ai芯片大额采购承诺/a-80284611?maca=chi-rss-chi-all-1127-rdf"
+        }
+      ],
+      "summary": "美国芯片巨头英伟达在中国市场接连受挫，竞争对手英特尔迎来新商机。",
+      "title": "路透独家：英伟达在华受挫之际，英特尔获得中国AI芯片大额采购承诺",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-26",
+      "id": "sig-20261226-ai-gpu-asic-342",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "Tom's Hardware",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-26",
+          "name": "Tom's Hardware",
+          "url": "https://tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops"
+        }
+      ],
+      "summary": "Fermion Research’s Neutrino-2 shrinks Thinking Machines Lab’s Inkling 2 Mini to 4.8GB, small enough for a 16GB MacBook Air.",
+      "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-26",
+      "id": "sig-20261226-ai-gpu-asic-323",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "Hacker News 热榜",
+      "sourceType": "RSS",
+      "sourceUrl": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-26",
+          "name": "Hacker News 热榜",
+          "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp"
+        }
+      ],
+      "summary": "HN 热榜第 25 位 · 35 分 · 1 条讨论。",
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-25",
+      "id": "sig-20261225-ai-gpu-asic-62",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "Tom's Hardware",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-25",
+          "name": "Tom's Hardware",
+          "url": "https://tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers"
+        }
+      ],
+      "summary": "New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia chips, disrupting operations for resellers and brokers who'd export chips to Chinese companies.",
+      "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to b…",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-25",
+      "id": "sig-20261225-ai-gpu-asic-338",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "arXiv cs.AR",
+      "sourceType": "RSS",
+      "sourceUrl": "https://arxiv.org/abs/2612.40521",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-25",
+          "name": "arXiv cs.AR",
+          "url": "https://arxiv.org/abs/2612.40521"
+        }
+      ],
+      "summary": "论文摘要：Draft-tree speculative decoding boosts token acceptance over linear chains, yet rarely speeds up modern hybrid-attention LLMs running inside static accelerator graphs.",
+      "title": "PlateauTree: Hardware-Tile-Aligned Draft-Tree Speculative Decoding on Ascend NPUs",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-25",
+      "id": "sig-20261225-ai-gpu-asic-337",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "arXiv cs.AR",
+      "sourceType": "RSS",
+      "sourceUrl": "https://arxiv.org/abs/2612.40881",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-25",
+          "name": "arXiv cs.AR",
+          "url": "https://arxiv.org/abs/2612.40881"
+        }
+      ],
+      "summary": "论文摘要：On-device language-model agents assume that greedy decoding is deterministic, so the same prompt on the same device should always return the same answer.",
+      "title": "NDGuard: Detecting and Fixing LLM Inference Nondeterminism on Edge NPUs",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-25",
+      "id": "sig-20261225-ai-gpu-asic-332",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "arXiv cs.AR",
+      "sourceType": "RSS",
+      "sourceUrl": "https://arxiv.org/abs/2612.40642",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-25",
+          "name": "arXiv cs.AR",
+          "url": "https://arxiv.org/abs/2612.40642"
+        }
+      ],
+      "summary": "论文摘要：Deploying large language models on smartphones and automotive NPUs is bounded by memory capacity and decoding bandwidth.",
+      "title": "eTorch-QNN: An Open and Extendable Low-Bit LLM Deployment Framework with ExecuTorch and QNN on Qualcomm NPUs",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-25",
+      "id": "sig-20261225-ai-gpu-asic-317",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "Tom's Hardware",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-25",
+          "name": "Tom's Hardware",
+          "url": "https://tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added"
+        }
+      ],
+      "summary": "Linux 7.5 is set to benefit from a patch that makes certain memory management operations up to 8% faster on AMD Zen CPUs.",
+      "title": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted — certain memory operations up to…",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-25",
+      "id": "sig-20261225-ai-gpu-asic-316",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "Al Jazeera",
+      "sourceType": "RSS",
+      "sourceUrl": "https://aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-25",
+          "name": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases"
+        }
+      ],
+      "summary": "Nvidia chips have found their way into Iran despite a US ban on semiconductor sales to Tehran, the NY Times reports.",
+      "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-ai-gpu-asic-59",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "Tom's Hardware",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "Tom's Hardware",
+          "url": "https://tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls"
+        }
+      ],
+      "summary": "A new smuggling method has emerged, with Nvidia servers making their way to China.",
+      "title": "Working Nvidia AI servers declared 'destroyed in a fire' smuggled to China as scrap — smugglers reportedly certify strip…",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-ai-gpu-asic-40",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "arXiv cs.AR",
+      "sourceType": "RSS",
+      "sourceUrl": "https://arxiv.org/abs/2612.38030",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "arXiv cs.AR",
+          "url": "https://arxiv.org/abs/2612.38030"
+        }
+      ],
+      "summary": "论文摘要：GPUs dominate AI computation, and LLM workloads have become a major source of data centre load. Their power draw fluctuates at millisecond scale both during training and inference.",
+      "title": "Software-Defined Temporal Super-Resolution of GPU Power Sensing for LLM Inference",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-23",
+      "id": "sig-20261223-ai-gpu-asic-51",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "Data Center Dynamics",
+      "sourceType": "RSS",
+      "sourceUrl": "https://datacenterdynamics.com/en/news/nvidia-mulls-development-of-data-center-in-albania-countrys-prime-minister-says",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-23",
+          "name": "Data Center Dynamics",
+          "url": "https://datacenterdynamics.com/en/news/nvidia-mulls-development-of-data-center-in-albania-countrys-prime-minister-says"
+        }
+      ],
+      "summary": "Comments follow a visit by an Nvidia-led delegation earlier this month to the cities of Elbasan and Durrës.",
+      "title": "Nvidia mulls development of data center in Albania, country’s prime minister says",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-23",
+      "id": "sig-20261223-ai-gpu-asic-25",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "GSMArena",
+      "sourceType": "RSS",
+      "sourceUrl": "https://gsmarena.com/chinas_ai_giants_are_reportedly_lining_up_for_intel_chips_instead_of_nvidias-news-76024.php",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-23",
+          "name": "GSMArena",
+          "url": "https://gsmarena.com/chinas_ai_giants_are_reportedly_lining_up_for_intel_chips_instead_of_nvidias-news-76024.php"
+        }
+      ],
+      "summary": "Intel unveiled Crescent Island in October 2025, and customer sampling is underway for the data center AI chip, which it now markets as the GPU D-Series.",
+      "title": "China's AI giants are reportedly lining up for Intel chips instead of Nvidia's",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-23",
+      "id": "sig-20261223-ai-gpu-asic-24",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "Tom's Hardware",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-23",
+          "name": "Tom's Hardware",
+          "url": "https://tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom"
+        }
+      ],
+      "summary": "How is the proliferation of custom silicon set to affect AI and HPC markets going forward? And we explore what the future holds for dedicated GPUs.",
+      "title": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are buil…",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-22",
+      "id": "sig-20261222-ai-gpu-asic-30",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "EE Times",
+      "sourceType": "RSS",
+      "sourceUrl": "https://eetimes.com/pcim-asia-new-delhi-ai-data-centers-spur-changes-in-rack-level-and-gpu-power-delivery",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-22",
+          "name": "EE Times",
+          "url": "https://eetimes.com/pcim-asia-new-delhi-ai-data-centers-spur-changes-in-rack-level-and-gpu-power-delivery"
+        }
+      ],
+      "summary": "Infineon's Gerald Deboy explains how AI data centers are shifting from 48 V to 800 V DC and pushing power delivery closer to GPUs as rack loads near 1 MW.",
+      "title": "PCIM Asia New Delhi: AI Data Centers Spur Changes in Rack-Level and GPU Power Delivery",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-11",
+      "id": "sig-20261211-ai-gpu-asic-36",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "PyTorch Blog",
+      "sourceType": "RSS",
+      "sourceUrl": "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-11",
+          "name": "PyTorch Blog",
+          "url": "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan"
+        }
+      ],
+      "summary": "Meta’s PyTorch team and NVIDIA sped up a workload modeled on Muse Spark Open pretraining by 4x on NVIDIA Vera Rubin NVL72 versus an initial NVIDIA GB300 NVL72 baseline, with...",
+      "title": "Meta and NVIDIA Accelerate a Muse Spark Open Pretraining Workload 4× on Vera Rubin NVL72 with TorchTitan",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-09",
+      "id": "sig-20261209-ai-gpu-asic-38",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-09",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+        }
+      ],
+      "summary": "NVIDIA 于 2026-12-09 向美国 SEC 提交 10-Q 文件，报告期/事件日 2026-10-25。",
+      "title": "NVIDIA 季度财报 10-Q（截至 2026-10-25）",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-17",
+      "id": "sig-20261117-ai-gpu-asic-sec",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-17",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm"
+        }
+      ],
+      "summary": "NVIDIA 于 2026-11-17 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "NVIDIA（NVDA）：NVIDIA 2027 年第三季度业绩快报 · NVIDIA Announces Financial Results for Third Quarter Fiscal 2027（营收 1158 亿美元，同比增 103%）",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-16",
+      "id": "sig-20261116-ai-gpu-asic-sec",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2488/000119312526462340/d105780d8ka.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-16",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526462340/d105780d8ka.htm"
+        }
+      ],
+      "summary": "AMD 于 2026-11-16 向美国 SEC 提交 8-K/A 文件，类型：并购/资产处置。",
+      "title": "AMD（AMD）：AMD 宣布收购 World Labs（修订）（交易金额约 82 亿美元），以股票支付",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-04",
+      "id": "sig-20261104-ai-gpu-asic-sec-3",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-04",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm"
+        }
+      ],
+      "summary": "Qualcomm 于 2026-11-04 向美国 SEC 提交 10-K 文件，类型：年报。",
+      "title": "Qualcomm（QCOM）：Qualcomm 年度财报 10-K（截至 2026-09-27）",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-04",
+      "id": "sig-20261104-ai-gpu-asic-sec-2",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000127/qcom-20261104.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-04",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000127/qcom-20261104.htm"
+        }
+      ],
+      "summary": "Qualcomm 于 2026-11-04 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Qualcomm（QCOM）：Qualcomm 2026 年第四季度业绩快报 · Qualcomm Contact:",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-04",
+      "id": "sig-20261104-ai-gpu-asic-sec",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-04",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
+        }
+      ],
+      "summary": "AMD 于 2026-11-04 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "AMD（AMD）：AMD 季度财报 10-Q（截至 2026-09-26）",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-03",
+      "id": "sig-20261103-ai-gpu-asic-sec",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amd-20261103.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-03",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amd-20261103.htm"
+        }
+      ],
+      "summary": "AMD 于 2026-11-03 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "AMD（AMD）：AMD 2026 年第三季度业绩快报 · AMD Financial Results Third Quarter 2026（营收 134 亿美元，同比增 45%）",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-28",
+      "id": "sig-20261028-ai-gpu-asic-cninfo",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225631545.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-28",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225631545.PDF"
+        }
+      ],
+      "summary": "海光信息（688041）于 2026-10-28 在巨潮资讯披露公告，类型：扩产/投资。",
+      "title": "海光信息：海光信息技术股份有限公司关于公司对外投资暨关联交易的公告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-24",
+      "id": "sig-20261024-ai-gpu-asic-cninfo",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620944.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-24",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620944.PDF"
+        }
+      ],
+      "summary": "寒武纪（688256）于 2026-10-24 在巨潮资讯披露公告，类型：季报。",
+      "title": "寒武纪：2026年第三季度报告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-20",
+      "id": "sig-20261020-ai-gpu-asic-cninfo",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-20/1225611145.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-20",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-20/1225611145.PDF"
+        }
+      ],
+      "summary": "海光信息（688041）于 2026-10-20 在巨潮资讯披露公告，类型：季报。",
+      "title": "海光信息：海光信息技术股份有限公司2026年第三季度报告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-09-28",
+      "id": "sig-20260928-ai-gpu-asic-sec",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000182/amd-20260926.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-09-28",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000182/amd-20260926.htm"
+        }
+      ],
+      "summary": "AMD 于 2026-09-28 向美国 SEC 提交 8-K 文件，类型：并购/资产处置。",
+      "title": "AMD（AMD）：AMD 宣布收购 World Labs Technologies（交易金额约 82 亿美元），以股票支付",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-09-08",
+      "id": "sig-20260908-ai-gpu-asic-sec",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "ai-gpu-asic",
+      "signal_type": "funding",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/804328/000110465926105718/tm2623289d1_8k.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-09-08",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/804328/000110465926105718/tm2623289d1_8k.htm"
+        }
+      ],
+      "summary": "Qualcomm 于 2026-09-08 向美国 SEC 提交 8-K 文件，类型：增发融资。",
+      "title": "Qualcomm（QCOM）：Qualcomm 增发融资/非注册股份发行",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-09-03",
+      "id": "sig-20260903-ai-gpu-asic-sec",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-09-03",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm"
+        }
+      ],
+      "summary": "NVIDIA 于 2026-09-03 向美国 SEC 提交 8-K 文件，类型：并购/资产处置。",
+      "title": "NVIDIA（NVDA）：NVIDIA 宣布收购 Hugging Face（交易金额约 119 亿美元）",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-26",
+      "id": "sig-20260826-ai-gpu-asic-sec",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-26",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
+        }
+      ],
+      "summary": "NVIDIA 于 2026-08-26 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "NVIDIA（NVDA）：NVIDIA 季度财报 10-Q（截至 2026-07-26）",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-08",
+      "id": "sig-20260808-ai-gpu-asic-cninfo",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-08/1225464969.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-08",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-08/1225464969.PDF"
+        }
+      ],
+      "summary": "寒武纪（688256）于 2026-08-08 在巨潮资讯披露公告，类型：半年报。",
+      "title": "寒武纪：2026年半年度报告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-04-30",
+      "id": "sig-20260430-ai-gpu-asic-cninfo",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "ai-gpu-asic",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225264337.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-04-30",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225264337.PDF"
+        }
+      ],
+      "summary": "寒武纪（688256）于 2026-04-30 在巨潮资讯披露公告，类型：季报。",
+      "title": "寒武纪：2026年第一季度报告",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "ai-server-packaging",
+  "trackName": "AI 算力服务器与先进封装"
+}

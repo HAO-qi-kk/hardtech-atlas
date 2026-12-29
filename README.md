@@ -7,23 +7,85 @@
 
 ## 核心特性
 
-1. **5 大硬科技核心赛道 × 50 个高密度细分节点**
-   - **T01 AI 算力服务器与先进封装（10 节点）**：ABF 载板与玻璃基板、高频高速 PCB/CCL、服务器电源/VRM、高速铜缆与背板、内存接口与 CXL、HBM、CoWoS/2.5D-3D 先进封装、GPU/AI ASIC、高速交换芯片/网卡、整机与超节点集成。
-   - **T02 数据中心液冷与高速光互联（10 节点）**：电子氟化液/冷却工质、UQD 快接头与歧管、无源光器件（FAU/MT 插芯）、高速光芯片（EML/CW）、冷板液冷、CDU、浸没式液冷、800G/1.6T 光模块、硅光集成与 CPO、智算中心液冷与光网络。
-   - **T03 具身智能 / 人形机器人（10 节点）**：精密减速器、行星滚柱丝杠、无框力矩/空心杯电机、六维力传感器、视触觉与电子皮肤、PEEK/碳纤/镁合金轻量化材料、一体化关节、仿人灵巧手、VLA/RL 大小脑模型、人形/轮式整机本体。
-   - **T04 固态电池与关键新材料（10 节点）**：硅碳与锂金属负极、高镍/富锂锰基正极、功能隔膜与复合集流体、第三代半导体 SiC/GaN、固态电解质、特种粘结剂与单壁碳管、干法电极与等静压装备、电子级 PI/PEEK/陶瓷管壳、高导热 TIM/金刚石散热、半固态/全固态电芯。
-   - **T05 半导体关键设备与核心零部件（10 节点）**：EFEM/洁净机械手、干式真空泵与尾气处理、射频电源与匹配器、ESC 静电吸盘与 MFC、光刻机与光学光源、刻蚀设备、薄膜沉积与混合键合、前道量检测、CMP 与清洗设备、晶圆制造与先进封测导入。
+1. **8 大硬科技核心赛道 × 81 个细分节点**
+   - **T01 AI 算力服务器与先进封装（10 节点）**：GPU/AI ASIC、HBM、先进封装、ABF 载板、高频高速 PCB/CCL、服务器电源、高速互联等。
+   - **T02 数据中心液冷与高速光互联（10 节点）**：冷板/浸没式液冷、CDU、UQD 快接头、光芯片、800G/1.6T 光模块、硅光与 CPO 等。
+   - **T03 具身智能 / 人形机器人（10 节点）**：减速器、行星滚柱丝杠、电机、灵巧手、力/触觉传感、VLA 模型与整机本体等。
+   - **T04 固态电池与关键新材料（10 节点）**：电解质、正负极、隔膜与集流体、SiC/GaN、干法电极装备、电芯等。
+   - **T05 半导体关键设备与核心零部件（10 节点）**：光刻、刻蚀、薄膜沉积、量检测、CMP/清洗，以及真空泵、射频电源、ESC/MFC 等。
+   - **T06 商业航天与航空装备（11 节点）**：高温合金、复材、航电、发动机、火箭、卫星、无人机、机体、星载通信导航、遥感与低空运营。
+   - **T07 高端医疗器械与生物制造（11 节点）**：生物材料、试剂、CXO、AI 制药、影像、手术机器人、IVD、植入器械、创新药、测序与医院临床系统。
+   - **T08 工业软件与 EDA / 基础软件（9 节点）**：EDA/IP、操作系统、数据库、CAD/CAE、工控、智能工厂、AI 基础模型、网络安全与企业应用。
 
-2. **机构级交互与 7 维深度剖析抽屉**
+   当前公开数据规模（按仓库 `data/` 文件统计）：
+   - 赛道 **8**，节点 **81**
+   - 节点内精选代表公司 **929** 家（含海外、国内上市、国内一级市场条目）
+   - 生态扩展上市标的 **516** 家
+   - 公开信号 **379** 条，其中融资 17、量产/定点 6、技术突破 2、政策 3，历史条目 351
+
+2. **机构级交互与深度剖析抽屉**
    - **三层拓扑 + SVG 依赖连线**：按「上游 → 中游 → 下游」分列，悬停任意节点自动高亮完整上下游传递链路。
-   - **多维筛选与热区高亮**：支持按「国产替代进度 × 技术壁垒 × 早期 VC 机会」组合筛选，一键切换「高亮热区（淡化非匹配项）」或「仅显示匹配」。
-   - **全局实时搜索**：跨 5 大赛道检索节点名、细分工艺、代表公司与卡脖子痛点（支持 `/` 快捷键）。
-   - **全库矩阵对比表**：支持当前赛道或全库 50 节点横向排序对比，支持一键导出当前筛选结果为 `.md` 或 `.json`。
-   - **双模式零报错运行**：部署至 GitHub Pages / 本地 HTTP 服务时动态读取 `data/tracks/*.json`；直接双击 `index.html`（`file://`）时无缝回退至 `data/bundle.js`，100% 离线零 CORS、零外部 CDN。
+   - **多维筛选与热区高亮**：支持按「国产替代进度 × 技术壁垒 × 早期 VC 机会」组合筛选。
+   - **全局实时搜索**：跨 8 大赛道检索节点名、细分工艺、代表公司与卡脖子痛点（支持 `/` 快捷键）。
+   - **全库矩阵对比表**：支持当前赛道或全库 81 节点横向排序对比，支持导出 `.md` 或 `.json`。
+   - **双模式零报错运行**：GitHub Pages / 本地 HTTP 读取 JSON；直接打开 `index.html`（`file://`）时回退 `data/bundle.js`。
 
 3. **自生长与主动更新底座（零 LLM 依赖）**
-   - 内置 `data/updates.json` 全站情报生长动态流与节点级「新动态」标记，点击动态直接跳转并打开对应产业链节点。
-   - 提供纯 Python 标准库编写的 `scripts/ingest_update.py` 与自动生成的 `data/node_keywords.json`（全库关键词与代表公司扁平索引），支持外部定时情报脚本零代码、零模型消耗自动入库。详见 [SCHEMA_UPDATE.md](./SCHEMA_UPDATE.md)。
+   - `data/updates.json` 保存公开情报动态流。新信号必须通过四类硬信号规则才会入库。
+   - 纯 Python 标准库脚本完成采集、校验、去重、入库与静态 API 生成。详见 [SCHEMA_UPDATE.md](./SCHEMA_UPDATE.md)。
+
+---
+
+## 四类硬信号规则
+
+新信号必须同时满足：
+
+1. 关键词或公告类型规则将其归入恰好一类：`funding`（融资）、`mass_production_or_design_win`（量产/定点）、`tech_breakthrough`（技术突破）、`policy`（政策）。无法归类或多类并列则拒绝。
+2. 能通过 `data/node_keywords.json` 映射到具体节点或代表公司。
+3. 具备原始出处链接和可解析发布日期。
+4. 金额、数量等数字只从标题或摘要原文照录，不推算。
+5. 48 小时内多家独立来源报道同一事件时，合并为一条，并记录 `sources` 与 `source_count`。
+
+历史条目全部保留。能明确分类的回填 `signal_type`；其余标记 `legacy: true`。页面「生长动态」可按四类硬信号和历史条目筛选。
+
+---
+
+## 静态 JSON API
+
+每次数据更新后由 `python3 scripts/build_api.py` 生成到 `api/`，GitHub Pages 可直接访问：
+
+- `api/index.json`：schema 版本、生成时间、计数、接口列表
+- `api/tracks.json`：赛道索引
+- `api/tracks/<track_id>.json`：赛道及节点
+- `api/nodes/<node_id>.json`：节点详情及其信号
+- `api/companies.json`：公司扁平索引（名称、代码/ticker、板块、节点）
+- `api/signals/latest.json`：最近 50 条信号
+- `api/signals/by-month/<YYYY-MM>.json`：按月信号
+- `api/signals/by-type/<signal_type>.json`：按硬信号类型（含 `legacy`）
+
+线上根路径：`https://hao-qi-kk.github.io/hardtech-atlas/api/`
+
+---
+
+## MCP 服务
+
+只读查询服务在 `mcp/`，使用官方 MCP Python SDK（FastMCP）和 stdio。每日自动更新流水线不安装这些依赖，也不调用大模型。
+
+macOS / Linux 一条命令：
+
+```bash
+python3 -m pip install -r mcp/requirements.txt
+python3 mcp/server.py
+```
+
+不克隆仓库、改读线上 API：
+
+```bash
+python3 mcp/server.py --remote
+```
+
+工具：`list_tracks`、`get_track`、`get_node`、`search_companies`、`get_signals`、`search`。  
+Claude Desktop / Cursor 配置见 [mcp/README.md](./mcp/README.md)。
 
 ---
 
@@ -31,42 +93,39 @@
 
 ```text
 hardtech-atlas/
-├── index.html                  # 主应用入口（支持 HTTP 与 file:// 双模式）
-├── css/style.css               # 瑞士网格机构级浅/深双主题样式
-├── js/app.js                   # 交互图谱、SVG 连线、搜索、筛选、导出、动态流逻辑
-├── data/
-│   ├── manifest.json           # 赛道注册清单
-│   ├── updates.json            # 全站公开核验情报生长动态流
-│   ├── node_keywords.json      # 自动生成的关键词与公司索引（供纯 Python 匹配器读取）
-│   ├── bundle.js               # 自动同步的离线合并包（免 CORS 双击即开）
-│   └── tracks/                 # 独立 JSON 赛道数据文件（5 大赛道）
-├── inbox/                      # 外部情报脚本增量投递目录（已处理归档至 inbox/processed/）
+├── index.html
+├── css/style.css
+├── js/app.js
+├── data/                       # 赛道、信号、关键词、生态标的、离线包
+├── api/                        # 静态 JSON API（Pages 可直接访问）
+├── inbox/                      # 增量投递目录
 ├── scripts/
-│   ├── sync_bundle.py          # 从 JSON 源文件同步生成 bundle.js 与 node_keywords.json
-│   ├── ingest_update.py        # 增量情报校验、红线拦截、幂等去重与自动入库引擎
-│   └── e2e_verify.mjs          # 基于 Chrome CDP 的零依赖端到端回归测试与截图脚本
-├── screenshots/                # v3 验收高分辨率截图
-├── SCHEMA_UPDATE.md            # 自动化增量更新协议文档
-└── CHANGELOG_SELF_REVIEW.md    # v1 → v2 → v3 三轮自纠打磨记录
+│   ├── sync_bundle.py
+│   ├── ingest_update.py
+│   ├── sync_from_tongshi.py
+│   ├── growth_engine.py
+│   ├── signal_rules.py         # 四类硬信号规则
+│   ├── backfill_signal_types.py
+│   ├── build_api.py
+│   └── e2e_verify.mjs
+├── mcp/                        # MCP 查询服务
+├── SCHEMA_UPDATE.md
+└── README.md
 ```
 
 ---
 
-## 快速启动与新增赛道
+## 快速启动
 
 ```bash
-# 方式一：本地 HTTP 服务启动
 python3 -m http.server 8080
 # 浏览器打开 http://127.0.0.1:8080
 
-# 方式二：直接双击 index.html 离线打开（自动走 data/bundle.js）
-
-# 修改或新增 data/tracks/*.json 后重新同步离线包与关键词索引
 python3 scripts/sync_bundle.py
-
-# 无人值守入库 inbox/*.json 中的增量情报包
-python3 scripts/ingest_update.py --dry-run   # 校验预演
-python3 scripts/ingest_update.py --quiet     # 静默入库并自动重建 bundle.js
+python3 scripts/ingest_update.py --dry-run
+python3 scripts/backfill_signal_types.py
+python3 scripts/build_api.py
+python3 -m unittest discover -s tests
 ```
 
 > **免责声明**：本项目所有产业链技术描述、公司格局与动态链接均基于公开可查证资料整理，仅用于技术与行业研究交流，不构成任何投资建议。

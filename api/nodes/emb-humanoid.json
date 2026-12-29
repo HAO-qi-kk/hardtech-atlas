@@ -1,0 +1,1015 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "宇树科技",
+        "优必选",
+        "越疆科技"
+      ],
+      "domesticPrivate": [
+        "智元机器人",
+        "银河通用",
+        "星动纪元",
+        "傅利叶智能",
+        "众擎机器人",
+        "乐聚机器人"
+      ],
+      "overseas": [
+        "Tesla（Optimus）",
+        "Figure AI",
+        "Boston Dynamics",
+        "Agility Robotics",
+        "1X Technologies"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "基本自主",
+    "downstreamIds": [],
+    "enName": "Humanoid & General-Purpose Robots",
+    "id": "emb-humanoid",
+    "lastUpdated": "2026-12-29",
+    "layer": "downstream",
+    "localizationDetail": "中国凭借完整的电机、减速器、电池与精密结构件供应链，在人形与四足机器人硬件量产交付与成本控制上已处于全球绝对领先地位。",
+    "name": "人形 / 通用具身机器人整机与场景落地",
+    "oneLiner": "面向工业制造、仓储物流、商业服务与未来家庭场景的通用物理智能载体，正处于从「进厂实训」向「规模付费交付」过渡的关键期。",
+    "physicsBottleneck": "整机落地的终极考验不是「能不能走路跳舞」，而是「连续 8 小时作业的续航、无故障稳定性（MTBF）、作业节拍（UPH）以及全生命周期成本能否打平人工」——当前多数全尺寸双足机器人在效率与可靠性上仍落后于人类熟练工或专用自动化设备。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-29",
+        "id": "sig-20261229-emb-humanoid-379",
+        "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": false,
+        "signal_type": "mass_production_or_design_win",
+        "sourceName": "钛媒体",
+        "sourceType": "RSS",
+        "sourceUrl": "https://tmtpost.com/8256328.html",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-29",
+            "name": "钛媒体",
+            "url": "https://tmtpost.com/8256328.html"
+          }
+        ],
+        "summary": "人形机器人这场竞争，哪家整机企业能笑到最后还不好说，做关节的倒是先成了赢家。",
+        "title": "人形机器人量产前夜，关节模组正在迎来一场变化",
+        "type": "量产进展"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-28",
+        "id": "sig-20261228-emb-humanoid-367",
+        "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "36氪",
+        "sourceType": "RSS",
+        "sourceUrl": "https://36kr.com/newsflashes/4131863767934721",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-28",
+            "name": "36氪",
+            "url": "https://36kr.com/newsflashes/4131863767934721"
+          }
+        ],
+        "summary": "秦川机床发布股票交易异常波动公告，公司目前主要从事工业机器人关节减速器相关产品的业务，暂未直接生产销售人形机器人关节产品。",
+        "title": "3天2板秦川机床：暂未直接生产销售人形机器人关节产品",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-28",
+        "id": "sig-20261228-emb-humanoid-365",
+        "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "36氪",
+        "sourceType": "RSS",
+        "sourceUrl": "https://36kr.com/p/4131369112790528",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-28",
+            "name": "36氪",
+            "url": "https://36kr.com/p/4131369112790528"
+          }
+        ],
+        "summary": "12月28日，茉莉奶白与优必选合作的具身智能机器人茶饮旗舰店正式开业，用户可在现场体验机器人迎宾、点单、表演、互动、制茶等服务。",
+        "title": "优必选联合茉莉奶白，落地全球首家具身智能机器人茶饮旗舰店｜最前线",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-26",
+        "id": "sig-20261226-emb-humanoid-336",
+        "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": false,
+        "signal_type": "mass_production_or_design_win",
+        "sourceName": "36氪",
+        "sourceType": "RSS",
+        "sourceUrl": "https://36kr.com/newsflashes/4128752051955461",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-26",
+            "name": "36氪",
+            "url": "https://36kr.com/newsflashes/4128752051955461"
+          }
+        ],
+        "summary": "从中国电子信息产业发展研究院了解到，2026年我国人形机器人产量再创新高，出货量占到全球九成以上。",
+        "title": "2026年我国人形机器人出货量占全球九成以上",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-emb-humanoid-66",
+        "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "钛媒体",
+        "sourceType": "RSS",
+        "sourceUrl": "https://tmtpost.com/8252522.html",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "钛媒体",
+            "url": "https://tmtpost.com/8252522.html"
+          }
+        ],
+        "summary": "79家公司的ESG-V综合评级为AA级3家、A级11家、BBB级18家、BB级16家、B级22家、CCC级7家、CC级1家。",
+        "title": "人形机器人进厂，自动化设备榜前十有五家工控企业",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-emb-humanoid-65",
+        "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "IEEE Spectrum",
+        "sourceType": "RSS",
+        "sourceUrl": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "IEEE Spectrum",
+            "url": "https://spectrum.ieee.org/wheeled-humanoid-robot"
+          }
+        ],
+        "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now.",
+        "title": "Humanoid Robots Take a Step Back From Legs",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-emb-humanoid-21",
+        "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "IT之家",
+        "sourceType": "RSS",
+        "sourceUrl": "https://ithome.com/1/046/803.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "IT之家",
+            "url": "https://ithome.com/1/046/803.htm"
+          }
+        ],
+        "summary": "IT之家 12 月 24 日消息，鸿海科技集团本月 22 日宣布与日本工业机器人巨头川崎重工展开合作，双方将共同出资设立 AI 机器人公司。这一合资企业将以“重塑 AI 机器人，赋能真实世界”为核心愿景， 加速推动 AI 机器人的实际商业化应用 。 IT之家了解到，鸿海集团创投基金与鸿海旗下广宇科技将对合资企业共同持股 51%，川崎重工则持股 49%。",
+        "title": "鸿海、川崎重工合资设立 AI 机器人企业，初期聚焦标准半人形机器人",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-emb-humanoid-17",
+        "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "InfoQ 中文",
+        "sourceType": "RSS",
+        "sourceUrl": "https://infoq.cn/article/ZMC9DQwdQB1DzvHre7oL",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "InfoQ 中文",
+            "url": "https://infoq.cn/article/ZMC9DQwdQB1DzvHre7oL"
+          }
+        ],
+        "summary": "400 台机器人 24 小时练洗碗，每 5 分钟集体升级！Figure AI 死磕真机强化学习",
+        "title": "400 台机器人 24 小时练洗碗，每 5 分钟集体升级！Figure AI 死磕真机强化学习",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-emb-humanoid-15",
+        "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "IT之家",
+        "sourceType": "RSS",
+        "sourceUrl": "https://ithome.com/1/046/735.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "IT之家",
+            "url": "https://ithome.com/1/046/735.htm"
+          }
+        ],
+        "summary": "IT之家 12 月 24 日消息，当地时间 22 日，机器人制造商 Figure AI 公布了一座专门供人形机器人练习做家务的研究中心，让机器人通过持续劳动提高学习和适应能力。 这座研究中心名为 The Loop，号称是 同类研究中心中的最大规模 。研究人员希望探索如何让机器人从实际操作中学习，彼此分享经验，共同进步，摆脱逐台训练的局限。",
+        "title": "可供 400 台机器人一起学做家务！Figure AI 公布“同类规模最大”研究中心",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-emb-humanoid-14",
+        "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Pandaily",
+        "sourceType": "RSS",
+        "sourceUrl": "https://pandaily.com/unitree-g1-d-dual-arm-humanoid-auto-parts-production-line-loading-unloading",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "Pandaily",
+            "url": "https://pandaily.com/unitree-g1-d-dual-arm-humanoid-auto-parts-production-line-loading-unloading"
+          }
+        ],
+        "summary": "Unitree says its G1-D dual-arm humanoid has been deployed at an auto parts factory for multi-part loading and unloading, using a Code Agent with its embodied model.",
+        "title": "Unitree Deploys G1-D Dual-Arm Humanoid on Auto Parts Line for Loading and Unloading",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-07",
+        "id": "sig-20261207-emb-humanoid-sec",
+        "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-07",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm"
+          }
+        ],
+        "summary": "Tesla 于 2026-12-07 向美国 SEC 提交 8-K 文件，类型：并购/资产处置。",
+        "title": "Tesla（TSLA）：Tesla 宣布终止与 SpaceX 潜在业务合并的谈判",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-30",
+        "id": "sig-20261030-emb-humanoid-cninfo",
+        "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225640534.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-30",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225640534.PDF"
+          }
+        ],
+        "summary": "埃斯顿（002747）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+        "title": "埃斯顿：2026年三季度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-27",
+        "id": "sig-20261027-emb-humanoid-cninfo",
+        "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623209.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-27",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623209.PDF"
+          }
+        ],
+        "summary": "汇川技术（300124）于 2026-10-27 在巨潮资讯披露公告，类型：季报。",
+        "title": "汇川技术：2026年三季度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-22",
+        "id": "sig-20261022-emb-humanoid-sec",
+        "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-22",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm"
+          }
+        ],
+        "summary": "Tesla 于 2026-10-22 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "Tesla（TSLA）：Tesla 季度财报 10-Q（截至 2026-09-30）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-21",
+        "id": "sig-20261021-emb-humanoid-sec",
+        "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/tsla-20261021.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-21",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/tsla-20261021.htm"
+          }
+        ],
+        "summary": "Tesla 于 2026-10-21 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "Tesla（TSLA）：Tesla 2026 年第三季度业绩快报",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-02",
+        "id": "sig-20261002-emb-humanoid-sec",
+        "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026064366/tsla-20261002.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-02",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026064366/tsla-20261002.htm"
+          }
+        ],
+        "summary": "Tesla 于 2026-10-02 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "Tesla（TSLA）：Tesla 2026 年第三季度业绩快报 · Tesla Third Quarter 2026 Production, Deliveries & Deployments",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-09-24",
+        "id": "sig-20260924-emb-humanoid-cninfo",
+        "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-09-24/1225578928.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-09-24",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-09-24/1225578928.PDF"
+          }
+        ],
+        "summary": "埃斯顿（002747）于 2026-09-24 在巨潮资讯披露公告，类型：并购重组。",
+        "title": "埃斯顿：关于拟收购控股子公司部分股权的公告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-09-08",
+        "id": "sig-20260908-emb-humanoid-cninfo",
+        "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-09-08/1225551229.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-09-08",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-09-08/1225551229.PDF"
+          }
+        ],
+        "summary": "埃斯顿（002747）于 2026-09-08 在巨潮资讯披露公告，类型：并购重组。",
+        "title": "埃斯顿：关于全资子公司收购埃斯顿酷卓股权交割完成的公告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-29",
+        "id": "sig-20260829-emb-humanoid-cninfo",
+        "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225524610.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-29",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225524610.PDF"
+          }
+        ],
+        "summary": "汇川技术（300124）于 2026-08-29 在巨潮资讯披露公告，类型：半年报。",
+        "title": "汇川技术：2026年半年度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-24",
+        "id": "sig-20260824-emb-humanoid-cninfo",
+        "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-24/1225498831.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-24",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-24/1225498831.PDF"
+          }
+        ],
+        "summary": "汇川技术（300124）于 2026-08-24 在巨潮资讯披露公告，类型：业绩快报/预告。",
+        "title": "汇川技术：2026年半年度业绩快报",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-22",
+        "id": "sig-20260822-emb-humanoid-cninfo",
+        "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225490661.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-22",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225490661.PDF"
+          }
+        ],
+        "summary": "埃斯顿（002747）于 2026-08-22 在巨潮资讯披露公告，类型：半年报。",
+        "title": "埃斯顿：2026年半年度报告",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "全尺寸双足人形机器人",
+      "轮式双臂具身机器人（工业/商业主力）",
+      "四足机器狗（巡检/特种先发落地）",
+      "工业产线与商业零售场景集成"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "续航长、承重高、稳定性强、成本低，率先在工厂/药房/物流跑通商业闭环",
+        "bottleneck": "无法跨越台阶与复杂非平整地形",
+        "maturity": "率先商用",
+        "name": "轮式双臂 + 升降底盘（实用主义先行）",
+        "principle": "放弃复杂双足步行，用成熟轮式底盘承载高灵巧双臂与具身大脑"
+      },
+      {
+        "advantage": "长期通用性天花板最高，资本与生态关注度最强",
+        "bottleneck": "能耗高、跌倒安全风险大、硬件成本与维护复杂度高",
+        "maturity": "小批进厂实训",
+        "name": "全尺寸双足人形机器人",
+        "principle": "完全复用为人类设计的工厂、楼梯与工具环境"
+      }
+    ],
+    "upstreamIds": [
+      "emb-actuator",
+      "emb-dexterous-hand",
+      "emb-brain-vla",
+      "emb-force-sensor",
+      "emb-reducer",
+      "emb-lightweight-materials"
+    ],
+    "vcOpportunity": "巨头红海",
+    "vcThesis": {
+      "focusAngle": "通用本体已进入百亿估值巨头淘汰赛，早期 VC 切忌高价追投二三线本体，应坚定布局「上游跨形态通用核心件」与「细分特种/工业垂直干活场景」。",
+      "keyMetrics": [
+        "剔除科研高校/展厅采购后的「真实工业或商业复购台数」",
+        "单台设备在客户现场的连续无人工干预作业时长与作业节拍",
+        "整机毛利率与 BOM 成本下降曲线"
+      ],
+      "redFlags": [
+        "估值已极高却只能靠展厅导览、文娱跳舞和高校科研卖货",
+        "为了人形而人形，在明显适合轮式或专机的场景强推双足"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-29",
+      "id": "sig-20261229-emb-humanoid-379",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "emb-humanoid",
+      "signal_type": "mass_production_or_design_win",
+      "sourceName": "钛媒体",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tmtpost.com/8256328.html",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-29",
+          "name": "钛媒体",
+          "url": "https://tmtpost.com/8256328.html"
+        }
+      ],
+      "summary": "人形机器人这场竞争，哪家整机企业能笑到最后还不好说，做关节的倒是先成了赢家。",
+      "title": "人形机器人量产前夜，关节模组正在迎来一场变化",
+      "trackId": "embodied-ai-robotics",
+      "type": "量产进展"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-emb-humanoid-367",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "emb-humanoid",
+      "sourceName": "36氪",
+      "sourceType": "RSS",
+      "sourceUrl": "https://36kr.com/newsflashes/4131863767934721",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "36氪",
+          "url": "https://36kr.com/newsflashes/4131863767934721"
+        }
+      ],
+      "summary": "秦川机床发布股票交易异常波动公告，公司目前主要从事工业机器人关节减速器相关产品的业务，暂未直接生产销售人形机器人关节产品。",
+      "title": "3天2板秦川机床：暂未直接生产销售人形机器人关节产品",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-emb-humanoid-365",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "emb-humanoid",
+      "sourceName": "36氪",
+      "sourceType": "RSS",
+      "sourceUrl": "https://36kr.com/p/4131369112790528",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "36氪",
+          "url": "https://36kr.com/p/4131369112790528"
+        }
+      ],
+      "summary": "12月28日，茉莉奶白与优必选合作的具身智能机器人茶饮旗舰店正式开业，用户可在现场体验机器人迎宾、点单、表演、互动、制茶等服务。",
+      "title": "优必选联合茉莉奶白，落地全球首家具身智能机器人茶饮旗舰店｜最前线",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-26",
+      "id": "sig-20261226-emb-humanoid-336",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "emb-humanoid",
+      "signal_type": "mass_production_or_design_win",
+      "sourceName": "36氪",
+      "sourceType": "RSS",
+      "sourceUrl": "https://36kr.com/newsflashes/4128752051955461",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-26",
+          "name": "36氪",
+          "url": "https://36kr.com/newsflashes/4128752051955461"
+        }
+      ],
+      "summary": "从中国电子信息产业发展研究院了解到，2026年我国人形机器人产量再创新高，出货量占到全球九成以上。",
+      "title": "2026年我国人形机器人出货量占全球九成以上",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-emb-humanoid-66",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "emb-humanoid",
+      "sourceName": "钛媒体",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tmtpost.com/8252522.html",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "钛媒体",
+          "url": "https://tmtpost.com/8252522.html"
+        }
+      ],
+      "summary": "79家公司的ESG-V综合评级为AA级3家、A级11家、BBB级18家、BB级16家、B级22家、CCC级7家、CC级1家。",
+      "title": "人形机器人进厂，自动化设备榜前十有五家工控企业",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-emb-humanoid-65",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "emb-humanoid",
+      "sourceName": "IEEE Spectrum",
+      "sourceType": "RSS",
+      "sourceUrl": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "IEEE Spectrum",
+          "url": "https://spectrum.ieee.org/wheeled-humanoid-robot"
+        }
+      ],
+      "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now.",
+      "title": "Humanoid Robots Take a Step Back From Legs",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-emb-humanoid-21",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "emb-humanoid",
+      "sourceName": "IT之家",
+      "sourceType": "RSS",
+      "sourceUrl": "https://ithome.com/1/046/803.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "IT之家",
+          "url": "https://ithome.com/1/046/803.htm"
+        }
+      ],
+      "summary": "IT之家 12 月 24 日消息，鸿海科技集团本月 22 日宣布与日本工业机器人巨头川崎重工展开合作，双方将共同出资设立 AI 机器人公司。这一合资企业将以“重塑 AI 机器人，赋能真实世界”为核心愿景， 加速推动 AI 机器人的实际商业化应用 。 IT之家了解到，鸿海集团创投基金与鸿海旗下广宇科技将对合资企业共同持股 51%，川崎重工则持股 49%。",
+      "title": "鸿海、川崎重工合资设立 AI 机器人企业，初期聚焦标准半人形机器人",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-emb-humanoid-17",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "emb-humanoid",
+      "sourceName": "InfoQ 中文",
+      "sourceType": "RSS",
+      "sourceUrl": "https://infoq.cn/article/ZMC9DQwdQB1DzvHre7oL",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "InfoQ 中文",
+          "url": "https://infoq.cn/article/ZMC9DQwdQB1DzvHre7oL"
+        }
+      ],
+      "summary": "400 台机器人 24 小时练洗碗，每 5 分钟集体升级！Figure AI 死磕真机强化学习",
+      "title": "400 台机器人 24 小时练洗碗，每 5 分钟集体升级！Figure AI 死磕真机强化学习",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-emb-humanoid-15",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "emb-humanoid",
+      "sourceName": "IT之家",
+      "sourceType": "RSS",
+      "sourceUrl": "https://ithome.com/1/046/735.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "IT之家",
+          "url": "https://ithome.com/1/046/735.htm"
+        }
+      ],
+      "summary": "IT之家 12 月 24 日消息，当地时间 22 日，机器人制造商 Figure AI 公布了一座专门供人形机器人练习做家务的研究中心，让机器人通过持续劳动提高学习和适应能力。 这座研究中心名为 The Loop，号称是 同类研究中心中的最大规模 。研究人员希望探索如何让机器人从实际操作中学习，彼此分享经验，共同进步，摆脱逐台训练的局限。",
+      "title": "可供 400 台机器人一起学做家务！Figure AI 公布“同类规模最大”研究中心",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-emb-humanoid-14",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "emb-humanoid",
+      "sourceName": "Pandaily",
+      "sourceType": "RSS",
+      "sourceUrl": "https://pandaily.com/unitree-g1-d-dual-arm-humanoid-auto-parts-production-line-loading-unloading",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "Pandaily",
+          "url": "https://pandaily.com/unitree-g1-d-dual-arm-humanoid-auto-parts-production-line-loading-unloading"
+        }
+      ],
+      "summary": "Unitree says its G1-D dual-arm humanoid has been deployed at an auto parts factory for multi-part loading and unloading, using a Code Agent with its embodied model.",
+      "title": "Unitree Deploys G1-D Dual-Arm Humanoid on Auto Parts Line for Loading and Unloading",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-07",
+      "id": "sig-20261207-emb-humanoid-sec",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "emb-humanoid",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-07",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm"
+        }
+      ],
+      "summary": "Tesla 于 2026-12-07 向美国 SEC 提交 8-K 文件，类型：并购/资产处置。",
+      "title": "Tesla（TSLA）：Tesla 宣布终止与 SpaceX 潜在业务合并的谈判",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-30",
+      "id": "sig-20261030-emb-humanoid-cninfo",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "emb-humanoid",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225640534.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-30",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225640534.PDF"
+        }
+      ],
+      "summary": "埃斯顿（002747）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+      "title": "埃斯顿：2026年三季度报告",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-27",
+      "id": "sig-20261027-emb-humanoid-cninfo",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "emb-humanoid",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623209.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-27",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623209.PDF"
+        }
+      ],
+      "summary": "汇川技术（300124）于 2026-10-27 在巨潮资讯披露公告，类型：季报。",
+      "title": "汇川技术：2026年三季度报告",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-22",
+      "id": "sig-20261022-emb-humanoid-sec",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "emb-humanoid",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-22",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm"
+        }
+      ],
+      "summary": "Tesla 于 2026-10-22 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Tesla（TSLA）：Tesla 季度财报 10-Q（截至 2026-09-30）",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-21",
+      "id": "sig-20261021-emb-humanoid-sec",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "emb-humanoid",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/tsla-20261021.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-21",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/tsla-20261021.htm"
+        }
+      ],
+      "summary": "Tesla 于 2026-10-21 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Tesla（TSLA）：Tesla 2026 年第三季度业绩快报",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-02",
+      "id": "sig-20261002-emb-humanoid-sec",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "emb-humanoid",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026064366/tsla-20261002.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-02",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026064366/tsla-20261002.htm"
+        }
+      ],
+      "summary": "Tesla 于 2026-10-02 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Tesla（TSLA）：Tesla 2026 年第三季度业绩快报 · Tesla Third Quarter 2026 Production, Deliveries & Deployments",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-09-24",
+      "id": "sig-20260924-emb-humanoid-cninfo",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "emb-humanoid",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-09-24/1225578928.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-09-24",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-09-24/1225578928.PDF"
+        }
+      ],
+      "summary": "埃斯顿（002747）于 2026-09-24 在巨潮资讯披露公告，类型：并购重组。",
+      "title": "埃斯顿：关于拟收购控股子公司部分股权的公告",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-09-08",
+      "id": "sig-20260908-emb-humanoid-cninfo",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "emb-humanoid",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-09-08/1225551229.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-09-08",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-09-08/1225551229.PDF"
+        }
+      ],
+      "summary": "埃斯顿（002747）于 2026-09-08 在巨潮资讯披露公告，类型：并购重组。",
+      "title": "埃斯顿：关于全资子公司收购埃斯顿酷卓股权交割完成的公告",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-29",
+      "id": "sig-20260829-emb-humanoid-cninfo",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "emb-humanoid",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225524610.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-29",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225524610.PDF"
+        }
+      ],
+      "summary": "汇川技术（300124）于 2026-08-29 在巨潮资讯披露公告，类型：半年报。",
+      "title": "汇川技术：2026年半年度报告",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-24",
+      "id": "sig-20260824-emb-humanoid-cninfo",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "emb-humanoid",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-24/1225498831.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-24",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-24/1225498831.PDF"
+        }
+      ],
+      "summary": "汇川技术（300124）于 2026-08-24 在巨潮资讯披露公告，类型：业绩快报/预告。",
+      "title": "汇川技术：2026年半年度业绩快报",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-22",
+      "id": "sig-20260822-emb-humanoid-cninfo",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "emb-humanoid",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225490661.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-22",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225490661.PDF"
+        }
+      ],
+      "summary": "埃斯顿（002747）于 2026-08-22 在巨潮资讯披露公告，类型：半年报。",
+      "title": "埃斯顿：2026年半年度报告",
+      "trackId": "embodied-ai-robotics",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "embodied-ai-robotics",
+  "trackName": "具身智能 / 人形机器人"
+}

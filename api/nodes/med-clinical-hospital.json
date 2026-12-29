@@ -1,0 +1,85 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "卫宁健康",
+        "创业慧康",
+        "嘉和美康",
+        "麦迪科技",
+        "艾隆科技",
+        "泰格医药"
+      ],
+      "domesticPrivate": [],
+      "overseas": [
+        "Epic Systems",
+        "Oracle Health（原 Cerner）"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "基本自主",
+    "downstreamIds": [],
+    "enName": "Clinical Services, Hospital IT & Pharmacy Automation",
+    "id": "med-clinical-hospital",
+    "lastUpdated": "2026-12-25",
+    "layer": "downstream",
+    "localizationDetail": "国内医院信息化以本土厂商为主，电子病历评级推动系统升级；智慧药房与医用物流在医院自动化改造中逐步普及。",
+    "name": "临床服务、医院信息化与智慧药房",
+    "oneLiner": "面向医院与患者的临床研究服务、医疗信息化系统、医用自动化物流与智慧药房设备，是医疗器械与药品最终落地的场景端。",
+    "physicsBottleneck": "医院系统涉及多科室流程与数据标准，互联互通与数据安全要求高；自动化药房与物流需要与医院建筑和业务流程深度适配，项目交付周期长。",
+    "recentSignals": [],
+    "subSegments": [
+      "临床研究与医疗服务",
+      "医院信息系统与电子病历",
+      "医用自动化物流",
+      "智慧药房与发药设备"
+    ],
+    "techBarrier": "中",
+    "techRoutes": [
+      {
+        "advantage": "提升医院管理效率",
+        "bottleneck": "项目定制化程度高",
+        "maturity": "成熟量产",
+        "name": "医院信息与电子病历系统",
+        "principle": "集成临床、管理与运营数据支持诊疗流程"
+      },
+      {
+        "advantage": "减少差错、节省人力",
+        "bottleneck": "前期投入与改造成本",
+        "maturity": "快速放量",
+        "name": "自动化药房与发药系统",
+        "principle": "自动存储、调配与发放药品"
+      },
+      {
+        "advantage": "降低院内运输人力",
+        "bottleneck": "与院内流程集成复杂",
+        "maturity": "加速替代",
+        "name": "医用物流传输系统",
+        "principle": "轨道或机器人自动运输药品与标本"
+      }
+    ],
+    "upstreamIds": [
+      "med-imaging",
+      "med-surgical-robot",
+      "med-ivd",
+      "med-implantables",
+      "med-biopharma",
+      "med-genomics"
+    ],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "关注医院自动化物流、智慧药房与医疗 AI 应用。",
+      "keyMetrics": [
+        "医院客户数量与续约",
+        "标准化产品收入占比",
+        "回款周期"
+      ],
+      "redFlags": [
+        "项目制为主、交付成本高",
+        "依赖单一区域医院预算"
+      ]
+    }
+  },
+  "signals": [],
+  "trackId": "medtech-biotech",
+  "trackName": "高端医疗器械与生物制造"
+}

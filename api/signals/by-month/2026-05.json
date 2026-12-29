@@ -1,0 +1,30 @@
+{
+  "count": 1,
+  "generated_at": "2026-12-29",
+  "month": "2026-05",
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-05-26",
+      "id": "sig-20260526-sw-eda-ip-sec",
+      "impact": "自动关联至「EDA 电子设计自动化与半导体 IP」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-eda-ip",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-05-26",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm"
+        }
+      ],
+      "summary": "Arm Holdings 于 2026-05-26 向美国 SEC 提交 20-F 文件，类型：年报。",
+      "title": "Arm Holdings（ARM）：Arm Holdings 年度财报 20-F（截至 2026-03-31）",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    }
+  ]
+}

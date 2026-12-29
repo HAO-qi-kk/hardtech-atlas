@@ -33,6 +33,9 @@ from pathlib import Path
 from urllib.parse import urlparse, urlunparse
 from zoneinfo import ZoneInfo
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import signal_rules as sr  # noqa: E402
+
 SHANGHAI = ZoneInfo("Asia/Shanghai")
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_ATLAS = ROOT
@@ -1099,6 +1102,7 @@ def map_sec(cand: dict, index: NodeIndex, include_low_signal: bool) -> dict | No
     parts = [f"{company} 于 {fl.get('filing_date')} 向美国 SEC 提交 {form} 文件"]
     if fl.get("report_date") and fl.get("report_date") != fl.get("filing_date"):
         parts.append(f"报告期/事件日 {fl.get('report_date')}")
+    item_txt = "、".join(f"{i} {SEC_ITEM_ZH.get(i, i)}" for i in items) if items else ""
     if item_txt:
         parts.append(f"涉及事项：{item_txt}")
     summary = "，".join(parts) + "。"
@@ -1133,7 +1137,8 @@ def build_operation(cand: dict, node: dict, title: str, summary: str, sig_type: 
         "date": cand["date"],
         "trackId": node["trackId"],
         "nodeId": node["nodeId"],
-        "type": sig_type,
+        "type": sr.SIGNAL_TYPE_TO_LEGACY_TYPE.get(sig_type, "代表公司动态"),
+        "signal_type": sig_type if sig_type in sr.SIGNAL_TYPES else "",
         "title": truncate(title, 120),
         "summary": truncate(summary or title, 220),
         "sourceName": cand["source_name"],
@@ -1260,7 +1265,15 @@ def select_matches(cands: list[dict], index: NodeIndex, min_score: float, max_it
             if not m:
                 continue
             node = index.nodes[m["nodeId"]]
-            op = build_operation(cand, node, m["title"], m["summary"], m["type"])
+            classified, _why = sr.classify_signal_type(m["title"], m["summary"], (cand.get("filing") or {}).get("event_type"))
+            if not classified:
+                stats["hard_rejected"] = stats.get("hard_rejected", 0) + 1
+                continue
+            op = build_operation(cand, node, m["title"], m["summary"], classified)
+            admit = sr.admit_new_signal(op, sr.load_keyword_index({"nodes": list(index.nodes.values())}))
+            if not admit["ok"]:
+                stats["hard_rejected"] = stats.get("hard_rejected", 0) + 1
+                continue
             picked.append({"op": op, "score": m["score"], "labels": m["labels"], "kind": "sec", "date": cand["date"],
                            "full_summary": m["summary"]})
             continue
@@ -1274,7 +1287,20 @@ def select_matches(cands: list[dict], index: NodeIndex, min_score: float, max_it
             summary = re.sub(r"\s+", " ", summary).strip()
         if cand["kind"] == "paper" and summary:
             summary = "论文摘要：" + summary
-        op = build_operation(cand, node, cand["title"], summary, classify_type(cand["title"], cand["summary"]))
+        classified, _why = sr.classify_signal_type(cand["title"], cand["summary"])
+        if not classified:
+            stats["hard_rejected"] = stats.get("hard_rejected", 0) + 1
+            continue
+        op = build_operation(cand, node, cand["title"], summary, classified)
+        admit = sr.admit_new_signal(
+            op,
+            sr.load_keyword_index({"nodes": list(index.nodes.values())}),
+            source_title=cand["title"],
+            source_summary=cand["summary"],
+        )
+        if not admit["ok"]:
+            stats["hard_rejected"] = stats.get("hard_rejected", 0) + 1
+            continue
         picked.append({"op": op, "score": res["score"], "labels": res["labels"], "kind": cand["kind"], "date": cand["date"],
                        "full_summary": summary})
 
@@ -1466,7 +1492,7 @@ def main(argv=None) -> int:
     tag = "[DRY-RUN] " if args.dry_run else ""
     say(f"{tag}feed updated {feeds.get('updated_at_shanghai', '?')} (UTC+8) · scanned {stats['scanned']} · "
         f"matched {stats['matched']} · already in atlas {stats['already_in_atlas']} · weak skipped {stats.get('weak_skipped', 0)} · "
-        f"sensitive skipped {stats['sensitive_skipped']} · selected {stats['selected']}")
+        f"sensitive skipped {stats['sensitive_skipped']} · hard rejected {stats.get('hard_rejected', 0)} · selected {stats['selected']}")
     for p in selected:
         op = p["op"]
         say(f"  + [{p['kind']}] {p['score']:.1f} {op['date']} {op['trackId']}/{op['nodeId']} <{op['type']}> "

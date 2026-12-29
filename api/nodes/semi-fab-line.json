@@ -1,0 +1,978 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "中芯国际",
+        "华虹半导体",
+        "晶合集成",
+        "士兰微",
+        "长电科技",
+        "通富微电"
+      ],
+      "domesticPrivate": [
+        "国内头部存储晶圆厂（长江存储/长鑫存储）",
+        "盛合晶微",
+        "各大区域特色工艺 Fab"
+      ],
+      "overseas": [
+        "台积电（TSMC）",
+        "三星电子",
+        "英特尔（Intel）",
+        "GlobalFoundries",
+        "UMC"
+      ]
+    },
+    "crossLinks": [
+      {
+        "nodeId": "ai-cowos",
+        "reason": "先进封测产线扩容正成为国产设备与零部件切入最快的高增长入口",
+        "trackId": "ai-server-packaging"
+      }
+    ],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [],
+    "enName": "Wafer Fab & Advanced Packaging Line Integration",
+    "id": "semi-fab-line",
+    "lastUpdated": "2026-12-28",
+    "layer": "downstream",
+    "localizationDetail": "中国大陆是全球新建 12 寸成熟/特色工艺晶圆厂与先进封测产线资本开支最活跃的区域，为国产设备与核心零部件提供了全球独一无二的本土试错与验证土壤。",
+    "name": "晶圆制造与先进封测产线验证导入",
+    "oneLiner": "所有半导体设备与零部件的终极考场——从单机 Demo、中试验证（Beta）到量产正片认证与重复订单（Repeat Order）。",
+    "physicsBottleneck": "晶圆厂产线停机一小时损失动辄数十万美元，因此对新设备/零部件天然极度保守——「哪怕便宜 50%，只要有 1% 的良率波动风险也绝不轻易替换」。新供应商必须熬过长达 1.5–3 年的离线测试、控片验证、小批正片试产到正式进入采购清单的死亡谷。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-28",
+        "id": "sig-20261228-semi-fab-line-376",
+        "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Tom's Hardware",
+        "sourceType": "RSS",
+        "sourceUrl": "https://tomshardware.com/pc-components/cpus/early-uk-listings-peg-intels-144mb-cache-nova-lake-bfc-cpus-at-usd500-to-usd713-core-ultra-9-4970k-and-core-ultra-7-4870k-hint-at-higher-prices",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-28",
+            "name": "Tom's Hardware",
+            "url": "https://tomshardware.com/pc-components/cpus/early-uk-listings-peg-intels-144mb-cache-nova-lake-bfc-cpus-at-usd500-to-usd713-core-ultra-9-4970k-and-core-ultra-7-4870k-hint-at-higher-prices"
+          }
+        ],
+        "summary": "A British retailer has shared pricing for the new Intel Nova Lake BFC chips, but there are still question marks over accuracy and availability.",
+        "title": "Early UK listings peg Intel's 144MB cache Nova Lake BFC CPUs at $500 to $713",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-semi-fab-line-64",
+        "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Tom's Hardware",
+        "sourceType": "RSS",
+        "sourceUrl": "https://tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "Tom's Hardware",
+            "url": "https://tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other"
+          }
+        ],
+        "summary": "Samsung stacks DRAM cells 16 tiers high and SK hynix drops the capacitor in two approaches to what comes after today’s memory.",
+        "title": "Samsung and SK hynix show two routes beyond today’s DRAM limitations",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-semi-fab-line-58",
+        "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "EE News Europe",
+        "sourceType": "RSS",
+        "sourceUrl": "https://eenewseurope.com/en/semi-backs-samsung-and-tsmcs-119-billion-us-chip-expansion",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "EE News Europe",
+            "url": "https://eenewseurope.com/en/semi-backs-samsung-and-tsmcs-119-billion-us-chip-expansion"
+          }
+        ],
+        "summary": "Samsung and TSMC have announced nearly $119 billion in combined new investments to expand advanced semiconductor manufacturing in the US.",
+        "title": "SEMI backs Samsung and TSMC’s $119 billion US chip expansion",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-semi-fab-line-16",
+        "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "虎嗅",
+        "sourceType": "RSS",
+        "sourceUrl": "https://huxiu.com/article/4916522.html",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "虎嗅",
+            "url": "https://huxiu.com/article/4916522.html"
+          }
+        ],
+        "summary": "本文来自微信公众号： 反熵 ，作者：一笑 AI成了芯片产业最热门的生意，可当人们谈起AI芯片时，曾经把Intel Inside带进千家万户的Intel，倒是快被忘记了。 现在，NVIDIA（英伟达）在中国遇到的麻烦，意外给英特尔带来了机会。 12月22日，路透社报道称，字节跳动、阿里巴巴、腾讯等中国科技企业对英特尔新一代AI芯片Crescent Island的采购意向已超过200万颗。",
+        "title": "中国市场，可能成为英特尔重返AI牌桌的机会",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-semi-fab-line-cninfo",
+        "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740744.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740744.PDF"
+          }
+        ],
+        "summary": "华虹宏力（688347）于 2026-12-24 在巨潮资讯披露公告，类型：扩产/投资。",
+        "title": "华虹宏力：关于使用募集资金向全资子公司增资以实施募投项目的公告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-23",
+        "id": "sig-20261223-semi-fab-line-29",
+        "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Tom's Hardware",
+        "sourceType": "RSS",
+        "sourceUrl": "https://tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-23",
+            "name": "Tom's Hardware",
+            "url": "https://tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans"
+          }
+        ],
+        "summary": "Semiconductor analyst firm TrendForce says that the U.S. Bureau of Industry and Security's crackdown on Chinese AI labs remotely accessing American accelerators will lead to lower server demand, potentially reducing DRAM…",
+        "title": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-19",
+        "id": "sig-20261219-semi-fab-line-57",
+        "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Semiconductor Digest",
+        "sourceType": "RSS",
+        "sourceUrl": "https://semiconductor-digest.com/cea-leti-demonstrates-hybrid-bonding-of-gan-rf-transistors-on-300-mm-wafers",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-19",
+            "name": "Semiconductor Digest",
+            "url": "https://semiconductor-digest.com/cea-leti-demonstrates-hybrid-bonding-of-gan-rf-transistors-on-300-mm-wafers"
+          }
+        ],
+        "summary": "CEA-Leti has demonstrated the first known CMOS-compatible hybrid bonding of active gallium-nitride (GaN) radio-frequency (RF) transistors onto a 300mm silicon wafer.",
+        "title": "CEA-Leti Demonstrates Hybrid Bonding of GaN RF Transistors on 300mm Wafers",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-19",
+        "id": "sig-20261219-semi-fab-line-55",
+        "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Semiconductor Digest",
+        "sourceType": "RSS",
+        "sourceUrl": "https://semiconductor-digest.com/imec-demonstrates-high-voltage-finfet-technology-for-3d-nand-flash",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-19",
+            "name": "Semiconductor Digest",
+            "url": "https://semiconductor-digest.com/imec-demonstrates-high-voltage-finfet-technology-for-3d-nand-flash"
+          }
+        ],
+        "summary": "World-first demonstration of FinFET devices achieving >30V off-state breakdown voltage; backend compatible, vertically stacked IGZO devices emerge as a promising future alternative.",
+        "title": "Imec Demonstrates High-Voltage FinFET Technology for 3D NAND Flash",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-19",
+        "id": "sig-20261219-semi-fab-line-45",
+        "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Semiconductor Digest",
+        "sourceType": "RSS",
+        "sourceUrl": "https://semiconductor-digest.com/siemens-and-globalfoundries-advance-production-ready-emram-testing",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-19",
+            "name": "Semiconductor Digest",
+            "url": "https://semiconductor-digest.com/siemens-and-globalfoundries-advance-production-ready-emram-testing"
+          }
+        ],
+        "summary": "Siemens today announced its collaboration with GlobalFoundries (GF) to advance production-ready test and repair for GF’s embedded magneto resistive random-access memory (eMRAM) in volume production today.",
+        "title": "Siemens and GlobalFoundries Advance Production-Ready eMRAM Testing",
+        "type": "量产进展"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-10",
+        "id": "sig-20261210-semi-fab-line-37",
+        "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SemiAnalysis",
+        "sourceType": "RSS",
+        "sourceUrl": "https://newsletter.semianalysis.com/p/vlsi2026",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-10",
+            "name": "SemiAnalysis",
+            "url": "https://newsletter.semianalysis.com/p/vlsi2026"
+          }
+        ],
+        "summary": "VLSI 2026 Roundup",
+        "title": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-05",
+        "id": "sig-20261205-semi-fab-line-cninfo",
+        "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": false,
+        "signal_type": "funding",
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225708986.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-05",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225708986.PDF"
+          }
+        ],
+        "summary": "华虹宏力（688347）于 2026-12-05 在巨潮资讯披露公告，类型：并购重组。",
+        "title": "华虹宏力：发行股份购买资产并募集配套资金暨关联交易之募集配套资金向特定对象发行股票发行结果暨股本变动的公告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-05",
+        "id": "sig-20261205-semi-fab-line-cninfo-2",
+        "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": false,
+        "signal_type": "funding",
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225708995.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-05",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225708995.PDF"
+          }
+        ],
+        "summary": "华虹宏力（688347）于 2026-12-05 在巨潮资讯披露公告，类型：并购重组。",
+        "title": "华虹宏力：华虹宏力半导体有限公司发行股份购买资产并募集配套资金暨关联交易实施情况暨新增股份上市公告书",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-11-13",
+        "id": "sig-20261113-semi-fab-line-cninfo",
+        "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-11-13/1225669092.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-11-13",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-11-13/1225669092.PDF"
+          }
+        ],
+        "summary": "中芯国际（688981）于 2026-11-13 在巨潮资讯披露公告，类型：季报。",
+        "title": "中芯国际：中芯国际2026年第三季度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-30",
+        "id": "sig-20261030-semi-fab-line-sec",
+        "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-30",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm"
+          }
+        ],
+        "summary": "Intel 于 2026-10-30 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "Intel（INTC）：Intel 季度财报 10-Q（截至 2026-09-26）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-29",
+        "id": "sig-20261029-semi-fab-line-sec",
+        "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/intc-20261029.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-29",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/intc-20261029.htm"
+          }
+        ],
+        "summary": "Intel 于 2026-10-29 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "Intel（INTC）：Intel 2026 年第四季度业绩快报 · Intel Corporation（营收 165 亿美元，同比增 21%）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-28",
+        "id": "sig-20260828-semi-fab-line-cninfo",
+        "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225520297.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-28",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225520297.PDF"
+          }
+        ],
+        "summary": "中芯国际（688981）于 2026-08-28 在巨潮资讯披露公告，类型：半年报。",
+        "title": "中芯国际：中芯国际2026年半年度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-12",
+        "id": "sig-20260812-semi-fab-line-sec",
+        "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": false,
+        "signal_type": "funding",
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/50863/000119312526346806/d117670d8k.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-12",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/50863/000119312526346806/d117670d8k.htm"
+          }
+        ],
+        "summary": "Intel 于 2026-08-12 向美国 SEC 提交 8-K 文件，类型：增发融资。",
+        "title": "Intel（INTC）：Intel 完成定价普通股增发（约 150 亿美元）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-07-24",
+        "id": "sig-20260724-semi-fab-line-sec",
+        "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000157/intc-20260627.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-07-24",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000157/intc-20260627.htm"
+          }
+        ],
+        "summary": "Intel 于 2026-07-24 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "Intel（INTC）：Intel 季度财报 10-Q（截至 2026-06-27）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-06-25",
+        "id": "sig-20260625-semi-fab-line-cninfo",
+        "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-06-25/1225386195.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-06-25",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-06-25/1225386195.PDF"
+          }
+        ],
+        "summary": "中芯国际（688981）于 2026-06-25 在巨潮资讯披露公告，类型：并购重组。",
+        "title": "中芯国际：中芯国际关于发行股份购买资产暨关联交易之发行结果暨股本变动的公告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-06-25",
+        "id": "sig-20260625-semi-fab-line-cninfo-2",
+        "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-06-25/1225386200.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-06-25",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-06-25/1225386200.PDF"
+          }
+        ],
+        "summary": "中芯国际（688981）于 2026-06-25 在巨潮资讯披露公告，类型：并购重组。",
+        "title": "中芯国际：中芯国际集成电路制造有限公司发行股份购买资产暨关联交易实施情况暨新增股份上市公告书",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "12 寸先进/特色工艺逻辑晶圆厂",
+      "3D NAND / DRAM 存储晶圆厂",
+      "SiC / GaN 化合物功率与光芯片产线",
+      "2.5D/3D 先进封装 OSAT 产线"
+    ],
+    "techBarrier": "极高",
+    "techRoutes": [
+      {
+        "advantage": "回款与放量节奏更快，可快速积累量产可靠性数据",
+        "bottleneck": "单厂采购规模小于大型 12 寸存储/逻辑 Fab",
+        "maturity": "务实优选",
+        "name": "特色工艺 / 先进封测切入路径（早期企业首选）",
+        "principle": "先从验证周期相对较短（6–12 个月）的先进封测、SiC/功率、光芯片产线切入拿现金流"
+      },
+      {
+        "advantage": "一旦通过验证并拿到 Repeat Order，单客户订单体量极大且护城河极深",
+        "bottleneck": "认证周期长达 2–3 年，对创业公司账面现金流与耐心考验极大",
+        "maturity": "高门槛高回报",
+        "name": "12 寸大型存储/逻辑主产线直接认证",
+        "principle": "直接对接头部 12 寸晶圆厂攻坚卡脖子机台或核心零部件替代"
+      }
+    ],
+    "upstreamIds": [
+      "semi-lithography",
+      "semi-etch",
+      "semi-deposition",
+      "semi-metrology",
+      "semi-cmp-clean"
+    ],
+    "vcOpportunity": "巨头红海",
+    "vcThesis": {
+      "focusAngle": "VC 投半导体设备/部件时，必须用「产线阶段漏斗」穿透尽调：拿到 1 台 Demo 只是起点，跨过正片验收并拿到第二、第三批 Repeat Order 才是真正的商业化拐点。",
+      "keyMetrics": [
+        "设备/部件在晶圆厂所处的真实阶段（区分 Demo 送样、控片验证、正片小批、正式 Repeat Order）",
+        "合同负债/验收周期与应收账款账龄结构",
+        "核心团队是否具备头部晶圆厂或国际设备大厂的产线工程与客户导入背景"
+      ],
+      "redFlags": [
+        "把免费借给晶圆厂试用的 Demo 机台包装成「已签大额量产订单」",
+        "验收周期超过 18 个月却没有足够现金储备支撑"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-semi-fab-line-376",
+      "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-fab-line",
+      "sourceName": "Tom's Hardware",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tomshardware.com/pc-components/cpus/early-uk-listings-peg-intels-144mb-cache-nova-lake-bfc-cpus-at-usd500-to-usd713-core-ultra-9-4970k-and-core-ultra-7-4870k-hint-at-higher-prices",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "Tom's Hardware",
+          "url": "https://tomshardware.com/pc-components/cpus/early-uk-listings-peg-intels-144mb-cache-nova-lake-bfc-cpus-at-usd500-to-usd713-core-ultra-9-4970k-and-core-ultra-7-4870k-hint-at-higher-prices"
+        }
+      ],
+      "summary": "A British retailer has shared pricing for the new Intel Nova Lake BFC chips, but there are still question marks over accuracy and availability.",
+      "title": "Early UK listings peg Intel's 144MB cache Nova Lake BFC CPUs at $500 to $713",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-semi-fab-line-cninfo",
+      "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "semi-fab-line",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740744.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740744.PDF"
+        }
+      ],
+      "summary": "华虹宏力（688347）于 2026-12-24 在巨潮资讯披露公告，类型：扩产/投资。",
+      "title": "华虹宏力：关于使用募集资金向全资子公司增资以实施募投项目的公告",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-semi-fab-line-64",
+      "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-fab-line",
+      "sourceName": "Tom's Hardware",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "Tom's Hardware",
+          "url": "https://tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other"
+        }
+      ],
+      "summary": "Samsung stacks DRAM cells 16 tiers high and SK hynix drops the capacitor in two approaches to what comes after today’s memory.",
+      "title": "Samsung and SK hynix show two routes beyond today’s DRAM limitations",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-semi-fab-line-58",
+      "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-fab-line",
+      "sourceName": "EE News Europe",
+      "sourceType": "RSS",
+      "sourceUrl": "https://eenewseurope.com/en/semi-backs-samsung-and-tsmcs-119-billion-us-chip-expansion",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "EE News Europe",
+          "url": "https://eenewseurope.com/en/semi-backs-samsung-and-tsmcs-119-billion-us-chip-expansion"
+        }
+      ],
+      "summary": "Samsung and TSMC have announced nearly $119 billion in combined new investments to expand advanced semiconductor manufacturing in the US.",
+      "title": "SEMI backs Samsung and TSMC’s $119 billion US chip expansion",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-semi-fab-line-16",
+      "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-fab-line",
+      "sourceName": "虎嗅",
+      "sourceType": "RSS",
+      "sourceUrl": "https://huxiu.com/article/4916522.html",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "虎嗅",
+          "url": "https://huxiu.com/article/4916522.html"
+        }
+      ],
+      "summary": "本文来自微信公众号： 反熵 ，作者：一笑 AI成了芯片产业最热门的生意，可当人们谈起AI芯片时，曾经把Intel Inside带进千家万户的Intel，倒是快被忘记了。 现在，NVIDIA（英伟达）在中国遇到的麻烦，意外给英特尔带来了机会。 12月22日，路透社报道称，字节跳动、阿里巴巴、腾讯等中国科技企业对英特尔新一代AI芯片Crescent Island的采购意向已超过200万颗。",
+      "title": "中国市场，可能成为英特尔重返AI牌桌的机会",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-23",
+      "id": "sig-20261223-semi-fab-line-29",
+      "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-fab-line",
+      "sourceName": "Tom's Hardware",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-23",
+          "name": "Tom's Hardware",
+          "url": "https://tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans"
+        }
+      ],
+      "summary": "Semiconductor analyst firm TrendForce says that the U.S. Bureau of Industry and Security's crackdown on Chinese AI labs remotely accessing American accelerators will lead to lower server demand, potentially reducing DRAM…",
+      "title": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-19",
+      "id": "sig-20261219-semi-fab-line-57",
+      "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-fab-line",
+      "sourceName": "Semiconductor Digest",
+      "sourceType": "RSS",
+      "sourceUrl": "https://semiconductor-digest.com/cea-leti-demonstrates-hybrid-bonding-of-gan-rf-transistors-on-300-mm-wafers",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-19",
+          "name": "Semiconductor Digest",
+          "url": "https://semiconductor-digest.com/cea-leti-demonstrates-hybrid-bonding-of-gan-rf-transistors-on-300-mm-wafers"
+        }
+      ],
+      "summary": "CEA-Leti has demonstrated the first known CMOS-compatible hybrid bonding of active gallium-nitride (GaN) radio-frequency (RF) transistors onto a 300mm silicon wafer.",
+      "title": "CEA-Leti Demonstrates Hybrid Bonding of GaN RF Transistors on 300mm Wafers",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-19",
+      "id": "sig-20261219-semi-fab-line-55",
+      "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-fab-line",
+      "sourceName": "Semiconductor Digest",
+      "sourceType": "RSS",
+      "sourceUrl": "https://semiconductor-digest.com/imec-demonstrates-high-voltage-finfet-technology-for-3d-nand-flash",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-19",
+          "name": "Semiconductor Digest",
+          "url": "https://semiconductor-digest.com/imec-demonstrates-high-voltage-finfet-technology-for-3d-nand-flash"
+        }
+      ],
+      "summary": "World-first demonstration of FinFET devices achieving >30V off-state breakdown voltage; backend compatible, vertically stacked IGZO devices emerge as a promising future alternative.",
+      "title": "Imec Demonstrates High-Voltage FinFET Technology for 3D NAND Flash",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-19",
+      "id": "sig-20261219-semi-fab-line-45",
+      "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-fab-line",
+      "sourceName": "Semiconductor Digest",
+      "sourceType": "RSS",
+      "sourceUrl": "https://semiconductor-digest.com/siemens-and-globalfoundries-advance-production-ready-emram-testing",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-19",
+          "name": "Semiconductor Digest",
+          "url": "https://semiconductor-digest.com/siemens-and-globalfoundries-advance-production-ready-emram-testing"
+        }
+      ],
+      "summary": "Siemens today announced its collaboration with GlobalFoundries (GF) to advance production-ready test and repair for GF’s embedded magneto resistive random-access memory (eMRAM) in volume production today.",
+      "title": "Siemens and GlobalFoundries Advance Production-Ready eMRAM Testing",
+      "trackId": "semi-equipment-parts",
+      "type": "量产进展"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-10",
+      "id": "sig-20261210-semi-fab-line-37",
+      "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-fab-line",
+      "sourceName": "SemiAnalysis",
+      "sourceType": "RSS",
+      "sourceUrl": "https://newsletter.semianalysis.com/p/vlsi2026",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-10",
+          "name": "SemiAnalysis",
+          "url": "https://newsletter.semianalysis.com/p/vlsi2026"
+        }
+      ],
+      "summary": "VLSI 2026 Roundup",
+      "title": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-05",
+      "id": "sig-20261205-semi-fab-line-cninfo-2",
+      "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": false,
+      "nodeId": "semi-fab-line",
+      "signal_type": "funding",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225708995.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-05",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225708995.PDF"
+        }
+      ],
+      "summary": "华虹宏力（688347）于 2026-12-05 在巨潮资讯披露公告，类型：并购重组。",
+      "title": "华虹宏力：华虹宏力半导体有限公司发行股份购买资产并募集配套资金暨关联交易实施情况暨新增股份上市公告书",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-05",
+      "id": "sig-20261205-semi-fab-line-cninfo",
+      "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": false,
+      "nodeId": "semi-fab-line",
+      "signal_type": "funding",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225708986.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-05",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225708986.PDF"
+        }
+      ],
+      "summary": "华虹宏力（688347）于 2026-12-05 在巨潮资讯披露公告，类型：并购重组。",
+      "title": "华虹宏力：发行股份购买资产并募集配套资金暨关联交易之募集配套资金向特定对象发行股票发行结果暨股本变动的公告",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-11-13",
+      "id": "sig-20261113-semi-fab-line-cninfo",
+      "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "semi-fab-line",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-11-13/1225669092.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-13",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-11-13/1225669092.PDF"
+        }
+      ],
+      "summary": "中芯国际（688981）于 2026-11-13 在巨潮资讯披露公告，类型：季报。",
+      "title": "中芯国际：中芯国际2026年第三季度报告",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-30",
+      "id": "sig-20261030-semi-fab-line-sec",
+      "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-fab-line",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-30",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm"
+        }
+      ],
+      "summary": "Intel 于 2026-10-30 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Intel（INTC）：Intel 季度财报 10-Q（截至 2026-09-26）",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-29",
+      "id": "sig-20261029-semi-fab-line-sec",
+      "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-fab-line",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/intc-20261029.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-29",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/intc-20261029.htm"
+        }
+      ],
+      "summary": "Intel 于 2026-10-29 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Intel（INTC）：Intel 2026 年第四季度业绩快报 · Intel Corporation（营收 165 亿美元，同比增 21%）",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-28",
+      "id": "sig-20260828-semi-fab-line-cninfo",
+      "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "semi-fab-line",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225520297.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-28",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225520297.PDF"
+        }
+      ],
+      "summary": "中芯国际（688981）于 2026-08-28 在巨潮资讯披露公告，类型：半年报。",
+      "title": "中芯国际：中芯国际2026年半年度报告",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-12",
+      "id": "sig-20260812-semi-fab-line-sec",
+      "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "semi-fab-line",
+      "signal_type": "funding",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/50863/000119312526346806/d117670d8k.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-12",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/50863/000119312526346806/d117670d8k.htm"
+        }
+      ],
+      "summary": "Intel 于 2026-08-12 向美国 SEC 提交 8-K 文件，类型：增发融资。",
+      "title": "Intel（INTC）：Intel 完成定价普通股增发（约 150 亿美元）",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-07-24",
+      "id": "sig-20260724-semi-fab-line-sec",
+      "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-fab-line",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000157/intc-20260627.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-07-24",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000157/intc-20260627.htm"
+        }
+      ],
+      "summary": "Intel 于 2026-07-24 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Intel（INTC）：Intel 季度财报 10-Q（截至 2026-06-27）",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-06-25",
+      "id": "sig-20260625-semi-fab-line-cninfo-2",
+      "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "semi-fab-line",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-06-25/1225386200.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-06-25",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-06-25/1225386200.PDF"
+        }
+      ],
+      "summary": "中芯国际（688981）于 2026-06-25 在巨潮资讯披露公告，类型：并购重组。",
+      "title": "中芯国际：中芯国际集成电路制造有限公司发行股份购买资产暨关联交易实施情况暨新增股份上市公告书",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-06-25",
+      "id": "sig-20260625-semi-fab-line-cninfo",
+      "impact": "自动关联至「晶圆制造与先进封测产线验证导入」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "semi-fab-line",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-06-25/1225386195.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-06-25",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-06-25/1225386195.PDF"
+        }
+      ],
+      "summary": "中芯国际（688981）于 2026-06-25 在巨潮资讯披露公告，类型：并购重组。",
+      "title": "中芯国际：中芯国际关于发行股份购买资产暨关联交易之发行结果暨股本变动的公告",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "semi-equipment-parts",
+  "trackName": "半导体关键设备与核心零部件"
+}

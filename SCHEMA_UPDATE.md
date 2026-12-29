@@ -77,6 +77,7 @@
 }
 ```
 - `type` 允许值：`技术突破` | `量产进展` | `国产替代` | `新赛道扩展` | `代表公司动态`
+- 新信号还必须带 `signal_type`，取值见第 5 节。不满足四类硬信号准入规则的 `append_signal` 会被跳过，不会写入图谱。
 
 ### ② `patch_node`：更新已有节点字段
 ```json
@@ -121,3 +122,47 @@ python3 scripts/ingest_update.py /path/to/update_20261225.json --quiet
 | `0` | 成功（已入库，或 `inbox/` 为空，或全部命中幂等去重跳过） |
 | `1` | 字段校验失败或触发敏感词红线（已拦截，未写盘） |
 | `2` | 文件不存在、参数错误或子脚本执行异常 |
+
+---
+
+## 5. 四类硬信号准入规则（新信号）
+
+每日流水线仍为 **100% Python 标准库、零 AI/LLM**。分类只靠关键词和公告类型规则，不做模型推断。
+
+新信号必须**同时**满足下面全部条件，否则拒绝入库：
+
+1. **类型唯一**  
+   按标题、摘要和公告类型，归入且仅明确归入下面一类：
+   - `funding`：融资 / 定增 / 向特定对象发行 / IPO / Series / raises $ / 募集配套资金 等
+   - `mass_production_or_design_win`：量产 / 定点 / 中标 / 订单 / 出货 / shipment / design win / mass production 等
+   - `tech_breakthrough`：突破 / 首发 / 流片 / 良率 / tape-out / world record 等
+   - `policy`：政策 / 工信部 / 发改委 / 国务院 / 通知 / 规划 / 出口管制 / CHIPS Act / export control 等  
+   无法归类，或两类得分并列、没有明确胜出者，一律拒绝。  
+   促销语境的 `deal`（打折、优惠）拒绝；并购语境的 `deal` / 收购 / 并购不按促销处理，但仍须能归入上述四类之一才会入库。
+
+2. **节点或代表公司可映射**  
+   必须能通过 `data/node_keywords.json` 落到具体图谱节点，或命中该索引中的代表公司。没有匹配则拒绝。
+
+3. **出处与日期齐全**  
+   必须有原始 `sourceUrl`（`http/https`）以及可解析的发布日期。缺任一则拒绝。
+
+4. **数字只照录、不推算**  
+   金额、数量、比例等数字只能从标题或摘要原文复制，禁止换算、补全或估算。
+
+5. **48 小时多源合并**  
+   同一事件在 48 小时内被多家独立来源报道时，合并为一条，写入 `sources` 列表和 `source_count`。
+
+入库后的新条目包含：
+
+- `signal_type`：上述四类之一
+- `legacy`：`false`
+- `sources` / `source_count`：来源列表与数量
+
+历史条目全部保留，不删除。`scripts/backfill_signal_types.py` 会：
+
+- 规则能明确分类的，回填 `signal_type`，并设 `legacy: false`
+- 不满足新规则的，标记 `legacy: true`
+
+前端动态流会显示硬信号类型小标签，并可按四类及历史条目筛选。
+
+静态 API 由 `scripts/build_api.py` 生成到 `api/`，MCP 查询服务见 `mcp/README.md`。

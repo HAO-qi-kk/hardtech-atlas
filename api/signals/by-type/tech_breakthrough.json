@@ -1,0 +1,55 @@
+{
+  "count": 2,
+  "generated_at": "2026-12-29",
+  "signal_type": "tech_breakthrough",
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-23",
+      "id": "sig-20261223-aero-rocket-321",
+      "impact": "自动关联至「商业运载火箭与动力」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "aero-rocket",
+      "signal_type": "tech_breakthrough",
+      "sourceName": "Solidot",
+      "sourceType": "RSS",
+      "sourceUrl": "https://solidot.org/story?sid=86235",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-23",
+          "name": "Solidot",
+          "url": "https://solidot.org/story?sid=86235"
+        }
+      ],
+      "summary": "SpaceX 首次在单次任务中成功回收了 Starship 火箭的助推器和上面级。",
+      "title": "SpaceX 首次成功回收 Starship 的两级",
+      "trackId": "aerospace-commercial",
+      "type": "技术突破"
+    },
+    {
+      "contributor": "通事情报源 × 副官核验",
+      "date": "2026-11-30",
+      "id": "sig-20261130-semi-metrology",
+      "impact": "指明早期 VC 在半导体设备整机领域的最高赔率方向：高端明暗场光学/电子束及先进封装 3D 量测。",
+      "legacy": false,
+      "nodeId": "semi-metrology",
+      "signal_type": "tech_breakthrough",
+      "sourceName": "半导体产业观察 / 今日头条",
+      "sourceType": "RSS",
+      "sourceUrl": "https://www.toutiao.com/article/7713904314313458217/",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-11-30",
+          "name": "半导体产业观察 / 今日头条",
+          "url": "https://www.toutiao.com/article/7713904314313458217/"
+        }
+      ],
+      "summary": "行业分层盘点显示，国产膜厚量测与无图形检测已率先跨越规模替代门槛，但有图形明暗场光学缺陷检测与电子束 CD-SEM 国产化率仍处个位数深水区。",
+      "title": "国产半导体量检测迈入深水区：膜厚与无图形先行突破，明暗场图形检测仍处低位攻坚",
+      "trackId": "semi-equipment-parts",
+      "type": "国产替代"
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "达梦数据",
+        "星环科技",
+        "海量数据",
+        "太极股份"
+      ],
+      "domesticPrivate": [
+        "华为（GaussDB）",
+        "蚂蚁集团（OceanBase）",
+        "平凯星辰（TiDB）"
+      ],
+      "overseas": [
+        "甲骨文（Oracle）",
+        "微软（Microsoft）",
+        "IBM"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "sw-enterprise-apps",
+      "sw-smart-factory"
+    ],
+    "enName": "Databases & Data Infrastructure Software",
+    "id": "sw-database",
+    "lastUpdated": "2026-12-25",
+    "layer": "upstream",
+    "localizationDetail": "国产数据库在金融、电信与政务核心系统中逐步替换海外产品，分布式与云原生路线发展较快；生态工具、迁移服务与高端人才仍是推广关键。",
+    "name": "数据库与数据基础软件",
+    "oneLiner": "关系型、分布式与大数据基础软件，支撑金融、电信、政务与工业场景的核心交易与数据分析。",
+    "physicsBottleneck": "数据库需要在高并发下保证事务一致性、可靠性与性能，分布式架构还要处理一致性与扩展性的权衡；核心系统迁移对兼容性与稳定性要求极高。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-25",
+        "id": "sig-20261225-sw-database-327",
+        "impact": "自动关联至「数据库与数据基础软件」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Solidot",
+        "sourceType": "RSS",
+        "sourceUrl": "https://solidot.org/story?sid=86257",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-25",
+            "name": "Solidot",
+            "url": "https://solidot.org/story?sid=86257"
+          }
+        ],
+        "summary": "甲骨文在 2017 年大幅削减了 Solaris 团队，将 Solaris v11.4 作为 Solaris 操作系统的最后一个大版本。",
+        "title": "Solaris 11.4 将成为甲骨文唯一支持的版本",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-15",
+        "id": "sig-20261215-sw-database-sec",
+        "impact": "自动关联至「数据库与数据基础软件」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-15",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+          }
+        ],
+        "summary": "Oracle 于 2026-12-15 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "Oracle（ORCL）：Oracle 季度财报 10-Q（截至 2026-11-30）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-14",
+        "id": "sig-20261214-sw-database-sec",
+        "impact": "自动关联至「数据库与数据基础软件」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-14",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm"
+          }
+        ],
+        "summary": "Oracle 于 2026-12-14 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "Oracle（ORCL）：Oracle 2027 年第二季度业绩快报",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-28",
+        "id": "sig-20261028-sw-database-sec",
+        "impact": "自动关联至「数据库与数据基础软件」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526435853/d75538d8k.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-28",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526435853/d75538d8k.htm"
+          }
+        ],
+        "summary": "Oracle 于 2026-10-28 向美国 SEC 提交 8-K 文件，类型：重要公告。",
+        "title": "Oracle（ORCL）：Oracle 举办 2026 投资者日",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "集中式关系型数据库",
+      "分布式数据库",
+      "大数据基础平台",
+      "时序与工业数据库"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "成熟稳定",
+        "bottleneck": "扩展能力有限",
+        "maturity": "加速替代",
+        "name": "集中式关系型数据库",
+        "principle": "单机或主备架构处理事务"
+      },
+      {
+        "advantage": "扩展性强、适合大规模业务",
+        "bottleneck": "分布式事务性能与运维复杂",
+        "maturity": "快速放量",
+        "name": "分布式数据库",
+        "principle": "数据分片与多副本实现水平扩展"
+      },
+      {
+        "advantage": "弹性好、运维简化",
+        "bottleneck": "依赖云基础设施",
+        "maturity": "快速导入",
+        "name": "云原生数据库",
+        "principle": "存算分离并与云平台弹性结合"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "关注分布式数据库、工业时序数据库与数据库迁移工具。",
+      "keyMetrics": [
+        "核心系统上线案例与稳定运行记录",
+        "兼容性与迁移工具成熟度",
+        "订阅与服务收入占比"
+      ],
+      "redFlags": [
+        "只在边缘系统使用",
+        "缺乏迁移服务能力"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-25",
+      "id": "sig-20261225-sw-database-327",
+      "impact": "自动关联至「数据库与数据基础软件」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-database",
+      "sourceName": "Solidot",
+      "sourceType": "RSS",
+      "sourceUrl": "https://solidot.org/story?sid=86257",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-25",
+          "name": "Solidot",
+          "url": "https://solidot.org/story?sid=86257"
+        }
+      ],
+      "summary": "甲骨文在 2017 年大幅削减了 Solaris 团队，将 Solaris v11.4 作为 Solaris 操作系统的最后一个大版本。",
+      "title": "Solaris 11.4 将成为甲骨文唯一支持的版本",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-15",
+      "id": "sig-20261215-sw-database-sec",
+      "impact": "自动关联至「数据库与数据基础软件」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-database",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-15",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+        }
+      ],
+      "summary": "Oracle 于 2026-12-15 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Oracle（ORCL）：Oracle 季度财报 10-Q（截至 2026-11-30）",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-14",
+      "id": "sig-20261214-sw-database-sec",
+      "impact": "自动关联至「数据库与数据基础软件」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-database",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-14",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm"
+        }
+      ],
+      "summary": "Oracle 于 2026-12-14 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Oracle（ORCL）：Oracle 2027 年第二季度业绩快报",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-28",
+      "id": "sig-20261028-sw-database-sec",
+      "impact": "自动关联至「数据库与数据基础软件」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "sw-database",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526435853/d75538d8k.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-28",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526435853/d75538d8k.htm"
+        }
+      ],
+      "summary": "Oracle 于 2026-10-28 向美国 SEC 提交 8-K 文件，类型：重要公告。",
+      "title": "Oracle（ORCL）：Oracle 举办 2026 投资者日",
+      "trackId": "industrial-software-eda",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "industrial-software-eda",
+  "trackName": "工业软件与 EDA / 基础软件"
+}

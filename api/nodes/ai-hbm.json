@@ -1,0 +1,842 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "雅克科技（前驱体）",
+        "华海诚科（GMC 封装料）",
+        "联瑞新材（球形硅微粉）",
+        "香农芯创（分销）"
+      ],
+      "domesticPrivate": [
+        "国内头部 DRAM 存储原厂（正攻坚 HBM 量产）及特种封装测试设备商"
+      ],
+      "overseas": [
+        "SK 海力士（SK Hynix）",
+        "美光（Micron）",
+        "三星电子（Samsung）"
+      ]
+    },
+    "crossLinks": [
+      {
+        "nodeId": "semi-deposition",
+        "reason": "TSV 与混合键合拉动 ALD/PECVD 及键合设备需求",
+        "trackId": "semi-equipment-parts"
+      }
+    ],
+    "domesticStatus": "深度卡脖子",
+    "downstreamIds": [
+      "ai-cowos",
+      "ai-gpu-asic"
+    ],
+    "enName": "High Bandwidth Memory (HBM3E / HBM4)",
+    "id": "ai-hbm",
+    "lastUpdated": "2026-12-29",
+    "layer": "midstream",
+    "localizationDetail": "HBM 芯片制造是当前算力供应链最深度的卡脖子环节之一，全球量产供给高度集中于韩国与美国三大存储巨头；国内存储原厂正全力推进 HBM2E/HBM3 研发与产线突破，配套材料与测试设备迎来国产替代窗口。",
+    "name": "HBM 高带宽内存",
+    "oneLiner": "通过 TSV 硅通孔将多层 DRAM 裸片垂直堆叠，打破大模型「内存墙」的关键存储器件。",
+    "physicsBottleneck": "需要将 8 至 16 层厚度仅数十微米的 DRAM 晶圆打通数千个微米级 TSV 孔并精准对准键合，同时解决多层堆叠后的散热聚集、晶圆翘曲与已知良品裸片（KGD）测试难题——任意一层失效即导致整颗高价值 HBM 报废。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-29",
+        "id": "sig-20261229-ai-hbm-370",
+        "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Semiconductor Engineering",
+        "sourceType": "RSS",
+        "sourceUrl": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-29",
+            "name": "Semiconductor Engineering",
+            "url": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu"
+          }
+        ],
+        "summary": "A new technical paper titled “VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality” was published by researchers at Seoul National University.",
+        "title": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-28",
+        "id": "sig-20261228-ai-hbm-373",
+        "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": false,
+        "signal_type": "mass_production_or_design_win",
+        "sourceName": "Tom's Hardware",
+        "sourceType": "RSS",
+        "sourceUrl": "https://tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-28",
+            "name": "Tom's Hardware",
+            "url": "https://tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply"
+          }
+        ],
+        "summary": "SK hynix has started mass production of its 8-high 32GB HBM4E memory for AI chips, ahead of Samsung’s reported March target.",
+        "title": "SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target",
+        "type": "量产进展"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-27",
+        "id": "sig-20261227-ai-hbm-349",
+        "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "钛媒体",
+        "sourceType": "RSS",
+        "sourceUrl": "https://tmtpost.com/8254393.html",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-27",
+            "name": "钛媒体",
+            "url": "https://tmtpost.com/8254393.html"
+          }
+        ],
+        "summary": "存储芯片盈利的达摩克利斯之剑仍悬于头顶。",
+        "title": "繁荣的HBM市场，难救存储毛利率",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-25",
+        "id": "sig-20261225-ai-hbm-63",
+        "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Tom's Hardware",
+        "sourceType": "RSS",
+        "sourceUrl": "https://tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-25",
+            "name": "Tom's Hardware",
+            "url": "https://tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices"
+          }
+        ],
+        "summary": "It's not completely clear that this is a problem, so far, but it's also not certain that it isn't.",
+        "title": "Brand-new Android handhelds ship with up to 60% storage wear, pointing to reused flash in new devices — FlashScope flags…",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-ai-hbm-49",
+        "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Seeking Alpha",
+        "sourceType": "RSS",
+        "sourceUrl": "https://seekingalpha.com/article/4980101-micron-priced-for-a-memory-cycle-peak-while-earnings-remain-locked-in",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "Seeking Alpha",
+            "url": "https://seekingalpha.com/article/4980101-micron-priced-for-a-memory-cycle-peak-while-earnings-remain-locked-in"
+          }
+        ],
+        "summary": "Micron: Priced For A Memory Cycle Peak While Earnings Remain Locked In.",
+        "title": "Micron: Priced For A Memory Cycle Peak While Earnings Remain Locked In",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-ai-hbm-18",
+        "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "CNBC Top News",
+        "sourceType": "RSS",
+        "sourceUrl": "https://cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "CNBC Top News",
+            "url": "https://cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html"
+          }
+        ],
+        "summary": "SK Hynix will invest $10 billion through a managed fund in 2027 to pursue AI and semiconductor opportunities beyond its core chip business.",
+        "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-ai-hbm-13",
+        "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "36氪",
+        "sourceType": "RSS",
+        "sourceUrl": "https://36kr.com/newsflashes/4125812486394633",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "36氪",
+            "url": "https://36kr.com/newsflashes/4125812486394633"
+          }
+        ],
+        "summary": "36氪获悉，根据TrendForce集邦咨询最新存储器产业研究，三大DRAM原厂持续推进HBM产能扩张、产品代际转换，然而因不同供货商的客户组成、合约定价策略各异，将牵动2027年HBM营收市占变化。Samsung（三星）凭借量价齐扬的优势，有望超越SK hynix（SK海力士），重回市占率第一。从价格面分析，在2027年HBM供给相对吃紧的情况下，Samsung产品竞争力提升，取得较佳的议价能力。",
+        "title": "机构：原厂扩大供应、加速产品迭代，三星明年有望重返HBM营收第一",
+        "type": "量产进展"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-23",
+        "id": "sig-20261223-ai-hbm-23",
+        "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Branch Education",
+        "sourceType": "RSS",
+        "sourceUrl": "https://www.youtube.com/watch?v=4l7gFlo_YNw",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-23",
+            "name": "Branch Education",
+            "url": "https://www.youtube.com/watch?v=4l7gFlo_YNw"
+          }
+        ],
+        "summary": "To learn more about how Micron memory and storage help enable AI at every level, visit: https://tinyurl.com/Micron-AI-data-center Interested in working with Micron to make cutting-edge memory and storage solutions?",
+        "title": "How does HBM [High Bandwidth Memory] Work and How is it Made?",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-22",
+        "id": "sig-20261222-ai-hbm-53",
+        "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "The Next Platform",
+        "sourceType": "RSS",
+        "sourceUrl": "https://nextplatform.com/store/2026/12/21/as-goes-the-hbm-market-so-goes-the-ai-market/5317998",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-22",
+            "name": "The Next Platform",
+            "url": "https://nextplatform.com/store/2026/12/21/as-goes-the-hbm-market-so-goes-the-ai-market/5317998"
+          }
+        ],
+        "summary": "As Goes The HBM Market, So Goes The AI Market.",
+        "title": "As Goes The HBM Market, So Goes The AI Market",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-21",
+        "id": "sig-20261221-ai-hbm-31",
+        "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SemiAnalysis",
+        "sourceType": "RSS",
+        "sourceUrl": "https://www.youtube.com/watch?v=vHFFtRy5NPg",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-21",
+            "name": "SemiAnalysis",
+            "url": "https://www.youtube.com/watch?v=vHFFtRy5NPg"
+          }
+        ],
+        "summary": "HBM is 12 memory chips stacked on top of each other. Getting them there is the hard part. \"Each HBM4 stack talks over 2,048 data wires. So the stacks sit beside the GPU, on a slab of silicon full of wiring.",
+        "title": "How to Build AI Memory (HBM)",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-18",
+        "id": "sig-20261218-ai-hbm-46",
+        "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Semiconductor Digest",
+        "sourceType": "RSS",
+        "sourceUrl": "https://semiconductor-digest.com/micron-announces-25-billion-advanced-hbm-packaging-facility-in-new-york",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-18",
+            "name": "Semiconductor Digest",
+            "url": "https://semiconductor-digest.com/micron-announces-25-billion-advanced-hbm-packaging-facility-in-new-york"
+          }
+        ],
+        "summary": "Micron Technology, Inc. (Nasdaq: MU) today announced plans to invest $25 billion in Marcy, New York, to build its first U.S. advanced packaging site for future high-bandwidth memory (HBM) products.",
+        "title": "Micron Announces $25 Billion Advanced HBM Packaging Facility in New York",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-18",
+        "id": "sig-20261218-ai-hbm-32",
+        "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Asianometry",
+        "sourceType": "RSS",
+        "sourceUrl": "https://www.youtube.com/watch?v=pxkCeRGgvqM",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-18",
+            "name": "Asianometry",
+            "url": "https://www.youtube.com/watch?v=pxkCeRGgvqM"
+          }
+        ],
+        "summary": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/…",
+        "title": "The Missing Piece Between SRAM and HBM",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-18",
+        "id": "sig-20261218-ai-hbm-sec",
+        "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-18",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
+          }
+        ],
+        "summary": "Micron 于 2026-12-18 向美国 SEC 提交 10-Q 文件，类型：季报。",
+        "title": "Micron（MU）：Micron 季度财报 10-Q（截至 2026-12-03）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-17",
+        "id": "sig-20261217-ai-hbm-61",
+        "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-17",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm"
+          }
+        ],
+        "summary": "Micron 于 2026-12-17 向美国 SEC 提交 8-K 文件。",
+        "title": "Micron 2027 年第一季度业绩快报",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源 × 副官核验",
+        "date": "2026-12-10",
+        "id": "sig-20261210-ai-rubin",
+        "impact": "直接拉动大尺寸 ABF/玻璃基板、M8 级高速覆铜板、盲插 UQD 液冷与 1.6T 光模块升级换代。",
+        "legacy": true,
+        "sourceName": "FourWeekMBA / 半导体产业观察",
+        "sourceType": "RSS",
+        "sourceUrl": "https://fourweekmba.com/ai-what-is-nvidias-vera-rubin-nvl72-72-gpus-20-7-tb-of-hbm4/",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-10",
+            "name": "FourWeekMBA / 半导体产业观察",
+            "url": "https://fourweekmba.com/ai-what-is-nvidias-vera-rubin-nvl72-72-gpus-20-7-tb-of-hbm4/"
+          }
+        ],
+        "summary": "海外算力架构分析显示，新一代整机柜级超节点（单柜 72 颗 GPU、超 20TB HBM4）进一步推高单柜功耗、CoWoS-L 大尺寸封装面积及高速背板/液冷密度。",
+        "title": "新一代 Vera Rubin NVL72 整机柜架构推进 HBM4 与 CoWoS-L 全面升级",
+        "type": "技术突破"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-09",
+        "id": "sig-20261009-ai-hbm-sec",
+        "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-09",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
+          }
+        ],
+        "summary": "Micron 于 2026-10-09 向美国 SEC 提交 10-K 文件，类型：年报。",
+        "title": "Micron（MU）：Micron 年度财报 10-K（截至 2026-09-03）",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-09-30",
+        "id": "sig-20260930-ai-hbm-sec",
+        "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "SEC EDGAR",
+        "sourceType": "SEC",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/mu-20260930.htm",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-09-30",
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/mu-20260930.htm"
+          }
+        ],
+        "summary": "Micron 于 2026-09-30 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+        "title": "Micron（MU）：Micron 2027 年第四季度业绩快报",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "HBM3 / HBM3E 8–12 层堆叠",
+      "HBM4（2048-bit 宽接口 + 定制逻辑底座）",
+      "TSV 硅通孔与微凸块键合",
+      "MR-MUF / TC-NCF 底部填充材料"
+    ],
+    "techBarrier": "极高",
+    "techRoutes": [
+      {
+        "advantage": "散热效率高、对超薄芯片机械压力小、良率领先",
+        "bottleneck": "高度依赖日系高导热环氧塑封料配方与工艺积累",
+        "maturity": "主流规模量产",
+        "name": "MR-MUF（批量回流模塑底部填充）",
+        "principle": "将多层芯片一次回流焊接后注入高导热液态环氧塑封料填充微间隙"
+      },
+      {
+        "advantage": "应对超高堆叠层数时防翘曲控制能力较强",
+        "bottleneck": "热阻相对偏高、逐层键合吞吐量受限",
+        "maturity": "规模量产",
+        "name": "TC-NCF（热压非导电薄膜键合）",
+        "principle": "在每层芯片间预先贴附非导电薄膜，逐层热压键合"
+      },
+      {
+        "advantage": "突破 16 层堆叠高度限制，进一步提升互联密度与散热",
+        "bottleneck": "对表面平坦度（亚纳米级 CMP）与洁净度要求苛刻，设备昂贵",
+        "maturity": "HBM4/4E 导入期",
+        "name": "混合键合（Hybrid Bonding，无凸块）",
+        "principle": "去除微凸块，实现铜-铜与介质-介质直接原子级键合"
+      }
+    ],
+    "upstreamIds": [
+      "ai-pcb-ccl"
+    ],
+    "vcOpportunity": "巨头红海",
+    "vcThesis": {
+      "focusAngle": "VC 绝不投 HBM 原厂本身，而是精准押注「HBM 卖水人」：GMC/LMC 环氧塑封料、低放射性球形氧化铝/硅微粉、临时键合胶、混合键合设备与高低温测试探针卡。",
+      "keyMetrics": [
+        "配套材料的纯度/粒径/导热率实测指标",
+        "国内头部存储原厂与封测厂中试认证进度",
+        "HBM 专用测试机/分选机与 KGD 测试方案精度"
+      ],
+      "redFlags": [
+        "早期创业公司宣称自研 HBM 制造原厂（百亿级资本门槛不适合 VC）",
+        "只做常规内存模组组装却蹭 HBM 概念"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-29",
+      "id": "sig-20261229-ai-hbm-370",
+      "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-hbm",
+      "sourceName": "Semiconductor Engineering",
+      "sourceType": "RSS",
+      "sourceUrl": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-29",
+          "name": "Semiconductor Engineering",
+          "url": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu"
+        }
+      ],
+      "summary": "A new technical paper titled “VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality” was published by researchers at Seoul National University.",
+      "title": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-ai-hbm-373",
+      "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "ai-hbm",
+      "signal_type": "mass_production_or_design_win",
+      "sourceName": "Tom's Hardware",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "Tom's Hardware",
+          "url": "https://tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply"
+        }
+      ],
+      "summary": "SK hynix has started mass production of its 8-high 32GB HBM4E memory for AI chips, ahead of Samsung’s reported March target.",
+      "title": "SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target",
+      "trackId": "ai-server-packaging",
+      "type": "量产进展"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-27",
+      "id": "sig-20261227-ai-hbm-349",
+      "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-hbm",
+      "sourceName": "钛媒体",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tmtpost.com/8254393.html",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-27",
+          "name": "钛媒体",
+          "url": "https://tmtpost.com/8254393.html"
+        }
+      ],
+      "summary": "存储芯片盈利的达摩克利斯之剑仍悬于头顶。",
+      "title": "繁荣的HBM市场，难救存储毛利率",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-25",
+      "id": "sig-20261225-ai-hbm-63",
+      "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-hbm",
+      "sourceName": "Tom's Hardware",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-25",
+          "name": "Tom's Hardware",
+          "url": "https://tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices"
+        }
+      ],
+      "summary": "It's not completely clear that this is a problem, so far, but it's also not certain that it isn't.",
+      "title": "Brand-new Android handhelds ship with up to 60% storage wear, pointing to reused flash in new devices — FlashScope flags…",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-ai-hbm-49",
+      "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-hbm",
+      "sourceName": "Seeking Alpha",
+      "sourceType": "RSS",
+      "sourceUrl": "https://seekingalpha.com/article/4980101-micron-priced-for-a-memory-cycle-peak-while-earnings-remain-locked-in",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "Seeking Alpha",
+          "url": "https://seekingalpha.com/article/4980101-micron-priced-for-a-memory-cycle-peak-while-earnings-remain-locked-in"
+        }
+      ],
+      "summary": "Micron: Priced For A Memory Cycle Peak While Earnings Remain Locked In.",
+      "title": "Micron: Priced For A Memory Cycle Peak While Earnings Remain Locked In",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-ai-hbm-18",
+      "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-hbm",
+      "sourceName": "CNBC Top News",
+      "sourceType": "RSS",
+      "sourceUrl": "https://cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "CNBC Top News",
+          "url": "https://cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html"
+        }
+      ],
+      "summary": "SK Hynix will invest $10 billion through a managed fund in 2027 to pursue AI and semiconductor opportunities beyond its core chip business.",
+      "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-ai-hbm-13",
+      "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-hbm",
+      "sourceName": "36氪",
+      "sourceType": "RSS",
+      "sourceUrl": "https://36kr.com/newsflashes/4125812486394633",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "36氪",
+          "url": "https://36kr.com/newsflashes/4125812486394633"
+        }
+      ],
+      "summary": "36氪获悉，根据TrendForce集邦咨询最新存储器产业研究，三大DRAM原厂持续推进HBM产能扩张、产品代际转换，然而因不同供货商的客户组成、合约定价策略各异，将牵动2027年HBM营收市占变化。Samsung（三星）凭借量价齐扬的优势，有望超越SK hynix（SK海力士），重回市占率第一。从价格面分析，在2027年HBM供给相对吃紧的情况下，Samsung产品竞争力提升，取得较佳的议价能力。",
+      "title": "机构：原厂扩大供应、加速产品迭代，三星明年有望重返HBM营收第一",
+      "trackId": "ai-server-packaging",
+      "type": "量产进展"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-23",
+      "id": "sig-20261223-ai-hbm-23",
+      "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-hbm",
+      "sourceName": "Branch Education",
+      "sourceType": "RSS",
+      "sourceUrl": "https://www.youtube.com/watch?v=4l7gFlo_YNw",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-23",
+          "name": "Branch Education",
+          "url": "https://www.youtube.com/watch?v=4l7gFlo_YNw"
+        }
+      ],
+      "summary": "To learn more about how Micron memory and storage help enable AI at every level, visit: https://tinyurl.com/Micron-AI-data-center Interested in working with Micron to make cutting-edge memory and storage solutions?",
+      "title": "How does HBM [High Bandwidth Memory] Work and How is it Made?",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-22",
+      "id": "sig-20261222-ai-hbm-53",
+      "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-hbm",
+      "sourceName": "The Next Platform",
+      "sourceType": "RSS",
+      "sourceUrl": "https://nextplatform.com/store/2026/12/21/as-goes-the-hbm-market-so-goes-the-ai-market/5317998",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-22",
+          "name": "The Next Platform",
+          "url": "https://nextplatform.com/store/2026/12/21/as-goes-the-hbm-market-so-goes-the-ai-market/5317998"
+        }
+      ],
+      "summary": "As Goes The HBM Market, So Goes The AI Market.",
+      "title": "As Goes The HBM Market, So Goes The AI Market",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-21",
+      "id": "sig-20261221-ai-hbm-31",
+      "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-hbm",
+      "sourceName": "SemiAnalysis",
+      "sourceType": "RSS",
+      "sourceUrl": "https://www.youtube.com/watch?v=vHFFtRy5NPg",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-21",
+          "name": "SemiAnalysis",
+          "url": "https://www.youtube.com/watch?v=vHFFtRy5NPg"
+        }
+      ],
+      "summary": "HBM is 12 memory chips stacked on top of each other. Getting them there is the hard part. \"Each HBM4 stack talks over 2,048 data wires. So the stacks sit beside the GPU, on a slab of silicon full of wiring.",
+      "title": "How to Build AI Memory (HBM)",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-18",
+      "id": "sig-20261218-ai-hbm-sec",
+      "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-hbm",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-18",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
+        }
+      ],
+      "summary": "Micron 于 2026-12-18 向美国 SEC 提交 10-Q 文件，类型：季报。",
+      "title": "Micron（MU）：Micron 季度财报 10-Q（截至 2026-12-03）",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-18",
+      "id": "sig-20261218-ai-hbm-46",
+      "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-hbm",
+      "sourceName": "Semiconductor Digest",
+      "sourceType": "RSS",
+      "sourceUrl": "https://semiconductor-digest.com/micron-announces-25-billion-advanced-hbm-packaging-facility-in-new-york",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-18",
+          "name": "Semiconductor Digest",
+          "url": "https://semiconductor-digest.com/micron-announces-25-billion-advanced-hbm-packaging-facility-in-new-york"
+        }
+      ],
+      "summary": "Micron Technology, Inc. (Nasdaq: MU) today announced plans to invest $25 billion in Marcy, New York, to build its first U.S. advanced packaging site for future high-bandwidth memory (HBM) products.",
+      "title": "Micron Announces $25 Billion Advanced HBM Packaging Facility in New York",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-18",
+      "id": "sig-20261218-ai-hbm-32",
+      "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-hbm",
+      "sourceName": "Asianometry",
+      "sourceType": "RSS",
+      "sourceUrl": "https://www.youtube.com/watch?v=pxkCeRGgvqM",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-18",
+          "name": "Asianometry",
+          "url": "https://www.youtube.com/watch?v=pxkCeRGgvqM"
+        }
+      ],
+      "summary": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/…",
+      "title": "The Missing Piece Between SRAM and HBM",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-17",
+      "id": "sig-20261217-ai-hbm-61",
+      "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-hbm",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-17",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm"
+        }
+      ],
+      "summary": "Micron 于 2026-12-17 向美国 SEC 提交 8-K 文件。",
+      "title": "Micron 2027 年第一季度业绩快报",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源 × 副官核验",
+      "date": "2026-12-10",
+      "id": "sig-20261210-ai-rubin",
+      "impact": "直接拉动大尺寸 ABF/玻璃基板、M8 级高速覆铜板、盲插 UQD 液冷与 1.6T 光模块升级换代。",
+      "legacy": true,
+      "nodeId": "ai-hbm",
+      "sourceName": "FourWeekMBA / 半导体产业观察",
+      "sourceType": "RSS",
+      "sourceUrl": "https://fourweekmba.com/ai-what-is-nvidias-vera-rubin-nvl72-72-gpus-20-7-tb-of-hbm4/",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-10",
+          "name": "FourWeekMBA / 半导体产业观察",
+          "url": "https://fourweekmba.com/ai-what-is-nvidias-vera-rubin-nvl72-72-gpus-20-7-tb-of-hbm4/"
+        }
+      ],
+      "summary": "海外算力架构分析显示，新一代整机柜级超节点（单柜 72 颗 GPU、超 20TB HBM4）进一步推高单柜功耗、CoWoS-L 大尺寸封装面积及高速背板/液冷密度。",
+      "title": "新一代 Vera Rubin NVL72 整机柜架构推进 HBM4 与 CoWoS-L 全面升级",
+      "trackId": "ai-server-packaging",
+      "type": "技术突破"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-09",
+      "id": "sig-20261009-ai-hbm-sec",
+      "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-hbm",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-09",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
+        }
+      ],
+      "summary": "Micron 于 2026-10-09 向美国 SEC 提交 10-K 文件，类型：年报。",
+      "title": "Micron（MU）：Micron 年度财报 10-K（截至 2026-09-03）",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-09-30",
+      "id": "sig-20260930-ai-hbm-sec",
+      "impact": "自动关联至「HBM 高带宽内存」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-hbm",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/mu-20260930.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-09-30",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/mu-20260930.htm"
+        }
+      ],
+      "summary": "Micron 于 2026-09-30 向美国 SEC 提交 8-K 文件，类型：业绩快报。",
+      "title": "Micron（MU）：Micron 2027 年第四季度业绩快报",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "ai-server-packaging",
+  "trackName": "AI 算力服务器与先进封装"
+}

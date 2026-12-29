@@ -1,0 +1,76 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "容百科技",
+        "当升科技",
+        "厦钨新能",
+        "振华新材",
+        "长远锂科"
+      ],
+      "domesticPrivate": [
+        "专注富锂锰基与正极原子级界面包覆改性的材料新锐公司"
+      ],
+      "overseas": [
+        "优美科（Umicore）",
+        "住友金属矿山",
+        "EcoPro BM",
+        "L&F"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "基本自主",
+    "downstreamIds": [
+      "ssm-cell"
+    ],
+    "enName": "High-Nickel & Lithium-Rich Manganese Cathodes",
+    "id": "ssm-cathode",
+    "lastUpdated": "2026-12-24",
+    "layer": "upstream",
+    "localizationDetail": "中国正极材料产能与出货量稳居全球第一，国内头部正极厂均已推出适配半固态与全固态的超高镍与富锂锰基定型产品并向下游批量供货。",
+    "name": "高镍三元与富锂锰基正极材料",
+    "oneLiner": "决定电池电压平台与能量密度上限的正极活性载体，面向固态电池需解决高压界面副反应与单晶化抗开裂问题。",
+    "physicsBottleneck": "高镍与富锂锰基正极在 4.3V–4.6V 高压脱锂状态下晶格易产氧坍塌，与硫化物固态电解质接触会产生严重的界面空间电荷层与氧化分解；必须通过原子层沉积（ALD）或湿法纳米包覆构筑「离子导通、电子绝缘」的缓冲保护层。",
+    "recentSignals": [],
+    "subSegments": [
+      "超高镍（Ni≥90%）单晶三元正极",
+      "高电压中镍三元",
+      "富锂锰基（LRM）高容量正极",
+      "固态电解质原位包覆改性正极"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "产业链成熟、能量密度高、与硫化物/氧化物兼容性经充分验证",
+        "bottleneck": "高温热稳定性相对敏感、单晶高镍烧结与包覆一致性控制难",
+        "maturity": "规模放量",
+        "name": "超高镍单晶 + 固态界面包覆（半/全固态主力）",
+        "principle": "以无晶界单晶颗粒抑制循环微裂纹，表面包覆铌酸锂（LiNbO3）等缓冲层"
+      },
+      {
+        "advantage": "不含或极少含昂贵钴/镍，兼具超高容量与理论低成本",
+        "bottleneck": "首次库伦效率偏低、循环过程电压持续衰减与产气问题尚未彻底根除",
+        "maturity": "中试导入",
+        "name": "富锂锰基正极（LRM）",
+        "principle": "引入阴离子氧氧化还原反应，将克容量提升至 250–300mAh/g"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "常规正极已成大宗周期品，早期 VC 仅关注「高壁垒界面包覆工艺（如流化床 ALD 包覆）或真正解决电压衰减的富锂锰基技术」。",
+      "keyMetrics": [
+        "高压循环下的产气量与界面阻抗增长率",
+        "富锂锰基的电压衰减控制与首次效率实测",
+        "是否绑定头部电芯厂全固态联合开发项目"
+      ],
+      "redFlags": [
+        "重资产新建常规三元/磷酸铁锂产线（产能严重过剩）",
+        "缺乏表面包覆改性核心专利"
+      ]
+    }
+  },
+  "signals": [],
+  "trackId": "solid-state-materials",
+  "trackName": "固态电池与关键新材料"
+}

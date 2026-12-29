@@ -1,0 +1,126 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "汉钟精机",
+        "中科仪（新三板/北交所动向，分子泵领军）",
+        "京仪装备（温控/尾气）"
+      ],
+      "domesticPrivate": [
+        "通嘉宏瑞",
+        "飞旋科技（磁悬浮）",
+        "半导体级耐腐蚀干泵与磁悬浮分子泵新锐团队"
+      ],
+      "overseas": [
+        "Edwards（阿特拉斯·科普柯旗下）",
+        "Ebara（荏原）",
+        "Kashiyama（樫山）",
+        "Pfeiffer（普发）",
+        "Shimadzu（岛津）"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "深度卡脖子",
+    "downstreamIds": [
+      "semi-etch",
+      "semi-deposition"
+    ],
+    "enName": "Semiconductor Dry Vacuum Pumps & Abatement",
+    "id": "semi-vacuum-pump",
+    "lastUpdated": "2026-12-28",
+    "layer": "upstream",
+    "localizationDetail": "全球半导体干泵与分子泵长期由英日德巨头（Edwards/Ebara/Pfeiffer）绝对垄断；国内企业在光伏、LED 与半导体相对温和工艺（Load Lock/轻负载）已站稳脚跟，正全力向刻蚀、LPCVD/ALD 等严苛前道工艺和磁悬浮分子泵发起国产替代攻坚。",
+    "name": "半导体干式真空泵与尾气处理（Scrubber）",
+    "oneLiner": "在刻蚀、薄膜沉积与离子注入腔体中维持稳定真空环境并抽除剧毒腐蚀性工艺气体的「肺脏」，兼具高复购维保属性。",
+    "physicsBottleneck": "半导体工艺（如氮化硅 CVD、金属刻蚀）会产生大量易凝华粉尘（氯化铵等）与强腐蚀性氟氯气体。干式真空泵必须在无油润滑状态下以数千转高速运转，同时控制转子微米级间隙（热膨胀不能卡死、间隙过大则真空度不够），并内置精准温控与氮气吹扫防结晶卡泵。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-28",
+        "id": "sig-20261228-semi-vacuum-pump-352",
+        "impact": "自动关联至「半导体干式真空泵与尾气处理（Scrubber）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": false,
+        "signal_type": "policy",
+        "sourceName": "36氪",
+        "sourceType": "RSS",
+        "sourceUrl": "https://36kr.com/newsflashes/4131100060215048",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-28",
+            "name": "36氪",
+            "url": "https://36kr.com/newsflashes/4131100060215048"
+          }
+        ],
+        "summary": "美国总统特朗普当地时间12月27日在社交媒体平台上发文称，自己不会签署《2026年出口管制现代化法案》，理由是“它没有必要，且会严重损害美中关系”。",
+        "title": "特朗普发文称不会签署芯片管制法案，因为它“没有必要”且会严重损害美中关系",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "多级罗茨/爪式/螺杆干式真空泵",
+      "磁悬浮分子泵（超高真空）",
+      "真空阀门与真空计（薄膜规）",
+      "工艺尾气处理设备（Local Scrubber）"
+    ],
+    "techBarrier": "极高",
+    "techRoutes": [
+      {
+        "advantage": "单座 12 寸晶圆厂需求量达数千台，且每 1–2 年需定期大修维保，复购极强",
+        "bottleneck": "精密型线加工、耐腐蚀特种涂层与严苛工艺（如 ALD/刻蚀）长周期不断泵",
+        "maturity": "严苛工艺攻坚",
+        "name": "多级罗茨 / 爪式 / 螺杆干式粗抽泵",
+        "principle": "无油多级转子啮合抽气，负责工艺腔体主抽气与严苛副产物耐受"
+      },
+      {
+        "advantage": "无接触磨损、零油污染，是刻蚀与 PVD/离子注入必备",
+        "bottleneck": "五轴磁悬浮高速控制算法、高强铝合金整体五轴铣削叶片与极端断电保护",
+        "maturity": "深度卡脖子",
+        "name": "磁悬浮涡轮分子泵（TMP）",
+        "principle": "利用五轴主动磁悬浮轴承支撑叶片以数万转/分钟超高速旋转，抽至超高真空"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "黄金切入",
+    "vcThesis": {
+      "focusAngle": "「设备卖一次、维保赚十年」的绝佳商业模式，重点投能过前道严苛工艺验证的干泵与磁悬浮分子泵团队。",
+      "keyMetrics": [
+        "在刻蚀/薄膜等严苛含尘腐蚀工艺上的实际连续无故障运行月数（而非温和的 Load Lock 环节）",
+        "耐腐蚀涂层与转子型线自研加工能力",
+        "维保翻新服务网络布局与复购毛利率"
+      ],
+      "redFlags": [
+        "拿光伏级干泵包装成半导体前道严苛工艺干泵",
+        "缺乏五轴磁悬浮电控算法或高端高速动平衡能力"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-semi-vacuum-pump-352",
+      "impact": "自动关联至「半导体干式真空泵与尾气处理（Scrubber）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "semi-vacuum-pump",
+      "signal_type": "policy",
+      "sourceName": "36氪",
+      "sourceType": "RSS",
+      "sourceUrl": "https://36kr.com/newsflashes/4131100060215048",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "36氪",
+          "url": "https://36kr.com/newsflashes/4131100060215048"
+        }
+      ],
+      "summary": "美国总统特朗普当地时间12月27日在社交媒体平台上发文称，自己不会签署《2026年出口管制现代化法案》，理由是“它没有必要，且会严重损害美中关系”。",
+      "title": "特朗普发文称不会签署芯片管制法案，因为它“没有必要”且会严重损害美中关系",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "semi-equipment-parts",
+  "trackName": "半导体关键设备与核心零部件"
+}

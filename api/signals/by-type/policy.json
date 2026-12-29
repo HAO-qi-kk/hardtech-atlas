@@ -1,0 +1,79 @@
+{
+  "count": 3,
+  "generated_at": "2026-12-29",
+  "signal_type": "policy",
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-semi-vacuum-pump-352",
+      "impact": "自动关联至「半导体干式真空泵与尾气处理（Scrubber）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "semi-vacuum-pump",
+      "signal_type": "policy",
+      "sourceName": "36氪",
+      "sourceType": "RSS",
+      "sourceUrl": "https://36kr.com/newsflashes/4131100060215048",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "36氪",
+          "url": "https://36kr.com/newsflashes/4131100060215048"
+        }
+      ],
+      "summary": "美国总统特朗普当地时间12月27日在社交媒体平台上发文称，自己不会签署《2026年出口管制现代化法案》，理由是“它没有必要，且会严重损害美中关系”。",
+      "title": "特朗普发文称不会签署芯片管制法案，因为它“没有必要”且会严重损害美中关系",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-28",
+      "id": "sig-20261228-semi-lithography-375",
+      "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "semi-lithography",
+      "signal_type": "policy",
+      "sourceName": "Tom's Hardware",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1-4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-yields-loom-large",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-28",
+          "name": "Tom's Hardware",
+          "url": "https://tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1-4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-yields-loom-large"
+        }
+      ],
+      "summary": "Huawei could use 6X multipatterning and immersion DUV scanners to develop 1.4nm-class-like nodes without EUV lithography.",
+      "title": "Huawei's patent suggests a sanctions-swerving path to 1.4nm-class chip interconnects without EUV",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源 × 副官核验",
+      "date": "2026-12-14",
+      "id": "sig-20261214-semi-tsv",
+      "impact": "强化国产刻蚀、薄膜混合键合及上游射频电源/ESC/干泵的本土晶圆厂刚性替代逻辑。",
+      "legacy": false,
+      "nodeId": "semi-etch",
+      "signal_type": "policy",
+      "sourceName": "电子创新网",
+      "sourceType": "RSS",
+      "sourceUrl": "https://www.eetrend.com/content/2026-12/1c60fa28-dc14-4761-b289-bacf2132f4a2-100606619.html",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-14",
+          "name": "电子创新网",
+          "url": "https://www.eetrend.com/content/2026-12/1c60fa28-dc14-4761-b289-bacf2132f4a2-100606619.html"
+        }
+      ],
+      "summary": "产业报道指出，围绕 HBM 与 3D 封装的 TSV 深孔刻蚀、混合键合及热压键合设备国产化进程提速，国内龙头高深宽比刻蚀机与 CMP 设备在头部存储产线持续斩获复购。",
+      "title": "先进封装 TSV 刻蚀与混合键合设备面临新管制预期，国产设备加速获重复订单",
+      "trackId": "semi-equipment-parts",
+      "type": "国产替代"
+    }
+  ]
+}

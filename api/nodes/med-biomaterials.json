@@ -1,0 +1,131 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "华熙生物",
+        "昊海生科",
+        "爱美客",
+        "冠昊生物",
+        "正海生物",
+        "锦波生物",
+        "山东药玻",
+        "正川股份",
+        "华兰股份"
+      ],
+      "domesticPrivate": [],
+      "overseas": [
+        "整合素（Integra LifeSciences）",
+        "肖特（SCHOTT）",
+        "艾尔建（Allergan Aesthetics）"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "med-implantables",
+      "med-biopharma"
+    ],
+    "enName": "Biomedical Materials & Pharmaceutical Packaging",
+    "id": "med-biomaterials",
+    "lastUpdated": "2026-12-26",
+    "layer": "upstream",
+    "localizationDetail": "国内透明质酸与胶原蛋白原料已具备全球竞争力，药用玻璃与胶塞加速国产替代；高端植入级材料与高品质预灌封包材仍有提升空间。",
+    "name": "生物医用材料与药用包装材料",
+    "oneLiner": "用于植入修复、医美与组织工程的生物医用材料，以及药用玻璃、胶塞等直接接触药品的包装材料。",
+    "physicsBottleneck": "生物材料需兼顾生物相容性、降解速率与力学性能，批次一致性与免疫原性控制决定临床安全；药用包材需长期耐受药物成分而不发生析出与相互作用。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-26",
+        "id": "sig-20261226-med-biomaterials-334",
+        "impact": "自动关联至「生物医用材料与药用包装材料」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "36氪",
+        "sourceType": "RSS",
+        "sourceUrl": "https://36kr.com/newsflashes/4128842112280071",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-26",
+            "name": "36氪",
+            "url": "https://36kr.com/newsflashes/4128842112280071"
+          }
+        ],
+        "summary": "12月21日，华熙生物旗下华熙当康在京东健康独家首发国内首款L-麦角硫因饮——美丽肌因ECM细胞饮。",
+        "title": "华熙生物推出国内首款口服麦角硫因ECM细胞饮",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "胶原蛋白与透明质酸等生物材料",
+      "植入级修复材料",
+      "药用玻璃与预灌封包材",
+      "药用胶塞与包装组件"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "生物相容性好",
+        "bottleneck": "原料来源与批次稳定性控制难",
+        "maturity": "规模量产",
+        "name": "天然生物材料（胶原 / 透明质酸）",
+        "principle": "从生物组织提取或发酵制备，经交联改性调控性能"
+      },
+      {
+        "advantage": "性能可设计、来源稳定",
+        "bottleneck": "降解产物与力学衰减匹配难",
+        "maturity": "加速替代",
+        "name": "合成可降解高分子材料",
+        "principle": "聚乳酸等合成材料加工成修复器械"
+      },
+      {
+        "advantage": "化学稳定性好",
+        "bottleneck": "成型良率与耐水解等级要求高",
+        "maturity": "加速替代",
+        "name": "中硼硅药用玻璃",
+        "principle": "低膨胀硼硅玻璃制成注射剂瓶与预灌封"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "关注重组胶原、植入级修复材料与高端药用包材的国产替代。",
+      "keyMetrics": [
+        "生物相容性与临床注册进度",
+        "批次一致性与杂质控制",
+        "下游药械客户的稳定供货"
+      ],
+      "redFlags": [
+        "以消费级原料冒充医用级",
+        "缺乏注册证却宣称临床应用"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-26",
+      "id": "sig-20261226-med-biomaterials-334",
+      "impact": "自动关联至「生物医用材料与药用包装材料」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "med-biomaterials",
+      "sourceName": "36氪",
+      "sourceType": "RSS",
+      "sourceUrl": "https://36kr.com/newsflashes/4128842112280071",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-26",
+          "name": "36氪",
+          "url": "https://36kr.com/newsflashes/4128842112280071"
+        }
+      ],
+      "summary": "12月21日，华熙生物旗下华熙当康在京东健康独家首发国内首款L-麦角硫因饮——美丽肌因ECM细胞饮。",
+      "title": "华熙生物推出国内首款口服麦角硫因ECM细胞饮",
+      "trackId": "medtech-biotech",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "medtech-biotech",
+  "trackName": "高端医疗器械与生物制造"
+}

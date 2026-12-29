@@ -1,0 +1,264 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "中无人机",
+        "纵横股份",
+        "航天彩虹"
+      ],
+      "domesticPrivate": [
+        "大疆创新",
+        "峰飞航空",
+        "沃兰特航空"
+      ],
+      "overseas": [
+        "Joby Aviation",
+        "Archer Aviation"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "基本自主",
+    "downstreamIds": [
+      "aero-lowalt"
+    ],
+    "enName": "UAVs, eVTOL & Low-Altitude Aircraft",
+    "id": "aero-drone",
+    "lastUpdated": "2026-12-27",
+    "layer": "midstream",
+    "localizationDetail": "国内工业无人机产业链完整、供应链自主程度高，大型无人机与 eVTOL 企业在适航审定与商业化运营方面持续推进。",
+    "name": "无人机与低空飞行器",
+    "oneLiner": "工业级与大型无人机、电动垂直起降飞行器（eVTOL）等低空飞行器整机及其飞控、动力与任务载荷。",
+    "physicsBottleneck": "低空飞行器需要在有限能源下兼顾航程、载荷与安全冗余，电池能量密度、动力系统可靠性与飞控安全性是核心约束，适航审定周期影响商业化节奏。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-27",
+        "id": "sig-20261227-aero-drone-347",
+        "impact": "自动关联至「无人机与低空飞行器」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "钛媒体",
+        "sourceType": "RSS",
+        "sourceUrl": "https://tmtpost.com/8238826.html",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-27",
+            "name": "钛媒体",
+            "url": "https://tmtpost.com/8238826.html"
+          }
+        ],
+        "summary": "增程+全倾转，捅破eVTOL商业化的窗户纸。",
+        "title": "飞行时代李德彪：增程+全倾转，捅破eVTOL商业化的窗户纸 | 钛资本航空航天组",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-27",
+        "id": "sig-20261227-aero-drone-344",
+        "impact": "自动关联至「无人机与低空飞行器」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": false,
+        "signal_type": "funding",
+        "sourceName": "36氪",
+        "sourceType": "RSS",
+        "sourceUrl": "https://36kr.com/p/4128879541675783",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-27",
+            "name": "36氪",
+            "url": "https://36kr.com/p/4128879541675783"
+          }
+        ],
+        "summary": "硬氪获悉，全倾转eVTOL企业「蜻蜓翼行」近日完成Pre-A+轮数千万元融资，本轮由中关村资本、航投集团、顺德科创联合出手。",
+        "title": "北航系团队做全倾转eVTOL，对标Joby Aviation、半年再获数千万融资｜硬氪首发",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-25",
+        "id": "sig-20261225-aero-drone-328",
+        "impact": "自动关联至「无人机与低空飞行器」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "德国之声中文",
+        "sourceType": "RSS",
+        "sourceUrl": "https://dw.com/zh/伊朗无人机里惊现nvidia芯片/a-80296213?maca=chi-rss-chi-all-1127-rdf",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-25",
+            "name": "德国之声中文",
+            "url": "https://dw.com/zh/伊朗无人机里惊现nvidia芯片/a-80296213?maca=chi-rss-chi-all-1127-rdf"
+          }
+        ],
+        "summary": "据《纽约时报》报道，美国情报机构近期在检查一批伊朗无人机时，发现内部装载有NVIDIA的Jetson Thor等芯片。",
+        "title": "伊朗无人机里惊现NVIDIA芯片",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-24",
+        "id": "sig-20261224-aero-drone-312",
+        "impact": "自动关联至「无人机与低空飞行器」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "德国之声中文",
+        "sourceType": "RSS",
+        "sourceUrl": "https://dw.com/zh/spacex：乌克兰无人机未获得使用starlink和starshield服务的权限/a-80292515?maca=chi-rss-chi-all-1127-rdf",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-24",
+            "name": "德国之声中文",
+            "url": "https://dw.com/zh/spacex：乌克兰无人机未获得使用starlink和starshield服务的权限/a-80292515?maca=chi-rss-chi-all-1127-rdf"
+          }
+        ],
+        "summary": "SpaceX公司周三详细解释了为何限制乌克兰用于对抗俄罗斯的无人机系统的网速。",
+        "title": "SpaceX：乌克兰无人机未获得使用Starlink和Starshield服务的权限",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "工业级与大型固定翼无人机",
+      "eVTOL 与电动航空器",
+      "飞控与导航系统",
+      "任务载荷与地面站"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "航程长、载荷能力较强",
+        "bottleneck": "起降依赖跑道或弹射回收",
+        "maturity": "成熟量产",
+        "name": "固定翼工业无人机",
+        "principle": "依靠机翼升力实现长航时飞行"
+      },
+      {
+        "advantage": "部署灵活、适合巡检物流",
+        "bottleneck": "航程与载重受限",
+        "maturity": "规模量产",
+        "name": "多旋翼与复合翼无人机",
+        "principle": "旋翼垂直起降，复合翼兼顾巡航效率"
+      },
+      {
+        "advantage": "噪声低、适合城市空中交通",
+        "bottleneck": "电池能量密度与适航审定",
+        "maturity": "前沿导入",
+        "name": "eVTOL 电动垂直起降",
+        "principle": "分布式电推进实现垂直起降与巡航"
+      }
+    ],
+    "upstreamIds": [
+      "aero-composites",
+      "aero-avionics"
+    ],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "关注低空飞行器的飞控、动力与适航验证服务，以及工业无人机的行业应用。",
+      "keyMetrics": [
+        "适航审定进度",
+        "单机成本与可靠性指标",
+        "运营客户的真实采购与复购"
+      ],
+      "redFlags": [
+        "以演示飞行替代适航与安全验证",
+        "忽视空域管理与运营资质"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-27",
+      "id": "sig-20261227-aero-drone-347",
+      "impact": "自动关联至「无人机与低空飞行器」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "aero-drone",
+      "sourceName": "钛媒体",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tmtpost.com/8238826.html",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-27",
+          "name": "钛媒体",
+          "url": "https://tmtpost.com/8238826.html"
+        }
+      ],
+      "summary": "增程+全倾转，捅破eVTOL商业化的窗户纸。",
+      "title": "飞行时代李德彪：增程+全倾转，捅破eVTOL商业化的窗户纸 | 钛资本航空航天组",
+      "trackId": "aerospace-commercial",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-27",
+      "id": "sig-20261227-aero-drone-344",
+      "impact": "自动关联至「无人机与低空飞行器」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "aero-drone",
+      "signal_type": "funding",
+      "sourceName": "36氪",
+      "sourceType": "RSS",
+      "sourceUrl": "https://36kr.com/p/4128879541675783",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-27",
+          "name": "36氪",
+          "url": "https://36kr.com/p/4128879541675783"
+        }
+      ],
+      "summary": "硬氪获悉，全倾转eVTOL企业「蜻蜓翼行」近日完成Pre-A+轮数千万元融资，本轮由中关村资本、航投集团、顺德科创联合出手。",
+      "title": "北航系团队做全倾转eVTOL，对标Joby Aviation、半年再获数千万融资｜硬氪首发",
+      "trackId": "aerospace-commercial",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-25",
+      "id": "sig-20261225-aero-drone-328",
+      "impact": "自动关联至「无人机与低空飞行器」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "aero-drone",
+      "sourceName": "德国之声中文",
+      "sourceType": "RSS",
+      "sourceUrl": "https://dw.com/zh/伊朗无人机里惊现nvidia芯片/a-80296213?maca=chi-rss-chi-all-1127-rdf",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-25",
+          "name": "德国之声中文",
+          "url": "https://dw.com/zh/伊朗无人机里惊现nvidia芯片/a-80296213?maca=chi-rss-chi-all-1127-rdf"
+        }
+      ],
+      "summary": "据《纽约时报》报道，美国情报机构近期在检查一批伊朗无人机时，发现内部装载有NVIDIA的Jetson Thor等芯片。",
+      "title": "伊朗无人机里惊现NVIDIA芯片",
+      "trackId": "aerospace-commercial",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-24",
+      "id": "sig-20261224-aero-drone-312",
+      "impact": "自动关联至「无人机与低空飞行器」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "aero-drone",
+      "sourceName": "德国之声中文",
+      "sourceType": "RSS",
+      "sourceUrl": "https://dw.com/zh/spacex：乌克兰无人机未获得使用starlink和starshield服务的权限/a-80292515?maca=chi-rss-chi-all-1127-rdf",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "name": "德国之声中文",
+          "url": "https://dw.com/zh/spacex：乌克兰无人机未获得使用starlink和starshield服务的权限/a-80292515?maca=chi-rss-chi-all-1127-rdf"
+        }
+      ],
+      "summary": "SpaceX公司周三详细解释了为何限制乌克兰用于对抗俄罗斯的无人机系统的网速。",
+      "title": "SpaceX：乌克兰无人机未获得使用Starlink和Starshield服务的权限",
+      "trackId": "aerospace-commercial",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "aerospace-commercial",
+  "trackName": "商业航天与航空装备"
+}

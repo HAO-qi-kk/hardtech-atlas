@@ -1,0 +1,77 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "恩捷股份",
+        "星源材质",
+        "中材科技",
+        "宝明科技",
+        "双星新材",
+        "东威科技（镀膜设备）"
+      ],
+      "domesticPrivate": [
+        "金美新材料",
+        "耐硫化物特种超薄金属箔材与固态支撑膜初创企业"
+      ],
+      "overseas": [
+        "旭化成（Asahi Kasei）",
+        "东丽（Toray）",
+        "SK ie technology"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "基本自主",
+    "downstreamIds": [
+      "ssm-cell"
+    ],
+    "enName": "Functional Separators & Composite Current Collectors",
+    "id": "ssm-separator-foil",
+    "lastUpdated": "2026-12-24",
+    "layer": "upstream",
+    "localizationDetail": "中国掌控全球绝大部分锂电隔膜产能，国内隔膜与涂覆材料厂正快速向半固态涂覆膜与耐硫化物新型集流体延伸。",
+    "name": "功能隔膜涂覆与复合集流体",
+    "oneLiner": "提升电池抗热失控安全与减重降本的基础功能膜材，在半固态阶段承担固态电解质骨架支撑作用。",
+    "physicsBottleneck": "半固态隔膜需在超薄多孔基膜上实现微米级无针孔陶瓷/电解质均匀涂覆；全固态硫化物体系下，传统铜箔会与硫化物发生剧烈腐蚀副反应，迫使产业链转向耐腐蚀镀镍铜箔或超薄特种不锈钢箔。",
+    "recentSignals": [],
+    "subSegments": [
+      "氧化物固态电解质涂覆隔膜",
+      "芳纶/PI 耐高温涂覆隔膜",
+      "复合铜箔（PET/PP 镀铜）与复合铝箔",
+      "全固态耐硫化物特种不锈钢/镍箔集流体"
+    ],
+    "techBarrier": "中",
+    "techRoutes": [
+      {
+        "advantage": "兼顾机械抗穿刺强度与离子导通，是半固态及早期全固态薄膜化的务实路径",
+        "bottleneck": "涂覆厚度与孔隙率平衡直接影响电芯内阻与能量密度",
+        "maturity": "规模量产",
+        "name": "固态电解质涂覆/多孔骨架膜",
+        "principle": "在耐高温基膜上涂覆 LATP/LLZO 浆料或构筑超薄无纺布支撑固态电解质膜"
+      },
+      {
+        "advantage": "减重、省铜并显著提升针刺安全性",
+        "bottleneck": "超声波滚焊极耳工艺适配与长期高温电解液浸泡脱层风险",
+        "maturity": "小批量导入",
+        "name": "复合集流体（一步法/两步法磁控溅射+水电镀）",
+        "principle": "以高分子薄膜为夹层双面镀金属，遇针刺时熔断形成「保险丝效应」防热失控"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "避开常规隔膜，聚焦「全固态超薄电解质支撑骨架膜」与「防硫化腐蚀新型负极集流体」。",
+      "keyMetrics": [
+        "全固态超薄电解质支撑膜厚度（<20–30 微米）与抗拉强度",
+        "耐硫化物腐蚀特种箔材的长期界面稳定性与单平米成本",
+        "核心镀膜/涂布工艺的良率与车速"
+      ],
+      "redFlags": [
+        "常规湿法隔膜扩产（已严重内卷）",
+        "复合铜箔无下游电芯厂极耳焊接工艺闭环验证"
+      ]
+    }
+  },
+  "signals": [],
+  "trackId": "solid-state-materials",
+  "trackName": "固态电池与关键新材料"
+}

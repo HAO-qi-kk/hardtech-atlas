@@ -1,0 +1,84 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "中国卫通",
+        "海格通信",
+        "华力创通",
+        "北斗星通",
+        "华测导航",
+        "司南导航",
+        "合众思壮",
+        "振芯科技"
+      ],
+      "domesticPrivate": [],
+      "overseas": [
+        "SpaceX（星链）",
+        "Viasat",
+        "铱星（Iridium）"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [],
+    "enName": "Satellite Communications & Navigation Applications",
+    "id": "aero-satcom",
+    "lastUpdated": "2026-12-25",
+    "layer": "downstream",
+    "localizationDetail": "北斗导航芯片、终端与高精度应用已形成完整产业链并规模化应用；低轨卫星互联网处于建设与终端降本阶段。",
+    "name": "卫星通信与卫星导航应用",
+    "oneLiner": "卫星通信运营、卫星互联网终端与地面设备，以及北斗等卫星导航芯片、终端与高精度定位服务。",
+    "physicsBottleneck": "低轨卫星通信要求终端天线在卫星快速过顶时保持跟踪，相控阵天线的成本、功耗与散热决定普及速度；高精度导航依赖增强系统与多频信号处理。",
+    "recentSignals": [],
+    "subSegments": [
+      "卫星通信运营与卫星互联网",
+      "卫星通信终端与地面站设备",
+      "北斗导航芯片与终端",
+      "高精度定位服务"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "单星覆盖大、系统稳定",
+        "bottleneck": "时延较高",
+        "maturity": "成熟量产",
+        "name": "高轨卫星通信",
+        "principle": "地球静止轨道卫星覆盖广域"
+      },
+      {
+        "advantage": "时延低、覆盖全球",
+        "bottleneck": "星座规模与终端成本要求高",
+        "maturity": "快速导入",
+        "name": "低轨卫星互联网",
+        "principle": "低轨星座提供低时延宽带接入"
+      },
+      {
+        "advantage": "精度高、应用广",
+        "bottleneck": "增强网络覆盖与终端成本",
+        "maturity": "规模量产",
+        "name": "北斗高精度定位",
+        "principle": "多频信号结合地基或星基增强实现高精度定位"
+      }
+    ],
+    "upstreamIds": [
+      "aero-satellite",
+      "aero-rocket"
+    ],
+    "vcOpportunity": "黄金切入",
+    "vcThesis": {
+      "focusAngle": "关注低轨卫星互联网终端相控阵天线与北斗高精度行业应用。",
+      "keyMetrics": [
+        "终端成本与功耗",
+        "在网用户与运营收入",
+        "高精度服务的行业客户复购"
+      ],
+      "redFlags": [
+        "依赖补贴的终端出货",
+        "缺乏频谱与运营资质"
+      ]
+    }
+  },
+  "signals": [],
+  "trackId": "aerospace-commercial",
+  "trackName": "商业航天与航空装备"
+}

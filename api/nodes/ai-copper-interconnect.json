@@ -1,0 +1,129 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "立讯精密",
+        "沃尔核材",
+        "兆龙互连",
+        "华丰科技",
+        "神宇股份"
+      ],
+      "domesticPrivate": [
+        "国产高速 SerDes / Retimer 芯片与精密高频连接器初创企业"
+      ],
+      "overseas": [
+        "安费诺（Amphenol）",
+        "泰科电子（TE）",
+        "莫仕（Molex）",
+        "Credo",
+        "Astera Labs"
+      ]
+    },
+    "crossLinks": [
+      {
+        "nodeId": "lco-optical-module",
+        "reason": "机柜内铜互联与机柜间光互联形成「柜内铜、柜间光」互补格局",
+        "trackId": "liquid-cooling-optics"
+      }
+    ],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "ai-server-oem"
+    ],
+    "enName": "High-Speed Copper Interconnect & Backplane",
+    "id": "ai-copper-interconnect",
+    "lastUpdated": "2026-12-24",
+    "layer": "upstream",
+    "localizationDetail": "高速铜缆线材（发泡芯线）与线束组装国内厂商已批量切入国际与国内头部供应链；但 224G 高速背板连接器专利壁垒及 AEC 核心 Retimer 芯片仍由海外巨头主导。",
+    "name": "高速铜缆与背板互联（DAC / AEC / 背板）",
+    "oneLiner": "机柜内 1–5 米短距算力互联的性价比最优解，通过极低损耗镀银同轴线与连接器支撑 224G 速率。",
+    "physicsBottleneck": "在 224G PAM4 信号下，铜缆导体衰减与串扰（FEXT/NEXT）对线材同心度、发泡均匀度、屏蔽层绕包工艺提出微米级要求；连接器端则受限于高频阻抗匹配与插针微结构精密模具加工。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-11",
+        "id": "sig-20261211-ai-copper-interconnect-35",
+        "impact": "自动关联至「高速铜缆与背板互联（DAC / AEC / 背板）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Chipstrat",
+        "sourceType": "RSS",
+        "sourceUrl": "https://newsletter.chipstrat.com/p/marvell-aecs",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-11",
+            "name": "Chipstrat",
+            "url": "https://newsletter.chipstrat.com/p/marvell-aecs"
+          }
+        ],
+        "summary": "Marvell now sells the whole cable. Active Link Extension, reach versus gauge, the heat and mechanical trade-offs, and what it means for Credo.",
+        "title": "Marvell AECs",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "无源高速铜缆（DAC）",
+      "有源电缆（AEC，内置 Retimer）",
+      "机柜正交背板与高速连接器",
+      "物理发泡铁氟龙绝缘与镀银铜芯线"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "单通道成本与功耗仅为光模块的几分之一，延迟极低",
+        "bottleneck": "224G 下有效传输距离缩短至 1–2 米，线径粗影响风道与布线",
+        "maturity": "规模量产",
+        "name": "无源高速铜缆（DAC）与机柜铜背板",
+        "principle": "纯物理低损耗同轴/双轴铜缆直连，无光电转换与有源功耗"
+      },
+      {
+        "advantage": "将高速铜缆传输距离延伸至 3–7 米，线径更细更易理线",
+        "bottleneck": "高端 Retimer 芯片高度依赖海外少数厂商，增加功耗与成本",
+        "maturity": "快速放量",
+        "name": "有源电缆（AEC）",
+        "principle": "在铜缆两端连接器内置 Retimer（重定时器）芯片做信号均衡与再生"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "伴随国产算力向「超节点机柜」演进，重点挖掘高速 Retimer/PCIe Switch 芯片与 224G 自主架构高速连接器。",
+      "keyMetrics": [
+        "单通道 112G/224G 实测插损（IL）与眼图报告",
+        "核心芯片/高频连接器自主专利规避能力",
+        "国产算力集群超节点机柜导入份额"
+      ],
+      "redFlags": [
+        "仅做线束压接代工、无核心芯线发泡工艺或高速连接器设计能力",
+        "过度押注单一海外客户订单波动"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-11",
+      "id": "sig-20261211-ai-copper-interconnect-35",
+      "impact": "自动关联至「高速铜缆与背板互联（DAC / AEC / 背板）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "ai-copper-interconnect",
+      "sourceName": "Chipstrat",
+      "sourceType": "RSS",
+      "sourceUrl": "https://newsletter.chipstrat.com/p/marvell-aecs",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-11",
+          "name": "Chipstrat",
+          "url": "https://newsletter.chipstrat.com/p/marvell-aecs"
+        }
+      ],
+      "summary": "Marvell now sells the whole cable. Active Link Extension, reach versus gauge, the heat and mechanical trade-offs, and what it means for Credo.",
+      "title": "Marvell AECs",
+      "trackId": "ai-server-packaging",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "ai-server-packaging",
+  "trackName": "AI 算力服务器与先进封装"
+}

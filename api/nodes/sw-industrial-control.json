@@ -1,0 +1,91 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "中控技术",
+        "宝信软件",
+        "柏楚电子",
+        "鼎捷数智",
+        "赛意信息",
+        "用友网络",
+        "金蝶国际"
+      ],
+      "domesticPrivate": [],
+      "overseas": [
+        "西门子（Siemens）",
+        "罗克韦尔自动化（Rockwell Automation）",
+        "施耐德电气（Schneider Electric）",
+        "SAP"
+      ]
+    },
+    "crossLinks": [
+      {
+        "nodeId": "emb-actuator",
+        "reason": "运动控制软件与机器人执行器、伺服系统协同，是智能制造装备的控制核心。",
+        "trackId": "embodied-ai-robotics"
+      }
+    ],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "sw-smart-factory"
+    ],
+    "enName": "Industrial Control, PLC, MES & ERP Software",
+    "id": "sw-industrial-control",
+    "lastUpdated": "2026-12-25",
+    "layer": "midstream",
+    "localizationDetail": "国产 DCS 在流程工业中份额较高，大型 PLC 与高端运动控制仍以海外厂商为主；国产 ERP 与 MES 在制造业数字化中持续渗透。",
+    "name": "工业控制、PLC 与制造执行软件（MES / ERP）",
+    "oneLiner": "面向生产现场的 PLC、DCS 等工业控制系统与软件，以及连接生产与经营的制造执行系统（MES）和企业资源计划（ERP）。",
+    "physicsBottleneck": "工业控制要求毫秒级甚至更高的实时性、长期可靠运行与抗干扰能力，控制算法与行业工艺知识积累决定性能；MES/ERP 需要深度适配企业流程。",
+    "recentSignals": [],
+    "subSegments": [
+      "PLC / DCS 控制系统软件",
+      "运动控制软件",
+      "制造执行系统 MES",
+      "工业 ERP"
+    ],
+    "techBarrier": "高",
+    "techRoutes": [
+      {
+        "advantage": "适合大型流程工业",
+        "bottleneck": "系统集成复杂",
+        "maturity": "加速替代",
+        "name": "DCS 分散控制系统",
+        "principle": "分布式控制器协同完成流程工业控制"
+      },
+      {
+        "advantage": "灵活可靠",
+        "bottleneck": "高端大型 PLC 生态壁垒高",
+        "maturity": "加速替代",
+        "name": "PLC 与运动控制",
+        "principle": "可编程控制器执行逻辑与运动控制"
+      },
+      {
+        "advantage": "提升生产透明度",
+        "bottleneck": "实施周期长、定制化高",
+        "maturity": "成熟量产",
+        "name": "MES / ERP 制造运营管理",
+        "principle": "采集生产数据并管理计划、质量与资源"
+      }
+    ],
+    "upstreamIds": [
+      "sw-os"
+    ],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "关注高端 PLC、运动控制软件与行业化 MES。",
+      "keyMetrics": [
+        "控制系统在大型项目中的应用",
+        "实时性与可靠性指标",
+        "软件与服务收入占比"
+      ],
+      "redFlags": [
+        "缺乏行业工艺 know-how",
+        "项目定制化导致难以复制"
+      ]
+    }
+  },
+  "signals": [],
+  "trackId": "industrial-software-eda",
+  "trackName": "工业软件与 EDA / 基础软件"
+}

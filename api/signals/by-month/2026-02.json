@@ -1,0 +1,30 @@
+{
+  "count": 1,
+  "generated_at": "2026-12-29",
+  "month": "2026-02",
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-02-25",
+      "id": "sig-20260225-semi-lithography-sec",
+      "impact": "自动关联至「光刻机与核心光学/光源子系统」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "semi-lithography",
+      "sourceName": "SEC EDGAR",
+      "sourceType": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-02-25",
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm"
+        }
+      ],
+      "summary": "ASML 于 2026-02-25 向美国 SEC 提交 20-F 文件，类型：年报。",
+      "title": "ASML（ASML）：ASML 年度财报 20-F（截至 2025-12-31）",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    }
+  ]
+}

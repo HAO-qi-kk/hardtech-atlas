@@ -1,0 +1,261 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "联影医疗",
+        "迈瑞医疗",
+        "万东医疗",
+        "奕瑞科技",
+        "祥生医疗",
+        "开立医疗",
+        "健信超导",
+        "东软集团"
+      ],
+      "domesticPrivate": [],
+      "overseas": [
+        "西门子医疗（Siemens Healthineers）",
+        "GE 医疗（GE HealthCare）",
+        "飞利浦（Philips）"
+      ]
+    },
+    "crossLinks": [],
+    "domesticStatus": "加速替代中",
+    "downstreamIds": [
+      "med-clinical-hospital"
+    ],
+    "enName": "Medical Imaging Equipment & Core Components",
+    "id": "med-imaging",
+    "lastUpdated": "2026-12-25",
+    "layer": "midstream",
+    "localizationDetail": "国产 CT、磁共振与超声已在国内市场实现较大比例替代，平板探测器等核心部件出现全球竞争力企业；高端超高场磁共振与核心部件仍在追赶。",
+    "name": "医学影像设备与核心部件",
+    "oneLiner": "CT、磁共振、PET、X 射线与超声等医学影像整机，以及探测器、球管、超导磁体等核心部件。",
+    "physicsBottleneck": "高端影像依赖探测器灵敏度、磁体均匀性与图像重建算法，核心部件长期被海外厂商掌握；设备需通过严格注册审评并建立临床装机口碑。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-30",
+        "id": "sig-20261030-med-imaging-cninfo",
+        "impact": "自动关联至「医学影像设备与核心部件」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641895.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-30",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641895.PDF"
+          }
+        ],
+        "summary": "迈瑞医疗（300760）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+        "title": "迈瑞医疗：2026年三季度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-10-29",
+        "id": "sig-20261029-med-imaging-cninfo",
+        "impact": "自动关联至「医学影像设备与核心部件」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634248.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-10-29",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634248.PDF"
+          }
+        ],
+        "summary": "联影医疗（688271）于 2026-10-29 在巨潮资讯披露公告，类型：季报。",
+        "title": "联影医疗：联影医疗2026年第三季度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-29",
+        "id": "sig-20260829-med-imaging-cninfo",
+        "impact": "自动关联至「医学影像设备与核心部件」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225529856.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-29",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225529856.PDF"
+          }
+        ],
+        "summary": "迈瑞医疗（300760）于 2026-08-29 在巨潮资讯披露公告，类型：半年报。",
+        "title": "迈瑞医疗：2026年半年度报告",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-08-20",
+        "id": "sig-20260820-med-imaging-cninfo",
+        "impact": "自动关联至「医学影像设备与核心部件」节点，供产业链跟踪参考；事实以公告原文为准。",
+        "legacy": true,
+        "sourceName": "巨潮资讯 CNINFO",
+        "sourceType": "巨潮PDF",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225481984.PDF",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-08-20",
+            "name": "巨潮资讯 CNINFO",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225481984.PDF"
+          }
+        ],
+        "summary": "联影医疗（688271）于 2026-08-20 在巨潮资讯披露公告，类型：半年报。",
+        "title": "联影医疗：联影医疗2026年半年度报告",
+        "type": "代表公司动态"
+      }
+    ],
+    "subSegments": [
+      "CT / MR / PET 高端影像整机",
+      "超声诊断设备",
+      "X 射线探测器",
+      "超导磁体与射频部件"
+    ],
+    "techBarrier": "极高",
+    "techRoutes": [
+      {
+        "advantage": "扫描速度快、应用广",
+        "bottleneck": "球管与探测器成本高",
+        "maturity": "加速替代",
+        "name": "多层螺旋 CT",
+        "principle": "X 射线旋转扫描并重建断层图像"
+      },
+      {
+        "advantage": "软组织对比度好、无电离辐射",
+        "bottleneck": "超导磁体与低温系统复杂",
+        "maturity": "加速替代",
+        "name": "超导磁共振",
+        "principle": "强磁场下射频激发氢原子核共振成像"
+      },
+      {
+        "advantage": "成像效率高",
+        "bottleneck": "大面积探测器良率",
+        "maturity": "规模量产",
+        "name": "平板探测器数字化 X 射线",
+        "principle": "探测器将 X 射线转换为数字图像"
+      }
+    ],
+    "upstreamIds": [],
+    "vcOpportunity": "结构性机会",
+    "vcThesis": {
+      "focusAngle": "关注影像核心部件、便携超声与专科影像设备。",
+      "keyMetrics": [
+        "核心部件自研比例",
+        "高端医院装机与临床认可",
+        "海外注册与销售进展"
+      ],
+      "redFlags": [
+        "依赖外购核心部件、缺乏差异化",
+        "忽视注册与售后服务网络"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-30",
+      "id": "sig-20261030-med-imaging-cninfo",
+      "impact": "自动关联至「医学影像设备与核心部件」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "med-imaging",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641895.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-30",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641895.PDF"
+        }
+      ],
+      "summary": "迈瑞医疗（300760）于 2026-10-30 在巨潮资讯披露公告，类型：季报。",
+      "title": "迈瑞医疗：2026年三季度报告",
+      "trackId": "medtech-biotech",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-10-29",
+      "id": "sig-20261029-med-imaging-cninfo",
+      "impact": "自动关联至「医学影像设备与核心部件」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "med-imaging",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634248.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-10-29",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634248.PDF"
+        }
+      ],
+      "summary": "联影医疗（688271）于 2026-10-29 在巨潮资讯披露公告，类型：季报。",
+      "title": "联影医疗：联影医疗2026年第三季度报告",
+      "trackId": "medtech-biotech",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-29",
+      "id": "sig-20260829-med-imaging-cninfo",
+      "impact": "自动关联至「医学影像设备与核心部件」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "med-imaging",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225529856.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-29",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225529856.PDF"
+        }
+      ],
+      "summary": "迈瑞医疗（300760）于 2026-08-29 在巨潮资讯披露公告，类型：半年报。",
+      "title": "迈瑞医疗：2026年半年度报告",
+      "trackId": "medtech-biotech",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-08-20",
+      "id": "sig-20260820-med-imaging-cninfo",
+      "impact": "自动关联至「医学影像设备与核心部件」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": true,
+      "nodeId": "med-imaging",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225481984.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-08-20",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225481984.PDF"
+        }
+      ],
+      "summary": "联影医疗（688271）于 2026-08-20 在巨潮资讯披露公告，类型：半年报。",
+      "title": "联影医疗：联影医疗2026年半年度报告",
+      "trackId": "medtech-biotech",
+      "type": "代表公司动态"
+    }
+  ],
+  "trackId": "medtech-biotech",
+  "trackName": "高端医疗器械与生物制造"
+}

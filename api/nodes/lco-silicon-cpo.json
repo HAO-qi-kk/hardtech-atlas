@@ -1,0 +1,182 @@
+{
+  "node": {
+    "companies": {
+      "domesticListed": [
+        "中际旭创",
+        "天孚通信",
+        "罗博特科（ficonTEC 耦合设备）",
+        "仕佳光子",
+        "太辰光"
+      ],
+      "domesticPrivate": [
+        "曦智科技",
+        "光子算数",
+        "奇异摩尔（互联）",
+        "国内硅光 PIC 芯片与微纳光学耦合新锐企业"
+      ],
+      "overseas": [
+        "NVIDIA",
+        "Broadcom",
+        "Intel（硅光）",
+        "台积电（COUPE 平台）",
+        "Ayar Labs",
+        "Lightmatter"
+      ]
+    },
+    "crossLinks": [
+      {
+        "nodeId": "ai-cowos",
+        "reason": "CPO 需将硅光引擎与电芯片在 2.5D 先进封装基板上紧耦合集成",
+        "trackId": "ai-server-packaging"
+      }
+    ],
+    "domesticStatus": "深度卡脖子",
+    "downstreamIds": [
+      "lco-dc-system"
+    ],
+    "enName": "Silicon Photonics & Co-Packaged Optics (CPO)",
+    "id": "lco-silicon-cpo",
+    "lastUpdated": "2026-12-26",
+    "layer": "midstream",
+    "localizationDetail": "北美芯片与代工巨头正加速推进 CPO 交换机与 Scale-Up 光互联商业化；国内头部模块厂与硅光芯片创业团队在硅光可插拔上进展迅速，但在 COUPE 级光电先进封装与高精度自动耦合设备上仍需追赶。",
+    "name": "硅光集成与 CPO（光电共封装）",
+    "oneLiner": "将硅光引擎与交换芯片/GPU 封装在同一基板上，把电信号传输距离缩至厘米级，是突破 3.2T+ 互联功耗墙的终极路径。",
+    "physicsBottleneck": "CPO 面临三大世界级工程难题：一是硅本身无法高效发光，需外置大功率 CW 光源或异质集成 InP；二是上百根保偏光纤阵列的亚微米级无源/有源对准与回流焊耐高温封装；三是「可维护性」——单通道光引擎失效即可能报废昂贵的整颗交换/算力封装。",
+    "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-26",
+        "id": "sig-20261226-lco-silicon-cpo-333",
+        "impact": "自动关联至「硅光集成与 CPO（光电共封装）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": true,
+        "sourceName": "Pandaily",
+        "sourceType": "RSS",
+        "sourceUrl": "https://pandaily.com/suzhou-taihu-photonics-valley-8-inch-silicon-photonics-mass-production-line",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-26",
+            "name": "Pandaily",
+            "url": "https://pandaily.com/suzhou-taihu-photonics-valley-8-inch-silicon-photonics-mass-production-line"
+          }
+        ],
+        "summary": "An 8-inch 90nm silicon photonics mass-production line in Suzhou's Taihu Photonics Valley went into operation on December 26, with its first production wafer unveiled.",
+        "title": "Suzhou's First 8-Inch Silicon Photonics Mass-Production Line Goes Into Operation",
+        "type": "代表公司动态"
+      },
+      {
+        "contributor": "通事情报源 × 副官核验",
+        "date": "2026-12-04",
+        "id": "sig-20261204-lco-cpo",
+        "impact": "提前卡位硅光 PIC 设计、纳米级自动耦合装备与保偏 FAU 的上游厂商估值弹性凸显。",
+        "legacy": false,
+        "signal_type": "mass_production_or_design_win",
+        "sourceName": "东方财富网",
+        "sourceType": "RSS",
+        "sourceUrl": "http://finance.eastmoney.com/a/202612043947639338.html",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-04",
+            "name": "东方财富网",
+            "url": "http://finance.eastmoney.com/a/202612043947639338.html"
+          }
+        ],
+        "summary": "东方财富与产业链深度梳理显示，硅光正成为 1.6T 可插拔光模块默认高性价比路径，同时面向 102.4T+ 交换机的 CPO 光电共封装正加速推进产线级耦合设备与外置光源验证。",
+        "title": "光通信代际换挡：1.6T 规模出货与硅光渗透跃升，CPO 从概念走向产线工程验证",
+        "type": "技术突破"
+      }
+    ],
+    "subSegments": [
+      "CMOS 硅光 PIC 晶圆设计与流片",
+      "ELSFP 外置可插拔大功率激光源",
+      "FAU 保偏光纤阵列与微透镜耦合",
+      "CPO / NPO（近封装光学）交换与算力模组"
+    ],
+    "techBarrier": "极高",
+    "techRoutes": [
+      {
+        "advantage": "兼顾硅光晶圆级降本与现有数据中心运维生态",
+        "bottleneck": "仍未消除主板长距离高速电信号走线的功耗瓶颈",
+        "maturity": "规模放量",
+        "name": "硅光可插拔模块（过渡主流）",
+        "principle": "在标准 OSFP 模块内以硅光芯片替代分立 EML，保留可插拔运维优势"
+      },
+      {
+        "advantage": "互联功耗大幅下降，支撑 102.4T/204.8T 交换机与超大规模 Scale-Up 光互联",
+        "bottleneck": "封装良率、散热耦合、行业标准统一与产业链重构周期长",
+        "maturity": "工程导入",
+        "name": "CPO（光电共封装）+ 外置激光源（ELSFP）",
+        "principle": "光引擎紧邻电芯片封装，将易老化的激光器移至前面板独立插拔"
+      }
+    ],
+    "upstreamIds": [
+      "lco-optical-chip",
+      "lco-passive-optics"
+    ],
+    "vcOpportunity": "黄金切入",
+    "vcThesis": {
+      "focusAngle": "CPO 产业化将催生一批高壁垒早期标的：硅光 PIC/EIC 设计、外置大功率 CW 光源、保偏光纤阵列（FAU）、耐高温特种光胶及纳米级光电耦合封装设备。",
+      "keyMetrics": [
+        "硅光芯片插损、调制带宽与晶圆级测试良率",
+        "与国内头部交换芯片/GPU 厂商或封测厂的联合定义进展",
+        "耦合封装自动化设备精度（纳米级）与节拍效率"
+      ],
+      "redFlags": [
+        "脱离主流电芯片生态空谈纯光计算替代 GPU（商业化落地极遥远）",
+        "无实际流片实测数据、停留在论文仿真阶段"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-26",
+      "id": "sig-20261226-lco-silicon-cpo-333",
+      "impact": "自动关联至「硅光集成与 CPO（光电共封装）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": true,
+      "nodeId": "lco-silicon-cpo",
+      "sourceName": "Pandaily",
+      "sourceType": "RSS",
+      "sourceUrl": "https://pandaily.com/suzhou-taihu-photonics-valley-8-inch-silicon-photonics-mass-production-line",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-26",
+          "name": "Pandaily",
+          "url": "https://pandaily.com/suzhou-taihu-photonics-valley-8-inch-silicon-photonics-mass-production-line"
+        }
+      ],
+      "summary": "An 8-inch 90nm silicon photonics mass-production line in Suzhou's Taihu Photonics Valley went into operation on December 26, with its first production wafer unveiled.",
+      "title": "Suzhou's First 8-Inch Silicon Photonics Mass-Production Line Goes Into Operation",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源 × 副官核验",
+      "date": "2026-12-04",
+      "id": "sig-20261204-lco-cpo",
+      "impact": "提前卡位硅光 PIC 设计、纳米级自动耦合装备与保偏 FAU 的上游厂商估值弹性凸显。",
+      "legacy": false,
+      "nodeId": "lco-silicon-cpo",
+      "signal_type": "mass_production_or_design_win",
+      "sourceName": "东方财富网",
+      "sourceType": "RSS",
+      "sourceUrl": "http://finance.eastmoney.com/a/202612043947639338.html",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-04",
+          "name": "东方财富网",
+          "url": "http://finance.eastmoney.com/a/202612043947639338.html"
+        }
+      ],
+      "summary": "东方财富与产业链深度梳理显示，硅光正成为 1.6T 可插拔光模块默认高性价比路径，同时面向 102.4T+ 交换机的 CPO 光电共封装正加速推进产线级耦合设备与外置光源验证。",
+      "title": "光通信代际换挡：1.6T 规模出货与硅光渗透跃升，CPO 从概念走向产线工程验证",
+      "trackId": "liquid-cooling-optics",
+      "type": "技术突破"
+    }
+  ],
+  "trackId": "liquid-cooling-optics",
+  "trackName": "数据中心液冷与高速光互联"
+}
