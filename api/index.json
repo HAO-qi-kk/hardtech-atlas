@@ -6,11 +6,11 @@
     "signal_types": {
       "funding": 17,
       "legacy": 351,
-      "mass_production_or_design_win": 6,
-      "policy": 3,
+      "mass_production_or_design_win": 7,
+      "policy": 4,
       "tech_breakthrough": 2
     },
-    "signals": 379,
+    "signals": 381,
     "tracks": 8
   },
   "endpoints": [
@@ -23,7 +23,7 @@
     "api/signals/by-month/<YYYY-MM>.json",
     "api/signals/by-type/<signal_type>.json"
   ],
-  "generated_at": "2026-12-29",
+  "generated_at": "2026-12-30",
   "latest_n": 50,
   "months": [
     "2026-02",

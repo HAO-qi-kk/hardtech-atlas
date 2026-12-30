@@ -3393,6 +3393,28 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261230-ai-memory-interface-380",
+          "date": "2026-12-30",
+          "type": "量产进展",
+          "signal_type": "mass_production_or_design_win",
+          "legacy": false,
+          "title": "澜起科技量产两款客户端PMIC产品，拓展内存模组配套芯片布局",
+          "summary": "澜起科技宣布，其两款客户端电源管理芯片（PMIC）M88P5200和M88P5120均已成功实现量产。",
+          "sourceName": "36氪",
+          "sourceUrl": "https://36kr.com/newsflashes/4133981874906888",
+          "impact": "自动关联至「内存接口芯片与高速互连芯片（RCD / CXL）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sources": [
+            {
+              "date": "2026-12-30",
+              "name": "36氪",
+              "url": "https://36kr.com/newsflashes/4133981874906888"
+            }
+          ],
+          "source_count": 1,
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261227-ai-memory-interface-357",
           "date": "2026-12-27",
           "type": "代表公司动态",
@@ -3477,7 +3499,7 @@
           "source_count": 1
         }
       ],
-      "lastUpdated": "2026-12-27"
+      "lastUpdated": "2026-12-30"
     }
   ]
 }

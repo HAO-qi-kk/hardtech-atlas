@@ -2013,20 +2013,6 @@
       ]
     },
     {
-      "board": "star",
-      "boardLabel": "科创板",
-      "code": "688076",
-      "kind": "ecosystem",
-      "name": "ST诺泰",
-      "nodeIds": [
-        "med-biopharma"
-      ],
-      "ticker": "688076",
-      "trackIds": [
-        "medtech-biotech"
-      ]
-    },
-    {
       "board": "chinext",
       "boardLabel": "创业板",
       "code": "300396",
@@ -17246,6 +17232,20 @@
     {
       "board": "star",
       "boardLabel": "科创板",
+      "code": "688076",
+      "kind": "ecosystem",
+      "name": "诺泰生物",
+      "nodeIds": [
+        "med-biopharma"
+      ],
+      "ticker": "688076",
+      "trackIds": [
+        "medtech-biotech"
+      ]
+    },
+    {
+      "board": "star",
+      "boardLabel": "科创板",
       "code": "688315",
       "kind": "ecosystem",
       "name": "诺禾致源",
@@ -19222,5 +19222,5 @@
     }
   ],
   "count": 1366,
-  "generated_at": "2026-12-29"
+  "generated_at": "2026-12-30"
 }

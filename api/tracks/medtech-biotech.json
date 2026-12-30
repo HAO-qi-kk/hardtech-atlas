@@ -95,7 +95,7 @@
       "layer": "midstream",
       "name": "创新药与生物制品",
       "oneLiner": "抗体、双抗、ADC、细胞与基因治疗、疫苗等创新生物药与小分子创新药的研发与商业化。",
-      "signalCount": 3,
+      "signalCount": 4,
       "techBarrier": "极高",
       "vcOpportunity": "结构性机会"
     },
@@ -920,13 +920,35 @@
       ],
       "enName": "Innovative Drugs & Biologics",
       "id": "med-biopharma",
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-30",
       "layer": "midstream",
       "localizationDetail": "国内创新药企业数量快速增加，对外授权交易活跃，部分产品已在海外获批；同靶点内卷与医保支付能力仍是商业化挑战。",
       "name": "创新药与生物制品",
       "oneLiner": "抗体、双抗、ADC、细胞与基因治疗、疫苗等创新生物药与小分子创新药的研发与商业化。",
       "physicsBottleneck": "创新药研发周期长、临床失败率高，靶点选择、分子成药性与临床设计决定成功率；生物药生产依赖细胞培养工艺与质量一致性。",
       "recentSignals": [
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-30",
+          "id": "sig-20261230-med-biopharma-381",
+          "impact": "自动关联至「创新药与生物制品」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": false,
+          "signal_type": "policy",
+          "sourceName": "钛媒体",
+          "sourceType": "RSS",
+          "sourceUrl": "https://tmtpost.com/8257030.html",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-30",
+              "name": "钛媒体",
+              "url": "https://tmtpost.com/8257030.html"
+            }
+          ],
+          "summary": "创业板做市商制度正式落地；马斯克否认SpaceX获得英伟达特殊价格优惠；六部门出手，四类贷款贴息政策延至2027年底；智元机器人发布首个“具身偶像”；41家机构新增入围基金投顾业务试点；京东六大中心落地宿迁。",
+          "title": "【钛晨报】2027年“两新”政策出炉，新购新能源车、家庭清洁机器人等纳入“国补”；事关央企稳市，国资委重磅发声；单抗类生物药首次全国集采，临床主流产品普遍中选",
+          "type": "代表公司动态"
+        },
         {
           "contributor": "通事情报源（零消耗自动映射）",
           "date": "2026-12-28",

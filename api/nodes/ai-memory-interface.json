@@ -23,13 +23,35 @@
     ],
     "enName": "Memory Interface & PCIe/CXL Interconnect",
     "id": "ai-memory-interface",
-    "lastUpdated": "2026-12-27",
+    "lastUpdated": "2026-12-30",
     "layer": "upstream",
     "localizationDetail": "DDR5 内存接口芯片是中国大陆少有的处于全球第一梯队甚至主导标准制定的高壁垒细分赛道；PCIe Retimer 与 CXL 互连芯片国产龙头也在快速追赶海外先行者。",
     "name": "内存接口芯片与高速互连芯片（RCD / CXL）",
     "oneLiner": "解决服务器高容量 DDR5 内存与 PCIe/CXL 通道高速信号衰减的关键缓冲芯片，是典型的「高毛利卖水人」环节。",
     "physicsBottleneck": "随着内存速率从 DDR4 跃升至 DDR5 及 MRDIMM，以及 PCIe 演进至 5.0/6.0，信号反射、时序抖动（Jitter）与串扰急剧恶化；必须通过极低延迟、极低功耗的模拟混合信号缓冲与均衡芯片重塑信号完整性，并需深度参与 JEDEC/PCI-SIG 国际标准制定。",
     "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-30",
+        "id": "sig-20261230-ai-memory-interface-380",
+        "impact": "自动关联至「内存接口芯片与高速互连芯片（RCD / CXL）」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": false,
+        "signal_type": "mass_production_or_design_win",
+        "sourceName": "36氪",
+        "sourceType": "RSS",
+        "sourceUrl": "https://36kr.com/newsflashes/4133981874906888",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-30",
+            "name": "36氪",
+            "url": "https://36kr.com/newsflashes/4133981874906888"
+          }
+        ],
+        "summary": "澜起科技宣布，其两款客户端电源管理芯片（PMIC）M88P5200和M88P5120均已成功实现量产。",
+        "title": "澜起科技量产两款客户端PMIC产品，拓展内存模组配套芯片布局",
+        "type": "量产进展"
+      },
       {
         "contributor": "通事情报源（零消耗自动映射）",
         "date": "2026-12-27",
@@ -154,6 +176,30 @@
     }
   },
   "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-30",
+      "id": "sig-20261230-ai-memory-interface-380",
+      "impact": "自动关联至「内存接口芯片与高速互连芯片（RCD / CXL）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "ai-memory-interface",
+      "signal_type": "mass_production_or_design_win",
+      "sourceName": "36氪",
+      "sourceType": "RSS",
+      "sourceUrl": "https://36kr.com/newsflashes/4133981874906888",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-30",
+          "name": "36氪",
+          "url": "https://36kr.com/newsflashes/4133981874906888"
+        }
+      ],
+      "summary": "澜起科技宣布，其两款客户端电源管理芯片（PMIC）M88P5200和M88P5120均已成功实现量产。",
+      "title": "澜起科技量产两款客户端PMIC产品，拓展内存模组配套芯片布局",
+      "trackId": "ai-server-packaging",
+      "type": "量产进展"
+    },
     {
       "contributor": "通事情报源（零消耗自动映射）",
       "date": "2026-12-27",

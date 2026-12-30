@@ -1,8 +1,56 @@
 {
-  "count": 169,
-  "generated_at": "2026-12-29",
+  "count": 171,
+  "generated_at": "2026-12-30",
   "month": "2026-12",
   "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-30",
+      "id": "sig-20261230-med-biopharma-381",
+      "impact": "自动关联至「创新药与生物制品」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "med-biopharma",
+      "signal_type": "policy",
+      "sourceName": "钛媒体",
+      "sourceType": "RSS",
+      "sourceUrl": "https://tmtpost.com/8257030.html",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-30",
+          "name": "钛媒体",
+          "url": "https://tmtpost.com/8257030.html"
+        }
+      ],
+      "summary": "创业板做市商制度正式落地；马斯克否认SpaceX获得英伟达特殊价格优惠；六部门出手，四类贷款贴息政策延至2027年底；智元机器人发布首个“具身偶像”；41家机构新增入围基金投顾业务试点；京东六大中心落地宿迁。",
+      "title": "【钛晨报】2027年“两新”政策出炉，新购新能源车、家庭清洁机器人等纳入“国补”；事关央企稳市，国资委重磅发声；单抗类生物药首次全国集采，临床主流产品普遍中选",
+      "trackId": "medtech-biotech",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-30",
+      "id": "sig-20261230-ai-memory-interface-380",
+      "impact": "自动关联至「内存接口芯片与高速互连芯片（RCD / CXL）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "ai-memory-interface",
+      "signal_type": "mass_production_or_design_win",
+      "sourceName": "36氪",
+      "sourceType": "RSS",
+      "sourceUrl": "https://36kr.com/newsflashes/4133981874906888",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-30",
+          "name": "36氪",
+          "url": "https://36kr.com/newsflashes/4133981874906888"
+        }
+      ],
+      "summary": "澜起科技宣布，其两款客户端电源管理芯片（PMIC）M88P5200和M88P5120均已成功实现量产。",
+      "title": "澜起科技量产两款客户端PMIC产品，拓展内存模组配套芯片布局",
+      "trackId": "ai-server-packaging",
+      "type": "量产进展"
+    },
     {
       "contributor": "通事情报源（零消耗自动映射）",
       "date": "2026-12-29",
