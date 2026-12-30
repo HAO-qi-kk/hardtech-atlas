@@ -6,11 +6,11 @@
     "signal_types": {
       "funding": 17,
       "legacy": 351,
-      "mass_production_or_design_win": 7,
+      "mass_production_or_design_win": 9,
       "policy": 4,
       "tech_breakthrough": 2
     },
-    "signals": 381,
+    "signals": 383,
     "tracks": 8
   },
   "endpoints": [

@@ -1,5 +1,5 @@
 {
-  "count": 171,
+  "count": 173,
   "generated_at": "2026-12-30",
   "month": "2026-12",
   "signals": [
@@ -30,6 +30,30 @@
     {
       "contributor": "通事情报源（零消耗自动映射）",
       "date": "2026-12-30",
+      "id": "sig-20261230-emb-humanoid-383",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "emb-humanoid",
+      "signal_type": "mass_production_or_design_win",
+      "sourceName": "量子位",
+      "sourceType": "RSS",
+      "sourceUrl": "https://qbitai.com/2026/12/520116.html",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-30",
+          "name": "量子位",
+          "url": "https://qbitai.com/2026/12/520116.html"
+        }
+      ],
+      "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式。",
+      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+      "trackId": "embodied-ai-robotics",
+      "type": "量产进展"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-30",
       "id": "sig-20261230-ai-memory-interface-380",
       "impact": "自动关联至「内存接口芯片与高速互连芯片（RCD / CXL）」节点，供产业链跟踪参考；事实以原文为准。",
       "legacy": false,
@@ -48,6 +72,30 @@
       ],
       "summary": "澜起科技宣布，其两款客户端电源管理芯片（PMIC）M88P5200和M88P5120均已成功实现量产。",
       "title": "澜起科技量产两款客户端PMIC产品，拓展内存模组配套芯片布局",
+      "trackId": "ai-server-packaging",
+      "type": "量产进展"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-30",
+      "id": "sig-20261230-ai-gpu-asic-382",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "ai-gpu-asic",
+      "signal_type": "mass_production_or_design_win",
+      "sourceName": "36氪",
+      "sourceType": "RSS",
+      "sourceUrl": "https://36kr.com/newsflashes/4134695343957511",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-30",
+          "name": "36氪",
+          "url": "https://36kr.com/newsflashes/4134695343957511"
+        }
+      ],
+      "summary": "Sharon AI获9.2亿美元GPU订单，覆盖10.6兆瓦算力、合同期4.75年。",
+      "title": "Sharon AI获9.2亿美元GPU订单",
       "trackId": "ai-server-packaging",
       "type": "量产进展"
     },

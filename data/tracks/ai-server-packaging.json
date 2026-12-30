@@ -1640,6 +1640,28 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261230-ai-gpu-asic-382",
+          "date": "2026-12-30",
+          "type": "量产进展",
+          "signal_type": "mass_production_or_design_win",
+          "legacy": false,
+          "title": "Sharon AI获9.2亿美元GPU订单",
+          "summary": "Sharon AI获9.2亿美元GPU订单，覆盖10.6兆瓦算力、合同期4.75年。",
+          "sourceName": "36氪",
+          "sourceUrl": "https://36kr.com/newsflashes/4134695343957511",
+          "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sources": [
+            {
+              "date": "2026-12-30",
+              "name": "36氪",
+              "url": "https://36kr.com/newsflashes/4134695343957511"
+            }
+          ],
+          "source_count": 1,
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261229-ai-gpu-asic-372",
           "date": "2026-12-29",
           "type": "代表公司动态",
@@ -2481,7 +2503,7 @@
           "source_count": 1
         }
       ],
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "ai-switch-chip",

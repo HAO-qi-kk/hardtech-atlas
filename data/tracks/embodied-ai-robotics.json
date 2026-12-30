@@ -1194,6 +1194,28 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261230-emb-humanoid-383",
+          "date": "2026-12-30",
+          "type": "量产进展",
+          "signal_type": "mass_production_or_design_win",
+          "legacy": false,
+          "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+          "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式。",
+          "sourceName": "量子位",
+          "sourceUrl": "https://qbitai.com/2026/12/520116.html",
+          "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sources": [
+            {
+              "date": "2026-12-30",
+              "name": "量子位",
+              "url": "https://qbitai.com/2026/12/520116.html"
+            }
+          ],
+          "source_count": 1,
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261229-emb-humanoid-379",
           "date": "2026-12-29",
           "type": "量产进展",
@@ -1637,7 +1659,7 @@
           "source_count": 1
         }
       ],
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     }
   ]
 }

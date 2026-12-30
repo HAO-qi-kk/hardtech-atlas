@@ -40,13 +40,35 @@
     ],
     "enName": "AI GPU & Custom ASIC",
     "id": "ai-gpu-asic",
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "layer": "midstream",
     "localizationDetail": "国产云端 AI 芯片在推理与部分中小规模训练场景已实现规模商用替代，但受限于先进制程代工、HBM 供给以及万卡集群软件栈稳定性，在超大规模前沿模型训练上与海外旗舰仍有代差。",
     "name": "GPU / AI ASIC 算力芯片",
     "oneLiner": "智算集群的核心计算引擎，竞争已从单卡浮点算力全面演进为「芯片架构 + 集群互联 + 软件生态」的立体战争。",
     "physicsBottleneck": "大模型推理本质是访存带宽受限（Memory-Bound），单纯堆砌计算单元难以提升 Token 生成速度；更深层的壁垒在于万卡级集群通信拓扑、FP8/FP4 低精度数值稳定性，以及对标 CUDA 的编译器与算子库生态成熟度。",
     "recentSignals": [
+      {
+        "contributor": "通事情报源（零消耗自动映射）",
+        "date": "2026-12-30",
+        "id": "sig-20261230-ai-gpu-asic-382",
+        "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+        "legacy": false,
+        "signal_type": "mass_production_or_design_win",
+        "sourceName": "36氪",
+        "sourceType": "RSS",
+        "sourceUrl": "https://36kr.com/newsflashes/4134695343957511",
+        "source_count": 1,
+        "sources": [
+          {
+            "date": "2026-12-30",
+            "name": "36氪",
+            "url": "https://36kr.com/newsflashes/4134695343957511"
+          }
+        ],
+        "summary": "Sharon AI获9.2亿美元GPU订单，覆盖10.6兆瓦算力、合同期4.75年。",
+        "title": "Sharon AI获9.2亿美元GPU订单",
+        "type": "量产进展"
+      },
       {
         "contributor": "通事情报源（零消耗自动映射）",
         "date": "2026-12-29",
@@ -941,6 +963,30 @@
     }
   },
   "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-30",
+      "id": "sig-20261230-ai-gpu-asic-382",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "ai-gpu-asic",
+      "signal_type": "mass_production_or_design_win",
+      "sourceName": "36氪",
+      "sourceType": "RSS",
+      "sourceUrl": "https://36kr.com/newsflashes/4134695343957511",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-30",
+          "name": "36氪",
+          "url": "https://36kr.com/newsflashes/4134695343957511"
+        }
+      ],
+      "summary": "Sharon AI获9.2亿美元GPU订单，覆盖10.6兆瓦算力、合同期4.75年。",
+      "title": "Sharon AI获9.2亿美元GPU订单",
+      "trackId": "ai-server-packaging",
+      "type": "量产进展"
+    },
     {
       "contributor": "通事情报源（零消耗自动映射）",
       "date": "2026-12-29",

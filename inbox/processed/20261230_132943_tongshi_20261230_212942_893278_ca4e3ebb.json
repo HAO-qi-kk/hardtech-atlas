@@ -1,0 +1,35 @@
+{
+  "generatedBy": "hardtech-atlas/scripts/sync_from_tongshi.py",
+  "generatedAt": "2026-12-30 21:29 (Asia/Shanghai)",
+  "mode": "github-actions",
+  "operations": [
+    {
+      "op": "append_signal",
+      "date": "2026-12-30",
+      "trackId": "ai-server-packaging",
+      "nodeId": "ai-gpu-asic",
+      "type": "量产进展",
+      "signal_type": "mass_production_or_design_win",
+      "title": "Sharon AI获9.2亿美元GPU订单",
+      "summary": "Sharon AI获9.2亿美元GPU订单，覆盖10.6兆瓦算力、合同期4.75年。",
+      "sourceName": "36氪",
+      "sourceUrl": "https://36kr.com/newsflashes/4134695343957511",
+      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
+      "contributor": "通事情报源（零消耗自动映射）"
+    },
+    {
+      "op": "append_signal",
+      "date": "2026-12-30",
+      "trackId": "embodied-ai-robotics",
+      "nodeId": "emb-humanoid",
+      "type": "量产进展",
+      "signal_type": "mass_production_or_design_win",
+      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+      "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式。",
+      "sourceName": "量子位",
+      "sourceUrl": "https://qbitai.com/2026/12/520116.html",
+      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
+      "contributor": "通事情报源（零消耗自动映射）"
+    }
+  ]
+}
