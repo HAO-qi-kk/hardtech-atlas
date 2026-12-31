@@ -1,6 +1,6 @@
 {
   "generatedBy": "scripts/growth_engine.py",
-  "lastSyncAt": "2026-12-31 09:33",
+  "lastSyncAt": "2026-12-31 21:30",
   "timezone": "Asia/Shanghai (UTC+8)",
   "baselineDate": "2026-12-25",
   "firstSeen": {
@@ -878,6 +878,18 @@
     "920982": "2026-12-25"
   },
   "growth_log": [
+    {
+      "at": "2026-12-31 21:30",
+      "tz": "UTC+8",
+      "baseline": false,
+      "newCompanies": 0,
+      "newCninfo": 0,
+      "newSec": 0,
+      "ecosystemTotal": 516,
+      "signalsTotal": 383,
+      "chinaSourceUpdated": "2026-12-31 20:37",
+      "feedSourceUpdated": "2026-12-31 20:36"
+    },
     {
       "at": "2026-12-31 09:33",
       "tz": "UTC+8",
