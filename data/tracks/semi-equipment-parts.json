@@ -1065,6 +1065,75 @@
       },
       "recentSignals": [
         {
+          "date": "2027-01-01",
+          "type": "代表公司动态",
+          "title": "拓荆科技：拓荆科技股份有限公司发行股份及支付现金购买资产并募集配套资金之向特定对象发行股票募集配套资金发行情况报告书",
+          "summary": "拓荆科技（688072）于 2027-01-01 在巨潮资讯披露公告，类型：并购重组。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2027-01-01/1225765205.PDF",
+          "sourceType": "巨潮PDF",
+          "event_type": "并购重组",
+          "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20270101-semi-deposition-cninfo",
+          "signal_type": "funding",
+          "legacy": false,
+          "sources": [
+            {
+              "date": "2027-01-01",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2027-01-01/1225765205.PDF"
+            }
+          ],
+          "source_count": 1
+        },
+        {
+          "date": "2027-01-01",
+          "type": "代表公司动态",
+          "title": "拓荆科技：拓荆科技股份有限公司发行股份及支付现金购买资产并募集配套资金实施情况暨新增股份上市公告书",
+          "summary": "拓荆科技（688072）于 2027-01-01 在巨潮资讯披露公告，类型：并购重组。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2027-01-01/1225765229.PDF",
+          "sourceType": "巨潮PDF",
+          "event_type": "并购重组",
+          "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20270101-semi-deposition-cninfo-2",
+          "signal_type": "funding",
+          "legacy": false,
+          "sources": [
+            {
+              "date": "2027-01-01",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2027-01-01/1225765229.PDF"
+            }
+          ],
+          "source_count": 1
+        },
+        {
+          "date": "2027-01-01",
+          "type": "代表公司动态",
+          "title": "拓荆科技：拓荆科技股份有限公司向特定对象发行股票募集资金验资报告",
+          "summary": "拓荆科技（688072）于 2027-01-01 在巨潮资讯披露公告，类型：定增融资。",
+          "sourceName": "巨潮资讯 CNINFO",
+          "sourceUrl": "https://static.cninfo.com.cn/finalpage/2027-01-01/1225765231.PDF",
+          "sourceType": "巨潮PDF",
+          "event_type": "定增融资",
+          "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以公告原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "id": "sig-20270101-semi-deposition-cninfo-3",
+          "signal_type": "funding",
+          "legacy": false,
+          "sources": [
+            {
+              "date": "2027-01-01",
+              "name": "巨潮资讯 CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2027-01-01/1225765231.PDF"
+            }
+          ],
+          "source_count": 1
+        },
+        {
           "date": "2026-12-12",
           "type": "代表公司动态",
           "title": "拓荆科技：关于发行股份及支付现金购买资产并募集配套资金之标的资产过户完成的公告",

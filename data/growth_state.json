@@ -1,6 +1,6 @@
 {
   "generatedBy": "scripts/growth_engine.py",
-  "lastSyncAt": "2026-12-31 21:30",
+  "lastSyncAt": "2027-01-01 09:44",
   "timezone": "Asia/Shanghai (UTC+8)",
   "baselineDate": "2026-12-25",
   "firstSeen": {
@@ -879,6 +879,18 @@
   },
   "growth_log": [
     {
+      "at": "2027-01-01 09:44",
+      "tz": "UTC+8",
+      "baseline": false,
+      "newCompanies": 0,
+      "newCninfo": 3,
+      "newSec": 0,
+      "ecosystemTotal": 516,
+      "signalsTotal": 387,
+      "chinaSourceUpdated": "2027-01-01 08:31",
+      "feedSourceUpdated": "2027-01-01 08:31"
+    },
+    {
       "at": "2026-12-31 21:30",
       "tz": "UTC+8",
       "baseline": false,
@@ -1116,11 +1128,11 @@
     "chinaHardtechTotal": 2830,
     "unmapped": 1958,
     "signals": {
-      "巨潮PDF": 114,
+      "巨潮PDF": 117,
       "SEC": 121,
-      "RSS": 148
+      "RSS": 149
     },
-    "signalsTotal": 383
+    "signalsTotal": 387
   },
   "trackStats": {
     "ai-server-packaging": {
@@ -1135,7 +1147,7 @@
       "nodes": 10,
       "curated": 125,
       "ecosystem": 10,
-      "signals": 36
+      "signals": 37
     },
     "embodied-ai-robotics": {
       "name": "具身智能 / 人形机器人",
@@ -1156,7 +1168,7 @@
       "nodes": 10,
       "curated": 122,
       "ecosystem": 9,
-      "signals": 60
+      "signals": 63
     },
     "aerospace-commercial": {
       "name": "商业航天与航空装备",
@@ -1275,7 +1287,7 @@
       "curated": 11,
       "ecosystem": 1,
       "newEcosystem": 0,
-      "signals": 4
+      "signals": 5
     },
     "lco-passive-optics": {
       "trackId": "liquid-cooling-optics",
@@ -1555,7 +1567,7 @@
       "curated": 13,
       "ecosystem": 0,
       "newEcosystem": 0,
-      "signals": 9
+      "signals": 12
     },
     "semi-metrology": {
       "trackId": "semi-equipment-parts",

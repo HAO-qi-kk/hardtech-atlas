@@ -18,7 +18,7 @@
       "layer": "upstream",
       "name": "UQD 液冷快接头与机柜分液歧管（Manifold）",
       "oneLiner": "决定液冷服务器能否带液热插拔且「十年零滴漏」的关键流体精密连接件，是当前液冷供应链产能最紧缺、毛利最丰厚的细分环节之一。",
-      "signalCount": 4,
+      "signalCount": 5,
       "techBarrier": "高",
       "vcOpportunity": "黄金切入"
     },
@@ -226,13 +226,35 @@
       ],
       "enName": "Universal Quick Disconnects (UQD) & Manifolds",
       "id": "lco-uqd-manifold",
-      "lastUpdated": "2026-12-25",
+      "lastUpdated": "2026-12-31",
       "layer": "upstream",
       "localizationDetail": "北美超大规模数据中心液冷快接头长期由史陶比尔、派克、丹佛斯等欧美流体巨头主导且交期极长；国内连接器与温控龙头正加速通过 OCP/大厂认证，在国产算力机柜与出海供应链中快速补位。",
       "name": "UQD 液冷快接头与机柜分液歧管（Manifold）",
       "oneLiner": "决定液冷服务器能否带液热插拔且「十年零滴漏」的关键流体精密连接件，是当前液冷供应链产能最紧缺、毛利最丰厚的细分环节之一。",
       "physicsBottleneck": "AI 机柜内服务器节点支持带压热插拔，快接头必须在盲插存在毫米级轴向/径向偏差时依然顺滑锁紧，插拔瞬间残液滴漏量需控制在微升级（几乎干断），同时内部流道既要极低流阻（低 Cv 压降）又要在 7×24 小时高温冷却液冲刷下十年不老化漏液。",
       "recentSignals": [
+        {
+          "contributor": "通事情报源（零消耗自动映射）",
+          "date": "2026-12-31",
+          "id": "sig-20261231-lco-uqd-manifold-384",
+          "impact": "自动关联至「UQD 液冷快接头与机柜分液歧管（Manifold）」节点，供产业链跟踪参考；事实以原文为准。",
+          "legacy": false,
+          "signal_type": "funding",
+          "sourceName": "量子位",
+          "sourceType": "RSS",
+          "sourceUrl": "https://qbitai.com/2026/12/520317.html",
+          "source_count": 1,
+          "sources": [
+            {
+              "date": "2026-12-31",
+              "name": "量子位",
+              "url": "https://qbitai.com/2026/12/520317.html"
+            }
+          ],
+          "summary": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资。",
+          "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+          "type": "代表公司动态"
+        },
         {
           "contributor": "通事情报源（零消耗自动映射）",
           "date": "2026-12-25",

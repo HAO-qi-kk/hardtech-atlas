@@ -1,8 +1,104 @@
 {
   "count": 50,
-  "generated_at": "2026-12-30",
+  "generated_at": "2027-01-01",
   "limit": 50,
   "signals": [
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2027-01-01",
+      "id": "sig-20270101-semi-deposition-cninfo-3",
+      "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": false,
+      "nodeId": "semi-deposition",
+      "signal_type": "funding",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2027-01-01/1225765231.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2027-01-01",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2027-01-01/1225765231.PDF"
+        }
+      ],
+      "summary": "拓荆科技（688072）于 2027-01-01 在巨潮资讯披露公告，类型：定增融资。",
+      "title": "拓荆科技：拓荆科技股份有限公司向特定对象发行股票募集资金验资报告",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2027-01-01",
+      "id": "sig-20270101-semi-deposition-cninfo-2",
+      "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": false,
+      "nodeId": "semi-deposition",
+      "signal_type": "funding",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2027-01-01/1225765229.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2027-01-01",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2027-01-01/1225765229.PDF"
+        }
+      ],
+      "summary": "拓荆科技（688072）于 2027-01-01 在巨潮资讯披露公告，类型：并购重组。",
+      "title": "拓荆科技：拓荆科技股份有限公司发行股份及支付现金购买资产并募集配套资金实施情况暨新增股份上市公告书",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2027-01-01",
+      "id": "sig-20270101-semi-deposition-cninfo",
+      "impact": "自动关联至「薄膜沉积设备（PECVD / ALD / PVD / 键合）」节点，供产业链跟踪参考；事实以公告原文为准。",
+      "legacy": false,
+      "nodeId": "semi-deposition",
+      "signal_type": "funding",
+      "sourceName": "巨潮资讯 CNINFO",
+      "sourceType": "巨潮PDF",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2027-01-01/1225765205.PDF",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2027-01-01",
+          "name": "巨潮资讯 CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2027-01-01/1225765205.PDF"
+        }
+      ],
+      "summary": "拓荆科技（688072）于 2027-01-01 在巨潮资讯披露公告，类型：并购重组。",
+      "title": "拓荆科技：拓荆科技股份有限公司发行股份及支付现金购买资产并募集配套资金之向特定对象发行股票募集配套资金发行情况报告书",
+      "trackId": "semi-equipment-parts",
+      "type": "代表公司动态"
+    },
+    {
+      "contributor": "通事情报源（零消耗自动映射）",
+      "date": "2026-12-31",
+      "id": "sig-20261231-lco-uqd-manifold-384",
+      "impact": "自动关联至「UQD 液冷快接头与机柜分液歧管（Manifold）」节点，供产业链跟踪参考；事实以原文为准。",
+      "legacy": false,
+      "nodeId": "lco-uqd-manifold",
+      "signal_type": "funding",
+      "sourceName": "量子位",
+      "sourceType": "RSS",
+      "sourceUrl": "https://qbitai.com/2026/12/520317.html",
+      "source_count": 1,
+      "sources": [
+        {
+          "date": "2026-12-31",
+          "name": "量子位",
+          "url": "https://qbitai.com/2026/12/520317.html"
+        }
+      ],
+      "summary": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资。",
+      "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+      "trackId": "liquid-cooling-optics",
+      "type": "代表公司动态"
+    },
     {
       "contributor": "通事情报源（零消耗自动映射）",
       "date": "2026-12-30",
@@ -1069,99 +1165,6 @@
       "summary": "ASML: Chip Controls Vs. Rare Earth Metallica, And Why Nothing Else Matters.",
       "title": "ASML: Chip Controls Vs. Rare Earth Metallica, And Why Nothing Else Matters",
       "trackId": "semi-equipment-parts",
-      "type": "代表公司动态"
-    },
-    {
-      "contributor": "通事情报源（零消耗自动映射）",
-      "date": "2026-12-26",
-      "id": "sig-20261226-med-biomaterials-334",
-      "impact": "自动关联至「生物医用材料与药用包装材料」节点，供产业链跟踪参考；事实以原文为准。",
-      "legacy": true,
-      "nodeId": "med-biomaterials",
-      "sourceName": "36氪",
-      "sourceType": "RSS",
-      "sourceUrl": "https://36kr.com/newsflashes/4128842112280071",
-      "source_count": 1,
-      "sources": [
-        {
-          "date": "2026-12-26",
-          "name": "36氪",
-          "url": "https://36kr.com/newsflashes/4128842112280071"
-        }
-      ],
-      "summary": "12月21日，华熙生物旗下华熙当康在京东健康独家首发国内首款L-麦角硫因饮——美丽肌因ECM细胞饮。",
-      "title": "华熙生物推出国内首款口服麦角硫因ECM细胞饮",
-      "trackId": "medtech-biotech",
-      "type": "代表公司动态"
-    },
-    {
-      "contributor": "通事情报源（零消耗自动映射）",
-      "date": "2026-12-26",
-      "id": "sig-20261226-lco-silicon-cpo-333",
-      "impact": "自动关联至「硅光集成与 CPO（光电共封装）」节点，供产业链跟踪参考；事实以原文为准。",
-      "legacy": true,
-      "nodeId": "lco-silicon-cpo",
-      "sourceName": "Pandaily",
-      "sourceType": "RSS",
-      "sourceUrl": "https://pandaily.com/suzhou-taihu-photonics-valley-8-inch-silicon-photonics-mass-production-line",
-      "source_count": 1,
-      "sources": [
-        {
-          "date": "2026-12-26",
-          "name": "Pandaily",
-          "url": "https://pandaily.com/suzhou-taihu-photonics-valley-8-inch-silicon-photonics-mass-production-line"
-        }
-      ],
-      "summary": "An 8-inch 90nm silicon photonics mass-production line in Suzhou's Taihu Photonics Valley went into operation on December 26, with its first production wafer unveiled.",
-      "title": "Suzhou's First 8-Inch Silicon Photonics Mass-Production Line Goes Into Operation",
-      "trackId": "liquid-cooling-optics",
-      "type": "代表公司动态"
-    },
-    {
-      "contributor": "通事情报源（零消耗自动映射）",
-      "date": "2026-12-26",
-      "id": "sig-20261226-emb-humanoid-336",
-      "impact": "自动关联至「人形 / 通用具身机器人整机与场景落地」节点，供产业链跟踪参考；事实以原文为准。",
-      "legacy": false,
-      "nodeId": "emb-humanoid",
-      "signal_type": "mass_production_or_design_win",
-      "sourceName": "36氪",
-      "sourceType": "RSS",
-      "sourceUrl": "https://36kr.com/newsflashes/4128752051955461",
-      "source_count": 1,
-      "sources": [
-        {
-          "date": "2026-12-26",
-          "name": "36氪",
-          "url": "https://36kr.com/newsflashes/4128752051955461"
-        }
-      ],
-      "summary": "从中国电子信息产业发展研究院了解到，2026年我国人形机器人产量再创新高，出货量占到全球九成以上。",
-      "title": "2026年我国人形机器人出货量占全球九成以上",
-      "trackId": "embodied-ai-robotics",
-      "type": "代表公司动态"
-    },
-    {
-      "contributor": "通事情报源（零消耗自动映射）",
-      "date": "2026-12-26",
-      "id": "sig-20261226-ai-gpu-asic-342",
-      "impact": "自动关联至「GPU / AI ASIC 算力芯片」节点，供产业链跟踪参考；事实以原文为准。",
-      "legacy": true,
-      "nodeId": "ai-gpu-asic",
-      "sourceName": "Tom's Hardware",
-      "sourceType": "RSS",
-      "sourceUrl": "https://tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
-      "source_count": 1,
-      "sources": [
-        {
-          "date": "2026-12-26",
-          "name": "Tom's Hardware",
-          "url": "https://tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops"
-        }
-      ],
-      "summary": "Fermion Research’s Neutrino-2 shrinks Thinking Machines Lab’s Inkling 2 Mini to 4.8GB, small enough for a 16GB MacBook Air.",
-      "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs",
-      "trackId": "ai-server-packaging",
       "type": "代表公司动态"
     }
   ]

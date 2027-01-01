@@ -4,13 +4,13 @@
     "ecosystem_companies": 516,
     "nodes": 81,
     "signal_types": {
-      "funding": 17,
+      "funding": 21,
       "legacy": 351,
       "mass_production_or_design_win": 9,
       "policy": 4,
       "tech_breakthrough": 2
     },
-    "signals": 383,
+    "signals": 387,
     "tracks": 8
   },
   "endpoints": [
@@ -23,7 +23,7 @@
     "api/signals/by-month/<YYYY-MM>.json",
     "api/signals/by-type/<signal_type>.json"
   ],
-  "generated_at": "2026-12-30",
+  "generated_at": "2027-01-01",
   "latest_n": 50,
   "months": [
     "2026-02",
@@ -35,7 +35,8 @@
     "2026-09",
     "2026-10",
     "2026-11",
-    "2026-12"
+    "2026-12",
+    "2027-01"
   ],
   "schema_version": "1.0.0",
   "signal_types": [

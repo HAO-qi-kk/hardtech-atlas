@@ -1,0 +1,21 @@
+{
+  "generatedBy": "hardtech-atlas/scripts/sync_from_tongshi.py",
+  "generatedAt": "2027-01-01 09:43 (Asia/Shanghai)",
+  "mode": "github-actions",
+  "operations": [
+    {
+      "op": "append_signal",
+      "date": "2026-12-31",
+      "trackId": "liquid-cooling-optics",
+      "nodeId": "lco-uqd-manifold",
+      "type": "代表公司动态",
+      "signal_type": "funding",
+      "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+      "summary": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资。",
+      "sourceName": "量子位",
+      "sourceUrl": "https://qbitai.com/2026/12/520317.html",
+      "impact": "自动关联至「UQD 液冷快接头与机柜分液歧管（Manifold）」节点，供产业链跟踪参考；事实以原文为准。",
+      "contributor": "通事情报源（零消耗自动映射）"
+    }
+  ]
+}

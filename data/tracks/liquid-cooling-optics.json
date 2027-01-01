@@ -182,6 +182,28 @@
       },
       "recentSignals": [
         {
+          "id": "sig-20261231-lco-uqd-manifold-384",
+          "date": "2026-12-31",
+          "type": "代表公司动态",
+          "signal_type": "funding",
+          "legacy": false,
+          "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+          "summary": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资。",
+          "sourceName": "量子位",
+          "sourceUrl": "https://qbitai.com/2026/12/520317.html",
+          "impact": "自动关联至「UQD 液冷快接头与机柜分液歧管（Manifold）」节点，供产业链跟踪参考；事实以原文为准。",
+          "contributor": "通事情报源（零消耗自动映射）",
+          "sources": [
+            {
+              "date": "2026-12-31",
+              "name": "量子位",
+              "url": "https://qbitai.com/2026/12/520317.html"
+            }
+          ],
+          "source_count": 1,
+          "sourceType": "RSS"
+        },
+        {
           "id": "sig-20261225-lco-uqd-manifold-318",
           "date": "2026-12-25",
           "type": "代表公司动态",
@@ -266,7 +288,7 @@
           "source_count": 1
         }
       ],
-      "lastUpdated": "2026-12-25"
+      "lastUpdated": "2026-12-31"
     },
     {
       "id": "lco-passive-optics",
